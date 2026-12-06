@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles 4JEeJWXXbSdxBwaZznWRPx
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 EdwardDeGuzman Edward DeGuzman
+>MikeThelen: INJO?NS 8B INJOiNS +92 92
+#note Not a word. If I use the blank for the other I, I'm pretty sure I see ENJOINS. I don't know what exactly in my brain made me find ENJOINS/INJOINS* (I did think of both) but not see that ENJOINS was playable. This is the kind of massive blunder that will keep losing me multiple games if I keep making them.
+>MikeThelen: INJO?NS -- -92 0
+>EdwardDeGuzman: AFT 8H AFT +12 12
+>MikeThelen: ?IJNNOS 9B eNJOINS +67 67
+>EdwardDeGuzman: NONWHIT B2 NONWHIT. +92 104
+>MikeThelen: AEEIOLT J2 ETIOLA.E +62 129
+>EdwardDeGuzman: EAU A6 EAU +22 126
+>MikeThelen: ADERRSZ A1 ZED +44 173
+#note ZEDA. I have some confusion about ZEDA which also showed up in round 31. I originally knew it from SOWPODS 15 years ago, so my brain has a red flag on it, and I always think that it is not in NWL.
+>EdwardDeGuzman: EXPO 1H EXPO +50 176
+>MikeThelen: MTYARRS K9 MARTYRS +78 251
+#note At this point, I start wondering if I'm actually going to win this game *because* of INJOINS, because the universe has a cruel sense of irony.
+>EdwardDeGuzman: CRAG 15K .CRAG +33 209
+>MikeThelen: ?GWEDKQ E8 G.WK +24 275
+>EdwardDeGuzman: OUTDING 5F OUTD.ING +70 279
+>MikeThelen: VER?EDQ L3 VE.DER +22 297
+>EdwardDeGuzman: PLAONIC 12H PLA.ONIC +86 365
+#note Okay, maybe I am not winning this game after all, which is actually for the best. I don't deserve it after what I did.
+>MikeThelen: BEERT?Q 3L .ERB +18 315
+#note I saw REBEC but it felt like giving up. I wanted to open more lines while keeping at least one E to use with the QU if I draw a U.
+>EdwardDeGuzman: FAVES 12A FAVES +43 408
+>MikeThelen: URYQET? O1 QU.YTE +72 387
+#note Okay wow.
+>EdwardDeGuzman: AULI O8 AULI. +21 429
+>MikeThelen: HEIOM?R 14D cHROMIE. +66 453
+#note I saw the word HOMELIER but did not notice that it is actually playable on this board. I liked CHROMIER, not 100% sure, but enough to play it even knowing it will likely force a challenge.
+>EdwardDeGuzman: AEIIODL - +0 429
+#note #unsuccessful-challenge
+#note Ed took a long time, and did not want to challenge because we both liked the word a lot, but saw no path to win without this challenge. Turns out the universe is even more cruel than I expected. I thought it was going to give me a straightforward undeserved win, but no, it gave me an undeserved win with a twist.
+>MikeThelen: BS N12 .SB. +12 465
+>MikeThelen: (IEALIOD) +16 481
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ?IJNNOS   (Pass)                   8B eNJOINS             10.4%   Early     Large     Phony(off) MissedBingo
+#note 3     EdwardDeGuzm  AFT        8H AFT                  8H AFT                 0.0%    Early     -
+#note 4     MikeThelen    ?IJNNOS    9B eNJOINS              J2 uNJOIN.S            1.0%    Early     Small
+#note 5     EdwardDeGuzm  HINNOTW    B2 NONWHIT.             B2 NONWHIT.            0.0%    Early     -
+#note 6     MikeThelen    AEEILOT    J2 ETIOLA.E             J2 ETIOLA.E            0.0%    Early     -
+#note 7     EdwardDeGuzm  AEU        A6 EAU                  A6 EAU                 0.0%    Early     -
+#note 8     MikeThelen    ADERRSZ    A1 ZED                  A1 ZEDA                1.6%    Early     Small
+#note 9     EdwardDeGuzm  EOPX       1H EXPO                 1H EXPO                0.0%    Early     -
+#note 10    MikeThelen    AMRRSTY    K9 MARTYRS              K9 MARTYRS             0.0%    Early     -
+#note 11    EdwardDeGuzm  ACGR      15K .CRAG               15K .CRAG               0.0%    Middle    -
+#note 12    MikeThelen    ?DEGKQW    E8 G.WK                 5I G.WK                0.1%    Middle    -
+#note 13    EdwardDeGuzm  DGINOTU    5F OUTD.ING             5F OUTD.ING            0.0%    Middle    -
+#note 14    MikeThelen    ?DEEQRV    L3 VE.DER               M2 VER.ED              0.6%    Middle    Small
+#note 15    EdwardDeGuzm  ACILNOP   12H PLA.ONIC            12H PLA.ONIC            0.0%    Middle    -
+#note 16    MikeThelen    ?BEEQRT    3L .ERB                 O8 REBE.               10.7%   Middle    Large
+#note 17    EdwardDeGuzm  AEFSV     12A FAVES               12A FAVES               0.0%    Middle    -
+#note 18    MikeThelen    ?EQRTUY    O1 QU.YTE               O1 QU.YTE              0.0%    Middle    -
+#note 19    EdwardDeGuzm  AILU       O8 AULI.                O8 AULI.               0.0%    Middle    -
+#note 20    MikeThelen    ?EHIMOR   14D cHROMIE.             2D HOMElI.R            4.3%    EarlyPE   Medium
+#note 21    EdwardDeGuzm  ADEIILO   (Pass)                   4A A.ILE               +35     Endgame   Large
+#note 22    MikeThelen    BS        N12 .SB.                N12 .SB.                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       11      4         2.9%            3.10           1775        4/5 (80%)
+#note EdwardDeGuzman   10      9         0.0%            1.00           2125        3/3 (100%)

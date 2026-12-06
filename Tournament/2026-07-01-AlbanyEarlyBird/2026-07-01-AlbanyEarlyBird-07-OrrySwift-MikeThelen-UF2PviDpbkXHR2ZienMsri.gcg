@@ -1,0 +1,80 @@
+#character-encoding UTF-8
+#id io.woogles UF2PviDpbkXHR2ZienMsri
+#lexicon WOW24
+#game-type classic
+#player1 OrrySwift Orry Swift
+#player2 MikeThelen Mike Thelen
+>OrrySwift: ?EHOVUY 8G YOU +12 12
+>MikeThelen: EEEIRTW 9F WEE +15 15
+#note I need to win by 71 to win the tournament. Or, alternatively, get annihilated and drop to 4th place out of the money.
+>OrrySwift: OHDIVE? 10F OH +23 35
+>MikeThelen: ELNEIRT I7 L.NE +14 29
+#note Macondo likes I7 TULE a bit better. I wanted to keep the T for TWEEN, while LUNE also sets up another T line. It does block my R hook though, which TULE does not (foreshadowing).
+>OrrySwift: ?CDIVED J10 DIVED +25 60
+>MikeThelen: RUTTIER 11D RUT +12 41
+#note Like I was saying, blocked my own bingo.
+>OrrySwift: DIACCI? D8 DIA.ChIC +84 144
+>MikeThelen: HEIEIRT 8A HIE. +24 65
+#note 12J VIE. Until DIARCHIC came down, that was my play. I was distracted by triples and forgot about it.
+>OrrySwift: FARIEBI 15A FAR.IE +33 177
+>MikeThelen: IRYREIT 12J .ERITY +32 97
+>OrrySwift: MWUBITE O7 UBIET. +33 210
+>MikeThelen: QURRSIR 10B QU. +32 129
+#note C3 RISQUE
+>OrrySwift: MOWEAMP 14F MOWE. +27 237
+>MikeThelen: EGSIRRR 15H ER +23 152
+#note M9 RERIG. I got fixated on GRR and was not using my brain to its best potential.
+>OrrySwift: ZAMAXPF M9 ZAM.A +52 289
+>MikeThelen: ALGIRRS C3 GLAIR. +16 168
+>OrrySwift: FNXPONS K11 F.N +24 313
+>MikeThelen: JBOOORS J6 JO +27 195
+#note 13G JO. I've apparently stopped looking at the board.
+>OrrySwift: POXNSST K5 POX +43 356
+>MikeThelen: BOOGERS L4 BOG +27 222
+>OrrySwift: NNNSSST 5B N.NS +8 364
+>MikeThelen: ADEEORS M3 DE +10 232
+#note M1 OREADS. I saw the overlap possibilities and I guess there's not much downside since I will be losing this game if I don't throw a better Hail Mary.
+>OrrySwift: INSSTTO M3 ..IST +24 388
+>MikeThelen: AAEORST 6B A. +8 240
+>OrrySwift: LANOST? 3C .LAsNOST +60 448
+>MikeThelen: PROATES N10 PO.TER +45 285
+#note This play was misscored as 45 instead of 46.
+>OrrySwift: GNKLAV 15L KA.N +39 487
+>MikeThelen: AS A10 AS +15 300
+>MikeThelen: (GLV) +14 314
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     OrrySwift     ?EHOUVY    8G YOU                  8G HOVE                0.8%    Early     Small
+#note 2     MikeThelen    EEEIRTW    9F WEE                  9F WEE                 0.0%    Early     -
+#note 3     OrrySwift     ?DEHIOV   10F OH                  10F OH                  0.0%    Early     -
+#note 4     MikeThelen    EEILNRT    I7 L.NE                 I7 T.LE                0.3%    Early     Small
+#note 5     OrrySwift     ?CDDEIV   J10 DIVED               E10 DIVED               1.0%    Early     Small
+#note 6     MikeThelen    EIRRTTU   11D RUT                 12J .IRTU               0.2%    Early     -
+#note 7     OrrySwift     ?ACCDII    D8 DIA.ChIC             D8 DIA.ChIC            0.0%    Early     -
+#note 8     MikeThelen    EEHIIRT    8A HIE.                12J .IE                 0.3%    Early     Small
+#note 9     OrrySwift     ABEFIIR   15A FAR.IE              15A FAR.IE              0.0%    Early     -
+#note 10    MikeThelen    EIIRRTY   12J .ERITY              12J .ERITY              0.0%    Early     -
+#note 11    OrrySwift     BEIMTUW    O7 UBIET.               O7 UBIET.              0.0%    Middle    -
+#note 12    MikeThelen    IQRRRSU   10B QU.                  C3 RISQU.              1.3%    Middle    Small
+#note 13    OrrySwift     AEMMOPW   14F MOWE.               13C W.OMP               2.5%    Middle    Small
+#note 14    MikeThelen    EGIRRRS   15H ER                   M9 RER.G               0.5%    Middle    Small
+#note 15    OrrySwift     AAFMPXZ    M9 ZAM.A               N10 MA.ZA               0.0%    Middle    -
+#note 16    MikeThelen    AGILRRS    C3 GLAIR.              13G LAS.R               0.6%    Middle    Small
+#note 17    OrrySwift     FNNOPSX   K11 F.N                  4A FO.X                0.3%    Middle    Small
+#note 18    MikeThelen    BJOOORS    J6 JO                  13G JO                  0.8%    Middle    Small
+#note 19    OrrySwift     NOPSSTX    K5 POX                 14L PSST                0.1%    Middle    -
+#note 20    MikeThelen    BEGOORS    L4 BOG                  D1 BROOS               0.4%    Middle    Small
+#note 21    OrrySwift     NNNSSST    5B N.NS                 5B N.NS                0.0%    Middle    -
+#note 22    MikeThelen    ADEEORS    M3 DE                   M1 OREADS              0.8%    Middle    Small
+#note 23    OrrySwift     INOSSTT    M3 ..IST                N2 TOST                0.7% (+2)  Middle    Small
+#note 24    MikeThelen    AAEORST    6B A.                  N10 RO.AS               0.8%    EarlyPE   Small
+#note 25    OrrySwift     ?ALNOST    3C .LAsNOST             3C .LAsNOST            0.0%    EarlyPE   -
+#note 27    OrrySwift     AGKLNV    15L KA.N                15L KA.N                +0      Endgame   -
+#note 28    MikeThelen    AS        A10 AS                  A10 AS                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note OrrySwift        14      7         0.4%            1.00           2125        2/2 (100%)
+#note MikeThelen       13      3         0.5%            1.80           1975        -

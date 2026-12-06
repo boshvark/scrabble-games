@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles 8NHWZihxKVw7HXVFGbk59M
+#lexicon WOW24
+#game-type classic
+#player1 SheldonGartner Sheldon Gartner
+#player2 MikeThelen Mike Thelen
+>SheldonGartner: IIII -IIII +0 0
+>MikeThelen: EFGUITW 8G FUG +14 14
+>SheldonGartner: MIKE 9H MIKE +19 19
+>MikeThelen: REXWITE 8K TWIER +38 52
+>SheldonGartner: ZES N6 ZE.S +33 52
+>MikeThelen: HOLINEX M7 H.E +23 75
+#note 7H NOH.
+>SheldonGartner: GEMS 10F GEMS +22 74
+>MikeThelen: OIOILNX 11E NIX +32 107
+>SheldonGartner: IIIII -IIIII +0 74
+>MikeThelen: RNTLOOI 11I TOIL +13 120
+>SheldonGartner: DIN 12K DIN +15 89
+>MikeThelen: CERTNOR 13L TORC +19 139
+>SheldonGartner: YEN 12D YEN +18 107
+>MikeThelen: AAEEGNR O1 GENERA +35 174
+>SheldonGartner: LOCA?ES C7 LOCAtES +81 188
+>MikeThelen: DAVORTA 8A AV. +18 192
+>SheldonGartner: QUINOA D2 QUINOA +32 220
+>MikeThelen: ?ODAORT 5B DO.ATORs +66 258
+#note OUTBOARD.
+>SheldonGartner: OPAUE 2A OPA.UE +38 258
+>MikeThelen: SOLATED 2H DESOLAT. +72 330
+>SheldonGartner: BTH A1 B.TH +39 297
+>MikeThelen: JIDIPYR 1G YIP +37 367
+>SheldonGartner: FAER O11 FA.ER +33 330
+>MikeThelen: LAVJIRD K1 J.VIAL +32 399
+>SheldonGartner: WBUNI M1 W.B +16 346
+>MikeThelen: DR 4J R.D +8 407
+>MikeThelen: (INU) +6 413
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     SheldonGartn  IIII      (exch IIII)             (exch IIII)             0.0%    Early     -
+#note 2     MikeThelen    EFGITUW   8G FUG                  8G FUG                  0.0%    Early     -
+#note 3     SheldonGartn  EIKM      9H MIKE                 7G EM                   3.5%    Early     Medium
+#note 4     MikeThelen    EEIRTWX   8K TWIER                8K TWIER                0.0%    Early     -
+#note 5     SheldonGartn  ESZ       N6 ZE.S                 N6 ZE.S                 0.0%    Early     -
+#note 6     MikeThelen    EHILNOX   M7 H.E                  7F NOH                  3.2%    Early     Medium
+#note 7     SheldonGartn  EGMS      10F GEMS                7F GEM                  2.4%    Early     Small
+#note 8     MikeThelen    IILNOOX   11E NIX                 11E LOX                 1.3%    Early     Small
+#note 9     SheldonGartn  IIIII     (exch IIIII)            (exch IIIII)            0.0%    Early     -
+#note 10    MikeThelen    ILNOORT   11I TOIL                12C LOON                1.2%    Early     Small
+#note 11    SheldonGartn  DIN       12K DIN                 12K DIN                 0.0%    Early     -
+#note 12    MikeThelen    CENORRT   13L TORC                12A CORNET              1.1%    Early     Small
+#note 13    SheldonGartn  ENY       12D YEN                 12D YEN                 0.0%    Early     -
+#note 14    MikeThelen    AAEEGNR   O1 GENERA               O1 GENERA               0.0%    Middle    -
+#note 15    SheldonGartn  ?ACELOS   C7 LOCAtES              C7 CLArOES              1.4%    Middle    Small
+#note 16    MikeThelen    AADORTV   8A AV.                  8A AV.                  0.0%    Middle    -
+#note 17    SheldonGartn  AINOQU    D2 QUINOA               N11 NO.IA               4.0%    Middle    Medium
+#note 18    MikeThelen    ?ADOORT   5B DO.ATORs             3C O.TbOARD             3.1%    Middle    Medium
+#note 19    SheldonGartn  AEOPU     2A OPA.UE               2A OPA.UE               0.0%    Middle    -
+#note 20    MikeThelen    ADELOST   2H DESOLAT.             2H DESOLAT.             0.0%    Middle    -
+#note 21    SheldonGartn  BHT       A1 B.TH                 A1 B.TH                 0.0%    Middle    -
+#note 22    MikeThelen    DIIJPRY   1G YIP                  1F DRIP                 1.7%    EarlyPE   Small
+#note 23    SheldonGartn  AEFR      O11 FA.ER               O11 FA.E                0.9%    EarlyPE   Small
+#note 24    MikeThelen    ADIJLRV   K1 J.VIAL               K1 J.VIAL               +0      Endgame   -
+#note 25    SheldonGartn  BINUW     M1 W.B                  M1 B.WN                 +6      Endgame   Small
+#note 26    MikeThelen    DR        4J R.D                  4J R.D                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note SheldonGartner   13      7         1.0%            1.80           1975        1/1 (100%)
+#note MikeThelen       13      7         1.0%            1.80           1975        2/2 (100%)

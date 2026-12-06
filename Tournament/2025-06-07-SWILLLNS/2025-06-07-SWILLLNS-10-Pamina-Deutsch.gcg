@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 685700f8afad59bfd2000004
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 pamina Pamina Deutsch
+#player2 boshvark Mike Thelen
+>pamina: BDEINOZ 8D BIZONED +94 94
+>pamina: BDEINOZ -- -94 0
+>boshvark: AGIINRS 8F ARISING +70 70
+>pamina: BDEINOZ L3 DOZIN. +34 34
+>boshvark: DGIIOTY 5I DIT.Y +36 106
+>pamina: BCEU 9D CUBE +16 50
+>boshvark: AGIIOTV D4 VIATI. +24 130
+>pamina: EKU K8 .UKE +16 66
+>boshvark: EFGLMOO 6G LOOF +31 161
+>pamina: ABIO J10 OBIA +20 86
+>boshvark: ?AEGLMW 4H WAG +22 183
+#note Thought about cashing the AVIATIC hook here, but kinda wanted to leave it open, and avoid opening a SWAG hook.
+>pamina: NTTU 13I T.UNT +12 98
+>boshvark: ?EFLMPV H1 FLE. +30 213
+>pamina: ?AEELRT N7 RELATEs +63 161
+>boshvark: ?EMPRSV O6 REM +29 242
+>pamina: CDU 8A DUC. +21 182
+>boshvark: ?ALOPSV B7 L.V +6 248
+>pamina: EGINOOS 14D GOONIES +73 255
+>boshvark: ?AEHOPS 2A ASPHOdE. +74 322
+>pamina: ENRW 15E WREN +36 291
+>boshvark: AADEHRT A1 R.TH +33 355
+>pamina: QS 5C Q.S +24 315
+>boshvark: AADEJOP 10D APO +30 385
+#note Finally time to cash a VIATIC hook. JOEY is better, though.
+>pamina: AEEMNRY 13C MAY +28 343
+>boshvark: ADEIJX M2 DEX. +45 430
+#note I missed her outplay of M11 ENTER, which makes O10 DEX the better play.
+>pamina: EENR 12C ER +16 359
+>boshvark: AIJ 1D AJI +27 457
+>boshvark: (EN) +4 461

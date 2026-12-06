@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69457d65432727498d000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 lauren Lauren Fitch
+>boshvark: AIOORRV 8F ARVO +14 14
+>lauren: AEGRZ 7C GRAZE +32 32
+>boshvark: EFIORTY 9I FOY +22 36
+>lauren: DEEIMNR D7 .EMINDER +74 106
+>boshvark: AEIRRTU 8K AUREI +23 59
+>lauren: EKX 10J KEX +46 152
+>boshvark: EINORST 15B OESTRIN +87 146
+>lauren: CNOV 13A COV.N +20 172
+>boshvark: ?AELNOR N7 R.LOANEd +68 214
+#note LAZZARONE is 1 point more, and infinitely harder to find.
+>lauren: AAQT 11B QA.AT +28 200
+>boshvark: BDINUUW 12J UNWI.D +24 238
+>lauren: BLLO 14G BOLL +14 214
+>boshvark: BEOOTUY 8A OBO. +21 259
+>lauren: JW A7 J.W +13 227
+>boshvark: EEINTUY M11 Y.N +21 280
+#note M11 TIYIN for 8 more.
+>lauren: ?ACEHTT M1 CATHeTE. +79 306
+>boshvark: EEGIMTU 1H EMETI. +33 313
+>lauren: FI 2I IF +30 336
+>boshvark: DEGHPSU N1 SH +31 344
+#note 9D MUG.
+>lauren: AGTU 4J AUG.T +18 354
+>boshvark: DEGILPU 3C PUGILED +86 430
+#note Valid plays like GUID, GUILD, and GULPED win about 5/8. I thought this one was good for some reason. A lot of handheld instruments are actually verbs. Fortunately I got away with this one.
+>lauren: AEIIPSS 4A PIES +26 380
+>boshvark: D 2L D.. +10 440
+>boshvark: (AIS) +6 446

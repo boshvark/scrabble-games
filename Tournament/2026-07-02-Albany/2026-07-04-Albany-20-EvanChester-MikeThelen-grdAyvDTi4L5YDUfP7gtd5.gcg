@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles grdAyvDTi4L5YDUfP7gtd5
+#lexicon WOW24
+#game-type classic
+#player1 EvanChester Evan Chester
+#player2 MikeThelen Mike Thelen
+>EvanChester: FOHINTS H7 FOH +18 18
+>MikeThelen: AADGIOL I7 ADAGIO +25 25
+>EvanChester: MINCEST 11E MINC.EST +98 116
+>MikeThelen: AEROSLW G9 WO. +23 48
+>EvanChester: UNAKITE J2 UNAKITE +75 191
+>MikeThelen: AEILRST 5D STARLI.E +98 146
+>EvanChester: EEEALNW 6E EWE +31 222
+>MikeThelen: AGFLPOX 10E OX. +55 201
+>EvanChester: LIANEAE 4C LIANE +26 248
+>MikeThelen: ?YAFGPL L8 PLA.Y +26 227
+#note 4I GAPY.
+>EvanChester: VEEENAO 12A VEENA +29 277
+>MikeThelen: CRED?FG B10 FR.ED +38 265
+#note This was misscored as 38 instead of 34.
+>EvanChester: QDOOBIE A5 DOOBIE +32 309
+>MikeThelen: ?ARG?CG 3B GAG +18 283
+#note 3B RAGG.
+>EvanChester: QDIMSTZ 4I Q.DI +42 351
+>MikeThelen: EIO??CR 2H jO.nCIER +66 349
+#note M1 CROSIER. I was looking in that spot for a play shaped just like CROSIER, but did not find CROSIER.
+>EvanChester: HERMSZT H11 .HERT +51 402
+>MikeThelen: JAULTIN I1 J. +9 358
+#note M1 JIN.
+>EvanChester: MSUZUNY 8L .UNY +27 429
+>MikeThelen: RAILNTU 15F RU.ILANT +59 417
+#note Funny, I was hoping for RUTILANT, got RUTILANT, played RUTILANT, and Macondo thinks I should have dropped the R with 13B ER for 8 points.
+>EvanChester: BRUMZST M1 Z.TS +41 470
+>MikeThelen: POVS B1 VO. +14 431
+>EvanChester: MURB 7M MU +16 486
+>MikeThelen: PS 13G P.S +19 450
+>MikeThelen: (BR) +8 458
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     EvanChester   FHINOST    H7 FOH                  8G FOH                 0.0%    Early     -
+#note 2     MikeThelen    AADGILO    I7 ADAGIO               G7 ODA                 3.2%    Early     Medium
+#note 3     EvanChester   CEIMNST   11E MINC.EST            11E MINC.EST            0.0%    Early     -
+#note 4     MikeThelen    AELORSW    G9 WO.                  G9 WO.                 0.0%    Early     -
+#note 5     EvanChester   AEIKNTU    J2 UNAKITE              K4 UNAKITE.            0.3%    Early     Small
+#note 6     MikeThelen    AEILRST    5D STARLI.E             5D STARLI.E            0.0%    Early     -
+#note 7     EvanChester   AEEELNW    6E EWE                  6E EWE                 0.0%    Early     -
+#note 8     MikeThelen    AFGLOPX   10E OX.                 10E OX.                 0.0%    Early     -
+#note 9     EvanChester   AAEEILN    4C LIANE                4C LIANE               0.0%    Middle    -
+#note 10    MikeThelen    ?AFGLPY    L8 PLA.Y                4I G.PY                6.3%    Middle    Medium
+#note 11    EvanChester   AEEENOV   12A VEENA               12A VEENA               0.0%    Middle    -
+#note 12    MikeThelen    ?CDEFGR   B10 FR.ED               B10 FR.ED               0.0%    Middle    -
+#note 13    EvanChester   BDEIOOQ    A5 DOOBIE               4I Q.DI                5.5%    Middle    Medium
+#note 14    MikeThelen    ??ACGGR    3B GAG                  3B RAGG                7.9%    Middle    Large
+#note 15    EvanChester   DIMQSTZ    4I Q.DI                 4I Q.DIS               0.7%    Middle    Small
+#note 16    MikeThelen    ??CEIOR    2H jO.nCIER             M1 CrOsIER             14.7%   Middle    Large
+#note 17    EvanChester   EHMRSTZ   H11 .HERT                8L .REZ                0.4%    Middle    Small
+#note 18    MikeThelen    AIJLNTU    I1 J.                   M1 J.N                 4.7%    Middle    Medium
+#note 19    EvanChester   MNSUUYZ    8L .UNY                J11 .NZYM               2.1%    EarlyPE   Small
+#note 20    MikeThelen    AILNRTU   15F RU.ILANT            13B .R                  21.4%   EarlyPE   Large
+#note 21    EvanChester   BMRSTUZ    M1 Z.TS                 M1 M.BS                +1      Endgame   Small
+#note 22    MikeThelen    OPSV       B1 VO.                 13G P.S                 +0      Endgame   -
+#note 23    EvanChester   BMRU       7M MU                  13B .MU                 +4      Endgame   Small
+#note 24    MikeThelen    PS        13G P.S                 13G P.S                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note EvanChester      12      5         0.9%            1.70           2000        2/2 (100%)
+#note MikeThelen       12      5         5.8%            4.50           1612        2/2 (100%)

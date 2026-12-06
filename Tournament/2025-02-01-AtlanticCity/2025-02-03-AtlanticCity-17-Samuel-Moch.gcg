@@ -1,0 +1,43 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67dfa011d4abd09c2a000019
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 samuel Samuel Moch
+#player2 boshvark Mike Thelen
+>samuel: AEEOZ H4 ZOEAE +48 48
+>boshvark: CEHTUVW 5G V.UCH +26 26
+>samuel: BOX G7 BOX +32 80
+>boshvark: EIRSTUW -UW +0 26
+>samuel: IKRT J2 TRI.K +23 103
+>boshvark: EILRRST K4 T.IRL +16 42
+>samuel: EMR F8 REM +23 126
+>boshvark: AAEEJRS E9 RAJ +34 76
+#note F4 RAJ / AVOUCH.
+>samuel: FGIILNS 2G LIF.INGS +74 200
+#note I was very sure this was no good (only STIFLING).
+>samuel: FGIILNS -- -74 126
+>boshvark: AEEISTY 7G ..Y +12 88
+#note STRICK had occurred to me, but I wasn't sure it was valid. The fact that opp did not play FILINGS / STRICK last turn for 107 points told me that he probably didn't think it was valid and wouldn't play it if I left the spot open again.
+>samuel: FGIILNS L1 FIGS +30 156
+>boshvark: AEEISTW 1L .EW +9 97
+>samuel: EEEEEEE -EEEEEEE +0 156
+>boshvark: ACEIRST 12D RACIEST +81 178
+>samuel: ?AEEGNU 11I EUGENiA +68 224
+>boshvark: DEILORS N7 IDOL.SER +70 248
+>samuel: ENQU L9 QU.EN +28 252
+>boshvark: AADHINS O7 DAH +38 286
+>samuel: EMN O13 MEN +21 273
+>boshvark: AFIINNS M6 IF +20 306
+>samuel: GLPU D6 GULP +21 294
+>boshvark: AINNOOS E3 ONION +15 321
+>samuel: ADIW D1 WADI +31 325
+>boshvark: ?AABOST 14F rABATOS +75 396
+#note I spent some time deciding between the three anagrams in AABORST. I like that the R in RABATOS and ROBATAS is restrictive. Macondo says that ABATORS wins 5% less of the time, and in this case, opp had INEPTLY which would have played for a winning out-bingo if I had played ABATORS.
+>samuel: EILNPTY 15D PIETY +63 388
+>boshvark: ADEOOTV 1A AVO.ED +39 435
+#note C2 TAV is better because it blocks opp's outplay of L(IN)N (which neither of us saw), and leaves WOOED to go out.
+>samuel: LN J10 N.. +5 393
+>boshvark: OT N1 .OT +12 447
+>boshvark: (L) +2 449

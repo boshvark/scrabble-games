@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles haRfE6dVjrTdas9mrHoZAk
+#lexicon WOW24
+#game-type classic
+#player1 EricGoldstein Eric Goldstein
+#player2 MikeThelen Mike Thelen
+>EricGoldstein: EBONY 8H EBONY +28 28
+>MikeThelen: ADENOSS H2 ADENOS.S +60 60
+#note Missing ODYSSEAN.
+>EricGoldstein: FILO G4 FILO +20 48
+>MikeThelen: BDEHIRR 5E BR..IER +36 96
+>EricGoldstein: HUIC F7 HUIC +21 69
+>MikeThelen: AEJQOHD 2G H.DJ +31 127
+#note J2 JADE.
+>EricGoldstein: APIAN 4K APIAN +18 87
+>MikeThelen: ALUAEOQ O1 AEO. +12 139
+#note 1C AQUAE.
+>EricGoldstein: ZA N1 ZA +37 124
+>MikeThelen: TEDQUAL 4C QUA +28 167
+#note 9C QUAILS.
+>EricGoldstein: FORINTS 1A FORINTS +88 212
+>MikeThelen: VIWDELT M3 W.VED +28 195
+>EricGoldstein: WER 6J WER. +31 243
+>MikeThelen: MOTLIER K1 MI +20 215
+>EricGoldstein: A 4B A... +13 256
+>MikeThelen: EEELORT 2B RETE +18 233
+>EricGoldstein: TI 5B TI +15 271
+>MikeThelen: ?DERELO L8 .ODELlER +74 307
+>EricGoldstein: OXCATKS 15H OXCA.T +45 316
+>MikeThelen: ?GIUUVL H11 VULG. +10 317
+#note N10 VULGUS. Huge blunder.
+>EricGoldstein: KELPS N11 KELPS +38 354
+>MikeThelen: GATY?IU O6 oUGIYA +33 350
+#note 1K MU wins if an N is in the bag, 25%, because it sets up bingos through the L like TANGIBLY, while also hitting STYGIAN on the O column. I was looking for any way to swindle a win, but sadly did not find this.
+>EricGoldstein: GONIMNT 12D GONI.M +18 372
+>MikeThelen: ET K10 ET +11 361
+>MikeThelen: (NT) +4 365
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     EricGoldstei  BENOY     8H EBONY                8H EBONY                0.0%    Early     -
+#note 2     MikeThelen    ADENOSS   H2 ADENOS.S             L6 OD.SSEAN             5.6%    Early     Medium
+#note 3     EricGoldstei  FILO      G4 FILO                 G4 FILO                 0.0%    Early     -
+#note 4     MikeThelen    BDEHIRR   5E BR..IER              5E BR..IER              0.0%    Early     -
+#note 5     EricGoldstei  CHIU      F7 HUIC                 F7 HUIC                 0.0%    Early     -
+#note 6     MikeThelen    ADEHJOQ   2G H.DJ                 J2 JAD.                 5.4%    Early     Medium
+#note 7     EricGoldstei  AAINP     4K APIAN                K1 PIA                  1.9%    Early     Small
+#note 8     MikeThelen    AAELOQU   O1 AEO.                 1C AQUAE                7.9%    Early     Large
+#note 9     EricGoldstei  AZ        N1 ZA                   3M AZ.                  1.8%    Early     Small
+#note 10    MikeThelen    ADELQTU   4C QUA                  9C QUA.L.               0.9%    Middle    Small
+#note 11    EricGoldstei  FINORST   1A FORINTS              1A FORINTS              0.0%    Middle    -
+#note 12    MikeThelen    DEILTVW   M3 W.VED                M3 W.VED                0.0%    Middle    -
+#note 13    EricGoldstei  ERW       6J WER.                 6J WER.                 0.0%    Middle    -
+#note 14    MikeThelen    EILMORT   K1 MI                   3J OM                   1.9%    Middle    Small
+#note 15    EricGoldstei  A         4B A...                 4B A...                 0.0%    Middle    -
+#note 16    MikeThelen    EEELORT   2B RETE                 2B RETE                 0.0%    Middle    -
+#note 17    EricGoldstei  IT        5B TI                   5B TI                   0.0%    Middle    -
+#note 18    MikeThelen    ?DEELOR   L8 .ODELlER             L8 .ODELlER             0.0%    Middle    -
+#note 19    EricGoldstei  ACKOSTX   15H OXCA.T              15H OXCA.T              0.0%    Middle    -
+#note 20    MikeThelen    ?GILUUV   H11 VULG.               N10 VULGUs              16.9%   Middle    Large
+#note 21    EricGoldstei  EKLPS     N11 KELPS               N11 KELPS               0.0%    Middle    -
+#note 22    MikeThelen    ?AGITUY   O6 oUGIYA               1K .U                   25.0%   PEG       Large
+#note 23    EricGoldstei  GIMNNOT   12D GONI.M              14B TONGIN.             +2      Endgame   Small
+#note 24    MikeThelen    ET        K10 ET                  K10 ET                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note EricGoldstein    12      9         0.3%            0.60           2183        1/1 (100%)
+#note MikeThelen       12      5         5.8%            4.40           1625        2/2 (100%)

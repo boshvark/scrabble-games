@@ -1,0 +1,66 @@
+#character-encoding UTF-8
+#id io.woogles kwb436Jux2cfPDDbQztZJE
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 SethLipkin Seth Lipkin
+>MikeThelen: VEXEGOT 8G VEX +26 26
+>SethLipkin: QUAR H4 QUAR. +24 24
+>MikeThelen: DILEGOT J6 GOT +22 48
+>SethLipkin: ?UTRIAS 3B nUTRIAS +79 103
+>MikeThelen: WOWDELI B2 I.DOW +32 80
+>SethLipkin: BONKED A5 BONKED +48 151
+>MikeThelen: EOICELW 1A OWIE +36 116
+>SethLipkin: VIM K5 VIM +23 174
+>MikeThelen: AORTCEL B9 LOCATER +79 195
+>SethLipkin: LAMA A12 LAMA +36 210
+>MikeThelen: AEENRSY C12 YE +22 217
+#note C2 YEN.
+>SethLipkin: TITLES D7 TITLES +28 238
+>MikeThelen: CRAENRS H3 ......R +16 233
+>SethLipkin: SPY 10H SPY +33 271
+>MikeThelen: DANCERS L6 DANCERS +82 315
+>SethLipkin: JFF F2 J.FF +33 304
+>MikeThelen: EEINNPR E3 .EIN +23 338
+>SethLipkin: UGH I10 .UGH +14 318
+>MikeThelen: AOUPERN H12 AEON +24 362
+#note G6 NOVAE.
+>SethLipkin: GAB 11K G.AB +14 332
+>MikeThelen: DEENPRU C5 DEEP +27 389
+>SethLipkin: Z 12G Z.. +13 345
+>MikeThelen: IIONNUR 15G I.URN +5 394
+#note This idea is correct, but INRUN is apparently 3 equity points better. I can't block both bingo lanes, and the N is more dangerous. From my perspective I think I win 4/8, losing if the tile in the bag is A, H, I, or O. Of course one of those is with the blank in the bag, which it almost certainly is not.
+>SethLipkin: ?LOATHE O5 LOATHEs +84 429
+>SethLipkin: (OIIN) +8 437
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEGOTVX    8G VEX                  8G VEXT                1.2%    Early     Small
+#note 2     SethLipkin    AQRU       H4 QUAR.                H4 QUAR.               0.0%    Early     -
+#note 3     MikeThelen    DEGILOT    J6 GOT                  5E GLO.TED             1.8%    Early     Small
+#note 4     SethLipkin    ?AIRSTU    3B nUTRIAS              3B nUTRIAS             0.0%    Early     -
+#note 5     MikeThelen    DEILOWW    B2 I.DOW                B1 WI.DOW              2.7%    Early     Small
+#note 6     SethLipkin    BDEKNO     A5 BONKED               A5 BONKED              0.0%    Early     -
+#note 7     MikeThelen    CEEILOW    1A OWIE                 1A OWIE                0.0%    Early     -
+#note 8     SethLipkin    IMV        K5 VIM                  K5 VIM                 0.0%    Early     -
+#note 9     MikeThelen    ACELORT    B9 LOCATER              B9 LOCATER             0.0%    Early     -
+#note 10    SethLipkin    AALM      A12 LAMA                A12 LAMA                0.0%    Middle    -
+#note 11    MikeThelen    AEENRSY   C12 YE                  C12 YEN                 2.8%    Middle    Small
+#note 12    SethLipkin    EILSTT     D7 TITLES               D7 TITLES              0.0%    Middle    -
+#note 13    MikeThelen    ACENRRS    H3 ......R              H3 ......R             0.0%    Middle    -
+#note 14    SethLipkin    PSY       10H SPY                 10H SPY                 0.0%    Middle    -
+#note 15    MikeThelen    ACDENRS    L6 DANCERS              L6 DANCERS             0.0%    Middle    -
+#note 16    SethLipkin    FFJ        F2 J.FF                 F2 J.FF                0.0%    Middle    -
+#note 17    MikeThelen    EEINNPR    E3 .EIN                 E3 .EIN                0.0%    Middle    -
+#note 18    SethLipkin    GHU       I10 .UGH                I10 .UGH                0.0%    Middle    -
+#note 19    MikeThelen    AENOPRU   H12 AEON                 G6 NO.AE               5.8%    Middle    Medium
+#note 20    SethLipkin    ABG       11K G.AB                15F BA.G                0.6%    Middle    Small
+#note 21    MikeThelen    DEENPRU    C5 DEEP                15F PU.NED              2.3%    EarlyPE   Small                                                     22    SethLipkin    Z         12G Z..                 12G Z..                 0.0%    Middle    -
+#note 23    MikeThelen    IINNORU   15G I.URN               15G I.RUN               0.0% (+3)  PEG       Small
+#note 24    SethLipkin    ?AEHLOT    O5 LOATHEs              O5 LOATHEs             +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      5         1.4%            1.70           2000        2/2 (100%)
+#note SethLipkin       12      11        0.1%            0.20           2250        2/2 (100%)

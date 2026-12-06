@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles R6vr9xycMeUudTaPbPynH4
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 DarinTrue Darin True
+>MikeThelen: AABDIOS 8H OBIA +12 12
+>DarinTrue: OWE 9G OWE +18 18
+>MikeThelen: EKPODAS 10E POKED +32 44
+>DarinTrue: BRINE 11C BRINE +31 49
+>MikeThelen: EIIUVAS 12B VIE +20 64
+>DarinTrue: ULCERTE K3 ULCER.TE +70 119
+>MikeThelen: QIMAISU 11K SUQ +46 110
+#note 4H QUALM. Fixated on the S hook.
+>DarinTrue: AX 6I AX. +26 145
+>MikeThelen: GORAIIM 12L MI +27 137
+#note 13C GIRO. Fixated on the QI overlap.
+>DarinTrue: SAW 13M SAW +36 181
+>MikeThelen: NOAIGOR O11 GO.AN +30 167
+>DarinTrue: DIRTHAN 13C DIRTH +41 222
+>DarinTrue: DIRTHAN -- -41 181
+>MikeThelen: ?AUDIOR 15H RIgAUDO. +77 244
+>DarinTrue: DIRTHAN 3I HA.NT +24 205
+>MikeThelen: DEGNTUY 2H GUY +33 277
+>DarinTrue: MYRIADS 1D MYRIAD +61 266
+>MikeThelen: AIIENDT 5C INEDITA +68 345
+>DarinTrue: CENSORS 13D CENSORS +66 332
+>MikeThelen: AEFFGV? 4A VEGA +31 376
+#note G4 VIFF. Considered it, took the points instead.
+>DarinTrue: JO 12H JO +36 368
+>MikeThelen: NRTZ?FF G3 FR.TZ +31 407
+>DarinTrue: HELE A1 HEL.E +33 401
+>MikeThelen: ELOT?FN B1 OF +25 432
+>DarinTrue: PTLI 5K .LIPT +9 410
+>DarinTrue: (?ELNT) +8 418
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AABDIOS    8H OBIA                 8H OBIA                0.0%    Early     -
+#note 2     DarinTrue     EOW        9G OWE                  9G OWE                 0.0%    Early     -
+#note 3     MikeThelen    ADEKOPS   10E POKED                7H DOPA                0.9%    Early     Small
+#note 4     DarinTrue     BEINR     11C BRINE               11C BRINE               0.0%    Early     -
+#note 5     MikeThelen    AEIISUV   12B VIE                 11I UVEA                1.9%    Early     Small
+#note 6     DarinTrue     CEELRTU    K3 ULCER.TE             K3 ULCER.TE            0.0%    Early     -
+#note 7     MikeThelen    AIIMQSU   11K SUQ                  4H QUA.M               5.3%    Early     Medium
+#note 8     DarinTrue     AX         6I AX.                  6I AX.                 0.0%    Early     -
+#note 9     MikeThelen    AGIIMOR   12L MI                  13C GIRO                3.8%    Early     Medium
+#note 10    DarinTrue     ASW       13M SAW                 13M SAW                 0.0%    Early     -
+#note 11    MikeThelen    AGINOOR   O11 GO.AN               O13 .OO                 2.3%    Middle    Small
+#note 12    DarinTrue     ADHINRT   (Pass)                   C7 ADHI..T             22.7%   Middle    Large     Phony(off)
+#note 14    MikeThelen    ?ADIORU   15H RIgAUDO.            15H RIgAUDO.            0.0%    Middle    -
+#note 15    DarinTrue     ADHINRT    3I HA.NT                C7 INHA..T             2.9%    Middle    Small
+#note 16    MikeThelen    DEGNTUY    2H GUY                  2H GUY                 0.0%    Middle    -
+#note 17    DarinTrue     ADIMRSY    1D MYRIAD              13D MYRIADS             3.3%    Middle    Medium    MissedBingo
+#note 18    MikeThelen    ADEIINT    5C INEDITA             14B INEDITA             2.5%    Middle    Small
+#note 19    DarinTrue     CENORSS   13D CENSORS             13D CENSORS             0.0%    Middle    -
+#note 20    MikeThelen    ?AEFFGV    4A VEGA                 G4 V.FF                4.0%    Middle    Medium
+#note 21    DarinTrue     JO        12H JO                  12H JO                  0.0%    Middle    -
+#note 22    MikeThelen    ?FFNRTZ    G3 FR.TZ                6A iFF                 0.5% (+4)  EarlyPE   Small
+#note 23    DarinTrue     EEHL       A1 HEL.E                A1 HEL.E               0.0%    EarlyPE   -
+#note 24    MikeThelen    ?EFLNOT    B1 OF                   M3 .aLENT              +12     Endgame   Medium
+#note 25    DarinTrue     ILPT       5K .LIPT                5K .LIPT               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      3         1.9%            3.00           1788        2/2 (100%)
+#note DarinTrue        12      9         2.6%            1.70           2000        2/3 (67%)

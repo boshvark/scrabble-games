@@ -1,0 +1,73 @@
+#character-encoding UTF-8
+#id io.woogles n2Wx7Sih6gSHfJRULXgNZp
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 SamuelHeiman Samuel Heiman
+>MikeThelen: DEJOORT 8G JO +18 18
+>SamuelHeiman: THRWIG? H5 THR.WInG +66 66
+>MikeThelen: ANDOTER 5G A.TORNED +68 86
+>SamuelHeiman: REBO?ED 11D REBO.dED +86 152
+#note I held this for a while, and didn't like it. But in the end I couldn't pull the trigger on a challenge.
+>MikeThelen: EHIIMPN 10J HIM +32 118
+>SamuelHeiman: AW 6H .AW +32 184
+>MikeThelen: OLEPEIN D7 LEPO.INE +72 190
+>SamuelHeiman: CITD 8A CIT.D +24 208
+>MikeThelen: CROMBIG L1 COMI.G +28 218
+>SamuelHeiman: AKE 1L .AKE +30 238
+>MikeThelen: AAEESBR 2L .BA +26 244
+>SamuelHeiman: AE 3L .AE +27 265
+>MikeThelen: ALAEERS C12 AE +10 254
+>SamuelHeiman: POISON 15A POISON +39 304
+>SamuelHeiman: POISON -- -39 265
+>MikeThelen: AROULES A8 .AROUSEL +83 337
+>SamuelHeiman: POISON 9F PO. +19 284
+>MikeThelen: ADEIILT 4B TAILED +17 354
+>SamuelHeiman: OVENIS 3G OVEN +14 298
+>MikeThelen: FAXQVYI H1 VA. +27 381
+>SamuelHeiman: TIZS 3A TIZ +48 346
+>MikeThelen: UYQIFXY B14 XI +38 419
+>SamuelHeiman: FRTS B6 FR.T +17 363
+>MikeThelen: ULQUFYY B1 QU.. +26 445
+>SamuelHeiman: NNNSSSI E11 .NS +9 372
+>MikeThelen: URFLUYY 9K FURY +22 467
+#note I was very happy with FURY, blocking ENSIGNS. (JO)YFUL is even better.
+>SamuelHeiman: EINGSNS 12K SING +18 390
+>MikeThelen: LUY N11 U.LY +16 483
+>MikeThelen: (ENS) +6 489
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DEJOORT   8G JO                   8G DOJO                 2.2%    Early     Small
+#note 2     SamuelHeiman  ?GHIRTW   H5 THR.WInG             I3 WRIGHTs              6.3%    Early     Medium
+#note 3     MikeThelen    ADENORT   5G A.TORNED             9F DO.NRATE             2.2%    Early     Small
+#note 4     SamuelHeiman  ?BDEEOR   11D REBO.dED            11D DEBO.ERs            0.1%    Early     -         Phony
+#note 5     MikeThelen    EHIIMNP   10J HIM                 10J HIP                 0.8%    Early     Small     MissedChallenge
+#note 6     SamuelHeiman  AW        6H .AW                  6H .AW                  0.0%    Early     -
+#note 7     MikeThelen    EEILNOP   D7 LEPO.INE             D7 LEPO.INE             0.0%    Early     -
+#note 8     SamuelHeiman  CDIT      8A CIT.D                8A CIT.D                0.0%    Early     -
+#note 9     MikeThelen    BCGIMOR   L1 COMI.G               C12 GIB                 0.4%    Middle    Small
+#note 10    SamuelHeiman  AEK       1L .AKE                 1L .AKE                 0.0%    Middle    -
+#note 11    MikeThelen    AABEERS   2L .BA                  2L .BA                  0.0%    Middle    -
+#note 12    SamuelHeiman  AE        3L .AE                  3L .AE                  0.0%    Middle    -
+#note 13    MikeThelen    AAEELRS   C12 AE                  C12 AE                  0.0%    Middle    -
+#note 14    SamuelHeiman  INOOPS    (Pass)                  9G O.NS                 18.0%   Middle    Large     Phony(off)
+#note 16    MikeThelen    AELORSU   A8 .AROUSEL             A8 .AROUSEL             0.0%    Middle    -
+#note 17    SamuelHeiman  INOOPS    9F PO.                  9G O.NS                 1.8%    Middle    Small
+#note 18    MikeThelen    ADEIILT   4B TAILED               I11 .IT                 0.6%    Middle    Small
+#note 19    SamuelHeiman  EINOSV    3G OVEN                 3A VINO                 3.4%    Middle    Medium
+#note 20    MikeThelen    AFIQVXY   H1 VA.                  9K VAX                  2.7%    Middle    Small
+#note 21    SamuelHeiman  ISTZ      3A TIZ                  3A TIZ                  0.0%    Middle    -
+#note 22    MikeThelen    FIQUXYY   B14 XI                  B1 QU..                 0.0%    Middle    -
+#note 23    SamuelHeiman  FRST      B6 FR.T                 B1 FR..TS               0.2%    Middle    -
+#note 24    MikeThelen    FLQUUYY   B1 QU..                 B1 QU..                 0.0%    EarlyPE   -
+#note 25    SamuelHeiman  INNNSSS   E11 .NS                 M10 SINS                0.0% (+2)  EarlyPE   Small
+#note 26    MikeThelen    FLRUUYY   9K FURY                 8G ..YFUL               +11     Endgame   Medium
+#note 27    SamuelHeiman  EGINNSS   12K SING                7J ENSIGN               +39     Endgame   Large
+#note 28    MikeThelen    LUY       N11 U.LY                7H .ULY                 +2      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       14      5         0.7%            1.90           1950        3/3 (100%)
+#note SamuelHeiman     13      5         2.5%            3.40           1740        2/2 (100%)

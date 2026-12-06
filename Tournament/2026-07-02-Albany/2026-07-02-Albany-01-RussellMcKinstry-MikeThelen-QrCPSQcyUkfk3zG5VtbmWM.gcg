@@ -1,0 +1,81 @@
+#character-encoding UTF-8
+#id io.woogles QrCPSQcyUkfk3zG5VtbmWM
+#lexicon WOW24
+#game-type classic
+#player1 RussellMcKinstry Russell McKinstry
+#player2 MikeThelen Mike Thelen
+>RussellMcKinstry: KNAVE 8D KNAVE +34 34
+>MikeThelen: DGGNSTU F7 G.NG +10 10
+>RussellMcKinstry: SLINY D4 SLIN.Y +26 60
+>MikeThelen: JMFDUST 6A FUJ. +16 26
+>RussellMcKinstry: AY A6 .AY +27 87
+>MikeThelen: PHHDMST 7H PHT +16 42
+>RussellMcKinstry: EAU 6I EAU +14 101
+>MikeThelen: QURDHMS 11C QURSH +41 83
+>RussellMcKinstry: UA C11 .UA +24 125
+>MikeThelen: ?OVERDM 9H REMOVeD +68 151
+>RussellMcKinstry: WINTERD M3 WINTER.D +74 199
+>MikeThelen: IINROTZ 4L R.TZ +46 197
+#note L9 VIZOR. Apparently this is a large mistake?
+>RussellMcKinstry: AO O3 A.O +12 211
+>MikeThelen: BOOIION E3 BIO +16 213
+#note Missing E3 BIO.
+>RussellMcKinstry: D? O1 Di... +42 253
+>MikeThelen: AELINOO L8 A.ION +24 237
+#note N9 DOOLIE.
+>RussellMcKinstry: TOT 8K T..OT +20 273
+>MikeThelen: EENTELO 10F .EE +15 252
+#note Why not OGEE instead of just GEE? Didn't notice it.
+>RussellMcKinstry: AI E7 A.I +13 286
+>MikeThelen: RDLEONT 14B OD +20 272
+#note 14A OLD.
+>RussellMcKinstry: CIS 15A CIS +32 318
+>MikeThelen: ELELRNT F2 LENT +16 288
+#note K8 TOLL.
+>RussellMcKinstry: BAE L2 BA.E +13 331
+>MikeThelen: EFOOELR 3E ..E +6 294
+#note 10K RIDE. Believe it or not, this was a fish for AEROFOIL since there are three Is out. Long shot but I didn't see any better path.
+>RussellMcKinstry: EX N1 EX +37 368
+>MikeThelen: ILOOEFR 13C .EROFOIL +66 360
+#note Yay AEROFOIL.
+>RussellMcKinstry: GLIMPRW H12 W.RM +39 407
+#note Not yay, this comeback scores too much.
+>MikeThelen: SEAIC 15G A.ICES +11 371
+>MikeThelen: (GILP) +14 385
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     RussellMcKin  AEKNV     8D KNAVE                8D KNAVE                0.0%    Early     -
+#note 2     MikeThelen    DGGNSTU   F7 G.NG                 F7 G.NG                 0.0%    Early     -
+#note 3     RussellMcKin  ILNSY     D4 SLIN.Y               D8 .YLIN                2.5%    Early     Small
+#note 4     MikeThelen    DFJMSTU   6A FUJ.                 I6 JUST                 2.8%    Early     Small
+#note 5     RussellMcKin  AY        A6 .AY                  A6 .AY                  0.0%    Early     -
+#note 6     MikeThelen    DHHMPST   7H PHT                  H7 D.PTH                0.4%    Early     Small
+#note 7     RussellMcKin  AEU       6I EAU                  6G EAU                  0.4%    Early     Small
+#note 8     MikeThelen    DHMQRSU   11C QURSH               11C QURSH               0.0%    Early     -
+#note 9     RussellMcKin  AU        C11 .UA                 C11 .UA                 0.0%    Early     -
+#note 10    MikeThelen    ?DEMORV   9H REMOVeD              12A OV.M                1.0%    Early     Small
+#note 11    RussellMcKin  DEINRTW   M3 WINTER.D             M3 WINTER.D             0.0%    Middle    -
+#note 12    MikeThelen    IINORTZ   4L R.TZ                 L9 .IZOR                7.3%    Middle    Large
+#note 13    RussellMcKin  AO        O3 A.O                  O4 .OA                  1.5%    Middle    Small
+#note 14    MikeThelen    BIINOOO   E3 BIO                  (exch BIIOOO)           5.5%    Middle    Medium
+#note 15    RussellMcKin  ?D        O1 Di...                O1 Di...                0.0%    Middle    -
+#note 16    MikeThelen    AEILNOO   L8 A.ION                N9 .OOLIE               3.2%    Middle    Medium
+#note 17    RussellMcKin  OTT       8K T..OT                8K T..OT                0.0%    Middle    -
+#note 18    MikeThelen    EEELNOT   10F .EE                 10E O.EE                4.4%    Middle    Medium
+#note 19    RussellMcKin  AI        E7 A.I                  14B AI                  2.2%    Middle    Small
+#note 20    MikeThelen    DELNORT   14B OD                  14A OLD                 10.2%   Middle    Large
+#note 21    RussellMcKin  CIS       15A CIS                 15A CIS                 0.0%    Middle    -
+#note 22    MikeThelen    EELLNRT   F2 LENT                 K8 ..LL                 13.1%   Middle    Large
+#note 23    RussellMcKin  ABE       L2 BA.E                 1F BAE                  9.1%    Middle    Large
+#note 24    MikeThelen    EEFLOOR   3E ..E                  10K R..E                6.0%    Middle    Medium
+#note 25    RussellMcKin  EX        N1 EX                   N1 EX                   0.0%    Middle    -
+#note 26    MikeThelen    EFILOOR   13C .EROFOIL            H1 OOF                  4.7%    EarlyPE   Medium
+#note 27    RussellMcKin  GILMPRW   H12 W.RM                H12 W.RM                +0      Endgame   -
+#note 28    MikeThelen    ACEIS     15G A.ICES              15G A.ICES              +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note RussellMcKinstry  14      9         1.2%            1.80           1975        1/1 (100%)
+#note MikeThelen        14      3         4.5%            6.10           1412        -

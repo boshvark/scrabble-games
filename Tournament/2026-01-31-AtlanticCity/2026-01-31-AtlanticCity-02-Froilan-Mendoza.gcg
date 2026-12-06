@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 697ed3e743272733e8000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 froilan Froilan Mendoza
+>boshvark: AEIRSVX 8H VARIXES +100 100
+#note Um apparently not valid.
+>froilan: AEKM 7I MAKE +37 37
+>boshvark: EIORRSV N4 REVI.ORS +71 171
+>froilan: AADDU M10 AUDAD +18 55
+>boshvark: AACEGIY 6H GAY +34 205
+>froilan: AHNNU H1 UNHAN. +33 88
+>boshvark: ?ACEEII 4H .ECIA +14 219
+#note Missed 14H EPICEDIA.
+>froilan: EHLOR 14J HOL.ER +36 124
+>boshvark: ?EIILLN H8 .ItELLIN +83 302
+>froilan: ?JY O12 Ju.Y +63 187
+>boshvark: FIORTTW 5K FRO. +26 328
+>froilan: AQT G9 QAT +46 233
+>boshvark: DIOOTTW J10 WIDT. +20 348
+>froilan: AEGZ O1 GAZE +48 281
+>boshvark: BEEOOTW G14 BO +10 358
+#note L10 OBE. I was, of course, trying to block a high-scoring bingo.
+>froilan: BEILMNR 1G L.MBERIN. +65 346
+>boshvark: CEEOTUW F13 COW +23 381
+>froilan: IP L11 PI +19 365
+>boshvark: EEEFOTU G1 .EE +12 393
+>froilan: S 5K ....S +23 388
+>boshvark: DEFNOTU F3 FONDUE +23 416
+>froilan: EINPSTT 12A PETITS +31 419
+#note Oops, apparently PETIT doesn't take the S like this.
+>boshvark: GOOTTU 3K GOT +18 434
+>froilan: N K7 ..N +7 426
+>froilan: (OTU) +6 432

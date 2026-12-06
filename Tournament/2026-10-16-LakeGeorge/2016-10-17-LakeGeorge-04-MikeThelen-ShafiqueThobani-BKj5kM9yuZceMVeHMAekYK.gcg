@@ -1,0 +1,65 @@
+#character-encoding UTF-8
+#id io.woogles BKj5kM9yuZceMVeHMAekYK
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 ShafiqueThobani Shafique Thobani
+>MikeThelen: PIIEGHY 8G YIPE +18 18
+>ShafiqueThobani: MOORIER 7G MOORIER +83 83
+>MikeThelen: GHIZERR 8L HEIR +44 62
+>ShafiqueThobani: ETIREES O8 .ETIREES +77 160
+>MikeThelen: GRZKRIP 6K GRIZ +46 108
+>ShafiqueThobani: OOF N12 OOF +26 186
+>MikeThelen: KPRQMFX -FKMPQ +0 108
+>ShafiqueThobani: DANT M10 DANT +19 205
+>MikeThelen: RXDCENT N2 NERT. +28 136
+>ShafiqueThobani: JATO M1 JATO +30 235
+>MikeThelen: CDX?IVV O1 VID +28 164
+>ShafiqueThobani: LANT 9H LANT +17 252
+>ShafiqueThobani: WILG (challenge) +5 257
+>MikeThelen: CVX?ABE 4J BEV.. +20 184
+>ShafiqueThobani: WILG 11I WILG. +18 275
+>MikeThelen: ACX?YET 5D EXACTlY +93 277
+>ShafiqueThobani: DOO 4C DOO +21 296
+>MikeThelen: WAHINES 12D WAHINES +85 362
+>ShafiqueThobani: NOB 13G NOB +25 321
+>MikeThelen: FUCKGUM 11E FUG +33 395
+>ShafiqueThobani: DEASILS 14A DEASILS +75 396
+>MikeThelen: CKMUUNA A12 KU.U +42 437
+>ShafiqueThobani: AQU?ALP B10 QUA +38 434
+>MikeThelen: ACMNE H1 ENAC. +30 467
+>ShafiqueThobani: ?ALP 9A LAPs +21 455
+>ShafiqueThobani: (M) +6 461
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EGHIIPY    8G YIPE                 8F GHI                 0.3%    Early     Small
+#note 2     ShafiqueThob  EIMOORR    7G MOORIER              7G MOORIER             0.0%    Early     -
+#note 3     MikeThelen    EGHIRRZ    8L HEIR                 8L HEIR                0.0%    Early     -
+#note 4     ShafiqueThob  EEEIRST    O8 .ETIREES             O1 REESTIE.            0.0%    Early     -
+#note 5     MikeThelen    GIKPRRZ    6K GRIZ                 6K GRIZ                0.0%    Early     -
+#note 6     ShafiqueThob  FOO       N12 OOF                 N12 OOF                 0.0%    Early     -
+#note 7     MikeThelen    FKMPQRX   (exch FKMPQ)             M5 M...X               1.2%    Early     Small
+#note 8     ShafiqueThob  ADNT      M10 DANT                M10 DANT                0.0%    Early     -
+#note 9     MikeThelen    CDENRTX    N2 NERT.                N2 NERT.               0.0%    Early     -
+#note 10    ShafiqueThob  AJOT       M1 JATO                 O1 JOT                 3.8%    Early     Medium
+#note 11    MikeThelen    ?CDIVVX    O1 VID                  O1 VID                 0.0%    Middle    -
+#note 12    ShafiqueThob  ALNT       9H LANT                 9H LANT                0.0%    Middle    -
+#note 14    MikeThelen    ?ABCEVX    4J BEV..               11K AB.C.               3.0%    Middle    Medium
+#note 15    ShafiqueThob  GILW      11I WILG.               11I WILG.               0.0%    Middle    -
+#note 16    MikeThelen    ?ACETXY    5D EXACTlY              5D EXACTlY             0.0%    Middle    -
+#note 17    ShafiqueThob  DOO        4C DOO                  4D DO                  1.0%    Middle    Small
+#note 18    MikeThelen    AEHINSW   12D WAHINES             12D WAHINES             0.0%    Middle    -
+#note 19    ShafiqueThob  BNO       13G NOB                 11E NOB                 0.5%    Middle    Small
+#note 20    MikeThelen    CFGKMUU   11E FUG                 H12 ..CK                2.8%    Middle    Small
+#note 21    ShafiqueThob  ADEILSS   14A DEASILS              3B AIDLESS             25.8%   Middle    Large
+#note 22    MikeThelen    ACKMNUU   A12 KU.U                A12 KU.U                0.0%    PEG       -
+#note 23    ShafiqueThob  ?AALPQU   B10 QUA                  H2 QUA.                +3      Endgame   Small
+#note 24    MikeThelen    ACEMN      H1 ENAC.                F2 CAM.N               +1      Endgame   Small
+#note 25    ShafiqueThob  ?ALP       9A LAPs                 3B LAmP                +9      Endgame   Large     BlownEG
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      7         0.7%            1.30           2083        2/2 (100%)
+#note ShafiqueThobani  12      5         3.1%            3.10           1775        3/3 (100%)

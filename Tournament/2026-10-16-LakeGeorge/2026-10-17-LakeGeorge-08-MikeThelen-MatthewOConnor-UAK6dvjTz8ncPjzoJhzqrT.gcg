@@ -1,0 +1,61 @@
+#character-encoding UTF-8
+#id io.woogles UAK6dvjTz8ncPjzoJhzqrT
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MatthewOConnor Matthew OConnor
+>MikeThelen: BIFIDNT 8D BIFID +28 28
+>MatthewOConnor: WEAVING I6 WEAVING +81 81
+>MikeThelen: CEIO?NT 11D NeOTE.IC +86 114
+>MatthewOConnor: ARCADE H1 ARCADE +35 116
+>MikeThelen: MILKGIT J3 MILK +40 154
+>MatthewOConnor: SATIETY 13I SATIETY +88 204
+>MatthewOConnor: PX (challenge) +5 209
+>MikeThelen: GITAEFI O8 GAIET. +33 187
+>MatthewOConnor: PX 10H P.X +57 266
+>MikeThelen: FIRONNY 10D ONY +30 217
+>MatthewOConnor: ?ENLAND N4 fENLAND +75 341
+>MikeThelen: FINREOR 12A FROE +28 245
+>MatthewOConnor: OGEE O1 OGEE +20 361
+>MikeThelen: INRAQHR A12 .IQH +57 302
+>MatthewOConnor: BOU 12L BOU. +24 385
+>MikeThelen: ANRRLEU 14A .UARREL +36 338
+>MatthewOConnor: WOVE 15F WOVE +37 422
+>MikeThelen: NDUMPSZ 5J .UMP.D +29 367
+>MatthewOConnor: LEU I1 LEU +16 438
+>MikeThelen: NSZJHAT 4D ZANJ. +42 409
+>MatthewOConnor: AORTIRS 5C RATO +25 463
+>MikeThelen: HSTSO 14J HOTS +38 447
+>MatthewOConnor: IRS L3 RI.S +12 475
+>MatthewOConnor: (S) +2 477
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    BDFIINT    8D BIFID                8D BIFID               0.0%    Early     -
+#note 2     MatthewOConn  AEGINVW    I6 WEAVING              I6 WEAVING             0.0%    Early     -
+#note 3     MikeThelen    ?CEINOT   11D NeOTE.IC             E5 rET.NOIC            1.4%    Early     Small
+#note 4     MatthewOConn  AACDER     H1 ARCADE              12C CADRE               1.4%    Early     Small
+#note 5     MikeThelen    GIIKLMT    J3 MILK                 J3 MILK                0.0%    Early     -
+#note 6     MatthewOConn  AEISTTY   13I SATIETY             13I SATIETY             0.0%    Early     -
+#note 8     MikeThelen    AEFGIIT    O8 GAIET.               O8 GAIET.              0.0%    Middle    -
+#note 9     MatthewOConn  PX        10H P.X                 10H P.X                 0.0%    Middle    -
+#note 10    MikeThelen    FINNORY   10D ONY                 14J YON                 0.7%    Middle    Small
+#note 11    MatthewOConn  ?ADELNN    N4 fENLAND              1H .NNEALeD            0.3%    Middle    Small
+#note 12    MikeThelen    EFINORR   12A FROE                14L FRO                 0.5%    Middle    Small
+#note 13    MatthewOConn  EEGO       O1 OGEE                 O1 OGEE                0.0%    Middle    -
+#note 14    MikeThelen    AHINQRR   A12 .IQH                A12 .IQH                0.0%    Middle    -
+#note 15    MatthewOConn  BOU       12L BOU.                12L BOU.                0.0%    Middle    -
+#note 16    MikeThelen    AELNRRU   14A .UARREL             14A .UARREL             0.0%    Middle    -
+#note 17    MatthewOConn  EOVW      15F WOVE                15F WOVE                0.0%    Middle    -
+#note 18    MikeThelen    DMNPSUZ    5J .UMP.D               G7 Z.P                 0.9%    Middle    Small
+#note 19    MatthewOConn  ELU        I1 LEU                  G5 EL                  3.1%    Middle    Medium
+#note 20    MikeThelen    AHJNSTZ    4D ZANJ.                G7 J.Z                 11.9%   EarlyPE   Large
+#note 21    MatthewOConn  AIORRST    5C RATO                 1A SARTORI..           +93     Endgame   Large     MissedBingo
+#note 22    MikeThelen    HOSST     14J HOTS                14J HOTS                +0      Endgame   -
+#note 23    MatthewOConn  IRS        L3 RI.S                 D2 SI..R               +2      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       11      6         1.5%            1.80           1975        1/1 (100%)
+#note MatthewOConnor   11      6         0.5%            2.10           1925        3/4 (75%)

@@ -1,0 +1,76 @@
+#character-encoding UTF-8
+#id io.woogles 5rhgFT54JTfkX8MDKYXZK9
+#lexicon WOW24
+#game-type classic
+#player1 DavidGoldberg David Goldberg
+#player2 MikeThelen Mike Thelen
+>DavidGoldberg: NQRU?LO 8D QUeRN +46 46
+>MikeThelen: AAADEHT 7F HAED +18 18
+#note This was misscored as 18 instead of 20.
+>DavidGoldberg: TIZLO 6H TIZ +38 84
+>MikeThelen: BENYAAT D8 .ANAT +28 46
+>DavidGoldberg: DEVLO E11 DEV +22 106
+>MikeThelen: AEYUBEY C11 BUY +25 71
+>DavidGoldberg: RLO F7 ..RL +8 114
+>MikeThelen: LITAEEY 10F .AITY +16 87
+>DavidGoldberg: NVERTO H10 .NVERT +39 153
+>MikeThelen: ERRTEEL 15C RELET.ER +59 146
+>DavidGoldberg: AICODWS - +0 153
+#note #unsuccessful-challenge
+>MikeThelen: ?AELOOO 14F OA. +11 157
+>DavidGoldberg: JOW B12 JOW +42 195
+>MikeThelen: ?EEOOOL 11J OLEO +13 170
+>DavidGoldberg: IIII -IIII +0 195
+>MikeThelen: GEEP?EO A13 GEE +24 194
+>DavidGoldberg: KOFP M10 K.OF +22 217
+>DavidGoldberg: KOFP -- -22 195
+>MikeThelen: CAN?OPE L4 CONEPAt. +78 272
+#note Uh, this word has two Es in it, so it does indeed play in such a way as to score more and avoid opening a huge hotspot. Just completely failed to notice this.
+>DavidGoldberg: SPOTKF 12L SPOT +42 237
+>MikeThelen: AADIION 14J OIDIA +20 292
+>DavidGoldberg: FEMK 15M FEM +31 268
+>MikeThelen: LBIOUAN O8 BUIL. +21 313
+>DavidGoldberg: SCK 5K S.CK +20 288
+>MikeThelen: GDMWNOA N2 WON. +22 335
+>DavidGoldberg: FIX M7 FIX +55 343
+>MikeThelen: AHIGADM M2 AH +25 360
+#note Macondo likes HAG better in the same spot. I didn't love this, giving some easy scoring on the triple to the H. I liked setting up my D while also leaving the other triple for MAG or similar. If he has the N, maybe he won't be able to score well enough with it since there are basically only one-pointers left.
+>DavidGoldberg: SEGIISU O1 SEG +25 368
+>MikeThelen: RMNIDAG 1H MARGIN +36 396
+>DavidGoldberg: IISU 6N SI +18 386
+>MikeThelen: D 7K D.. +7 403
+>MikeThelen: (IU) +4 406
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     DavidGoldber  ?LNOQRU    8D QUeRN                8D QUiNOL              1.7%    Early     Small
+#note 2     MikeThelen    AAADEHT    7F HAED                 7G AAH                 2.6%    Early     Small
+#note 3     DavidGoldber  ILOTZ      6H TIZ                  6H TIZ                 0.0%    Early     -
+#note 4     MikeThelen    AABENTY    D8 .ANAT                D8 .ANAT               0.0%    Early     -
+#note 5     DavidGoldber  DELOV     E11 DEV                 E11 LEVO                2.9%    Early     Small
+#note 6     MikeThelen    ABEEUYY   C11 BUY                 C11 BUY                 0.0%    Early     -
+#note 7     DavidGoldber  LOR        F7 ..RL                 F7 ..RL                0.0%    Early     -
+#note 8     MikeThelen    AEEILTY   10F .AITY                9F .ETE                2.0%    Early     Small
+#note 9     DavidGoldber  ENORTV    H10 .NVERT              H10 .NVERT              0.0%    Early     -
+#note 10    MikeThelen    EEELRRT   15C RELET.ER            15F LE.TERER            0.6%    Early     Small
+#note 11    DavidGoldber  ACDIOSW   (Pass)                  14F WA.D                25.6%   Middle    Large
+#note 12    MikeThelen    ?AELOOO   14F OA.                 14A OLEO                2.6%    Middle    Small
+#note 13    DavidGoldber  JOW       B12 JOW                 B12 JOW                 0.0%    Middle    -
+#note 14    MikeThelen    ?EELOOO   11J OLEO                A14 OE                  1.6%    Middle    Small
+#note 15    DavidGoldber  IIII      (exch IIII)             (exch IIII)             0.0%    Middle    -
+#note 16    MikeThelen    ?EEEGOP   A13 GEE                 A13 GEE                 0.0%    Middle    -
+#note 17    DavidGoldber  FKOP      (Pass)                  12K OF                  15.9%   Middle    Large     Phony(off)
+#note 19    MikeThelen    ?ACENOP    L4 CONEPAt.             L8 CON.PAtE            3.0%    Middle    Medium
+#note 20    DavidGoldber  FKOPST    12L SPOT                12J KOS                 3.6%    Middle    Medium
+#note 21    MikeThelen    AADIINO   14J OIDIA                M5 IODIN               0.9%    Middle    Small
+#note 22    DavidGoldber  EFKM      15M FEM                  M7 FEM                 2.1%    Middle    Small
+#note 23    MikeThelen    ABILNOU    O8 BUIL.                O6 BAILOU.             9.7%    Middle    Large
+#note 24    DavidGoldber  CKS        5K S.CK                 8D .....S              3.1%    Middle    Medium
+#note 25    MikeThelen    ADGMNOW    N2 WON.                 M7 WAG                 10.0%   Middle    Large
+#note 26    DavidGoldber  FIX        M7 FIX                  M7 FIX                 0.0%    Middle    -
+#note 27    MikeThelen    AADGHIM    M2 AH                   M1 HAG                 8.1%    EarlyPE   Large
+#note 28    DavidGoldber  EGIISSU    O1 SEG                  L1 US                  +1      Endgame   Small
+#note 29    MikeThelen    ADGIMNR    1H MARGIN              13G M.                  +5      Endgame   Small
+#note 30    DavidGoldber  IISU       6N SI                   6N SI                  +0      Endgame   -
+#note 31    MikeThelen    D          7K D..                  7K D..                 +0      Endgame   -

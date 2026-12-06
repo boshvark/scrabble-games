@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689ccd5dafad59092b000020
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 tijan Tijan Jeng
+#player2 boshvark Mike Thelen
+>tijan: AADEG 8D ADAGE +16 16
+>boshvark: DIILRVW E4 LIVI. +18 18
+>tijan: ?BCEILO D8 .LBICOrE +74 90
+>boshvark: ?DKMRUW 9H MUDWoRK +72 90
+#note Sadly not valid. There are MUD words and there are WORK words, but apparently not both.
+>tijan: DEINRX 15C R.INDEX +45 135
+>boshvark: CHRSUWY O7 CUSHY +56 146
+#note I considered COWRY, which is the best valid play. But I decided that I would rather use the S hook now, immediately after MUDWORK* was not challenged, not later when the game situation might cause it to be challenged.
+>tijan: ETTY 14H YETT +23 158
+>boshvark: AAAERTW 15K AWARE +38 184
+#note TEARAWAY.
+>tijan: FRZ 11B FR.Z +32 190
+>boshvark: AAAJNTT C13 JA. +39 223
+>tijan: AAH 13H AHA +35 225
+>boshvark: AADLNTT 5D D.LATANT +68 291
+>tijan: EEIIIRV - +0 225
+#note #unsuccessful-challenge
+>boshvark: EEIIOPT K8 O.IE +14 305
+>tijan: BGO N11 BOG +13 238
+>boshvark: EEIINPT 4I PEIN +20 325
+#note Macondo likes H1 INEPT by one % point, but I am more interested in blocking up all bingo lanes and scoring spots.
+>tijan: EV 13L VE. +14 252
+>boshvark: EEINOOT 6D O.INE +21 346
+>tijan: QSU 3K SUQ +29 281
+>boshvark: ELNNOPT 10F PLOT +19 365
+>tijan: MOSU N3 SUMO +21 302
+>boshvark: EEINNRT M5 ENTI.E +13 378
+>tijan: EFGIORS B7 GRIF. +20 322
+>boshvark: NOR O4 NO +11 389
+>tijan: EOS A8 OSE +22 344
+>tijan: (R) +2 346

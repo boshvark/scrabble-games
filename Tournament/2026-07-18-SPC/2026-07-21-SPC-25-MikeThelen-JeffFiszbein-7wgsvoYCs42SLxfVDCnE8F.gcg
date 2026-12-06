@@ -1,0 +1,77 @@
+#character-encoding UTF-8
+#id io.woogles 7wgsvoYCs42SLxfVDCnE8F
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JeffFiszbein Jeff Fiszbein
+>MikeThelen: IILNPRS 8G PIRN +12 12
+>JeffFiszbein: UNMALED H4 UNMA.LED +62 62
+>MikeThelen: ONHEILS 6F LE.ONISH +67 79
+>JeffFiszbein: ACEEHJN - +0 62
+#note #unsuccessful-challenge
+>MikeThelen: ABEELOW 5K BOA +25 104
+#note L6 SOWABLE.
+>JeffFiszbein: ACEEHJN 4L HAJ +44 106
+>MikeThelen: BNOEELW M3 W... +20 124
+#note 11B BOWELED.
+>JeffFiszbein: CEENRUX 5C CURE +14 120
+>MikeThelen: YBEELON D3 BL.EY +20 144
+#note 11C BEYOND.
+>JeffFiszbein: EXPANER 11C EXPAN.ER +86 206
+>MikeThelen: IYAOENO O1 YONI +39 183
+>JeffFiszbein: ACOSTUU K11 SAU +44 250
+>MikeThelen: GIRLAEO 12B ORIEL +36 219
+>JeffFiszbein: CEGOTUV C8 COV..T +24 274
+>MikeThelen: VEIMNAG 8A VA. +24 243
+>JeffFiszbein: U?GAGED 13G UnGA.GED +76 350
+>JeffFiszbein: U?GAGED -- -76 274
+>MikeThelen: DIEGIMN 10F GI.D +23 266
+>JeffFiszbein: ?ADEGGU N1 AG +17 291
+>MikeThelen: IOZEMIN B6 ZO. +32 298
+#note 3A ZOMBIE.
+>JeffFiszbein: EDEGU?F 13E DEF +22 313
+>MikeThelen: AIEIIMN 3A IAM.I +18 316
+>JeffFiszbein: OEGURO? A1 GU.RO +21 334
+>MikeThelen: TIKEEIN H13 INK +29 345
+>JeffFiszbein: SWOTTE? 2E SWOTTEd +71 405
+>MikeThelen: EDSEEIT 14F DE.SE +28 373
+#note I was happy with this play blocking both QUARK and Q plays through the U. IDENTS does the same, but better.
+>JeffFiszbein: QRF?TAT 12K .QuA +24 429
+>MikeThelen: EIT 1G TIE +19 392
+>MikeThelen: (FRTT) +14 406
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    IILNPRS    8G PIRN                 8H LIPIN               1.3%    Early     Small
+#note 2     JeffFiszbein  ADELMNU    H4 UNMA.LED             H4 UNMA.LED            0.0%    Early     -
+#note 3     MikeThelen    EHILNOS    6F LE.ONISH             6F LE.ONISH            0.0%    Early     -
+#note 4     JeffFiszbein  ACEEHJN   (Pass)                  10F JE.                 16.4%   Early     Large
+#note 5     MikeThelen    ABEELOW    5K BOA                  L6 .OWABLE             4.6%    Early     Medium
+#note 6     JeffFiszbein  ACEEHJN    4L HAJ                  4L HAJ                 0.0%    Early     -
+#note 7     MikeThelen    BEELNOW    M3 W...                11B BOWELE.             10.1%   Early     Large
+#note 8     JeffFiszbein  CEENRUX    5C CURE                 G3 EX                  4.9%    Early     Medium
+#note 9     MikeThelen    BEELNOY    D3 BL.EY               11C BEYON.              2.7%    Early     Small
+#note 10    JeffFiszbein  AEENPRX   11C EXPAN.ER            11C EXPAN.ER            0.0%    Early     -
+#note 11    MikeThelen    AEINOOY    O1 YONI                 O1 YONI                0.0%    Middle    -
+#note 12    JeffFiszbein  ACOSTUU   K11 SAU                  K9 OUST                4.3%    Middle    Medium
+#note 13    MikeThelen    AEGILOR   12B ORIEL               12B ORIEL               0.0%    Middle    -
+#note 14    JeffFiszbein  CEGOTUV    C8 COV..T               C8 COV..T              0.0%    Middle    -
+#note 15    MikeThelen    AEGIMNV    8A VA.                 13I MA.VE               2.6%    Middle    Small
+#note 16    JeffFiszbein  ?ADEGGU   (Pass)                  13E GAGED               16.8%   Middle    Large     Phony(off)
+#note 18    MikeThelen    DEGIIMN   10F GI.D                J13 MID                 1.4%    Middle    Small
+#note 19    JeffFiszbein  ?ADEGGU    N1 AG                  13E GAGED               7.6%    Middle    Large
+#note 20    MikeThelen    EIIMNOZ    B6 ZO.                  3A ZOM.IE              4.5%    Middle    Medium
+#note 21    JeffFiszbein  ?DEEFGU   13E DEF                 13H FUG.ED              8.9%    Middle    Large
+#note 22    MikeThelen    AEIIIMN    3A IAM.I                9G A.IEN               2.8%    Middle    Small
+#note 23    JeffFiszbein  ?EGOORU    A1 GU.RO                A1 GU.RO               0.0%    Middle    -
+#note 24    MikeThelen    EEIIKNT   H13 INK                 H13 INK                 0.0%    Middle    -
+#note 25    JeffFiszbein  ?EOSTTW    2E SWOTTEd              2E SWOTTEd             0.0%    EarlyPE   -
+#note 26    MikeThelen    DEEEIST   14F DE.SE               14E IDE.TS              +21     Endgame   Large
+#note 27    JeffFiszbein  ?AFQRTT   12K .QuA                15J FAQiR               +17     Endgame   Large
+#note 28    MikeThelen    EIT        1G TIE                  1G TIE                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       14      5         2.5%            4.00           1675        1/1 (100%)
+#note JeffFiszbein     13      6         4.9%            6.00           1425        3/3 (100%)

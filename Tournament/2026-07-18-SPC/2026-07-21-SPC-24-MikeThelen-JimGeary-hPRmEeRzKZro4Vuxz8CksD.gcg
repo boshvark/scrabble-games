@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles hPRmEeRzKZro4Vuxz8CksD
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JimGeary Jim Geary
+>MikeThelen: UKEGINO 8H UKE +14 14
+>JimGeary: NSOLDER H8 .NSOLDER +80 80
+>MikeThelen: DCVGINO 12H .INGCOD +22 36
+#note Considered COVING but wanted to keep ING... but playing LINGCOD still dumps it? 14E COVE keeps it, gets rid of the worst two tiles, and doesn't block too much.
+>JimGeary: FADY N10 FA.DY +42 122
+>MikeThelen: MELTONV O7 MOVE +32 68
+>JimGeary: VIZI 15D VIZI. +21 143
+>MikeThelen: UNTOLLE 13A UNTOLLE. +70 138
+>MikeThelen: UNTOLLE -- -70 68
+#note Don't know why I thought this was good. Lotta mistakes like this in this tournament.
+>JimGeary: EEEEEEE -EEEEEEE +0 143
+>MikeThelen: UNTOLLE G6 LUN +12 80
+>JimGeary: EQ?IETA 10D EQuI.ETA +68 211
+>MikeThelen: SAYEOLT 6G .OYALEST +65 145
+>JimGeary: TORI 11B TORI +32 243
+>MikeThelen: EEIIIPR B9 PI.IER +20 165
+>JimGeary: AREG A12 AREG +25 268
+>MikeThelen: CHETOEI A6 ECHO +31 196
+>JimGeary: REAX? B2 REtAX +79 347
+>MikeThelen: FAGOIET O13 OAF +26 222
+>JimGeary: BLND L4 BL.ND +20 367
+>MikeThelen: GITEASS 4A S.AGIEST +70 292
+>JimGeary: MN C3 M.N +20 387
+>MikeThelen: BIJOUWW A1 JO +29 321
+>JimGeary: TUR M11 T.UR +24 411
+>MikeThelen: HNBIUWW H1 WHI. +30 351
+>JimGeary: APEAT 1H .ATAPE +14 425
+>JimGeary: (BNUW) +18 443
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EGIKNOU    8H UKE                  8G KUE                 0.2%    Early     -
+#note 2     JimGeary      DELNORS    H8 .NSOLDER             H8 .NSOLDER            0.0%    Early     -
+#note 3     MikeThelen    CDGINOV   12H .INGCOD             14E COV.                3.2%    Early     Medium
+#note 4     JimGeary      ADFY      N10 FA.DY               N10 FA.DY               0.0%    Early     -
+#note 5     MikeThelen    ELMNOTV    O7 MOVE                 O7 NOVEL               0.4%    Early     Small
+#note 6     JimGeary      IIVZ      15D VIZI.               14F VI.                 4.0%    Early     Medium
+#note 7     MikeThelen    ELLNOTU   (Pass)                  13C UNTOL.              8.1%    Early     Large     Phony(off)
+#note 9     JimGeary      EEEEEEE   (exch EEEEEEE)          (exch EEEEEE)           1.3%    Early     Small
+#note 10    MikeThelen    ELLNOTU    G6 LUN                 13C UNTOL.              1.0%    Early     Small
+#note 11    JimGeary      ?AEEIQT   10D EQuI.ETA            10D EQuI.ETA            0.0%    Early     -
+#note 12    MikeThelen    AELOSTY    6G .OYALEST             6G .OYALEST            0.0%    Middle    -
+#note 13    JimGeary      IORT      11B TORI                11B ROTI                0.7%    Middle    Small
+#note 14    MikeThelen    EEIIIPR    B9 PI.IER              12A PIER                0.7%    Middle    Small
+#note 15    JimGeary      AEGR      A12 AREG                A12 AREG                0.0%    Middle    -
+#note 16    MikeThelen    CEEHIOT    A6 ECHO                13M E.                  0.8%    Middle    Small
+#note 17    JimGeary      ?AERX      B2 REtAX                B2 RElAX               0.2%    Middle    -
+#note 18    MikeThelen    AEFGIOT   O13 OAF                  A1 FATE                0.0% (+5)  Middle    Small
+#note 19    JimGeary      BDLN       L4 BL.ND                L4 BL.ND               0.0%    Middle    -
+#note 20    MikeThelen    AEGISST    4A S.AGIEST             4A S.AGIEST            0.0%    Middle    -
+#note 21    JimGeary      MN         C3 M.N                  C3 M.N                 0.0%    Middle    -
+#note 22    MikeThelen    BIJOUWW    A1 JO                   A1 JO                  0.0%    EarlyPE   -
+#note 23    JimGeary      RTU       M11 T.UR                M11 T.UR                0.0%    EarlyPE   -
+#note 24    MikeThelen    BHINUWW    H1 WHI.                 H1 WHI.                +0      Endgame   -
+#note 25    JimGeary      AAEPT      1H .ATAPE               N2 TAPE.A              +6      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      4         1.3%            2.50           1867        2/2 (100%)
+#note JimGeary         12      7         0.6%            1.10           2112        2/2 (100%)

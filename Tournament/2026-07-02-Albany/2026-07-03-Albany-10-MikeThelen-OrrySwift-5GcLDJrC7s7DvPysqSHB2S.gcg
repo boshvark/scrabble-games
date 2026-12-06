@@ -1,0 +1,65 @@
+#character-encoding UTF-8
+#id io.woogles 5GcLDJrC7s7DvPysqSHB2S
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 OrrySwift Orry Swift
+>MikeThelen: QDMNVEX 8G VEX +26 26
+#note Macondo prefers exchanging MQVX.
+>OrrySwift: ?AEINUZ I8 .U +10 10
+>MikeThelen: EWIQNDM H7 W.ND +10 36
+#note Macondo prefers exchanging QW.
+>OrrySwift: ?AEINTZ J2 ZANIEsT +101 111
+>MikeThelen: HATMIEQ K1 QAT +25 61
+>OrrySwift: GAMYU I3 GAMY +29 140
+>MikeThelen: OITEHIM 10B ETHMOI. +17 78
+#note K5 MHO scores so much more.
+>OrrySwift: RUPLING E8 RU.PLING +76 216
+>MikeThelen: POINTER D2 TROPINE +73 151
+#note Setting up some volatility with the A front hook. POINTIER sims a bit better but I feel like I'm going to need to make some luck to come back.
+>OrrySwift: OLF 15E .OLF +24 240
+>MikeThelen: BOURLEY 1K .UERY +54 205
+>OrrySwift: ECCED N1 .ECCED +30 270
+>MikeThelen: OVEUBOL O6 OVULE +27 232
+>OrrySwift: WEENERS 11I WEENERS +79 349
+#note I initially did not like this play. I did not hold though. I should have. I like it even less now.
+>MikeThelen: AAIJNBO 14C NI.JA +55 287
+>OrrySwift: DITTIS? 13G DITTIeS +76 425
+>MikeThelen: AAFOABO N9 AF.O +30 317
+>OrrySwift: GOH 2B GO.H +16 441
+>MikeThelen: ARKAAOB 3B OK.A +36 353
+>OrrySwift: OLEADRS L7 OLEA.D.RS +72 513
+>MikeThelen: BISAABR 1E ABBAS +33 386
+>OrrySwift: I 5D .I +8 521
+>OrrySwift: (IR) +4 525
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DEMNQVX   8G VEX                  (exch MQVX)             1.5%    Early     Small
+#note 2     OrrySwift     ?AEINUZ   I8 .U                   I8 .U                   0.0%    Early     -
+#note 3     MikeThelen    DEIMNQW   H7 W.ND                 (exch QW)               4.0%    Early     Medium
+#note 4     OrrySwift     ?AEINTZ   J2 ZANIEsT              J2 ZANIEsT              0.0%    Early     -
+#note 5     MikeThelen    AEHIMQT   K1 QAT                  K3 EATH                 2.1%    Early     Small
+#note 6     OrrySwift     AGMUY     I3 GAMY                 I3 GAMY                 0.0%    Early     -
+#note 7     MikeThelen    EHIIMOT   10B ETHMOI.             K5 MHO                  6.6%    Early     Medium
+#note 8     OrrySwift     GILNPRU   E8 RU.PLING             E8 RU.PLING             0.0%    Early     -
+#note 9     MikeThelen    EINOPRT   D2 TROPINE              13C PO.NTIER            0.2%    Early     -
+#note 10    OrrySwift     FLO       15E .OLF                15E .OLF                0.0%    Middle    -
+#note 11    MikeThelen    BELORUY   1K .UERY                1K .UERY                0.0%    Middle    -
+#note 12    OrrySwift     CCDEE     N1 .ECCED               8A CED..                0.8%    Middle    Small
+#note 13    MikeThelen    BELOOUV   O6 OVULE                2B OU.LOVE              1.6%    Middle    Small
+#note 14    OrrySwift     EEENRSW   11I WEENERS             11I WEENERS             0.0%    Middle    -         Phony
+#note 15    MikeThelen    AABIJNO   14C NI.JA               14C NI.JA               0.0%    Middle    -         MissedChallenge
+#note 16    OrrySwift     ?DIISTT   13G DITTIeS             13G DITTIeS             0.0%    Middle    -
+#note 17    MikeThelen    AAABFOO   N9 AF.O                 10J FOO                 0.0% (+2)  Middle    Small
+#note 18    OrrySwift     GHO       2B GO.H                 2B GO.H                 0.0%    Middle    -
+#note 19    MikeThelen    AAABKOR   3B OK.A                 10J BO                  1.7%    EarlyPE   Small
+#note 20    OrrySwift     ADELORS   L7 OLEA.D.RS            L7 OLEA.D.RS            0.0%    PEG       -
+#note 21    MikeThelen    AABBIRS   1E ABBAS                1E ABBAS                +0      Endgame   -
+#note 22    OrrySwift     I         5D .I                   5D .I                   +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       11      3         1.8%            2.00           1938        1/1 (100%)
+#note OrrySwift        11      10        0.1%            0.20           2250        5/5 (100%)

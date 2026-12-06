@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles aYN8Lw4pky9ZjGuWdnu8wC
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 RyanFischer Ryan Fischer
+>MikeThelen: CEEMOTY 8H MOTEY +28 28
+>RyanFischer: JIB 7I JIB +43 43
+>MikeThelen: OORRUCE 9G CUE +24 52
+>RyanFischer: AIRD L8 .AIRD +18 61
+>MikeThelen: KAEOORR 6J KOR +39 91
+>RyanFischer: OVARIES 5D OVARIES +78 139
+>MikeThelen: MENAERO 12E ENAMORE. +64 155
+>RyanFischer: BRTZ D4 B.RTZ +52 191
+>MikeThelen: ADNTTXS 13G TAX +43 198
+>RyanFischer: PUG 11E PUG +26 217
+>MikeThelen: HLDDNST H12 ..TH +27 225
+>RyanFischer: SEIACO? 8A SEI.A +42 259
+>MikeThelen: QIDDLNS H4 Q. +21 246
+#note Missing F4 QADIS.
+>RyanFischer: PE?OCLE 15C PEnOC.LE +65 324
+#note I held and didn't like this play, but there are various spellings of PINOCHLE and I saw other available bingos like OPALESCE. I wasn't willing to risk losing a turn because I misremembered the nonexistence of a variant spelling, so I let it go.
+>MikeThelen: IDDILNS 14D DID +20 266
+>RyanFischer: FRAIL 14J FRAIL +45 369
+>MikeThelen: ?FTLINS B2 INFLaT.S +70 336
+#note O8 TINFULS. I thought FRAIL took an S but could not remember for sure. 
+>RyanFischer: NAW 15M NAW +22 391
+>MikeThelen: WIDTHGY 10J WH.TY +30 366
+#note 11K WRY.
+>RyanFischer: ENOLASE M1 ENOLASE +74 465
+>MikeThelen: ENIUDIG 13G ...I +18 384
+>RyanFischer: ENOOGAV 1L V.GA +36 501
+>MikeThelen: IUDNUGE A8 .UEDING +12 396
+>RyanFischer: ENOO C2 NOO +20 521
+>MikeThelen: U 13A .U +2 398
+>MikeThelen: (E) +2 400
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    CEEMOTY    8H MOTEY                8H MOTEY               0.0%    Early     -
+#note 2     RyanFischer   BIJ        7I JIB                  7I JIB                 0.0%    Early     -
+#note 3     MikeThelen    CEOORRU    9G CUE                  9F ROUE                3.1%    Early     Medium
+#note 4     RyanFischer   ADIR       L8 .AIRD                K7 ..ARD               0.4%    Early     Small
+#note 5     MikeThelen    AEKOORR    6J KOR                  6J KORA                1.0%    Early     Small
+#note 6     RyanFischer   AEIORSV    5D OVARIES             11E SAVORIE.            7.9%    Early     Large
+#note 7     MikeThelen    AEEMNOR   12E ENAMORE.            12E ENAMORE.            0.0%    Early     -
+#note 8     RyanFischer   BRTZ       D4 B.RTZ                D4 B.RTZ               0.0%    Early     -
+#note 9     MikeThelen    ADNSTTX   13G TAX                 13G TAX                 0.0%    Middle    -
+#note 10    RyanFischer   GPU       11E PUG                 11E PUG                 0.0%    Early     -
+#note 11    MikeThelen    DDHLNST   H12 ..TH                 F4 D.HL                2.3%    Middle    Small
+#note 12    RyanFischer   ?ACEIOS    8A SEI.A                8A SEI.A               0.0%    Middle    -
+#note 13    MikeThelen    DDILNQS    H4 Q.                   F4 Q.DIS               7.1%    Middle    Large
+#note 14    RyanFischer   ?CEELOP   15C PEnOC.LE             B6 OP.rCELE            4.0%    Middle    Medium    Phony
+#note 15    MikeThelen    DDIILNS   14D DID                 J12 .ID.                1.3%    Middle    Small     MissedChallenge
+#note 16    RyanFischer   AFILR     14J FRAIL               14J FILAR               1.8%    Middle    Small
+#note 17    MikeThelen    ?FILNST    B2 INFLaT.S             O8 TINFuLS             11.5%   Middle    Large
+#note 18    RyanFischer   ANW       15M NAW                 15M NAW                 0.0%    Middle    -
+#note 19    MikeThelen    DGHITWY   10J WH.TY               11K W.Y                 9.5%    Middle    Large
+#note 20    RyanFischer   AEELNOS    M1 ENOLASE              M1 ENOLASE             0.0%    Middle    -
+#note 21    MikeThelen    DEGIINU   13G ...I                 2H INDUI.G             0.0% (+11)  PEG       Medium
+#note 22    RyanFischer   AEGNOOV    1L V.GA                 1J GEN.VA              +10     Endgame   Medium
+#note 23    MikeThelen    DEGINUU    A8 .UEDING              I1 NUDI.               +20     Endgame   Large
+#note 24    RyanFischer   ENOO       C2 NOO                  C2 NOO                 +0      Endgame   -
+#note 25    MikeThelen    U         13A .U                  13A .U                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      4         3.2%            5.60           1475        2/2 (100%)
+#note RyanFischer      12      7         1.4%            2.40           1883        3/3 (100%)

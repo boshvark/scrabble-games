@@ -1,0 +1,81 @@
+#character-encoding UTF-8
+#id io.woogles ExCZiLpxbAEmV9CbP7F2Kf
+#lexicon NWL23
+#game-type classic
+#player1 NoahGoldstein Noah Goldstein
+#player2 MikeThelen Mike Thelen
+>NoahGoldstein: BUY 8G BUY +16 16
+>MikeThelen: DIJKGLT -DGIJKLT +0 0
+>NoahGoldstein: ?IOTERS 9E rIOTERS +71 87
+>MikeThelen: AEFLNNS 10F FA +31 31
+>NoahGoldstein: MELODIE K2 MELODIE. +72 159
+>MikeThelen: EGELNNS J1 GEN +14 45
+>NoahGoldstein: AUDIO 8A AUDIO +22 181
+>MikeThelen: WHRELNS 7I WH.N +27 72
+>NoahGoldstein: OXY M5 OXY +35 216
+>MikeThelen: GISERLS C5 GRI.LESS +62 134
+#note Ugh, missing GLASSIER. I thought GRIDLESS was good. Noah told me he had just ... gotten away with GRIDLESS against Mack? And that's how he knew for sure this was no good.
+>MikeThelen: GISERLS -- -62 72
+>NoahGoldstein: CR B6 CR. +11 227
+>MikeThelen: GISELRS 1H GI. +15 87
+>NoahGoldstein: QU?AN L1 QUeAN +60 287
+>MikeThelen: HTLERSS 5J H...R +8 95
+>NoahGoldstein: AG 4N AG +7 294
+>MikeThelen: FRELSST 11D LEFTS +31 126
+>NoahGoldstein: TAP 7A T.AP +17 311
+>MikeThelen: BARDIRS 1L .AID +42 168
+>NoahGoldstein: JUIII -IIIJU +0 311
+>MikeThelen: ILTBRRS 12B BRIT +18 186
+>NoahGoldstein: KIEI B10 KI.EI +42 353
+>MikeThelen: NAILERS 13D NAILERS +65 251
+>NoahGoldstein: AJEE 12J AJEE +24 377
+>MikeThelen: DELNOTT 14F DOT +19 270
+>NoahGoldstein: PWN 14J PWN +25 402
+>MikeThelen: CUVLENT M9 CUV.E +26 296
+>NoahGoldstein: AZOSMER 15L AZOS +45 447
+>NoahGoldstein: AZOSMER -- -45 402
+>MikeThelen: LNOOEVT 15L OVEN +27 323
+#note ONTO in the same spot sets up two out plays. OVEN sets up no out plays...
+>NoahGoldstein: AZOSMER 15B SEZ +34 436
+>MikeThelen: LOT H1 .LOT +6 329
+#note ... unless you make a phony out play.
+>MikeThelen: (AMOR) +12 341
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     NoahGoldstei  BUY        8G BUY                  8F BUY                 0.1%    Early     -
+#note 2     MikeThelen    DGIJKLT   (exch DGIJKLT)           H7 J.G                 0.9%    Early     Small
+#note 3     NoahGoldstei  ?EIORST    9E rIOTERS              J2 EROTIcS             0.5%    Early     Small
+#note 4     MikeThelen    AEFLNNS   10F FA                   K5 FLAN.               0.5%    Early     Small
+#note 5     NoahGoldstei  DEEILMO    K2 MELODIE.             K2 MELODIE.            0.0%    Early     -
+#note 6     MikeThelen    EEGLNNS    J1 GEN                  J1 GEN                 0.0%    Early     -
+#note 7     NoahGoldstei  ADIOU      8A AUDIO                8A AUDIO               0.0%    Early     -
+#note 8     MikeThelen    EHLNRSW    7I WH.N                 7I WH.RL               0.2%    Early     -
+#note 9     NoahGoldstei  OXY        M5 OXY                  M6 OY                  0.4%    Early     Small
+#note 10    MikeThelen    EGILRSS   (Pass)                   A6 GL.SSIER            4.9%    Early     Medium    Phony(off) MissedBingo
+#note 12    NoahGoldstei  CR         B6 CR.                  B6 CR.                 0.0%    Early     -
+#note 13    MikeThelen    EGILRSS    1H GI.                  2I G..                 0.1%    Early     -
+#note 14    NoahGoldstei  ?ANQU      L1 QUeAN                L1 QUeAN               0.0%    Early     -
+#note 15    MikeThelen    EHLRSST    5J H...R                B6 ...SH               0.2%    Middle    -
+#note 16    NoahGoldstei  AG         4N AG                   7B .AG                 0.1%    Middle    -
+#note 17    MikeThelen    EFLRSST   11D LEFTS                2I F...RS              0.4%    Middle    Small
+#note 18    NoahGoldstei  APT        7A T.AP                 7A T.AP                0.0%    Middle    -
+#note 19    MikeThelen    ABDIRRS    1L .AID                 1L .AID                0.0%    Middle    -
+#note 20    NoahGoldstei  IIIJU     (exch IIIJU)            (exch IIU)              0.4%    Middle    Small
+#note 21    MikeThelen    BILRRST   12B BRIT                12B BRIT                0.0%    Middle    -
+#note 22    NoahGoldstei  EIIK      B10 KI.EI               B10 KI.EI               0.0%    Middle    -
+#note 23    MikeThelen    AEILNRS   13D NAILERS             13E ALINERS             0.0%    Middle    -
+#note 24    NoahGoldstei  AEEJ      12J AJEE                12J AJEE                0.0%    Middle    -
+#note 25    MikeThelen    DELNOTT   14F DOT                 13M LOT                 1.1%    Middle    Small
+#note 26    NoahGoldstei  NPW       14J PWN                 14J PWN                 0.0%    Middle    -
+#note 27    MikeThelen    CELNTUV    M9 CUV.E               M10 EV.                 1.3%    EarlyPE   Small
+#note 28    NoahGoldstei  AEMORSZ   (Pass)                  10L R.M                 +46     Endgame   Large     Phony(off)
+#note 30    MikeThelen    ELNOOTV   15L OVEN                15L ONTO                +27     Endgame   Large
+#note 31    NoahGoldstei  AEMORSZ   15B SEZ                 15H AM                  +5      Endgame   Small
+#note 32    MikeThelen    LOT        H1 .LOT                H11 .T..                -25     Endgame   -         Phony
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note NoahGoldstein    15      8         0.1%            1.80           1975        2/2 (100%)
+#note MikeThelen       15      3         0.7%            2.50           1867        1/2 (50%)

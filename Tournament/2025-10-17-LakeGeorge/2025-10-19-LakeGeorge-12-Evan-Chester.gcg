@@ -1,0 +1,45 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f574dcafad59b011000008
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 evan Evan Chester
+#player2 boshvark Mike Thelen
+>evan: AEGILTU H4 GUILE +16 16
+>boshvark: AEFOSTU I8 FOU +12 12
+#note Missed double-double FATUOUS. I did look for a play there, but I don't think I considered a play with two Us.
+>evan: ABIMOST J10 MOB +23 39
+>boshvark: AEENOST 11J .E +4 16
+#note I felt silly fishing off one tile here, but ATONES is very likely to hit a bingo. K11 EON scores 10 more and is better.
+>evan: ACIMSTY 7A MYSTICA. +67 106
+#note Really nice find by Evan.
+>boshvark: AENOSTT J2 NOTATES +67 83
+>evan: AEGHTWZ A7 .AZE +45 151
+>boshvark: ADEORTV E4 DEV.ATOR +98 181
+>evan: DDGHITW B10 WIGHT +53 204
+>boshvark: EFJLNRS 4A FJEL. +40 221
+>evan: ?AADDEW D9 AWArDED +85 289
+>boshvark: KNNRRSY 5H .N.RY +16 237
+#note I saw C3 KERNS and missed G6 KARN. The live stream commentators thought UNARY was a miss, but it actually sims best. I liked the synergy of SK, and thought dumping the Y, keeping KNRS, was better than keeping NRSY which don't work very well together (ironic considering they literally form most of the word "synergy").
+>evan: AEEIIRR 15D .EAIR +18 307
+>boshvark: ?GKNRSX C3 K.X +28 265
+>evan: DEIIORT C12 OI +21 328
+>boshvark: ?GINORS L1 StRO.ING +78 343
+#note Lots of bingos here, and this one sims best.
+>evan: DEIRRTU A1 TUR. +21 349
+>boshvark: CELLNNS A13 CEL +27 370
+#note I considered CEL and GLEN. Macondo likes GLEN better by a few win % points. At this point, I think I don't think bingos will determine the outcome. Scoring well and dealing with the Q will probably be the determining factors.
+>evan: DEEIIRU 8L .UID +18 367
+>boshvark: ELNNQSV N5 VEN.N +10 380
+#note This was a controversial play on the live stream. Here's my thought process.
+#note I was mostly deciding between dropping the Q with QAT immediately, and playing off as many other clunky tiles as possible with a play like VENIN. Exchanging is also possible, but I didn't give it too much thought because I am going to need to score points, and scoring zero is going to hurt. I decided that if I just dropped the Q, I was going to have a hard time scoring well enough with the other junk to actually win. So I needed to try to use the Q as a scoring weapon. Two main thoughts:
+#note First, the pool is good enough that I thought Evan might bingo through the I or to the D, so I wanted to block those.
+#note Second, I saw that there were three unseen Is and an unseen U. If I draw the U, I get C7 SUQ for 42. If I draw any of the three Is, I get F2 QIS and FJELDS for 49.  I thought my chances were good, and either of these plays will probably win the game.
+#note Unfortunately the pool I just described is incorrect -- I had not updated my tracking for Evan's last play. In reality, since Evan had played the U and an I on his last turn, there were only 2 unseen Is. But I do still have multiple places for the Q, so at least I won't get stuck with it and by drawing 4 tiles I still have a good chance to draw an I.
+#note  The live stream commentators hated VENIN, and actually said that it was a game losing play. It does not appear on Macondo's top 15 static eval. But... when I added it in, VENIN sims second best with a 56% winning percentage. The only better simming play is exchange NNQV, with 60%. Dropping the Q with QAT only wins 49%. So I probably should have exchanged here... but I do feel gratified that VENIN is actually better than just dumping the Q immediately.
+>evan: AEEHIPR F7 .REPE +37 404
+>boshvark: BLNOOQS G14 Q. +11 391
+>evan: AAHIIP 1L .HIP +27 431
+>boshvark: BLNOOS O8 .OBLONS +13 404
+>boshvark: (AAI) +6 410

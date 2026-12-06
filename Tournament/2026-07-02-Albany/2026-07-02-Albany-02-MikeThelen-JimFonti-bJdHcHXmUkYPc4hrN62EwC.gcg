@@ -1,0 +1,78 @@
+#character-encoding UTF-8
+#id io.woogles bJdHcHXmUkYPc4hrN62EwC
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JimFonti Jim Fonti
+>MikeThelen: DARNPHT 8G PHT +16 16
+>JimFonti: OIL 9H OIL +12 12
+>MikeThelen: HUEDARN 10B UNHEARD +72 88
+>JimFonti: STEW 11H STEW +22 34
+>MikeThelen: ?ABDELR E4 BLAzER.D +90 178
+>JimFonti: GRAV 8A GRAV. +39 73
+>MikeThelen: FRUITYP K4 PURIFY +35 213
+>JimFonti: LEND 12J LEND +17 90
+>MikeThelen: ?AAAIUT 4K .AUA +12 225
+>JimFonti: AX F5 AX +52 142
+>MikeThelen: REF?AIT M2 FA.lTIER +74 299
+#note 4A FIREBRAT. I was even looking in that spot and missed it.
+>JimFonti: EN D10 .EN +15 157
+>MikeThelen: AEKOWNY N2 AW. +27 326
+>JimFonti: LICE G3 LICE +22 179
+>MikeThelen: DJEKNOY H1 JEON +41 367
+>JimFonti: SMOTERS O4 SMOTERS +88 267
+>JimFonti: SMOTERS -- -88 179
+>MikeThelen: BSINDKY 8K .I.ND +30 397
+>JimFonti: SMOTERS O1 OSE +21 200
+>MikeThelen: IITBSKY N12 SKY +26 423
+>JimFonti: MRSTO M12 .OM +31 231
+>MikeThelen: MQZBIIT 6K .I.Z +33 456
+>JimFonti: RSTVUTT -TTUV +0 231
+>MikeThelen: UIQBMIT 12A QUI. +23 479
+>JimFonti: RENITAS 15G RETINAS +81 312
+>MikeThelen: CEEBMIT 14B BETIME +34 513
+#note This fits perfectly and scores even more at 14F.
+>JimFonti: GOOOOVT 15A GOT +18 330
+>MikeThelen: GC 3G ..C +8 521
+#note How did I play the C here and miss CLOG?
+>JimFonti: OOOV G12 OV.. +11 341
+>MikeThelen: G J14 G. +7 528
+>MikeThelen: (OO) +4 532
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ADHNPRT   8G PHT                  8G PHT                  0.0%    Early     -
+#note 2     JimFonti      ILO       9H OIL                  7H OIL                  0.4%    Early     Small
+#note 3     MikeThelen    ADEHNRU   10B UNHEARD             10B UNHEARD             0.0%    Early     -
+#note 4     JimFonti      ESTW      11H STEW                D9 T.EW                 2.5%    Early     Small
+#note 5     MikeThelen    ?ABDELR   E4 BLAzER.D             E4 BEDLAm.R             0.3%    Early     Small
+#note 6     JimFonti      AGRV      8A GRAV.                8A GRAV.                0.0%    Early     -
+#note 7     MikeThelen    FIPRTUY   K4 PURIFY               K4 PURIFY               0.0%    Early     -
+#note 8     JimFonti      DELN      12J LEND                L3 DEN                  0.1%    Early     -
+#note 9     MikeThelen    ?AAAITU   4K .AUA                 4K .AUA                 0.0%    Middle    -
+#note 10    JimFonti      AX        F5 AX                   F5 AX                   0.0%    Middle    -
+#note 11    MikeThelen    ?AEFIRT   M2 FA.lTIER             4A FIrE.RAT             0.9%    Middle    Small
+#note 12    JimFonti      EN        D10 .EN                 N1 NE                   0.0% (+1)  Middle    Small
+#note 13    MikeThelen    AEKNOWY   N2 AW.                  G3 YOWE                 0.1%    Middle    -
+#note 14    JimFonti      CEIL      G3 LICE                 13G CEIL                0.0% (+1)  Middle    Small
+#note 15    MikeThelen    DEJKNOY   H1 JEON                 H1 JEON                 0.0%    Middle    -
+#note 16    JimFonti      EMORSST   (Pass)                  2B SOMERS.T             0.4%    Middle    Small     Phony(off) MissedBingo
+#note 18    MikeThelen    BDIKNSY   8K .I.ND                8K .I.ND                0.0%    Middle    -
+#note 19    JimFonti      EMORSST   O1 OSE                  2B SOMERS.T             0.0% (+39)  Middle    Large     MissedBingo
+#note 20    MikeThelen    BIIKSTY   N12 SKY                 13D TIKIS               0.0% (+9)  Middle    Small
+#note 21    JimFonti      MORST     M12 .OM                 M12 .OM                 0.0%    Middle    -
+#note 22    MikeThelen    BIIMQTZ   6K .I.Z                 13B ZITI                0.0% (+1)  Middle    Small
+#note 23    JimFonti      RSTTTUV   (exch TTUV)             C7 V.U.T                0.0% (+17)  Middle    Medium
+#note 24    MikeThelen    BIIMQTU   12A QUI.                12A QUI.                0.0%    Middle    -
+#note 25    JimFonti      AEINRST   15G RETINAS             A12 .AT                 0.0%    Middle    -
+#note 26    MikeThelen    BCEEIMT   14B BETIME              14F BETIME              0.0% (+8)  PEG       Medium
+#note 27    JimFonti      GOOOOTV   15A GOT                 15A GOT                 +0      Endgame   -
+#note 28    MikeThelen    CG        3G ..C                  3F C..G                 +15     Endgame   Medium
+#note 29    JimFonti      OOOV      G12 OV..                G12 OV..                +0      Endgame   -
+#note 30    MikeThelen    G         J14 G.                  J14 G.                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       15      8         0.1%            1.80           1975        3/3 (100%)
+#note JimFonti         14      5         0.3%            2.50           1867        0/2 (0%)

@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles T2wksvDdvYPxs5JkZbNq7d
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 EvanChester Evan Chester
+>MikeThelen: OOEEEGU -EEEGOOU +0 0
+>EvanChester: ENQRTSV -QV +0 0
+>MikeThelen: AEEIINY 8H AIYEE +18 18
+>EvanChester: BTTERNS I7 B.TTERNS +65 65
+>MikeThelen: VIOUKIN 12G VI.ION +20 38
+>EvanChester: AAEEQTV 14F QAT. +33 98
+>MikeThelen: POUREKU 11K PUKE +30 68
+>EvanChester: AEEJTUV J3 VEEJA. +39 137
+>MikeThelen: DDHZROU 10L DOH +38 106
+>EvanChester: GNRRTUI 5E GRUNT.R +32 169
+>MikeThelen: FIZSURD 10G FU.Z +36 142
+>EvanChester: ANIMAIW 15D ANIMA +45 214
+>MikeThelen: OWTRIDS O11 SWORD +50 192
+#note Missing WIT(HE)RODS, which is very findable if I spend more than a second looking.
+>EvanChester: RUEIGEW H1 RUEI.G +24 238
+>MikeThelen: CSNO?IT 1H .uCTIONS +80 272
+>EvanChester: WIMABLE O1 .WIMABLE +104 342
+>EvanChester: WIMABLE -- -104 238
+>MikeThelen: OOOONSY G3 YO. +21 293
+>EvanChester: WIMABLE 13K MEW +28 266
+>MikeThelen: CROOONS 2M NOO +14 307
+#note O7 CROS(SWORD)!
+>EvanChester: BAILDHI 6B HILI +18 284
+>MikeThelen: LXTCORS A6 COX +46 353
+>EvanChester: AGABEAD F1 AGA +14 298
+>MikeThelen: FELLRST C5 L.FT +11 364
+#note Trying to block bingos as much as possible, even at the expense of points.
+>EvanChester: ?AABDEL 11A DjELABA +77 375
+>EvanChester: ?AABDEL -- -77 298
+>MikeThelen: EDILERS O1 ..LDIERS +33 397
+#note This is a huge spread mistake. I didn't even look for any valid bingos Evan might have. I just assumed he didn't have any. Best is to play D14 LA for just two points, stopping LEADABLE.
+>EvanChester: ?AABDEL D6 .EADABLe +80 378
+>EvanChester: (PEE) +10 388
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEEGOOU   (exch EEEGOOU)          (exch EEGOOU)           0.5%    Early     Small
+#note 2     EvanChester   ENQRSTV   (exch QV)               (exch NQV)              0.5%    Early     Small
+#note 3     MikeThelen    AEEIINY    8H AIYEE                8D AIYEE               0.1%    Early     -
+#note 4     EvanChester   BENRSTT    I7 B.TTERNS             I7 B.TTERNS            0.0%    Early     -
+#note 5     MikeThelen    IIKNOUV   12G VI.ION              H13 OIK                 0.1%    Early     -
+#note 6     EvanChester   AAEEQTV   14F QAT.                14F QAT.                0.0%    Early     -
+#note 7     MikeThelen    EKOPRUU   11K PUKE                 J2 KOUPRE.             2.3%    Early     Small
+#note 8     EvanChester   AEEJTUV    J3 VEEJA.               J3 VEEJA.              0.0%    Early     -
+#note 9     MikeThelen    DDHORUZ   10L DOH                 10I .HUD                1.1%    Early     Small
+#note 10    EvanChester   GINRRTU    5E GRUNT.R              5E GRUNT.R             0.0%    Early     -
+#note 11    MikeThelen    DFIRSUZ   10G FU.Z                10F FRI.Z               0.4%    Middle    Small
+#note 12    EvanChester   AAIIMNW   15D ANIMA               15D ANIMI               2.1%    Middle    Small
+#note 13    MikeThelen    DIORSTW   O11 SWORD                N7 WIT..RODS           14.7%   Middle    Large     MissedBingo
+#note 14    EvanChester   EEGIRUW    H1 RUEI.G               H1 WEEI.G              4.6%    Middle    Medium
+#note 15    MikeThelen    ?CINOST    1H .uCTIONS             L1 CyTOSIN.            0.4%    Middle    Small
+#note 16    EvanChester   ABEILMW   (Pass)                  13K WEB                 18.1%   Middle    Large     Phony(off)
+#note 18    MikeThelen    NOOOOSY    G3 YO.                 N13 NOO                 1.6%    Middle    Small
+#note 19    EvanChester   ABEILMW   13K MEW                 13K WEB                 0.2%    Middle    -
+#note 20    MikeThelen    CNOOORS    2M NOO                  O7 CROS.....           6.6%    Middle    Medium
+#note 21    EvanChester   ABDHIIL    6B HILI                11D HILA                5.8%    Middle    Medium
+#note 22    MikeThelen    CLORSTX    A6 COX                  A6 COLTS               1.2%    Middle    Small
+#note 23    EvanChester   AAABDEG    F1 AGA                  F1 AGA                 0.0%    Middle    -
+#note 24    MikeThelen    EFLLRST    C5 L.FT                 B2 FLES.               3.8%    EarlyPE   Medium
+#note 25    EvanChester   ?AABDEL   (Pass)                   7I ..D                 17.0%   EarlyPE   Large     Phony(off)
+#note 27    MikeThelen    DEEILRS    O1 ..LDIERS            D14 L.                  0.0% (+144)  EarlyPE   Large
+#note 28    EvanChester   ?AABDEL    D6 .EADABLe             D6 .EADABLe            +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      0         2.5%            4.40           1625        1/2 (50%)
+#note EvanChester      13      6         4.0%            3.40           1740        2/2 (100%)

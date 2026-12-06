@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles mvP79mSmuxNHYwgwqqfFBg
+#lexicon NWL23
+#game-type classic
+#player1 EricHarshbarger Eric Harshbarger
+#player2 MikeThelen Mike Thelen
+>EricHarshbarger: ZEINSHO 8D ZEINS +48 48
+>MikeThelen: CARBINE H1 CARBINE. +95 95
+>EricHarshbarger: COGA 6F CO.GA +16 64
+>MikeThelen: EELNSTU 1F ES.ULENT +61 156
+#note I sacrificed 12 points for ESCULENT over UNSTEEL to avoid setting up a big spot.
+>EricHarshbarger: ONGO 4H .ONGO +16 80
+>MikeThelen: ?JPODYW 2D JOW +34 190
+>EricHarshbarger: TTHER E7 T.THER +18 98
+>MikeThelen: EUV?DPY 12C PU.VEYeD +90 280
+#note I have been missing some bingos lately with not-great racks, because I don't even bother to look. This rack struck me as exactly this kind of rack, so I made sure to look. And whaddaya know, the bingo jumped out immediately.
+>EricHarshbarger: BROADFL 11H BROAD +27 125
+>MikeThelen: DEIIMRT L8 MID.ER +26 306
+>EricHarshbarger: IFFY D2 .IFFY +42 167
+>MikeThelen: VPTARTI 8J AR.PIT +30 336
+>EricHarshbarger: EAU 11A EAU +7 174
+>MikeThelen: AAMNIVT A8 VIM.N +33 369
+>EricHarshbarger: KI C3 KI +29 203
+>MikeThelen: LNOTAAT 9L .OTA +14 383
+>EricHarshbarger: GLORIES 14F GLORIES +75 278
+>EricHarshbarger: GLORIES -- -75 203
+>MikeThelen: ?EILANT 7N AE +8 391
+#note I looked for a while for 9s through TA or IT, and was pretty sure there must be something. There are several, including the very findable TANTALIZE, but I did not want to use up more time looking.
+>EricHarshbarger: GLORIES 13B GO +16 219
+>MikeThelen: EH?LINT 14C NEoLITH +67 458
+>EricHarshbarger: RILLESS O6 R...ILLESS +83 302
+>EricHarshbarger: RILLESS -- -83 219
+#note A nice try!
+>MikeThelen: AOUDAWX 3L WAX +31 489
+>EricHarshbarger: EILLRSS 9A .LL +4 223
+>MikeThelen: EUQODA 6A QUA. +18 507
+>EricHarshbarger: EIRSS 2N ES +22 245
+>MikeThelen: DEO 15G DOE +26 533
+>MikeThelen: (IRS) +6 539
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     EricHarshbar  EHINOSZ    8D ZEINS                8D ZEINS               0.0%    Early     -
+#note 2     MikeThelen    ABCEINR    H1 CARBINE.             H1 CARBINE.            0.0%    Early     -
+#note 3     EricHarshbar  ACGO       6F CO.GA                G4 AGO                 0.1%    Early     -
+#note 4     MikeThelen    EELNSTU    1F ES.ULENT             K4 UNSTEEL             1.7%    Early     Small
+#note 5     EricHarshbar  GNOO       4H .ONGO                4H .ONGO               0.0%    Early     -
+#note 6     MikeThelen    ?DJOPWY    2D JOW                  2D JOW                 0.0%    Early     -
+#note 7     EricHarshbar  EHRTT      E7 T.THER               D4 HERT.               3.4%    Early     Medium
+#note 8     MikeThelen    ?DEPUVY   12C PU.VEYeD            12C PU.VEYeD            0.0%    Early     -
+#note 9     EricHarshbar  ABDFLOR   11H BROAD                D1 F.ORD               0.6%    Middle    Small
+#note 10    MikeThelen    DEIIMRT    L8 MID.ER              13I MEDII               0.2%    Middle    -
+#note 11    EricHarshbar  FFIY       D2 .IFFY                8L .IFF                0.0%    Middle    -
+#note 12    MikeThelen    AIPRTTV    8J AR.PIT               M7 VITA                0.0%    Middle    -
+#note 13    EricHarshbar  AEU       11A EAU                  E4 AE                  0.1% (+21)  Middle    Medium
+#note 14    MikeThelen    AAIMNTV    A8 VIM.N                A5 AMATIV.             0.2% (+14)  Middle    Small
+#note 15    EricHarshbar  IK         C3 KI                   C3 KI                  0.0%    Middle    -
+#note 16    MikeThelen    AALNOTT    9L .OTA                13J AO.TAL              0.1% (+19)  Middle    Medium
+#note 17    EricHarshbar  EGILORS   (Pass)                  (Pass)                  0.0%    Middle    -         Phony(off)
+#note 19    MikeThelen    ?AEILNT    7N AE                   N2 cATLIN..E           0.0% (+61)  Middle    Large     MissedBingo
+#note 20    EricHarshbar  EGILORS   13B GO                  13B GO                  0.0%    Middle    -
+#note 21    MikeThelen    ?EHILNT   14C NEoLITH             14C NEoLITH             0.0%    Middle    -
+#note 22    EricHarshbar  EILLRSS   (Pass)                  D14 .L                  0.0% (+47)  EarlyPE   Large     Phony(off)
+#note 24    MikeThelen    AADOUWX    3L WAX                  3K AWA                 0.0% (+52)  EarlyPE   Large
+#note 25    EricHarshbar  EILLRSS    9A .LL                  J8 .LL..S              +27     Endgame   Large
+#note 26    MikeThelen    ADEOQU     6A QUA.                 6A QUA.                +0      Endgame   -
+#note 27    EricHarshbar  EIRSS      2N ES                  15G SEIS                +18     Endgame   Large
+#note 28    MikeThelen    DEO       15G DOE                 15G DOE                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note EricHarshbarger  13      5         0.4%            4.20           1650        -
+#note MikeThelen       13      6         0.2%            2.90           1800        4/5 (80%)

@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles fmqLanecYKqCrUK6C3hpf2
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MackMeller Mack Meller
+>MikeThelen: GYMBLON 8G GYM +18 18
+#note Missing NOBLY. I looked for 5-letter words and just didn't see it. This is a particular skill I need to work on. GYM isn't terrible, but I would prefer to see all the options and then choose one.
+>MackMeller: AEEEEUL -AEEEU +0 0
+>MikeThelen: HOQBFLN -BFHLNOQ +0 18
+#note Exchanged everything. Thought about keeping the H. Macondo actually likes playing OH here. Leave is so terrible, but the board is trashed.
+>MackMeller: HUEELDE 7I HUE +21 21
+>MikeThelen: AEJRRTX 8K RETAX +41 59
+>MackMeller: DEEIFLA L7 D.FILE +28 49
+>MikeThelen: EEHJNRW 13I WHERE +41 100
+>MackMeller: AAEBRWS K11 AW. +21 70
+>MikeThelen: JOPINCT 12H JO +22 122
+#note Missing JOINTER. I was looking for something in the spot for PITON, but didn't consider that play.
+>MackMeller: BREADSG 14G BREADS +44 114
+>MikeThelen: COMPINT G1 COMPTIN. +69 191
+#note I saw PENTOMIC through an E and was looking at POM, almost didn't think to look for the ING bingo.
+>MackMeller: AGTOIDS F2 GO +18 132
+>MikeThelen: VOLIION 5C VOLI.ION +72 263
+#note Feeling pretty good about this game.
+>MackMeller: ?DISTRA 1A DISTRA.t +153 285
+#note Feeling less good about this game.
+>MikeThelen: EEIILNT 15F LIE +19 282
+>MackMeller: OCAVO?E E5 .OCAVOrE +74 359
+>MikeThelen: QORIENT N6 TR.NQ +36 318
+#note Boy did I hate making this play. But I have to score at this point. I don't think I can just exchange Q and score zero. Macondo thinks C3 EN(V)IRO gives me 7% winning chances instead of 6% for TRANQ.
+>MackMeller: BAIZNTE 8A BAIZ. +78 437
+#note Feeling not very good about this game at all.
+>MikeThelen: AEEINOU 4J UNAI +10 328
+>MackMeller: NSULTER C8 .NSULTER +68 505
+#note Someone in the live stream chat noted that this is adding INSULTER to injury. :)
+>MikeThelen: EEKNOUY O1 UNYOKE +44 372
+>MackMeller: PIEDFTS 3J DIPT +28 533
+>MikeThelen: AAGE K1 AG.. +5 377
+>MackMeller: EFS 15A SE.F +33 566
+#note Whoops, I saw GAVE but I got over-focused on blocking VOLITIONS and totally just missed the SERF out-play.
+>MackMeller: (AE) +4 570
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    BGLMNOY   8G GYM                  8H NOBLY                1.4%    Early     Small
+#note 2     MackMeller    AEEEELU   (exch AEEEU)            (exch EEEU)             0.7%    Early     Small
+#note 3     MikeThelen    BFHLNOQ   (exch BFHLNOQ)          7H OH                   1.3%    Early     Small
+#note 4     MackMeller    DEEEHLU   7I HUE                  7I HUE                  0.0%    Early     -
+#note 5     MikeThelen    AEJRRTX   8K RETAX                8K RETAX                0.0%    Early     -
+#note 6     MackMeller    ADEEFIL   L7 D.FILE               7N FE                   1.4%    Early     Small
+#note 7     MikeThelen    EEHJNRW   13I WHERE               13I WHERE               0.0%    Early     -
+#note 8     MackMeller    AABERSW   K11 AW.                 K11 AW.                 0.0%    Early     -
+#note 9     MikeThelen    CIJNOPT   12H JO                  6F PITON                4.0%    Early     Medium
+#note 10    MackMeller    ABDEGRS   14G BREADS              M12 B.G                 1.4%    Early     Small
+#note 11    MikeThelen    CIMNOPT   G1 COMPTIN.             G1 COMPTIN.             0.0%    Early     -
+#note 12    MackMeller    ADGIOST   F2 GO                   1E DA.OIT               1.7%    Middle    Small
+#note 13    MikeThelen    IILNOOV   5C VOLI.ION             5C VOLI.ION             0.0%    Middle    -
+#note 14    MackMeller    ?ADIRST   1A DISTRA.t             1A DISTRA.t             0.0%    Middle    -
+#note 15    MikeThelen    EEIILNT   15F LIE                 15F LIE                 0.0%    Middle    -
+#note 16    MackMeller    ?ACEOOV   E5 .OCAVOrE             E5 .OCAVOrE             0.0%    Middle    -
+#note 17    MikeThelen    EINOQRT   N6 TR.NQ                C3 EN.IRO               1.1%    Middle    Small
+#note 18    MackMeller    ABEINTZ   8A BAIZ.                8A BAIZ.                0.0%    Middle    -
+#note 19    MikeThelen    AEEINOU   4J UNAI                 D11 EAU                 0.1% (+9)  Middle    Small
+#note 20    MackMeller    ELNRSTU   C8 .NSULTER             C8 .NSULTER             0.0%    Middle    -
+#note 21    MikeThelen    EEKNOUY   O1 UNYOKE               O1 UNYOKE               0.0%    EarlyPE   -
+#note 22    MackMeller    DEFIPST   3J DIPT                 K2 PI.S                 +1      Endgame   Small
+#note 23    MikeThelen    AAEG      K1 AG..                 C3 GA.E                 +13     Endgame   Medium
+#note 24    MackMeller    EFS       15A SE.F                15A SE.F                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      6         0.7%            1.80           1975        2/2 (100%)
+#note MackMeller       12      7         0.5%            1.00           2125        3/3 (100%)

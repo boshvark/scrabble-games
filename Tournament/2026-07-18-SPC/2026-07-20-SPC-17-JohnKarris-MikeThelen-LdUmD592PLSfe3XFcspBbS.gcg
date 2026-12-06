@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles LdUmD592PLSfe3XFcspBbS
+#lexicon NWL23
+#game-type classic
+#player1 JohnKarris John Karris
+#player2 MikeThelen Mike Thelen
+>JohnKarris: VIBED 8D VIBED +30 30
+>MikeThelen: EAPQXTT 7E QAT +31 31
+>JohnKarris: DUO 6F DUO +21 51
+>MikeThelen: PORBEXT 5H PREX +30 61
+>JohnKarris: NEVI 4J NEVI +25 76
+>MikeThelen: WECKOFT M3 W.CK +26 87
+#note WOK making KEX would have been nice.
+>JohnKarris: NTAR E7 ..NTAR +30 106
+>MikeThelen: GUOEFOT D11 FOG +23 110
+>JohnKarris: OOOOOO -OOOOOO +0 106
+>MikeThelen: DMMEOUT 3I MOD +23 133
+#note F10 ODEUM
+>JohnKarris: COB 2H COB +29 135
+>MikeThelen: ENOEMUT F10 EMEU +23 156
+>JohnKarris: HEGIRA 4C HEGIRA +28 163
+>MikeThelen: ?ONYNOT 3B YON +24 180
+>JohnKarris: LANAI 2A LANAI +29 192
+>MikeThelen: JSH?NOT 1D JOHN +43 223
+>JohnKarris: OI L6 OI +8 200
+>MikeThelen: LARY?ST K7 SALTeRY +70 293
+#note Macondo suggests 14F SMARTLY and categorizes this as a medium mistake. Hm, maybe....
+>JohnKarris: WINRIES 11H WIN.RIES +60 260
+>MikeThelen: ?AAEGRU O6 ARGUE. +21 314
+#note Why play the R here instead of just AGUES? I had spent some time looking for bingos here, and didn't take the extra second to think through why I was playing every tile.
+>JohnKarris: TAU C12 TAU +16 276
+>MikeThelen: LESTT?A 15C STALEsT +75 389
+>JohnKarris: EF 1A EF +30 306
+>MikeThelen: PEOZS M10 P.EZO +32 421
+>JohnKarris: IIDLE 14G DIEL +13 319
+>MikeThelen: S 7K ..S +19 440
+>MikeThelen: (I) +2 442
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JohnKarris    BDEIV      8D VIBED                8H VIBED               0.2%    Early     -
+#note 2     MikeThelen    AEPQTTX    7E QAT                  7E QAT                 0.0%    Early     -
+#note 3     JohnKarris    DOU        6F DUO                  6F DUO                 0.0%    Early     -
+#note 4     MikeThelen    BEOPRTX    5H PREX                 5H BOXER               2.9%    Early     Small
+#note 5     JohnKarris    EINV       4J NEVI                 4J NEVI                0.0%    Early     -
+#note 6     MikeThelen    CEFKOTW    M3 W.CK                 3I WOK                 2.5%    Early     Small
+#note 7     JohnKarris    ANRT       E7 ..NTAR               E7 ..NTAR              0.0%    Early     -
+#note 8     MikeThelen    EFGOOTU   D11 FOG                 12C FO.EGUT             2.9%    Early     Small
+#note 9     JohnKarris    OOOOOO    (exch OOOOOO)           (exch OOOOOO)           0.0%    Early     -
+#note 10    MikeThelen    DEMMOTU    3I MOD                 F10 ODEUM               5.4%    Early     Medium
+#note 11    JohnKarris    BCO        2H COB                  2H COB                 0.0%    Early     -
+#note 12    MikeThelen    EEMNOTU   F10 EMEU                F10 EMEU                0.0%    Early     -
+#note 13    JohnKarris    AEGHIR     4C HEGIRA               4C HEGIRA              0.0%    Middle    -
+#note 14    MikeThelen    ?NNOOTY    3B YON                  3B YON                 0.0%    Middle    -
+#note 15    JohnKarris    AAILN      2A LANAI                2A LANAI               0.0%    Middle    -
+#note 16    MikeThelen    ?HJNOST    1D JOHN                 1D JOHN                0.0%    Middle    -
+#note 17    JohnKarris    IO         L6 OI                  (exch IO)               0.1%    Middle    -
+#note 18    MikeThelen    ?ALRSTY    K7 SALTeRY             14F SmARTLY             4.5%    Middle    Medium
+#note 19    JohnKarris    EIINRSW   11H WIN.RIES            11H WIN.RIES            0.0%    Middle    -
+#note 20    MikeThelen    ?AAEGRU    O6 ARGUE.               O6 AUGER.              2.1%    Middle    Small
+#note 21    JohnKarris    ATU       C12 TAU                  3M .AT                 0.6%    Middle    Small
+#note 22    MikeThelen    ?AELSTT   15C STALEsT             15A LATE                0.1% (+12)  EarlyPE   Medium
+#note 23    JohnKarris    EF         1A EF                  10N F.                  0.0% (+1)  EarlyPE   Small
+#note 24    MikeThelen    EOPSZ     M10 P.EZO               13J O.EZ                +10     Endgame   Medium
+#note 25    JohnKarris    DEIIL     14G DIEL                L13 ELD                 +8      Endgame   Medium
+#note 26    MikeThelen    S          7K ..S                  7K ..S                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JohnKarris       13      8         0.1%            0.90           2138        1/1 (100%)
+#note MikeThelen       13      5         1.9%            2.80           1817        1/1 (100%)

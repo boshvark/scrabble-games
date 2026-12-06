@@ -1,0 +1,41 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 687bdfb8afad59931c000001
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 rod Rod MacNeil
+#player2 boshvark Mike Thelen
+>rod: ?AIILOR 8D RAvIOLI +64 64
+>boshvark: AGGMNNY E7 N.GGY +20 20
+>rod: EKRTWY J7 W.TY +18 82
+>rod: EKRTWY -- -18 64
+>boshvark: ADELMNO J2 MELANO.D +69 89
+>rod: EKRTWY 3H TW.RKY +40 104
+>rod: EKRTWY -- -40 64
+>boshvark: ADHHRTX 5E HARDH.T +56 145
+>rod: EKRTWY H1 WYTE. +39 103
+>boshvark: CIINORX F1 IXOR. +28 173
+>rod: AIKRZ 4C IZA. +31 134
+>boshvark: BCEINQS L1 CINQS +53 226
+>rod: EKU 1L .UKE +30 164
+>boshvark: BEEEFOR 2B FORE. +30 256
+>rod: ?AELRTV O1 .LEVAToR +92 256
+>boshvark: ABEEELO 3C BE +30 286
+#note Thought a lot about 1A LOBE, which I had incorrectly scored as 31 instead of 33, vs this play of 3C BE. I went with this because I liked keeping a consonant, even though I also keep another vowel.
+>rod: AF N1 .AF +29 285
+>boshvark: AEELOOS 9I O.EA +9 295
+#note I5 HALLOO or HALLOA.
+>rod: IMNTU L8 M.NITU +22 307
+>boshvark: ABEGLOS N5 BAG +18 313
+>rod: AIPTW 11G WAPIT. +22 329
+>boshvark: ELOORSS 14I LOOSERS +77 390
+#note I was pretty sure of this, and Rod also liked it, so no challenge. Not the time and place to try a phony, but there it is.
+>rod: EIV O12 VI.E +33 362
+>boshvark: DDEEEJO 10E .EED +16 406
+#note Trying to outrun and leaving two spots for the J on a triple. I didn't see any available bingos in the pool.
+>rod: CNNPTUU J13 T.C +5 367
+>rod: CNNPTUU -- -5 362
+#note Collins strikes again.
+>boshvark: DEIJOS 15E EJIDOS +46 452
+>boshvark: (CNNPTUU) +22 474

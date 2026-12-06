@@ -1,0 +1,86 @@
+#character-encoding UTF-8
+#id io.woogles 8rfTv8AHztatBbmJrEn5rX
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 WillLaTulippe Will LaTulippe
+>MikeThelen: ?ABEOYS 8B SOYBEAn +80 80
+>WillLaTulippe: YO 9C YO +23 23
+>MikeThelen: AAEHRTU 7E ARHAT +29 109
+>WillLaTulippe: QIS 7A QIS +22 45
+>MikeThelen: ?DEJPEU 9G JEU +42 151
+>WillLaTulippe: LI 6E LI +14 59
+>MikeThelen: FEG?DEP 5C DEF +32 183
+>WillLaTulippe: ZIN 4B ZIN +31 90
+>MikeThelen: SOO?EPG J1 POnGOES +72 255
+#note Didn't really like this but thought it would stick.
+>WillLaTulippe: LU 4H LU. +5 95
+>MikeThelen: ABENNOX 1H EX.O +39 294
+>WillLaTulippe: AE 5G AE +4 99
+>WillLaTulippe: AE -- -4 95
+>MikeThelen: DNGBANN 3C BANG +29 323
+>WillLaTulippe: AE 2F AE +9 104
+>MikeThelen: DEMVNND 10D DEV +22 345
+>WillLaTulippe: WE 6H WE. +14 118
+>MikeThelen: RUTNNDM 1C DRUM +14 359
+>WillLaTulippe: SUING L1 SUING +29 147
+>MikeThelen: AIRTNNT 10D ...I +22 381
+#note I totally talked myself out of INTRANT. I play the phony bingo and eschew the valid one.
+>WillLaTulippe: IIII -IIII +0 147
+>MikeThelen: EANNRTT M1 ETNA +31 412
+>WillLaTulippe: VID N4 VID +17 164
+>MikeThelen: MECTNRT N1 RE +26 438
+>WillLaTulippe: FACIT O5 FACIT +38 202
+>WillLaTulippe: FACIT -- -38 164
+>MikeThelen: WICMNTT M6 IT +6 444
+>WillLaTulippe: FACITT 10I TACIT +11 175
+>MikeThelen: HRCWNTM 11D HM +33 477
+>WillLaTulippe: AFE K10 .AFE +18 193
+>MikeThelen: OOCNTRW 13J C.NT +12 489
+>WillLaTulippe: OAL 12K .OAL +20 213
+>MikeThelen: KEPWOOR N12 .OW +19 508
+>WillLaTulippe: RNRLI 5J .R. +8 221
+>MikeThelen: EKOPR 15K POKER +43 551
+>MikeThelen: (ILNR) +8 559
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ?ABEOSY   8B SOYBEAn              8B SOYBEAn              0.0%    Early     -
+#note 2     WillLaTulipp  OY        9C YO                   7C YO                   0.2%    Early     -
+#note 3     MikeThelen    AAEHRTU   7E ARHAT                7B AH                   2.0%    Early     Small
+#note 4     WillLaTulipp  IQS       7A QIS                  B6 QI.                  3.3%    Early     Medium
+#note 5     MikeThelen    ?DEEJPU   9G JEU                  9G JEU                  0.0%    Early     -
+#note 6     WillLaTulipp  IL        6E LI                   10F LI                  0.7%    Early     Small
+#note 7     MikeThelen    ?DEEFGP   5C DEF                  5C DEF                  0.0%    Early     -
+#note 8     WillLaTulipp  INZ       4B ZIN                  4B ZIN                  0.0%    Early     -
+#note 9     MikeThelen    ?EGOOPS   J1 POnGOES              3C GOOP                 0.6%    Early     Small     Phony
+#note 10    WillLaTulipp  LU        4H LU.                  4J .UL                  0.0%    Early     -         MissedChallenge
+#note 11    MikeThelen    ABENNOX   1H EX.O                 H1 BOX.A                0.1%    Middle    -
+#note 12    WillLaTulipp  AE        (Pass)                  C3 A..                  0.0% (+11)  Early     Small     Phony(off)
+#note 14    MikeThelen    ABDGNNN   3C BANG                 3C BAND                 0.0% (+2)  Middle    Small
+#note 15    WillLaTulipp  AE        2F AE                   6I A.                   0.0%    Middle    -
+#note 16    MikeThelen    DDEMNNV   10D DEV                 5I M.VED                0.0% (+2)  Middle    Small
+#note 17    WillLaTulipp  EW        6H WE.                  K5 EW                   0.0% (+5)  Middle    Small
+#note 18    MikeThelen    DMNNRTU   1C DRUM                 1C NURD                 0.0%    Middle    -
+#note 19    WillLaTulipp  GINSU     L1 SUING                1H ....SING             0.1% (+22)  Middle    Medium
+#note 20    MikeThelen    AINNRTT   10D ...I                M5 INTRANT              0.1% (+42)  Middle    Large     MissedBingo
+#note 21    WillLaTulipp  IIII      (exch IIII)             (exch IIII)             0.0%    Middle    -
+#note 22    MikeThelen    AENNRTT   M1 ETNA                 M1 ETNA                 0.0%    Middle    -
+#note 23    WillLaTulipp  DIV       N4 VID                  1H ......D              0.0% (+5)  Middle    Small
+#note 24    MikeThelen    CEMNRTT   N1 RE                   O2 TRET                 0.0% (+15)  Middle    Small
+#note 25    WillLaTulipp  ACFIT     (Pass)                  O5 FACT                 0.0% (+37)  Middle    Large     Phony(off)
+#note 27    MikeThelen    CIMNTTW   M6 IT                   10I TWIN                0.0% (+15)  Middle    Small
+#note 28    WillLaTulipp  ACFITT    10I TACIT               10I TACT                0.0%    Middle    -
+#note 29    MikeThelen    CHMNRTW   11D HM                  11D HM                  0.0%    Middle    -
+#note 30    WillLaTulipp  AEF       K10 .AFE                O4 EF                   0.0% (+10)  Middle    Small
+#note 31    MikeThelen    CNOORTW   13J C.NT                12H CRO.T               0.0% (+16)  EarlyPE   Large
+#note 32    WillLaTulipp  ALO       12K .OAL                12K .OAL                0.0%    EarlyPE   -
+#note 33    MikeThelen    EKOOPRW   N12 .OW                 N12 .OW                 +0      Endgame   -
+#note 34    WillLaTulipp  ILNRR     5J .R.                  N12 ...N                +7      Endgame   Small
+#note 35    MikeThelen    EKOPR     15K POKER               15K POKER               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       17      7         0.2%            3.20           1762        1/2 (50%)
+#note WillLaTulippe    16      3         0.3%            3.20           1762        -

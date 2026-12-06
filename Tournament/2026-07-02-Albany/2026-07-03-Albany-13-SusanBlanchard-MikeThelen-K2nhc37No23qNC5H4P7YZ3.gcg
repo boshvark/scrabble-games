@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles K2nhc37No23qNC5H4P7YZ3
+#lexicon WOW24
+#game-type classic
+#player1 SusanBlanchard Susan Blanchard
+#player2 MikeThelen Mike Thelen
+>SusanBlanchard: CAW 8G CAW +16 16
+>MikeThelen: BEEDGIX 7H BEG +17 17
+>SusanBlanchard: MAT 6I MAT +20 36
+>MikeThelen: OOSDEIX 5D DOXIES +37 54
+>SusanBlanchard: ?NTONES 4A iNTONES +81 117
+>MikeThelen: PRANDTO 3C APOD +38 92
+>SusanBlanchard: NHERE A4 .NHERE +24 141
+>MikeThelen: ZERFRNT L3 NERTZ +34 126
+>SusanBlanchard: POLIG 3H POLI.G +20 161
+>MikeThelen: AUURYFR 10A RYU +23 149
+#note Uh, I thought ERRHINE had an anagram? I think I was thinking of EHONRRT (which is also not ERRHONT* but I usually think it is).
+>SusanBlanchard: JRAL C9 J.RAL +40 201
+>MikeThelen: ITYFAUR H1 YU. +24 173
+>SusanBlanchard: LEVA 2A LEVA +27 228
+>MikeThelen: IOAFRIT B4 .AIF +23 196
+>SusanBlanchard: EF 1A EF +26 254
+>MikeThelen: QMWIORT D12 WORM +36 232
+>SusanBlanchard: OUND 15D .OUND +24 278
+>MikeThelen: EEIOQIT -EIIOQ +0 232
+>SusanBlanchard: HG 2G H.G +10 288
+>MikeThelen: INLOUET 14H ELUTION +71 303
+>SusanBlanchard: BRI K11 BRI. +12 300
+>MikeThelen: AIIAVST O12 VISA +41 344
+#note Saw AVIARIST, wrote down AVIARIST, and chickened out on AVIARIST. Why would I play so scared? I thought VISA was enough to cinch it, but I was wrong.
+>SusanBlanchard: Q?IK 12H QuI.K +54 354
+>MikeThelen: DEEIAIT 7H ...A.E +21 365
+#note I knew I would lose to COSTAE, but I suspected she may not know it. I'm going to lose to QUIRKS unless I can find a way to score more. I found BEGAZE and hit on the idea of playing BEGAZE, maybe she would still play QUIRKS, then I could play BEGAZED for enough to ... my clock was pretty low and I didn't finish the math. But it seemed like something could happen.
+>SusanBlanchard: ECOTSA N4 TECS +31 385
+>MikeThelen: DEIIT O1 TEIID +27 392
+#note Something happened! She initially put down COTS / QUIRKS and I was relieved. Then she changed it to COTS / BEGAZES and I knew I was toast. Then she switched to TECS and BEGAZES for a few more points, and I saw the miraculous winning out play.
+>MikeThelen: (AO) +4 396
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     SusanBlancha  ACW        8G CAW                  8G CAW                 0.0%    Early     -
+#note 2     MikeThelen    BDEEGIX    7H BEG                  9H BEG                 1.9%    Early     Small
+#note 3     SusanBlancha  AMT        6I MAT                  6H AT                  1.7%    Early     Small
+#note 4     MikeThelen    DEIOOSX    5D DOXIES               L2 DOXIE               4.6%    Early     Medium
+#note 5     SusanBlancha  ?ENNOST    4A iNTONES              4A iNTONES             0.0%    Early     -
+#note 6     MikeThelen    ADNOPRT    3C APOD                 3C APOD                0.0%    Early     -
+#note 7     SusanBlancha  EEHNR      A4 .NHERE               A4 .NHERE              0.0%    Early     -
+#note 8     MikeThelen    EFNRRTZ    L3 NERTZ                L3 NERTZ               0.0%    Early     -
+#note 9     SusanBlancha  GILOP      3H POLI.G               3H POLI.G              0.0%    Early     -
+#note 10    MikeThelen    AFRRUUY   10A RYU                  H1 YU.                 0.8%    Middle    Small     Phony
+#note 11    SusanBlancha  AJLR       C9 J.RAL                C9 J.RAL               0.0%    Middle    -         MissedChallenge
+#note 12    MikeThelen    AFIRTUY    H1 YU.                  H1 YU.                 0.0%    Middle    -
+#note 13    SusanBlancha  AELV       2A LEVA                12A VE.L                1.3%    Middle    Small
+#note 14    MikeThelen    AFIIORT    B4 .AIF                 B4 .AIF                0.0%    Middle    -
+#note 15    SusanBlancha  EF         1A EF                   C6 EF                  1.6%    Middle    Small
+#note 16    MikeThelen    IMOQRTW   D12 WORM                D12 WORM                0.0%    Middle    -
+#note 17    SusanBlancha  DNOU      15D .OUND               15D .OUND               0.0%    Middle    -
+#note 18    MikeThelen    EEIIOQT   (exch EIIOQ)            (exch EEIIOQT)          0.9%    Middle    Small
+#note 19    SusanBlancha  GH         2G H.G                  2G H.G                 0.0%    Middle    -
+#note 20    MikeThelen    EILNOTU   14H ELUTION             14H ELUTION             0.0%    Middle    -
+#note 21    SusanBlancha  BIR       K11 BRI.                K11 BRI.                0.0%    Middle    -
+#note 22    MikeThelen    AAIISTV   O12 VISA                12G AVIA.IST            12.3%   EarlyPE   Large     MissedBingo
+#note 23    SusanBlancha  ?IKQ      12H QuI.K               12H QuI.K               0.0%    EarlyPE   -
+#note 24    MikeThelen    ADEEIIT    7H ...A.E              E10 TIE                 +27     Endgame   Large
+#note 25    SusanBlancha  ACEOST     N4 TECS                 N5 COSTAE              +43     Endgame   Large     BlownEG
+#note 26    MikeThelen    DEIIT      O1 TEIID                O1 TEIID               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note SusanBlanchard   13      9         0.4%            1.60           2025        1/1 (100%)
+#note MikeThelen       13      7         1.9%            3.10           1775        1/2 (50%)

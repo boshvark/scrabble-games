@@ -1,0 +1,89 @@
+#character-encoding UTF-8
+#id io.woogles gk6gty6K8PwjstYsy8Ay4x
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MikeBaker Mike Baker
+>MikeThelen: ADEENRR -ER +0 0
+>MikeBaker: BATH H5 BATH +18 18
+>MikeThelen: MANDREL 9C MANDREL +75 75
+>MikeBaker: PHOT 8A PHOT +37 55
+>MikeThelen: ?CIIKNV I4 VIN +12 87
+#note 6F VIA.
+>MikeBaker: IVA 4I .IVA +20 75
+>MikeThelen: JYZ?ICK 6G J..KY +29 116
+>MikeBaker: IIIII -IIIII +0 75
+>MikeThelen: NOX?ICZ 10I OX +27 143
+>MikeBaker: FAG 10B FAG +24 99
+>MikeThelen: DL?ZINC 3L ZINC +41 184
+>MikeBaker: RELEANS O1 RE.LEANS +149 248
+#note ow
+>MikeThelen: AEOS?DL 1H SOLAnDE. +74 258
+#note E3 CELADONS.
+>MikeBaker: AYE N5 AYE +31 279
+>MikeThelen: DORMITS M7 MISTROD +86 344
+#note I even wrote down on my scoresheet, ADEIMRST, READMITS, MISRATED, MISTREAD. I couldn't remember the 4th one. (There is no 4th one, nor even a 3rd one.) Tired and downtrod, and thinking wishfully.
+>MikeThelen: DORMITS -- -86 258
+>MikeBaker: IIIII -IIIII +0 279
+>MikeThelen: MISTROD 11I RIM +22 280
+>MikeBaker: WILD M7 WILD +23 302
+>MikeThelen: EEEDOST 2I DOE +15 295
+#note G6 JEER. Or if I really want to play off DEO, I can play 7F DOTE.
+>MikeBaker: UUUUI -IUUUU +0 302
+>MikeThelen: NETEEST G6 .EE. +20 315
+>MikeBaker: SUPERB 12J SUPERB +40 342
+>MikeThelen: ONENSTT O12 .ENT +18 333
+#note 13K TON. I saw it shortly after hitting the clock. My play quality in this game is going more and more downhill. Almost every move from SOLANDER is a moderate to serious mistake.
+>MikeBaker: QUIAC 14L QUI. +26 368
+>MikeThelen: OUINOST B10 .OUNT +16 349
+#note N10 OUR.
+>MikeBaker: AWC A14 AW +17 385
+>MikeThelen: GERTISO 8L G. +5 354
+#note H11 GIRO. Boy was I ever not thinking like that.
+>MikeBaker: CORGI 15H CORGI +39 424
+>MikeThelen: EIORSTI 13B .ORITES +16 370
+#note E7 IONS.
+>MikeBaker: ?EFUATO E5 FUTO. +26 450
+>MikeThelen: I J6 .I +6 376
+>MikeThelen: (?AE) +4 380
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ADEENRR   (exch ER)                8G RE                  0.7%    Early     Small
+#note 2     MikeBaker     ABHT       H5 BATH                 8G BAHT                1.1%    Early     Small
+#note 3     MikeThelen    ADELMNR    9C MANDREL              9C MANDREL             0.0%    Early     -
+#note 4     MikeBaker     HOPT       8A PHOT                 8A PHOT                0.0%    Early     -
+#note 5     MikeThelen    ?CIIKNV    I4 VIN                  6F VI.                 3.7%    Early     Medium
+#note 6     MikeBaker     AIV        4I .IVA                 7F VI.A                2.1%    Early     Small
+#note 7     MikeThelen    ?CIJKYZ    6G J..KY                6G J..KY               0.0%    Early     -
+#note 8     MikeBaker     IIIII     (exch IIIII)            (exch IIIII)            0.0%    Early     -
+#note 9     MikeThelen    ?CINOXZ   10I OX                   3L ZINC                0.0%    Early     -
+#note 10    MikeBaker     AFG       10B FAG                 10B FAG                 0.0%    Early     -
+#note 11    MikeThelen    ?CDILNZ    3L ZINC                 3L ZINC                0.0%    Early     -
+#note 12    MikeBaker     AEELNRS    O1 RE.LEANS             O1 RE.LEANS            0.0%    Early     -
+#note 13    MikeThelen    ?ADELOS    1H SOLAnDE.             E3 cELADO.S            5.0%    Middle    Medium
+#note 14    MikeBaker     AEY        N5 AYE                  K9 AYE                 0.3%    Middle    Small
+#note 15    MikeThelen    DIMORST   (Pass)                   K9 MODI                21.3%   Middle    Large     Phony(off)
+#note 17    MikeBaker     IIIII     (exch IIIII)            (exch IIIII)            0.0%    Middle    -
+#note 18    MikeThelen    DIMORST   11I RIM                  K9 MODI                2.5%    Middle    Small
+#note 19    MikeBaker     DILW       M7 WILD                 M7 WILD                0.0%    Middle    -
+#note 20    MikeThelen    DEEEOST    2I DOE                  G6 .EE.                9.0%    Middle    Large
+#note 21    MikeBaker     IUUUU     (exch IUUUU)            (exch IUUUU)            0.0%    Middle    -
+#note 22    MikeThelen    EEENSTT    G6 .EE.                 G6 .EE.                0.0%    Middle    -
+#note 23    MikeBaker     BEPRSU    12J SUPERB              12J SUPER               0.5%    Middle    Small
+#note 24    MikeThelen    ENNOSTT   O12 .ENT                13K TON                 9.0%    Middle    Large
+#note 25    MikeBaker     ACIQU     14L QUI.                15J ACQUI.              2.2%    Middle    Small
+#note 26    MikeThelen    INOOSTU   B10 .OUNT               N10 OU.                 10.7%   Middle    Large
+#note 27    MikeBaker     ACW       A14 AW                  A14 AW                  0.0%    Middle    -
+#note 28    MikeThelen    EGIORST    8L G.                  H11 GIRO                5.9%    EarlyPE   Medium
+#note 29    MikeBaker     CGIOR     15H CORGI               15H CORGI               0.0%    EarlyPE   -
+#note 30    MikeThelen    EIIORST   13B .ORITES              E7 IO.S                +21     Endgame   Large
+#note 31    MikeBaker     ?AEFOTU    E5 FUTO.               14E FOlATE              +9      Endgame   Medium
+#note 32    MikeThelen    I          J6 .I                   J6 .I                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       16      5         4.8%            6.90           1312        2/2 (100%)
+#note MikeBaker        15      9         0.4%            1.50           2050        1/1 (100%)
+

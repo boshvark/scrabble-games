@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles WFZtjasw6KF5tPLvnTzzeu
+#lexicon WOW24
+#game-type classic
+#player1 JoeyKrafchick Joey Krafchick
+#player2 MikeThelen Mike Thelen
+>JoeyKrafchick: ATOMIZE H7 ATOMIZE +106 106
+>MikeThelen: EIIOOUW 12H .OWIE +34 34
+>JoeyKrafchick: LK 13G L.K +24 130
+>MikeThelen: AENOOUI 10H .IAOU +9 43
+>JoeyKrafchick: WHIG G6 WHIG +33 163
+>MikeThelen: DUISEON 14G ID +25 68
+>JoeyKrafchick: NURL 13L NURL +10 173
+>MikeThelen: EIEONSU O13 .EU +9 77
+>JoeyKrafchick: FANNY I3 FANNY +32 205
+>MikeThelen: SPINOSE 15A SPINOSE +83 160
+>JoeyKrafchick: YAID N10 YAI.D +40 245
+>MikeThelen: CCEIPRT 4G PR.CTICE +80 240
+>JoeyKrafchick: DOTTREL O5 DOTTREL +81 326
+>MikeThelen: AAABNVX 9G ..X +36 276
+>JoeyKrafchick: JOG 14J JOG +31 357
+>MikeThelen: EAAABNV H1 AVE. +26 302
+>JoeyKrafchick: SERRAN? A8 SERRANo. +74 431
+>MikeThelen: AEOAABN F5 AA +11 313
+>JoeyKrafchick: L?UGHER E6 LaUGHER +76 507
+>MikeThelen: ETABONE N6 BE +22 335
+>JoeyKrafchick: M 10E .M +13 520
+>MikeThelen: QOAENOT 8D Q.O.. +24 359
+>JoeyKrafchick: FIBDEST 9C FI. +22 542
+>MikeThelen: NVEAOT M6 AVE +25 384
+#note M3 OCTAVE.
+>JoeyKrafchick: BDEST D2 DEBTS +23 565
+>JoeyKrafchick: (NOT) +6 571
+#note Almost nothing to say about this one. According to Macondo, this was my best played game of the tournament, with optimal or near-optimal play on every move, except the big spread mistake at the end.
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JoeyKrafchic  AEIMOTZ    H7 ATOMIZE              8G ATOMIZE             0.0%    Early     -
+#note 2     MikeThelen    EIIOOUW   12H .OWIE               12H .OWIE               0.0%    Early     -
+#note 3     JoeyKrafchic  KL        13G L.K                 13G L.K                 0.0%    Early     -
+#note 4     MikeThelen    AEINOOU   10H .IAOU               10H .IAOU               0.0%    Early     -
+#note 5     JoeyKrafchic  GHIW       G6 WHIG                 G6 WHIG                0.0%    Early     -
+#note 6     MikeThelen    DEINOSU   14G ID                  J12 .UD                 2.0%    Early     Small
+#note 7     JoeyKrafchic  LNRU      13L NURL                15E LUN                 2.8%    Early     Small
+#note 8     MikeThelen    EEINOSU   O13 .EU                 O13 .EU                 0.0%    Early     -
+#note 9     JoeyKrafchic  AFNNY      I3 FANNY               F14 FA                  0.4%    Early     Small
+#note 10    MikeThelen    EINOPSS   15A SPINOSE             15A SPINOSE             0.0%    Early     -
+#note 11    JoeyKrafchic  ADIY      N10 YAI.D               N10 YAI.D               0.0%    Middle    -
+#note 12    MikeThelen    CCEIPRT    4G PR.CTICE             4G PR.CTICE            0.0%    Middle    -
+#note 13    JoeyKrafchic  DELORTT    O5 DOTTREL              O5 DOTTREL             0.0%    Middle    -
+#note 14    MikeThelen    AAABNVX    9G ..X                  N6 BAA                 0.9%    Middle    Small
+#note 15    JoeyKrafchic  GJO       14J JOG                  7M GO.                 5.0%    Middle    Medium
+#note 16    MikeThelen    AAABENV    H1 AVE.                 N6 BAA                 2.1%    Middle    Small
+#note 17    JoeyKrafchic  ?AENRRS    A8 SERRANo.             A8 SERRANo.            0.0%    Middle    -
+#note 18    MikeThelen    AAABENO    F5 AA                   N6 BAA                 0.2%    Middle    -
+#note 19    JoeyKrafchic  ?EGHLRU    E6 LaUGHER              E6 LaUGHER             0.0%    Middle    -
+#note 20    MikeThelen    ABEENOT    N6 BE                  D10 OBE                 0.0% (+2)  EarlyPE   Small
+#note 21    JoeyKrafchic  M         10E .M                   8D M.                  0.0% (+3)  Middle    Small
+#note 22    MikeThelen    AENOOQT    8D Q.O..                8D Q.O..               0.0%    PEG       -
+#note 23    JoeyKrafchic  BDEFIST    9C FI.                  M7 FID                 +27     Endgame   Large
+#note 24    MikeThelen    AENOTV     M6 AVE                  M3 O.TAVE              +24     Endgame   Large
+#note 25    JoeyKrafchic  BDEST      D2 DEBTS                D2 DEBTS               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JoeyKrafchick    13      8         0.7%            2.10           1925        4/4 (100%)
+#note MikeThelen       12      6         0.5%            1.80           1975        2/2 (100%)

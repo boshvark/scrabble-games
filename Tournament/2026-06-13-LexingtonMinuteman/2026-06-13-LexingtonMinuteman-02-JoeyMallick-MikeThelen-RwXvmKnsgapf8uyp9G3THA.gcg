@@ -1,0 +1,98 @@
+#character-encoding UTF-8
+#id io.woogles RwXvmKnsgapf8uyp9G3THA
+#lexicon WOW24
+#game-type classic
+#player1 JoeyMallick Joey Mallick
+#player2 MikeThelen Mike Thelen
+>JoeyMallick: DEFHIRT 8D FIRTHED +86 86
+>JoeyMallick: FIRTHED -- -86 0
+#note [Joey] Guess I'm not going firthed*.  Only half of the IRTH fives take ED.  This was the wrong half.
+#note [Mike] FIRTHED* didn't look familiar, and I decided for sure since I didn't think REDSHIFT was in my list of 8s from 7s + S (but not as a simple plural).
+>MikeThelen: CAGGUTS -GGU +0 0
+#note [Mike] Macondo likes opening with CUT, but I thought THRIFTED* was valid. Joey said he would have tried it, and I am very sure I wouldn't have challenged it.
+>JoeyMallick: DEFHIRT 8D FIRTH +30 30
+>MikeThelen: COASTED I5 COASTED +74 74
+>JoeyMallick: DEGILOU D8 .UGIO +18 48
+#note [Joey] Better than OGLED.  IU is that much worse than DEL.
+>MikeThelen: TOKENSL H10 TOKENS +50 124
+#note [Mike] Missing SKELETON.
+>JoeyMallick: ADEGLRV J10 GAVEL +27 75
+>MikeThelen: EIOLNWL G12 OWIE +30 154
+#note [Mike] C11 OWL.
+>JoeyMallick: ADEEIOR F13 ADO +25 100
+#note [Joey] I missed the more standard ODEA, but this seems fine.
+>MikeThelen: AABTLLN C11 BLAT +18 172
+#note [Mike] 6E BALLON.
+>JoeyMallick: EEEIIPR 15A PIER +28 128
+#note [Joey] I saw EPEIRIC.  Didn't like what did the board, and he could have nailed me here.
+>MikeThelen: DTZVLAN 11C ..Z +28 200
+#note [Mike] I did not feel good about this play. 6H LOVAT is better, as are F5 TZAR and 10B ZAG and a bunch of other plays.
+>JoeyMallick: EEGINQY F6 GY.ENE +31 159
+>MikeThelen: IDLVNTA 12J .AV +18 218
+#note [Mike] 5I CLAVI.
+>JoeyMallick: DEILQSU A12 QUI. +25 184
+>MikeThelen: YEDLINT J6 YE +28 246
+#note [Mike] 6H NOTEDLY, going for the blanks.
+>JoeyMallick: ADELMSU M8 MEDUSAL +82 266
+>MikeThelen: CIDILNT 8K LI.IT +24 270
+#note [Mike] 5I CLINIC.
+>JoeyMallick: ABJOPRX O4 JABO. +22 288
+>MikeThelen: ENTOCDN L4 COED.T +20 290
+#note [Mike] CODEIN in the same spot. Making a lot of mistakes in this game.
+>JoeyMallick: EFHPRUX 5K F.X +26 314
+#note [Joey] FLU is deceptively powerful.  The score was too close for me to get that cute.
+>MikeThelen: IIONRNN N7 N.NON +19 309
+#note [Mike] Exchanging 7 is better.
+>JoeyMallick: ?EHMPRU K11 H.M +36 350
+#note [Joey] Apparently burning the blank with SPERM wins a lot more often, which seems crazy.
+>MikeThelen: AAEIRIR N13 AI +10 319
+#note [Mike] Again, AIR wins a lot more. With two blanks out, gotta empty the bag to grab one if it's available.
+>JoeyMallick: ?EPRRUW 7E P.E +16 366
+#note [Joey] Just in case there was some crazy fitting bingo here.  Otherwise PHEW O12.
+>MikeThelen: SIERRAN O13 SER +15 334
+>JoeyMallick: ??RRUW 10B Wa. +21 387
+>MikeThelen: AINR O10 RIN... +14 348
+#note [Mike] Whoops, should have played this entire word last turn.
+>JoeyMallick: ?RRU A11 e.... +15 402
+>MikeThelen: A B9 A. +5 353
+>MikeThelen: (RRU) +6 359
+
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JoeyMallick   DEFHIRT   (Pass)                   8D FIRTH               10.4%   Early     Large     Phony(off)
+#note 3     MikeThelen    ACGGSTU   (exch GGU)               8G CUT                 0.4%    Early     Small
+#note 4     JoeyMallick   DEFHIRT    8D FIRTH                8D FIRTH               0.0%    Early     -
+#note 5     MikeThelen    ACDEOST    I5 COASTED              I5 COASTED             0.0%    Early     -
+#note 6     JoeyMallick   DEGILOU    D8 .UGIO                D8 .UGIO               0.0%    Early     -
+#note 7     MikeThelen    EKLNOST   H10 TOKENS              10G SK.LETON            5.4%    Early     Medium    MissedBingo
+#note 8     JoeyMallick   ADEGLRV   J10 GAVEL               11C V.G                 0.6%    Early     Small
+#note 9     MikeThelen    EILLNOW   G12 OWIE                C11 OWL                 2.5%    Early     Small
+#note 10    JoeyMallick   ADEEIOR   F13 ADO                 F13 ADO                 0.0%    Early     -
+#note 11    MikeThelen    AABLLNT   C11 BLAT                 6E BALL.N              3.2%    Early     Medium
+#note 12    JoeyMallick   EEEIIPR   15A PIER                 5C EPEIRI.             0.4%    Middle    Small
+#note 13    MikeThelen    ADLNTVZ   11C ..Z                  6H L.VAT               6.2%    Middle    Medium
+#note 14    JoeyMallick   EEGINQY    F6 GY.ENE               F6 GY.ENE              0.0%    Middle    -
+#note 15    MikeThelen    ADILNTV   12J .AV                  5I .LAVI               6.5%    Middle    Medium
+#note 16    JoeyMallick   DEILQSU   A12 QUI.                A12 QUI.                0.0%    Middle    -
+#note 17    MikeThelen    DEILNTY    J6 YE                   6H N.TEDLY             3.2%    Middle    Medium
+#note 18    JoeyMallick   ADELMSU    M8 MEDUSAL              M8 MEDUSAL             0.0%    Middle    -
+#note 19    MikeThelen    CDIILNT    8K LI.IT                5I .LINIC              0.9%    Middle    Small
+#note 20    JoeyMallick   ABJOPRX    O4 JABO.                N7 P.X                 0.9%    Middle    Small
+#note 21    MikeThelen    CDENNOT    L4 COED.T               L4 CODE.N              4.5%    Middle    Medium
+#note 22    JoeyMallick   EFHPRUX    5K F.X                 14L F.U                 5.2%    Middle    Medium
+#note 23    MikeThelen    IINNNOR    N7 N.NON               (exch IINNNOR)          12.2%   Middle    Large
+#note 24    JoeyMallick   ?EHMPRU   K11 H.M                 O11 sPERM               11.6%   EarlyPE   Large
+#note 25    MikeThelen    AAEIIRR   N13 AI                  N13 AIR                 19.6%   EarlyPE   Large
+#note 26    JoeyMallick   ?EPRRUW    7E P.E                 O12 PlEW                0.0% (+18)  PEG       Large
+#note 27    MikeThelen    AEINRRS   O13 SER                 O10 RINSER              +28     Endgame   Large
+#note 28    JoeyMallick   ??RRUW    10B Wa.                 10M ..W                 +10     Endgame   Medium
+#note 29    MikeThelen    AINR      O10 RIN...              O10 RIN...              +0      Endgame   -
+#note 30    JoeyMallick   ?RRU      A11 e....               A11 e....               +0      Endgame   -
+#note 31    MikeThelen    A          B9 A.                   B9 A.                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JoeyMallick      15      7         2.2%            4.60           1600        1/1 (100%)
+#note MikeThelen       15      3         5.4%            6.60           1350        1/2 (50%)

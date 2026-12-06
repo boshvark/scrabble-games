@@ -1,0 +1,66 @@
+#character-encoding UTF-8
+#id io.woogles YjbRTyLYMNpfafKB7tetFu
+#lexicon WOW24
+#game-type classic
+#player1 JeffreyNelson Jeffrey Nelson
+#player2 MikeThelen Mike Thelen
+>JeffreyNelson: GAVOT 8D GAVOT +22 22
+>MikeThelen: QOOILNY 9C QI +24 24
+>JeffreyNelson: OERHEAT F7 O.ERHEAT +68 90
+>MikeThelen: LWLOONY E11 OWL +29 53
+>JeffreyNelson: DIE 10B DIE +23 113
+>MikeThelen: DRSONLY 15F SYNOD +42 95
+>JeffreyNelson: UPN G6 UP.N +20 133
+>MikeThelen: ?HEXZLR 13C RE..X +40 135
+>JeffreyNelson: NJOINED 6G .NJOINED +72 205
+>MikeThelen: TRM?HLZ 5J HM +27 162
+>JeffreyNelson: INCRUST 4D INCRUST +76 281
+>MikeThelen: AE?RTZL M3 LAT.RiZE +104 266
+>JeffreyNelson: AWAKES N9 AWAKES +62 343
+#note This was misscored as 62 instead of 66.
+>MikeThelen: ABDEIIS O7 BASED +45 311
+>JeffreyNelson: FOP O13 FOP +31 374
+>MikeThelen: BIORUII 3A ORIBI +20 331
+>JeffreyNelson: GRVE A1 GR.VE +39 413
+>MikeThelen: AAIIFUI -AAFIIU +0 331
+>JeffreyNelson: GUAC 2E GUAC +13 426
+>MikeThelen: ?ELOTYI 2E ....O +8 339
+>JeffreyNelson: FEM L2 FEM +26 452
+>MikeThelen: ?EILLTY 2L .EY +35 374
+#note I guess I was thinking of ELATERITE.
+>JeffreyNelson: NUTIA K5 ..NUTIA +18 470
+>MikeThelen: ?EILLT 12J TEL +16 390
+>JeffreyNelson: IA 1N AI +11 481
+>JeffreyNelson: (?IL) +4 485
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JeffreyNelso  AGOTV      8D GAVOT                8G VOG                 1.6%    Early     Small
+#note 2     MikeThelen    ILNOOQY    9C QI                   9C QI                  0.0%    Early     -
+#note 3     JeffreyNelso  AEEHORT    F7 O.ERHEAT             F7 O.ERHEAT            0.0%    Early     -
+#note 4     MikeThelen    LLNOOWY   E11 OWL                 11E W.OLLY              1.0%    Early     Small
+#note 5     JeffreyNelso  DEI       10B DIE                 10B DIE                 0.0%    Early     -
+#note 6     MikeThelen    DLNORSY   15F SYNOD               12C DO..RY              1.7%    Early     Small
+#note 7     JeffreyNelso  NPU        G6 UP.N                 G6 UP.N                0.0%    Early     -
+#note 8     MikeThelen    ?EHLRXZ   13C RE..X               13C RE..X               0.0%    Early     -
+#note 9     JeffreyNelso  DEIJNNO    6G .NJOINED             6G .NJOINED            0.0%    Early     -
+#note 10    MikeThelen    ?HLMRTZ    5J HM                   M5 H.RTZ               1.9%    Middle    Small
+#note 11    JeffreyNelso  CINRSTU    4D INCRUST              4D INCRUST             0.0%    Middle    -
+#note 12    MikeThelen    ?AELRTZ    M3 LAT.RiZE             M3 LAT.RiZE            0.0%    Middle    -
+#note 13    JeffreyNelso  AAEKSW     N9 AWAKES               N9 AWAKES              1.8%    Middle    Small
+#note 14    MikeThelen    ABDEIIS    O7 BASED               O11 BIDIS               1.9%    Middle    Small
+#note 15    JeffreyNelso  FOP       O13 FOP                 O13 FOP                 0.0%    Middle    -
+#note 16    MikeThelen    BIIIORU    3A ORIBI               (exch BIIIOU)           1.8%    Middle    Small
+#note 17    JeffreyNelso  EGRV       A1 GR.VE                A1 GR.VE               0.0%    Middle    -
+#note 18    MikeThelen    AAFIIIU   (exch AAFIIU)           (exch AAFIIIU)          0.6%    Middle    Small
+#note 19    JeffreyNelso  ACGU       2E GUAC                 2E GUAC                0.0%    Middle    -
+#note 20    MikeThelen    ?EILOTY    2E ....O                L2 LEY                 3.3%    EarlyPE   Medium
+#note 21    JeffreyNelso  EFM        L2 FEM                  L2 FEM                 0.0%    Middle    -
+#note 24    MikeThelen    ?EILLT    12J TEL                  A1 .....LLEr           +20     Endgame   Large
+#note 25    JeffreyNelso  AI         1N AI                   1N AI                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JeffreyNelson    12      10        0.3%            0.40           2217        3/3 (100%)
+#note MikeThelen       11      3         1.2%            2.70           1833        1/1 (100%)

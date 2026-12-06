@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles 2sD3mw6sFnhsVVxwXmqPeT
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 CarolMcDonald Carol McDonald
+>MikeThelen: ?OEMQAT 8G QAT +24 24
+>CarolMcDonald: WON 9H WON +15 15
+>MikeThelen: GUI?EOM 10G MEOUInG +74 98
+>CarolMcDonald: YE 11G YE +19 34
+>MikeThelen: CEEGPSV L8 VE.GE +24 122
+>CarolMcDonald: ENT 8L .ENT +21 55
+>MikeThelen: JALYSPC 7K JAY +35 157
+>CarolMcDonald: BUN 6M BUN +15 70
+>MikeThelen: EMOCLPS 13F COMPELS +77 234
+>CarolMcDonald: OO H13 .OO +15 85
+>MikeThelen: ACEOTTU O1 TOUCA. +33 267
+>CarolMcDonald: LIK F11 LI.K +26 111
+>MikeThelen: BLURRET 1K BLUR. +8 275
+>CarolMcDonald: ION 2K ION +11 122
+>MikeThelen: HERORET 14H .OH +31 306
+>CarolMcDonald: AIRIEST 3F AIRIEST +67 189
+>MikeThelen: FREERRT E3 FERRET +29 335
+>CarolMcDonald: FA 2F FA +28 217
+>MikeThelen: AAAZHLR D4 HAAR +30 365
+>CarolMcDonald: EXISTD? C7 EXISTeD +86 303
+>MikeThelen: EDIGLAZ 8A ZA. +57 422
+>CarolMcDonald: IN A8 .IN +12 315
+>MikeThelen: PRGLIED 2J P... +22 444
+#note It's safe to play PEG but I wasn't going to risk the game on it.
+>CarolMcDonald: INVADES 15A DIVANS +44 359
+>MikeThelen: WGELDRI 12A GR.W +22 466
+#note This was misscored as 22 instead of 18.
+>CarolMcDonald: ED 4I DE +11 370
+>CarolMcDonald: (DEIL) +10 380
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ?AEMOQT    8G QAT                  8G QAT                 0.0%    Early     -
+#note 2     CarolMcDonal  NOW        9H WON                  9H WON                 0.0%    Early     -
+#note 3     MikeThelen    ?EGIMOU   10G MEOUInG             10G MEOUInG             0.0%    Early     -
+#note 4     CarolMcDonal  EY        11G YE                  11G YE                  0.0%    Early     -
+#note 5     MikeThelen    CEEGPSV    L8 VE.GE                L8 VE.GE               0.0%    Early     -
+#note 6     CarolMcDonal  ENT        8L .ENT                 8L .ENT                0.0%    Early     -
+#note 7     MikeThelen    ACJLPSY    7K JAY                 13I CLASP               0.3%    Early     Small
+#note 8     CarolMcDonal  BNU        6M BUN                 M12 NUB                 0.5%    Early     Small
+#note 9     MikeThelen    CELMOPS   13F COMPELS             13F COMPELS             0.0%    Early     -
+#note 10    CarolMcDonal  OO        H13 .OO                 H13 .OO                 0.0%    Early     -
+#note 11    MikeThelen    ACEOTTU    O1 TOUCA.               O1 TOUCA.              0.0%    Middle    -
+#note 12    CarolMcDonal  IKL       F11 LI.K                14H .I                  0.1%    Middle    -
+#note 13    MikeThelen    BELRRTU    1K BLUR.               12B RUBL.               0.1%    Middle    -
+#note 14    CarolMcDonal  INO        2K ION                  M4 IN...               0.1% (+5)  Middle    Small
+#note 15    MikeThelen    EEHORRT   14H .OH                 14H .OH                 0.0%    Middle    -
+#note 16    CarolMcDonal  AEIIRST    3F AIRIEST              3F AIRIEST             0.0%    Middle    -
+#note 17    MikeThelen    EEFRRRT    E3 FERRET               2D REFT                0.5%    Middle    Small
+#note 18    CarolMcDonal  AF         2F FA                   D4 FA                  0.0% (+1)  Middle    Small
+#note 19    MikeThelen    AAAHLRZ    D4 HAAR                 4B HAZ.R               0.6% (+13)  Middle    Small
+#note 20    CarolMcDonal  ?DEISTX    C7 EXISTeD              4D ..X                 0.2%    Middle    -
+#note 21    MikeThelen    ADEGILZ    8A ZA.                  8A ZA.                 0.0%    EarlyPE   -
+#note 22    CarolMcDonal  IN         A8 .IN                  A8 .IN                 0.0%    Middle    -
+#note 23    MikeThelen    DEGILPR    2J P...                 J2 P.G                 0.0% (+22)  EarlyPE   Large
+#note 24    CarolMcDonal  ADEINSV   15A DIVANS              15A NAIVES              0.0% (+1)  PEG       Small
+#note 26    CarolMcDonal  DE         4I DE                   4J DE                  +4      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      7         0.1%            1.60           2025        2/2 (100%)
+#note CarolMcDonald    13      6         0.1%            1.00           2125        1/1 (100%)

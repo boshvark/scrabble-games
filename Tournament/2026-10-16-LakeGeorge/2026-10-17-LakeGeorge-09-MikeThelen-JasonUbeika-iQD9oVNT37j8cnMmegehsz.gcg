@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles iQD9oVNT37j8cnMmegehsz
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JasonUbeika Jason Ubeika
+>MikeThelen: BHJNNUP 8G JUN +20 20
+>JasonUbeika: NEART?? H8 .NEARThs +71 71
+>MikeThelen: BHNPYUD I5 BUN.Y +24 44
+>JasonUbeika: AAABICE 12G A.ABICA +22 93
+>MikeThelen: DHPTEST 13K THE +25 69
+>JasonUbeika: WIVED 11K WIVED +50 143
+>MikeThelen: DPSTASO H1 SPADO +34 103
+>JasonUbeika: PLEGE O8 PLE.GE +36 179
+>MikeThelen: STCEIIU 3H .CUITIES +76 179
+>JasonUbeika: AMA J5 AMA +28 207
+>MikeThelen: EEDILON L1 EN.OILED +74 253
+>JasonUbeika: F 10N F. +26 233
+>MikeThelen: OVERNET 11B OVERNE.T +76 329
+>JasonUbeika: OR O8 ......OR +36 269
+>MikeThelen: AAHIMRZ O1 MA.H +39 368
+>JasonUbeika: OK N1 OK. +30 299
+>MikeThelen: ZARITIX N14 ZA +46 414
+>JasonUbeika: IRO 9E IRO.. +19 318
+>MikeThelen: IIRTXGO M5 TIX +39 453
+>JasonUbeika: YDEL B10 Y.DEL +34 352
+>MikeThelen: GIORQGS 1F QI. +12 465
+>JasonUbeika: TURFS 8A TURFS +38 390
+>MikeThelen: GGORSEN N6 GO +25 490
+>JasonUbeika: LOIW C11 .OW +31 421
+>MikeThelen: EGNRS D11 .GERS +30 520
+>JasonUbeika: IL 2E LI +17 438
+>JasonUbeika: (N) +2 440
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    BHJNNPU    8G JUN                  8G JUN                 0.0%    Early     -
+#note 2     JasonUbeika   ??AENRT    H8 .NEARThs             9F pARENTs             1.9%    Early     Small
+#note 3     MikeThelen    BDHNPUY    I5 BUN.Y               11G D.UBY               1.8%    Early     Small
+#note 4     JasonUbeika   AAABCEI   12G A.ABICA              H1 ABACA               5.9%    Early     Medium
+#note 5     MikeThelen    DEHPSTT   13K THE                 K11 D.PT                5.2%    Early     Medium
+#note 6     JasonUbeika   DEIVW     11K WIVED               11K WIVED               0.0%    Early     -
+#note 7     MikeThelen    ADOPSST    H1 SPADO                H1 SPADO               0.0%    Early     -
+#note 8     JasonUbeika   EEGLP      O8 PLE.GE               O8 PLE.GE              0.0%    Early     -
+#note 9     MikeThelen    CEIISTU    3H .CUITIES             3H .CUITIES            0.0%    Middle    -
+#note 10    JasonUbeika   AAM        J5 AMA                  J5 AMA                 0.0%    Middle    -
+#note 11    MikeThelen    DEEILNO    L1 EN.OILED             L1 EN.OILED            0.0%    Middle    -
+#note 12    JasonUbeika   F         10N F.                  10N F.                  0.0%    Middle    -
+#note 13    MikeThelen    EENORTV   11B OVERNE.T             1A OVERNET.            3.8%    Middle    Medium
+#note 14    JasonUbeika   OR         O8 ......OR             O8 ......OR            0.0%    Middle    -
+#note 15    MikeThelen    AAHIMRZ    O1 MA.H                B10 Z.ARIA              1.4%    Middle    Small
+#note 16    JasonUbeika   KO         N1 OK.                 10A OK                  0.2%    Middle    -
+#note 17    MikeThelen    AIIRTXZ   N14 ZA                   M5 TAXI                1.7%    Middle    Small
+#note 18    JasonUbeika   IOR        9E IRO..                9E IRO..               0.0%    Middle    -
+#note 19    MikeThelen    GIIORTX    M5 TIX                  M5 TIX                 0.0%    Middle    -
+#note 20    JasonUbeika   DELY      B10 Y.DEL               B10 Y.DEL               0.0%    Middle    -
+#note 21    MikeThelen    GGIOQRS    1F QI.                  8C QIS                 0.0% (+6)  EarlyPE   Small
+#note 22    JasonUbeika   FRSTU      8A TURFS                8A TURFS               0.0%    EarlyPE   -
+#note 23    MikeThelen    EGGNORS    N6 GO                  D10 G.RNES              +25     Endgame   Large
+#note 24    JasonUbeika   ILOW      C11 .OW                 C11 .OW                 +0      Endgame   -
+#note 25    MikeThelen    EGNRS     D11 .GERS               D11 .GERS               +0      Endgame   -
+#note 26    JasonUbeika   IL         2E LI                   2E LI                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      6         1.3%            2.80           1817        3/3 (100%)
+#note JasonUbeika      13      10        0.7%            0.70           2167        1/1 (100%)

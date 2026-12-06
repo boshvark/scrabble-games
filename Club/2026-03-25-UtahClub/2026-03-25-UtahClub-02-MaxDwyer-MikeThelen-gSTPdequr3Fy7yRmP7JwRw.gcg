@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles gSTPdequr3Fy7yRmP7JwRw
+#lexicon NWL23
+#game-type classic
+#player1 MaxDwyer Max Dwyer
+#player2 MikeThelen Mike Thelen
+>MaxDwyer: BEGONE 8G BEGONE +20 20
+>MikeThelen: AENNORX 9G AXON +33 33
+>MaxDwyer: PARED 7F PARED +35 55
+>MikeThelen: JILTNER L4 JILT.R +26 59
+>MaxDwyer: YD 5K Y.D +14 69
+>MikeThelen: EHIFSEN 10J EF +14 73
+>MaxDwyer: EMIC 11K EMIC +26 95
+>MikeThelen: TAEHINS 12G SHEITAN +94 167
+>MaxDwyer: TUI F9 TUI +17 112
+>MikeThelen: ?CLOWST O11 SCOWL +48 215
+>MaxDwyer: GENII 13C GENII +17 119
+#note This was misadded as 119 instead of 129.
+>MikeThelen: EHDIN?T D7 wHITEN.D +80 295
+>MaxDwyer: YOG 8A YOG. +33 152
+>MikeThelen: AEROOLS 14G ROSEOLA +62 357
+>MaxDwyer: BLED 15E BLED +34 186
+>MikeThelen: ENOTVVZ B6 ZO.N +33 390
+>MaxDwyer: QATS N2 QATS +34 220
+>MikeThelen: EUPETVV 3M V.V +18 408
+>MaxDwyer: AWA C4 AWA +17 237
+>MikeThelen: AIPEETU 4B T.UPE +14 422
+>MaxDwyer: FI? O1 FI.e +39 276
+>MikeThelen: KUURAEI F2 KU. +17 439
+>MaxDwyer: OMRRA 15K MORA. +17 293
+>MikeThelen: AEIRU 2F .AURI +11 450
+>MaxDwyer: R I12 .R. +4 297
+>MaxDwyer: (E) +2 299
+
+# ================================================================================
+# Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+# -----------------------------------------------------------------------------------------------------------------------------
+# 1     MaxDwyer      BEEGNO     8G BEGONE               8G BEGONE              0.0%    Early     -
+# 2     MikeThelen    AENNORX    9G AXON                 9G AXON                0.0%    Early     -
+# 3     MaxDwyer      ADEPR      7F PARED                7F PARED               0.0%    Early     -
+# 4     MikeThelen    EIJLNRT    L4 JILT.R               L2 JETLIN.R            21.4%   Early     Large     MissedBingo
+# 5     MaxDwyer      DY         5K Y.D                  5K Y.D                 0.0%    Early     -         Phony
+# 6     MikeThelen    EEFHINS   10J EF                  10J EF                  0.0%    Early     -         MissedChallenge
+# 7     MaxDwyer      CEIM      11K EMIC                11K EMIC                0.0%    Early     -
+# 8     MikeThelen    AEHINST   12G SHEITAN             12G SHEITAN             0.0%    Early     -
+# 9     MaxDwyer      ITU        F9 TUI                  F9 TUI                 0.0%    Early     -
+# 10    MikeThelen    ?CLOSTW   O11 SCOWL               O11 SCOWL               0.0%    Middle    -
+# 11    MaxDwyer      EGIIN     13C GENII               13F GIEN                1.0%    Middle    Small
+# 12    MikeThelen    ?DEHINT    D7 wHITEN.D             D7 wHITEN.D            0.0%    Middle    -
+# 13    MaxDwyer      GOY        8A YOG.                 8A YOG.                0.0%    Middle    -
+# 14    MikeThelen    AELOORS   14G ROSEOLA             14G ROSEOLA             0.0%    Middle    -
+# 15    MaxDwyer      BDEL      15E BLED                15E BLED                0.0%    Middle    -
+# 16    MikeThelen    ENOTVVZ    B6 ZO.N                 B6 ZO.                 0.1%    Middle    -
+# 17    MaxDwyer      AQST       N2 QATS                 N2 QATS                0.0%    Middle    -         Phony
+# 18    MikeThelen    EEPTUVV    3M V.V                  3M V.U                 0.2% (+13)  Middle    Small     MissedChallenge
+# 19    MaxDwyer      AAW        C4 AWA                  C4 AWA                 0.0%    Middle    -
+# 20    MikeThelen    AEEIPTU    4B T.UPE                D2 TUI                 0.0% (+5)  EarlyPE   Small
+# 21    MaxDwyer      ?FI        O1 FI.e                 O1 FI.e                0.0%    EarlyPE   -
+# 22    MikeThelen    AEIKRUU    F2 KU.                  E2 KA.U                +15     Endgame   Medium
+# 23    MaxDwyer      AMORR     15K MORA.               14B RO.                 +16     Endgame   Large
+# 24    MikeThelen    AEIRU      2F .AURI               14B AI.E                +5      Endgame   Small
+# 25    MaxDwyer      R         I12 .R.                 I12 .R.                 +0      Endgame   -
+# 
+# Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+# --------------------------------------------------------------------------------------------------------------
+# MaxDwyer         13      11        0.1%            1.20           2100        -
+# MikeThelen       12      6         2.2%            2.10           1925        3/4 (75%)

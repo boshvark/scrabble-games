@@ -1,0 +1,44 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6898d7ccafad59092b000007
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 tijan Tijan Jeng
+>boshvark: AALNOTU 8H TAUON +12 12
+>tijan: ADY 7G DAY +24 24
+>boshvark: AALLOOU -AALLOOU +0 12
+>tijan: ?EINPSW 9G PEW +31 55
+>boshvark: EIIPTVY 6F YIP +25 37
+>tijan: ?DINRST M2 TINDeRS +72 127
+>boshvark: EEIJNTV L1 JETE +46 83
+>tijan: ABLOR 10D LABOR +24 151
+>boshvark: GINOSTV 11H STOVING +80 163
+>tijan: DELU - +0 151
+#note #unsuccessful-challenge
+>boshvark: ENNORUZ 6J ZON. +32 195
+>tijan: DELU N5 ED +28 179
+>boshvark: ENQRRSU O1 QUERN +49 244
+>tijan: FMRU J10 F.RUM +24 203
+>boshvark: ACEGRSX 5E CAGER +35 279
+#note Thought about CAREX for 11 more points, but I liked dumping the G and scoring later with the X. They sim neck and neck.
+>tijan: ADL 11E DA +16 219
+>boshvark: ACEENSX 15G AXES +44 323
+#note EXECS, EXES, SENECA, and SEANCE all sim slightly better. If I had seen either of the 6s I think I would have played them. I was too focused on getting the X into the word.
+>tijan: AILLMST 14A TALLISM +76 295
+>tijan: AILLMST -- -76 219
+>boshvark: CEGINOW 14B WIGEON +26 349
+>tijan: AILLMST 13A LAM +23 242
+>boshvark: ACFHITV A8 CHITA. +36 385
+>tijan: EILST 15A TEL +20 262
+>boshvark: ?EFLOUV B10 FE +28 413
+>tijan: AIKRS 14J .IKRA +22 284
+>boshvark: ?LOOOUV N9 VU. +9 422
+#note I thought STOVINGS# was good, so I figured I would block it.
+>tijan: BEHIIIS O12 BISH +48 332
+>tijan: BEHIIIS -- -48 284
+>boshvark: ?ELOOO 12D sOLE +15 437
+>tijan: BEHIIIS 15N HI +20 304
+>boshvark: OO 8A .OO +5 442
+>boshvark: (BEIIS) +14 456

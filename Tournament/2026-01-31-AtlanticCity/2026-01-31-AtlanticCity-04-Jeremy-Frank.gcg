@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 697ed9f443272733e8000005
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 jeremy Jeremy Frank
+#player2 boshvark Mike Thelen
+>jeremy: AEILNOP 8C OPALINE +74 74
+>boshvark: DIMOSVW E5 MIS.VOW +60 60
+#note Another phony. Thought it was good. I had DISAVOW, and figured out later that I must have been thinking of MISAVER.
+>jeremy: ?ILOTUY H2 OUTLYI.g +61 135
+>boshvark: ADELTWY F10 WETLY +45 105
+>jeremy: AIQU F2 QUAI +37 172
+>boshvark: ACDERRX D10 CAREX +42 147
+>jeremy: GIINRST C3 IGNIT.RS +81 253
+>boshvark: AADNRTT 14B TA. +20 167
+>jeremy: FN C13 F.N +22 275
+>boshvark: ADENNRT 6B N.D. +7 174
+>jeremy: INR I1 RIN +9 284
+>boshvark: AAELNRT 12F .ARLETAN +68 242
+>jeremy: CDR J10 CR.D +13 297
+>boshvark: EIOPTVZ H11 P.IZE +48 290
+>jeremy: BEK 7G K.BE +36 333
+>boshvark: ?AEHOTV 6J HOVE +31 321
+>jeremy: BEGM M3 BEG.M +26 359
+>boshvark: ?AEHOTU 15G T.AHOUsE +61 382
+#note This was a tough decision. Jeremy had overdrawn two turns ago, and I had thrown back an S into the bag. So it's a bit less likely than otherwise that he does have an S. If he does have an S, if he doesn't have the J, I might still squeak this one out. Best winning play is L4 HAVE (49%) vs TEAHOUSE (40%).
+>jeremy: EFGIOS O10 FOGIES +69 428
+>boshvark: EEJOOSU 7A JU.E. +20 402
+#note The line of thinking that led to this play was a bit silly. I saw 4A JOGS, of course. Also looked at N1 JOES, setting up my own J with my second O. But then he has RAJA. So I looked at other ways of setting up my J and found JUTES.... but totally missed that there is more than one square under the J, giving him JAR, doh.
+>jeremy: AADDR A7 .AR +30 458
+#note Huh, that's a word now.
+>boshvark: EOOS 4A SE.O +12 414
+>jeremy: ADD L2 DAD +20 478
+>jeremy: (O) +2 480

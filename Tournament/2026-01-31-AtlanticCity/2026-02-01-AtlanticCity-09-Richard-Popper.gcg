@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6980243043272733e800000b
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 richard Richard Popper
+>boshvark: BEHIOVW 8G VOW +18 18
+>richard: ADIYZ F7 ZAIDY +32 32
+>boshvark: BDEHILR E9 LIB +29 47
+>richard: ALY D10 LAY +24 56
+>boshvark: DDEFHIR H7 F.REDID +13 60
+>richard: ACEMP 13H .ECAMP +28 84
+>boshvark: EGHMNRU 12K HM +31 91
+#note HUNG.
+>richard: ILNO 10H .LOIN +7 91
+>boshvark: EEGNPRU I3 UPGRE. +20 111
+>richard: ENO H1 EON +11 102
+>boshvark: ABENTUW C11 BAWN +34 145
+>richard: ?AEINSU 15C SINUAtE +81 183
+>boshvark: DEEORTU L3 DEUTERO. +70 215
+>richard: AIILNRT 5B TRAILIN. +68 251
+>boshvark: AAOOTTV D2 OTT.VO +18 233
+#note I'm sure I've made this mistake before, thinking OTTAVO* is valid when it's actually OCTAVO or OTTAVA. I could have just played OTTAVA here.
+>richard: GGIS 8A GIGS +32 283
+#note On the bright side, this gives me the chance to challenge the phony S hook on the phony word! But I don't know it's phony, so I miss the opportunity.
+>boshvark: AAACEFR B1 CARA.E +20 253
+>richard: EKX M2 KEX +43 326
+>boshvark: AFHNOQS 12G Q. +11 264
+#note K2 FOHN wins the sim by a mile. Which is to say, 16% winning vs 8% for other plays, and 1% for mine.
+>richard: ?ERSTTU N7 cUTTERS +72 398
+>boshvark: AFHJNOS K2 JOHN +49 313
+>richard: EEIO 1A I.E +15 413
+>boshvark: AFS N1 FAS +29 342
+>boshvark: (EO) +4 346

@@ -1,0 +1,64 @@
+#character-encoding UTF-8
+#id io.woogles NSkL2RLEBxSkdqFxMHwven
+#lexicon WOW24
+#game-type classic
+#player1 LetitiaSears Letitia Sears
+#player2 MikeThelen Mike Thelen
+>LetitiaSears: GIRLY 8H GIRLY +26 26
+>MikeThelen: ?CDDEIO K7 C.ODDIEr +72 72
+#note COLLIDED is a double-double.
+>LetitiaSears: OX 7K .OX +25 51
+>MikeThelen: AJINTTZ 10K .ITZ +34 106
+#note 6L TAJ is the better spot on this turn.
+>LetitiaSears: Q I7 Q. +21 72
+>MikeThelen: PAVJANT 14J P.AJNA +40 146
+#note I love the find of PRAJNA, but 6L JAVA dumps the V and is worth thinking about.
+>LetitiaSears: OW 15N OW +32 104
+>MikeThelen: FUGEYVT O8 GUY +39 185
+>LetitiaSears: FAR 6L FAR +26 130
+>MikeThelen: HEDFEVT O1 HEFTED +50 235
+>LetitiaSears: DISROBE 15D DISROBE +90 220
+>MikeThelen: ABEENUV 14C BEAU +17 252
+>LetitiaSears: MIGNONS 2K GNOM. +16 236
+>MikeThelen: AAISENV 1H VINA +24 276
+>LetitiaSears: VW M1 V.W +18 254
+>MikeThelen: MAKTAES 12I MA.TAKE +28 304
+>LetitiaSears: ATONIES 4G ATONIES +76 330
+>MikeThelen: EEIOURS 11E OURIE +14 318
+#note N10 ZEK, dropping just one E for 16.
+>LetitiaSears: U M9 U. +3 333
+>MikeThelen: CLPNTES 3C CLEPT +23 341
+>LetitiaSears: SERIATE 5B SERIATE +69 402
+>MikeThelen: HENNIRS C5 .NSHRINE +63 404
+>MikeThelen: (LOL?) +6 410
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     LetitiaSears  GILRY      8H GIRLY                8H GIRLY               0.0%    Early     -
+#note 2     MikeThelen    ?CDDEIO    K7 C.ODDIEr             K5 COl.IDED            7.3%    Early     Large
+#note 3     LetitiaSears  OX         7K .OX                 J11 OX                  2.5%    Early     Small
+#note 4     MikeThelen    AIJNTTZ   10K .ITZ                 6L TAJ                 6.7%    Early     Medium
+#note 5     LetitiaSears  Q          I7 Q.                   I7 Q.                  0.0%    Early     -
+#note 6     MikeThelen    AAJNPTV   14J P.AJNA               6L JAVA                3.5%    Early     Medium
+#note 7     LetitiaSears  OW        15N OW                  15N OW                  0.0%    Early     -
+#note 8     MikeThelen    EFGTUVY    O8 GUY                  O8 GUY                 0.0%    Early     -
+#note 9     LetitiaSears  AFR        6L FAR                 M12 RA.                 0.5%    Early     Small
+#note 10    MikeThelen    DEEFHTV    O1 HEFTED               O1 HEFTED              0.0%    Early     -
+#note 11    LetitiaSears  BDEIORS   15D DISROBE             15D DISROBE             0.0%    Middle    -
+#note 12    MikeThelen    ABEENUV   14C BEAU                F10 VENUE.              1.2%    Middle    Small
+#note 13    LetitiaSears  GIMNNOS    2K GNOM.                N1 OM                  4.9%    Middle    Medium
+#note 14    MikeThelen    AAEINSV    1H VINA                 3I AVIAN               3.6%    Middle    Medium
+#note 15    LetitiaSears  VW         M1 V.W                  M1 V.W                 0.0%    Middle    -
+#note 16    MikeThelen    AAEKMST   12I MA.TAKE             12I MA.TAKE             0.0%    Middle    -
+#note 17    LetitiaSears  AEINOST    4G ATONIES              4G ATONIES             0.0%    Middle    -
+#note 18    MikeThelen    EEIORSU   11E OURIE               N10 .E.                 4.2%    Middle    Medium
+#note 19    LetitiaSears  U          M9 U.                  (exch U)                0.5%    Middle    Small
+#note 20    MikeThelen    CELNPST    3C CLEPT               12A SPLENT              8.2%    Middle    Large
+#note 21    LetitiaSears  AEEIRST    5B SERIATE              D3 .EARIEST            24.7%   EarlyPE   Large
+#note 22    MikeThelen    EHINNRS    C5 .NSHRINE             C5 .NSHRINE            +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note LetitiaSears     11      6         3.0%            2.10           1925        3/3 (100%)
+#note MikeThelen       11      4         3.5%            4.20           1650        2/2 (100%)

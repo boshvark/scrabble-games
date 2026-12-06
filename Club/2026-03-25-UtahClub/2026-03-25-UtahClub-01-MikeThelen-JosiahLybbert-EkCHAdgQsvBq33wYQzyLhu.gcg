@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles EkCHAdgQsvBq33wYQzyLhu
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JosiahLybbert Josiah Lybbert
+>MikeThelen: VISTFUB 8G FUB +16 16
+>JosiahLybbert: WANED 9F WANED +24 24
+>MikeThelen: VIOLETS 10B VIOLETS +86 102
+>JosiahLybbert: IIII -IIII +0 24
+>MikeThelen: CCEGORV C9 V.GOR +26 128
+>JosiahLybbert: KNB 12A KN.B +30 54
+>MikeThelen: EIOTCCE A12 .ITE +24 152
+>JosiahLybbert: JI I6 JI.. +14 68
+>MikeThelen: WAYECCO B14 AW +19 171
+>JosiahLybbert: MLE 7H M.LE +12 80
+>MikeThelen: NTECCOY K4 CON.Y +20 191
+>JosiahLybbert: AURA 10J AURA +11 91
+>MikeThelen: ONURCET M6 COUR.NTE +74 265
+>JosiahLybbert: ION 4J I.ON +12 103
+>MikeThelen: ?MOGGIL 12H GIGLO. +20 285
+>JosiahLybbert: Q I11 Q. +11 114
+>MikeThelen: DEEIS?M 14I DEMISEd +83 368
+>JosiahLybbert: DEFY 15H DEFY +48 162
+>MikeThelen: AHIIPRS 3D AIRSHIP +68 436
+>JosiahLybbert: PAH 3L PAH +24 186
+>MikeThelen: AAEEURS O12 RU.E +12 448
+>JosiahLybbert: RTZ E2 R.TZ +26 212
+>MikeThelen: ?ODAAES H1 AA.ED +30 478
+>JosiahLybbert: AEILTTN F3 .IAL +19 231
+>MikeThelen: O?XSOE 7A EXOdOS +18 496
+>MikeThelen: (ENTT) +8 504
+
+# ================================================================================
+# Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+# -----------------------------------------------------------------------------------------------------------------------------
+# 1     MikeThelen    BFISTUV    8G FUB                  8G FUB                 0.0%    Early     -
+# 2     JosiahLybber  ADENW      9F WANED                9F WANED               0.0%    Early     -
+# 3     MikeThelen    EILOSTV   10B VIOLETS             10B VIOLETS             0.0%    Early     -
+# 4     JosiahLybber  IIII      (exch IIII)             (exch IIII)             0.0%    Early     -
+# 5     MikeThelen    CCEGORV    C9 V.GOR                C9 V.GOR               0.0%    Early     -
+# 6     JosiahLybber  BKN       12A KN.B                12A KN.B                0.0%    Early     -
+# 7     MikeThelen    CCEEIOT   A12 .ITE                13B O.ECTIC             1.5%    Early     Small
+# 8     JosiahLybber  IJ         I6 JI..                 I6 JI..                0.0%    Early     -
+# 9     MikeThelen    ACCEOWY   B14 AW                  B14 EW                  0.4%    Early     Small
+# 10    JosiahLybber  ELM        7H M.LE                 F9 ..EL                0.7%    Early     Small
+# 11    MikeThelen    CCENOTY    K4 CON.Y                8K TONEY               1.3%    Early     Small
+# 12    JosiahLybber  AARU      10J AURA                 L6 AR                  0.2%    Early     -
+# 13    MikeThelen    CENORTU    M6 COUR.NTE             N4 CORNUTE             0.5%    Middle    Small
+# 14    JosiahLybber  INO        4J I.ON                 J5 NI.                 0.1% (+10)  Middle    Small
+# 15    MikeThelen    ?GGILMO   12H GIGLO.              12H GIGLO.              0.0%    Middle    -
+# 16    JosiahLybber  Q         I11 Q.                   J3 Q.                  0.0% (+6)  Middle    Small
+# 17    MikeThelen    ?DEEIMS   14I DEMISEd             14I rEMISED             0.0% (+2)  Middle    Small
+# 18    JosiahLybber  DEFY      15H DEFY                15H DEFY                0.0%    Middle    -
+# 19    MikeThelen    AHIIPRS    3D AIRSHIP              3D AIRSHIP             0.0%    Middle    -
+# 20    JosiahLybber  AHP        3L PAH                 15N HA                  0.0% (+3)  Middle    Small
+# 21    MikeThelen    AAEERSU   O12 RU.E                 2K AURAE               0.0% (+24)  Middle    Medium
+# 22    JosiahLybber  RTZ        E2 R.TZ                 E2 R.TZ                0.0%    Middle    -
+# 23    MikeThelen    ?AADEOS    H1 AA.ED                4C OA.                 0.0% (+52)  EarlyPE   Large
+# 24    JosiahLybber  AEILNTT    F3 .IAL                 2M TAN                 +34     Endgame   Large
+# 25    MikeThelen    ?EOOSX     7A EXOdOS               N8 pESO                +17     Endgame   Large
+# 
+# ================================================================================
+# Player Summary
+# ================================================================================
+# 
+# Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+# --------------------------------------------------------------------------------------------------------------
+# MikeThelen       13      5         0.3%            3.50           1730        4/4 (100%)
+# JosiahLybbert    12      6         0.1%            1.80           1975        -

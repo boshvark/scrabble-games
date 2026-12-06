@@ -1,0 +1,73 @@
+#character-encoding UTF-8
+#id io.woogles KgV4qBhHULreiuRrccXXxp
+#lexicon WOW24
+#game-type classic
+#player1 JudyHorn Judy Horn
+#player2 MikeThelen Mike Thelen
+>JudyHorn: EKING 8H EKING +24 24
+>MikeThelen: BOJCES? 9B OBJECtS +72 72
+>JudyHorn: AVA D9 .AVA +28 52
+>MikeThelen: POMAING F5 POMA.ING +70 142
+#note Oops, POMACE is a noun.
+#note This was misscored as 70 instead of 69.
+>JudyHorn: MOSIEUR K6 MO.SIEUR +70 122
+>MikeThelen: DEGHLSZ 10J Z.G +33 175
+>JudyHorn: VARY G4 VARY +31 153
+>MikeThelen: NTDEHLS J4 EDH +30 205
+>JudyHorn: PEA 10B PE. +25 178
+>MikeThelen: ANULNST 4G .AL.NT +20 225
+#note No VALENT*, just LEVANT. I know this. Why do I still forget it?
+>JudyHorn: DOL E4 DOL +21 199
+>MikeThelen: BFINOSU 13I BU.FI +26 251
+>JudyHorn: IT 9K .IT +9 208
+>MikeThelen: QRTYNOS 13B NOSY +29 280
+>JudyHorn: TRODEN? N4 TRODdEN +65 273
+>MikeThelen: CEEWQRT O6 WEE +29 309
+>JudyHorn: LEI 3C LEI +11 284
+>MikeThelen: AUHCQRT H1 AQU. +39 348
+>JudyHorn: UOINED 2H .UOINED +38 322
+>MikeThelen: TTXCHRT M1 R.X +20 368
+>JudyHorn: AR O10 AR +4 326
+>MikeThelen: AOCHTTT D2 T.A +12 380
+>JudyHorn: SAFER 14K SAFER +37 363
+#note And MONSIEUR doesn't take an S. We are dropping phonies like they're hot.
+>MikeThelen: EICHOTT 1J THO.IC +49 429
+>JudyHorn: WIL - +0 363
+#note #unsuccessful-challenge
+>MikeThelen: ET 11D .E.T +14 443
+>MikeThelen: (WIL) +12 455
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JudyHorn      EGIKN      8H EKING                8H EKING               0.0%    Early     -
+#note 2     MikeThelen    ?BCEJOS    9B OBJECtS              9B OBJECtS             0.0%    Early     -
+#note 3     JudyHorn      AAV        D9 .AVA                 D9 .AVA                0.0%    Early     -
+#note 4     MikeThelen    AGIMNOP    F5 POMA.ING             F5 POMA.ING            0.0%    Early     -         Phony
+#note 5     JudyHorn      EIMORSU    K6 MO.SIEUR             K6 MO.SIEUR            0.0%    Early     -         MissedChallenge
+#note 6     MikeThelen    DEGHLSZ   10J Z.G                  B7 GL.ZED              1.5%    Early     Small
+#note 7     JudyHorn      ARVY       G4 VARY                 G4 VARY                0.0%    Early     -
+#note 8     MikeThelen    DEHLNST    J4 EDH                  J4 NTH                 3.7%    Early     Medium
+#note 9     JudyHorn      AEP       10B PE.                 10B PE.                 0.0%    Early     -
+#note 10    MikeThelen    ALNNSTU    4G .AL.NT               5D UL..N               0.8%    Middle    Small     Phony
+#note 11    JudyHorn      DLO        E4 DOL                  E4 DOL                 0.0%    Middle    -         MissedChallenge
+#note 12    MikeThelen    BFINOSU   13I BU.FI               13I BU.FI               0.0%    Middle    -
+#note 13    JudyHorn      IT         9K .IT                  D3 TI                  0.8%    Middle    Small
+#note 14    MikeThelen    NOQRSTY   13B NOSY                13B ROSY                0.0%    Middle    -
+#note 15    JudyHorn      ?DENORT    N4 TRODdEN              N4 fRONTED             1.8%    Middle    Small
+#note 16    MikeThelen    CEEQRTW    O6 WEE                  O1 WERE                3.2%    Middle    Medium
+#note 17    JudyHorn      EIL        3C LEI                  7D EL..                0.2%    Middle    -
+#note 18    MikeThelen    ACHQRTU    H1 AQU.                 H1 AQU.                0.0%    Middle    -
+#note 19    JudyHorn      DEINOU     2H .UOINED              2H .UOINED             0.0%    Middle    -
+#note 20    MikeThelen    CHRTTTX    M1 R.X                 (exch RTTT)             4.9%    EarlyPE   Medium
+#note 21    JudyHorn      AR        O10 AR                   1L A.                  0.3%    Middle    Small
+#note 22    MikeThelen    ACHOTTT    D2 T.A                  1K TA.OT               0.0% (+15)  EarlyPE   Medium
+#note 23    JudyHorn      AEFRS     14K SAFER               11J A.                  0.7%    EarlyPE   Small     Phony
+#note 24    MikeThelen    CEHIOTT    1J THO.IC               1J THO.IC              +0      Endgame   -         MissedChallenge
+#note 25    JudyHorn      ILW       (Pass)                   C1 WI.L                +43     Endgame   Large
+#note 26    MikeThelen    ET        11D .E.T                15N TE                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JudyHorn         13      7         0.3%            1.80           1975        2/2 (100%)
+#note MikeThelen       13      5         1.3%            2.40           1883        2/2 (100%)

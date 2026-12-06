@@ -1,0 +1,62 @@
+#character-encoding UTF-8
+#id io.woogles SNBToWmfHTK8yQeqZKvqDZ
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 NielGan Niel Gan
+>MikeThelen: AAJNNRT 8D JNANA +40 40
+>NielGan: DUENAS E5 DUE.NAS +32 32
+>MikeThelen: RT?EEEF 5E .EFEREnT +72 112
+>NielGan: AEE D7 A.EE +17 49
+>MikeThelen: BIGGADT H1 BAGG.D +39 151
+>NielGan: CINQS M1 CINQS +44 93
+>MikeThelen: ITAAEWU 2J TAU.WI +22 173
+>NielGan: MME O1 M.ME +27 120
+>MikeThelen: AEFLDST J4 D.FLATES +72 245
+>NielGan: INERLIE 9H IN.ERLIE +62 182
+>MikeThelen: CEIKNOU O6 CUK. +30 275
+>NielGan: GYVED C9 GYVED +42 224
+>MikeThelen: EINOROX D12 XI +39 314
+>NielGan: ?RPOTTV F4 V.T +12 236
+>MikeThelen: ENOORRO F8 .ERO +22 336
+>NielGan: OPRT?ZO 2A PRoTOZO. +126 362
+>MikeThelen: NOORAIO 1A OO +20 356
+>NielGan: ABHOR 3A ABHOR +42 404
+>MikeThelen: AINORWS 4C OW +27 383
+>NielGan: LHI K9 .LHI +26 430
+>MikeThelen: AINRSOY L12 OARY +26 409
+>NielGan: IILPTU 14K T.IP +12 442
+>MikeThelen: INS 10M INS +22 431
+>MikeThelen: (ILU) +6 437
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AAJNNRT    8D JNANA                8D JNANA               0.0%    Early     -
+#note 2     NielGan       ADENSU     E5 DUE.NAS              E5 DUE.NAS             0.0%    Early     -
+#note 3     MikeThelen    ?EEEFRT    5E .EFEREnT             H8 .FTEREyE            5.2%    Early     Medium
+#note 4     NielGan       AEE        D7 A.EE                 6G EA                  0.3%    Early     Small
+#note 5     MikeThelen    ABDGGIT    H1 BAGG.D               H1 BIGG.D              2.3%    Early     Small
+#note 6     NielGan       CINQS      M1 CINQS                M1 CINQS               0.0%    Early     -
+#note 7     MikeThelen    AAEITUW    2J TAU.WI               6J WAI                 2.8%    Early     Small
+#note 8     NielGan       EMM        O1 M.ME                 O1 M.ME                0.0%    Early     -
+#note 9     MikeThelen    ADEFLST    J4 D.FLATES             J4 D.FLATES            0.0%    Middle    -
+#note 10    NielGan       EEIILNR    9H IN.ERLIE             9H IN.ERLIE            0.0%    Middle    -         Phony
+#note 11    MikeThelen    CEIKNOU    O6 CUK.                 O6 CUK.                0.0%    Middle    -         MissedChallenge
+#note 12    NielGan       DEGVY      C9 GYVED                C9 GYVED               0.0%    Middle    -
+#note 13    MikeThelen    EINOORX   D12 XI                   K7 OR.XIN              5.2%    Middle    Medium
+#note 14    NielGan       ?OPRTTV    F4 V.T                  F2 VOT.R               2.5%    Middle    Small
+#note 15    MikeThelen    ENOOORR    F8 .ERO                F10 ROON                1.6%    Middle    Small
+#note 16    NielGan       ?OOPRTZ    2A PRoTOZO.             2A PROTOZo.            0.2%    Middle    -
+#note 17    MikeThelen    AINOOOR    1A OO                   A2 .RONAOI             6.1%    Middle    Medium
+#note 18    NielGan       ABHOR      3A ABHOR                3A ABHOR               0.0%    Middle    -
+#note 19    MikeThelen    AINORSW    4C OW                   L7 WA.RISON            51.6%   EarlyPE   Large     MissedBingo
+#note 20    NielGan       HIL        K9 .LHI                 K9 .LHI                0.0%    EarlyPE   -
+#note 21    MikeThelen    AINORSY   L12 OARY                L12 OARY                +0      Endgame   -
+#note 22    NielGan       IILPTU    14K T.IP                G11 TULIP               +3      Endgame   Small
+#note 23    MikeThelen    INS       10M INS                 10M INS                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      5         7.5%            3.10           1775        2/3 (67%)
+#note NielGan          11      7         0.3%            0.60           2183        2/2 (100%)

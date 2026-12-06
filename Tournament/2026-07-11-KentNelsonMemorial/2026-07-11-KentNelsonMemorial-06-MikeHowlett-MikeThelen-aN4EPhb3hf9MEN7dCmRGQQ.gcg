@@ -1,0 +1,80 @@
+#character-encoding UTF-8
+#id io.woogles aN4EPhb3hf9MEN7dCmRGQQ
+#lexicon WOW24
+#game-type classic
+#player1 MikeHowlett Mike Howlett
+#player2 MikeThelen Mike Thelen
+>MikeHowlett: CLIFF 8D CLIFF +32 32
+>MikeThelen: EENUWTT 9G EEW +22 22
+>MikeHowlett: MONTH 10D MONTH +27 59
+>MikeThelen: LARNUTT 11C TUN +14 36
+>MikeHowlett: IIIII -IIIII +0 59
+>MikeThelen: DEULART 12D DEL +23 59
+>MikeHowlett: ?EEPAGE 11H sEEPAGE +77 136
+>MikeThelen: UNTHRAV N4 UNTHRAV. +74 133
+#note Why in the world did I think this was a word? But at the time, I did.
+>MikeHowlett: SUQSRVO O1 SUQS +45 181
+>MikeThelen: BANDITE 8L BI.D +30 163
+#note BIDENTAL. Silly miss.
+>MikeHowlett: ZRO J10 Z.RO +33 214
+>MikeThelen: RIYANTE L8 .Y +7 170
+>MikeHowlett: ANATASE 1H ANATASE. +77 291
+>MikeThelen: NASTIER 14H NASTIER +84 254
+>MikeHowlett: PUD 15G PUD +27 318
+>MikeThelen: ?ABIOTX 2H BOX +59 313
+>MikeHowlett: KAME 3G KAME +41 359
+>MikeThelen: CIW?AIT 12J .AW +26 339
+>MikeHowlett: RROYO L1 .RROYO +18 377
+>MikeThelen: ?CIIINT 5E vICINIT. +98 437
+>MikeHowlett: LEV 15M LEV +22 399
+>MikeThelen: ADGILRJ 13M DAL +19 456
+>MikeHowlett: GEEIOOO F4 G.E +6 405
+>MikeThelen: RGIIJ 7N .I +8 464
+>MikeHowlett: EIOOO 9K O. +5 410
+>MikeThelen: GIJR 13I G. +12 476
+>MikeHowlett: EIOO 2H ...E. +16 426
+>MikeThelen: IJR 13I ..R +10 486
+>MikeHowlett: IOO 13F OI +5 431
+>MikeThelen: IJ - +0 486
+>MikeHowlett: O F12 ..O +5 436
+>MikeHowlett: (IJ) +18 454
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeHowlett   CFFIL      8D CLIFF                8H CLIFF               0.6%    Early     Small
+#note 2     MikeThelen    EENTTUW    9G EEW                  G6 WE.T                1.8%    Early     Small
+#note 3     MikeHowlett   HMNOT     10D MONTH               10D MONTH               0.0%    Early     -
+#note 4     MikeThelen    ALNRTTU   11C TUN                 D10 .UTANT              2.5%    Early     Small
+#note 5     MikeHowlett   IIIII     (exch IIIII)            (exch IIIII)            0.0%    Early     -
+#note 6     MikeThelen    ADELRTU   12D DEL                 12D DEALT               1.2%    Early     Small
+#note 7     MikeHowlett   ?AEEEGP   11H sEEPAGE             11H sEEPAGE             0.0%    Early     -
+#note 8     MikeThelen    AHNRTUV    N4 UNTHRAV.             N4 UNTHRAV.            0.0%    Early     -         Phony
+#note 9     MikeHowlett   OQRSSUV    O1 SUQS                L11 .RVO                3.1%    Early     Medium    MissedChallenge
+#note 10    MikeThelen    ABDEINT    8L BI.D                 E1 BIDENTA.            13.6%   Middle    Large     MissedBingo
+#note 11    MikeHowlett   ORZ       J10 Z.RO                J10 Z.RO                0.0%    Middle    -
+#note 12    MikeThelen    AEINRTY    L8 .Y                  12J .AY                 3.6%    Middle    Medium
+#note 13    MikeHowlett   AAAENST    1H ANATASE.             1H ANATASE.            0.0%    Middle    -
+#note 14    MikeThelen    AEINRST   14H NASTIER             14H NASTIER             0.0%    Middle    -
+#note 15    MikeHowlett   DPU       15G PUD                 15G PUD                 0.0%    Middle    -
+#note 16    MikeThelen    ?ABIOTX    2H BOX                  2H BOX                 0.0%    Middle    -
+#note 17    MikeHowlett   AEKM       3G KAME                 3G KAME                0.0%    Middle    -
+#note 18    MikeThelen    ?ACIITW   12J .AW                 12I W.IT                3.5%    Middle    Medium
+#note 19    MikeHowlett   OORRY      L1 .RROYO               L1 .RROYO              0.0%    Middle    -
+#note 20    MikeThelen    ?CIIINT    5E vICINIT.             5E vICINIT.            0.0%    Middle    -
+#note 21    MikeHowlett   ELV       15M LEV                 M13 L.V                 0.8%    Middle    Small
+#note 22    MikeThelen    ADGIJLR   13M DAL                 13M GI                  0.0% (+9)  PEG       Medium
+#note 23    MikeHowlett   EEGIOOO    F4 G.E                  7M G.I                 +17     Endgame   Large
+#note 24    MikeThelen    GIIJR      7N .I                   7N .I                  +0      Endgame   -
+#note 25    MikeHowlett   EIOOO      9K O.                   I5 .O                  +4      Endgame   Small
+#note 26    MikeThelen    GIJR      13I G.                  13J .R                  +5      Endgame   Small
+#note 27    MikeHowlett   EIOO       2H ...E.               12D ...I                +3      Endgame   Small
+#note 28    MikeThelen    IJR       13I ..R                 12D ...I                +1      Endgame   Small
+#note 29    MikeHowlett   IOO       13F OI                  13F OI                  +0      Endgame   -
+#note 30    MikeThelen    IJ        (Pass)                  (Pass)                  +0      Endgame   -
+#note 31    MikeHowlett   O         F12 ..O                 F12 ..O                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeHowlett      16      10        0.4%            2.30           1900        2/2 (100%)
+#note MikeThelen       15      6         2.4%            3.50           1730        3/4 (75%)

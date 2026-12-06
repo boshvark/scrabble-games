@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles KGi4EEkigwTZSUzsKfBQzJ
+#lexicon WOW24
+#game-type classic
+#player1 JaneGeary Jane Geary
+#player2 MikeThelen Mike Thelen
+>JaneGeary: WOMENA 8D WOMEN +28 28
+>MikeThelen: ?CFENRY 7G FEY +28 28
+#note Missing FERVENCY.
+>JaneGeary: TAV 6H TAV +22 50
+>MikeThelen: AET?CRN E4 ACTi.NER +86 114
+>JaneGeary: HINTS 12A HINTS +34 84
+>MikeThelen: ILRROTU 10B ULT.RIOR +62 176
+>JaneGeary: AVE A12 .AVE +30 114
+>MikeThelen: EILOOJN D1 JOIN +42 218
+>JaneGeary: AMP 14A .AMP +22 136
+>MikeThelen: DUFIELO 1D .OULE +36 254
+>JaneGeary: QAT C3 QAT +49 185
+>MikeThelen: CERTDIF 11H DEFT +21 275
+#note 15D EDICT.
+>JaneGeary: RY 5E .RY +8 193
+>MikeThelen: WARNCIR 8A AIR..... +39 314
+>JaneGeary: BIG 4G BIG +14 207
+>MikeThelen: OUICNRW 15D INCUR +29 343
+>JaneGeary: PAX 12G PAX +28 235
+>MikeThelen: DHEELOW 2F HOW +37 380
+>JaneGeary: AGO?SES K8 AGO.iSES +58 293
+>JaneGeary: AGO?SES -- -58 235
+>MikeThelen: ZIGDEEL I2 EG. +17 397
+>JaneGeary: AGO?SES 6A GOS +19 254
+>MikeThelen: DEDEILZ A4 ZI. +23 420
+>JaneGeary: ABUSI?E K3 ABUSIvE +73 327
+>MikeThelen: DIDDEEL 14H ELD +10 430
+>JaneGeary: KENOSEA L1 KENO +36 363
+>MikeThelen: DLDOIE M3 DOILED +31 461
+#note Happy to find an orphaned 6 for an outplay.
+>MikeThelen: (AES) +6 467
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JaneGeary     AEMNOW     8D WOMEN                8D WOMEN               0.0%    Early     -
+#note 2     MikeThelen    ?CEFNRY    7G FEY                  G7 F.RvENCY            5.0%    Early     Medium    MissedBingo
+#note 3     JaneGeary     ATV        6H TAV                  6H TAV                 0.0%    Early     -
+#note 4     MikeThelen    ?ACENRT    E4 ACTi.NER             E5 CAR.TENe            0.5%    Early     Small
+#note 5     JaneGeary     HINST     12A HINTS               12A HINTS               0.0%    Early     -
+#note 6     MikeThelen    ILORRTU   10B ULT.RIOR            10B ULT.RIOR            0.0%    Early     -
+#note 7     JaneGeary     AEV       A12 .AVE                A12 .AVE                0.0%    Early     -
+#note 8     MikeThelen    EIJLNOO    D1 JOIN                 D1 JOIN                0.0%    Early     -
+#note 9     JaneGeary     AMP       14A .AMP                 C3 MAP                 0.5%    Early     Small
+#note 10    MikeThelen    DEFILOU    1D .OULE                1D .OULE               0.0%    Middle    -
+#note 11    JaneGeary     AQT        C3 QAT                  C3 QAT                 0.0%    Middle    -
+#note 12    MikeThelen    CDEFIRT   11H DEFT                15D EDICT               5.5%    Middle    Medium
+#note 13    JaneGeary     RY         5E .RY                 14A ....Y               0.2%    Middle    -
+#note 14    MikeThelen    ACINRRW    8A AIR.....             8A AIR.....            0.0%    Middle    -
+#note 15    JaneGeary     BGI        4G BIG                  4G BIG                 0.0%    Middle    -
+#note 16    MikeThelen    CINORUW   15D INCUR               15D INCUR               0.0%    Middle    -
+#note 17    JaneGeary     APX       12G PAX                  2F PAX                 0.2%    Middle    -
+#note 18    MikeThelen    DEEHLOW    2F HOW                  2F HOWLED              1.2%    Middle    Small
+#note 19    JaneGeary     ?AEGOSS   (Pass)                   K2 GlOSSAE             3.1%    Middle    Medium    Phony(off) MissedBingo
+#note 21    MikeThelen    DEEGILZ    I2 EG.                  K8 GLI.ZED             0.3% (+13)  Middle    Small
+#note 22    JaneGeary     ?AEGOSS    6A GOS                  6C SO.                 0.2%    Middle    -
+#note 23    MikeThelen    DDEEILZ    A4 ZI.                  3I .ELDED              0.3% (+1)  Middle    Small
+#note 24    JaneGeary     ?ABEISU    K3 ABUSIvE              K3 ABUSIvE             0.0%    Middle    -
+#note 25    MikeThelen    DDDEEIL   14H ELD                 14H ELD                 0.0%    EarlyPE   -
+#note 26    JaneGeary     AEEKNOS    L1 KENO                 L1 KENOS               +32     Endgame   Large
+#note 27    MikeThelen    DDEILO     M3 DOILED               M3 DOILED              +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JaneGeary        13      7         0.3%            1.70           2000        1/2 (50%)
+#note MikeThelen       13      7         1.1%            1.80           1975        2/3 (67%)

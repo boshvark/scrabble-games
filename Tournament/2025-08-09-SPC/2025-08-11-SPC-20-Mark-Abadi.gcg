@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689a92d9afad59092b000015
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 mark Mark Abadi
+>boshvark: CDHKNOX 8G HOCK +26 26
+>mark: DUW 7F WUD +17 17
+>boshvark: DGINRTX H7 ..TING +10 36
+>mark: ALYZ 12H .LAZY +36 53
+>boshvark: DDHJNRX 10G J.NX +34 70
+>mark: ACR K11 C.AR +30 83
+>boshvark: DDHIRTU 14J D.UID +22 92
+>mark: EEEEEEE -EEEEEEE +0 83
+>boshvark: AAEHIRT 15D HETAIRA +95 187
+>mark: EFM 15M FEM +32 115
+>boshvark: EGLNNTU E8 UNGENTL. +68 255
+>mark: MOO 14B MOO. +17 132
+>boshvark: EEIORWY 13A YEW +32 287
+>mark: ??GOOST K2 sTOOGeS +76 208
+>boshvark: EEEILOR A8 EERIL. +30 317
+>mark: BI D11 BI +16 224
+>boshvark: ADEORST 6A ROASTED +76 393
+>mark: ABINR D1 BRAIN. +22 246
+>boshvark: EEEIOSV 1D .EVIES +33 426
+#note Ooooh, 1A SOEVER.
+>mark: IQ L1 QI +22 268
+>boshvark: AAEEOOU 9H .AE +24 450
+>mark: AEINPRT M2 PAINTER +74 342
+>boshvark: AEFLOOU A1 LOAFE. +39 489
+>mark: PSV 15D .......S +27 369
+>boshvark: OU 3I OU. +4 493
+#note "Well, I guess I'll play OUT."
+>boshvark: (PV) +14 507

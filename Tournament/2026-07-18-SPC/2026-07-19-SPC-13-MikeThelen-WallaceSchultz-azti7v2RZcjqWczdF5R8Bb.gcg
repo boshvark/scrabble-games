@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles azti7v2RZcjqWczdF5R8Bb
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 WallaceSchultz Wallace Schultz
+>MikeThelen: DWPGVOX 8G VOX +26 26
+#note Thought about GOWD, but VOX is very defensive so maybe I'm not giving up much by keeping a bit more junk.
+>WallaceSchultz: FLIAGS? H7 F.LIAGeS +63 63
+>MikeThelen: CODDWPG I11 DOW +25 51
+>WallaceSchultz: BAM G11 BAM +30 93
+>MikeThelen: ATHGPCD I6 PA. +19 70
+>WallaceSchultz: TEENIER J1 TEENIER +73 166
+>MikeThelen: WSGCTDH 3I W.CHT +34 104
+>WallaceSchultz: JO 1H JO. +30 196
+>MikeThelen: MINSGDS 4L MIND +34 138
+>WallaceSchultz: DATURC? K7 DATURiC +76 272
+>MikeThelen: IEERSSG F13 SI +12 150
+>WallaceSchultz: NOLE 8K .NOLE +18 290
+>MikeThelen: UPGREES O1 PRU.E +24 174
+>WallaceSchultz: QA 10J Q.A +32 322
+>MikeThelen: LITEEGS 15A ELEGIST +83 257
+>WallaceSchultz: RAN 14A RAN +14 336
+>MikeThelen: AAEFTZV N4 .AVA. +18 275
+>WallaceSchultz: YONI M10 YONI +30 366
+>MikeThelen: EEOEFTZ 4H ZE. +27 302
+>WallaceSchultz: YH O7 Y.H +14 380
+>MikeThelen: UREEFOT 2F FRO +23 325
+>WallaceSchultz: ABOUT E2 ABOUT +21 401
+>MikeThelen: LOIEETU 3C LO. +10 335
+>WallaceSchultz: ENGIRDS B1 ENGIRDS +83 484
+>MikeThelen: KIEEITU 4D K.I +26 361
+>WallaceSchultz: E G2 .E +3 487
+>WallaceSchultz: (EEITU) +10 497
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DGOPVWX    8G VOX                  8G VOX                 0.0%    Early     -
+#note 2     WallaceSchul  ?AFGILS    H7 F.LIAGeS             9H FIG                 7.0%    Early     Medium
+#note 3     MikeThelen    CDDGOPW   I11 DOW                 14D GOWD.               0.2%    Early     -
+#note 4     WallaceSchul  ABM       G11 BAM                 G11 BAM                 0.0%    Early     -
+#note 5     MikeThelen    ACDGHPT    I6 PA.                  7H .AG                 0.4%    Early     Small
+#note 6     WallaceSchul  EEEINRT    J1 TEENIER              J1 TEENIER             0.0%    Early     -
+#note 7     MikeThelen    CDGHSTW    3I W.CHT                3I W.CHT               0.0%    Early     -
+#note 8     WallaceSchul  JO         1H JO.                  1H JO.                 0.0%    Early     -
+#note 9     MikeThelen    DGIMNSS    4L MIND                 4L MIG                 1.3%    Early     Small
+#note 10    WallaceSchul  ?ACDRTU    K7 DATURiC              O1 TRA.UCeD            4.3%    Early     Medium
+#note 11    MikeThelen    EEGIRSS   F13 SI                   O1 GIE.                2.2%    Middle    Small
+#note 12    WallaceSchul  ELNO       8K .NOLE                8K .NOLE               0.0%    Middle    -
+#note 13    MikeThelen    EEGPRSU    O1 PRU.E                O1 PRU.E               0.0%    Middle    -
+#note 14    WallaceSchul  AQ        10J Q.A                 10J Q.A                 0.0%    Middle    -
+#note 15    MikeThelen    EEGILST   15A ELEGIST             15A ELEGIST             0.0%    Middle    -
+#note 16    WallaceSchul  ANR       14A RAN                 14A RAN                 0.0%    Middle    -
+#note 17    MikeThelen    AAEFTVZ    N4 .AVA.                N8 .AV                 4.9%    Middle    Medium
+#note 18    WallaceSchul  INOY      M10 YONI                 M7 Y.NI                0.3%    Middle    Small
+#note 19    MikeThelen    EEEFOTZ    4H ZE.                 N11 FETE                1.7%    Middle    Small
+#note 20    WallaceSchul  HY         O7 Y.H                  7M Y.H                 6.5%    Middle    Medium
+#note 21    MikeThelen    EEFORTU    2F FRO                 N13 FEU                 2.1%    Middle    Small
+#note 22    WallaceSchul  ABOTU      E2 ABOUT                5E OUTA                1.8%    Middle    Small
+#note 23    MikeThelen    EEILOTU    3C LO.                  6D U.E                 5.1%    EarlyPE   Medium
+#note 24    WallaceSchul  DEGINRS    B1 ENGIRDS              B1 ENGIRDS             0.0%    PEG       -
+#note 25    MikeThelen    EEIIKTU    4D K.I                  4D K.I                 +0      Endgame   -
+#note 26    WallaceSchul  E          G2 .E                   F1 E.                  +2      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         1.5%            2.00           1938        1/1 (100%)
+#note WallaceSchultz   13      7         1.7%            2.10           1925        3/3 (100%)

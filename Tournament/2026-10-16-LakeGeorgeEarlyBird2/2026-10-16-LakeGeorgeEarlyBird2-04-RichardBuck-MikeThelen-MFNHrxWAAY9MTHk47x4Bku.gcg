@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles MFNHrxWAAY9MTHk47x4Bku
+#lexicon CSW24
+#game-type classic
+#player1 RichardBuck Richard Buck
+#player2 MikeThelen Mike Thelen
+>RichardBuck: III -III +0 0
+>MikeThelen: ?ADOOOV 8F DOO +8 8
+>RichardBuck: CU F6 CU. +12 12
+>MikeThelen: AOV?AOI 9G OO +8 16
+>RichardBuck: WRESTLE 5C WRESTLE +77 89
+>MikeThelen: AAIV?AR H1 ARVA. +27 43
+>RichardBuck: JEEP 4B JEEP +39 128
+>MikeThelen: AI?EIST 3F cA.ITIES +74 117
+>RichardBuck: CHUTIST 10B CHUTIST +76 204
+>MikeThelen: DGNNWRX D8 WR.NG +26 143
+>RichardBuck: KNE 8A KNE. +33 237
+>MikeThelen: DNXGEEI M1 DE.EXING +68 211
+>RichardBuck: AUA L6 AUA +12 249
+>MikeThelen: HEILRVY 4L H.RY +38 249
+>RichardBuck: QUA O1 QUA. +48 297
+>MikeThelen: EILVAEF K8 FIVE +27 276
+>RichardBuck: FIBRE 12H FIBRE +39 336
+>MikeThelen: AELBIRL H12 .LAB +27 303
+>RichardBuck: MN 2L M.N. +20 356
+>MikeThelen: EILRIIY B6 YI. +14 317
+>RichardBuck: SONANT? N8 SONANTs +74 430
+>MikeThelen: EIILRGL J3 .IRL +17 334
+>RichardBuck: EAD C10 .EAD +21 451
+>MikeThelen: EGILMOZ B12 ZIG +42 376
+>RichardBuck: TPODO O13 OOP +18 469
+>MikeThelen: ELMO A6 MO.E +19 395
+>RichardBuck: DT L11 T.D +6 475
+>RichardBuck: (L) +2 477
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     RichardBuck   III       (exch III)              (exch III)              0.0%    Early     -
+#note 2     MikeThelen    ?ADOOOV    8F DOO                  8F AVO                 4.1%    Early     Medium
+#note 3     RichardBuck   CU         F6 CU.                  F6 CU.                 0.0%    Early     -
+#note 4     MikeThelen    ?AAIOOV    9G OO                   9G OO                  0.0%    Early     -
+#note 5     RichardBuck   EELRSTW    5C WRESTLE              5C WRESTLE             0.0%    Early     -
+#note 6     MikeThelen    ?AAAIRV    H1 ARVA.                H1 AVAI.               1.2%    Early     Small
+#note 7     RichardBuck   EEJP       4B JEEP                 4B JEEP                0.0%    Early     -
+#note 8     MikeThelen    ?AEIIST    3F cA.ITIES             3F cA.ITIES            0.0%    Early     -
+#note 9     RichardBuck   CHISTTU   10B CHUTIST             10B CHUTIST             0.0%    Early     -
+#note 10    MikeThelen    DGNNRWX    D8 WR.NG                D8 WR.NG               0.0%    Middle    -
+#note 11    RichardBuck   EKN        8A KNE.                 8A KNE.                0.0%    Middle    -
+#note 12    MikeThelen    DEEGINX    M1 DE.EXING             M1 DE.EXING            0.0%    Middle    -
+#note 13    RichardBuck   AAU        L6 AUA                  8M .AU                 2.0%    Middle    Small
+#note 14    MikeThelen    EHILRVY    4L H.RY                 L2 H.Y                 3.1%    Middle    Medium
+#note 15    RichardBuck   AQU        O1 QUA.                 O1 QUA.                0.0%    Middle    -
+#note 16    MikeThelen    AEEFILV    K8 FIVE                 K8 FIVE                0.0%    Middle    -
+#note 17    RichardBuck   BEFIR     12H FIBRE               12H FIBRE               0.0%    Middle    -
+#note 18    MikeThelen    ABEILLR   H12 .LAB                H12 .LAB                0.0%    Middle    -
+#note 19    RichardBuck   MN         2L M.N.                 2L M.N.                0.0%    Middle    -
+#note 20    MikeThelen    EIIILRY    B6 YI.                 B10 .EILI               2.6%    Middle    Small
+#note 21    RichardBuck   ?ANNOST    N8 SONANTs              N8 SANTONs             0.4%    Middle    Small
+#note 22    MikeThelen    EGIILLR    J3 .IRL                15H .ILGE               0.4%    EarlyPE   Small
+#note 23    RichardBuck   ADE       C10 .EAD                 5M .ED                 0.0% (+11)  EarlyPE   Medium
+#note 24    MikeThelen    EGILMOZ   B12 ZIG                 14H .IZLE               +2      Endgame   Small
+#note 25    RichardBuck   DOOPT     O13 OOP                 O13 OOP                 +0      Endgame   -
+#note 26    MikeThelen    ELMO       A6 MO.E                14H .MOLE               +4      Endgame   Small
+#note 27    RichardBuck   DT        L11 T.D                 L11 T.D                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note RichardBuck      14      11        0.2%            0.90           2138        3/3 (100%)
+#note MikeThelen       13      6         1.0%            2.00           1938        2/2 (100%)

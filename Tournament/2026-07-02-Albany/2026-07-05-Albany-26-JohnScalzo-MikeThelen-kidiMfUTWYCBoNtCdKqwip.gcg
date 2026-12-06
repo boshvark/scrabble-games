@@ -1,0 +1,77 @@
+#character-encoding UTF-8
+#id io.woogles kidiMfUTWYCBoNtCdKqwip
+#lexicon WOW24
+#game-type classic
+#player1 JohnScalzo John Scalzo
+#player2 MikeThelen Mike Thelen
+>JohnScalzo: BYTE 8E BYTE +18 18
+>MikeThelen: ADEIITY E8 .IDI +14 14
+>JohnScalzo: QI D11 QI +33 51
+>MikeThelen: ENOAETY 10E .YE +15 29
+>JohnScalzo: REVOTE H10 REVOTE +47 98
+>MikeThelen: ?CATONE 15A CArOTEN. +80 109
+>JohnScalzo: ZEN 14B ZEN +49 147
+>MikeThelen: AINOPUU 14F PU. +23 132
+>JohnScalzo: SIS I8 SIS +23 170
+>MikeThelen: UNANIOU -INOUU +0 132
+>JohnScalzo: RW 13G R.W +15 185
+>MikeThelen: VALUNAN C12 AV.. +16 148
+#note This was misscored as 16 instead of 14.
+>JohnScalzo: STEALER B6 STEALER +64 249
+>MikeThelen: ?AALNNU H1 ANNULAt. +74 222
+>JohnScalzo: EF A7 EF +32 281
+>MikeThelen: JIBINGH 6F BH.JI +25 247
+>JohnScalzo: IIIIUU -IIIIUU +0 281
+>MikeThelen: GDMHGIN C7 HM +29 276
+>JohnScalzo: OO 7F OO. +18 299
+>MikeThelen: SRDGGIN 1D NIGG.RDS +64 340
+#note This was misscored is 64 instead of 62.
+>JohnScalzo: ITERREX 3G I.TERREX +84 383
+>MikeThelen: ACGOOWU 2M WOG +37 377
+>JohnScalzo: OF 1M OF +24 407
+>MikeThelen: OLAACOU 12H .OCAL +25 402
+>JohnScalzo: UMINATE L3 .UMINATE +72 479
+>MikeThelen: ADILAOU M5 ADO +15 417
+>JohnScalzo: KPD K11 P.K +18 497
+>MikeThelen: AILU 13K .AIL +18 435
+>JohnScalzo: D 11G D. +6 503
+>JohnScalzo: (U) +2 505
+>MikeThelen: (time) -10 425
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JohnScalzo    BETY       8E BYTE                 8G BYTE                1.1%    Early     Small
+#note 2     MikeThelen    ADEIITY    E8 .IDI                 9F AIDE                1.6%    Early     Small
+#note 3     JohnScalzo    IQ        D11 QI                  D11 QI                  0.0%    Early     -
+#note 4     MikeThelen    AEENOTY   10E .YE                 10E .YE                 0.0%    Early     -
+#note 5     JohnScalzo    EEORTV    H10 REVOTE              H10 REVOTE              0.0%    Early     -
+#note 6     MikeThelen    ?ACENOT   15A CArOTEN.            15A ANECdOT.            3.5%    Early     Medium
+#note 7     JohnScalzo    ENZ       14B ZEN                 14B ZEN                 0.0%    Early     -
+#note 8     MikeThelen    AINOPUU   14F PU.                 14F PU.ON               1.6%    Early     Small
+#note 9     JohnScalzo    ISS        I8 SIS                  I8 SIS                 0.0%    Early     -
+#note 10    MikeThelen    AINNOUU   (exch INOUU)            (exch ANOUU)            0.5%    Early     Small
+#note 11    JohnScalzo    RW        13G R.W                 13G R.W                 0.0%    Early     -
+#note 12    MikeThelen    AALNNUV   C12 AV..                 9D V.A                 1.5%    Early     Small
+#note 13    JohnScalzo    AEELRST    B6 STEALER              8A TERA.....           0.9%    Middle    Small
+#note 14    MikeThelen    ?AALNNU    H1 ANNULAt.             A4 LAUAN               0.2%    Middle    -
+#note 15    JohnScalzo    EF         A7 EF                   A7 EF                  0.0%    Middle    -
+#note 16    MikeThelen    BGHIIJN    6F BH.JI                6F BH.JI               0.0%    Middle    -
+#note 17    JohnScalzo    IIIIUU    (exch IIIIUU)           (exch IIIIUU)           0.0%    Middle    -
+#note 18    MikeThelen    DGGHIMN    C7 HM                   C7 HM                  0.0%    Middle    -
+#note 19    JohnScalzo    OO         7F OO.                  7F OO.                 0.0%    Middle    -
+#note 20    MikeThelen    DGGINRS    1D NIGG.RDS             1D NIGG.RDS            0.0%    Middle    -
+#note 21    JohnScalzo    EEIRRTX    3G I.TERREX             3G I.TERREX            0.0%    Middle    -
+#note 22    MikeThelen    ACGOOUW    2M WOG                  2M WOG                 0.0%    Middle    -
+#note 23    JohnScalzo    FO         1M OF                   1M OF                  0.0%    Middle    -
+#note 24    MikeThelen    AACLOOU   12H .OCAL               12H .ACUA               1.6%    EarlyPE   Small
+#note 25    JohnScalzo    AEIMNTU    L3 .UMINATE             L3 .UMINATE            0.0%    EarlyPE   -
+#note 26    MikeThelen    AADILOU    M5 ADO                 13K LAUD                +27     Endgame   Large
+#note 27    JohnScalzo    DKP       K11 P.K                 K11 P.D                 +7      Endgame   Small
+#note 28    MikeThelen    AILU      13K .AIL                13K .AIL                +0      Endgame   -
+#note 29    JohnScalzo    D         11G D.                  11G D.                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JohnScalzo       15      12        0.2%            0.60           2183        2/2 (100%)
+#note MikeThelen       14      6         0.9%            2.50           1867        2/2 (100%)

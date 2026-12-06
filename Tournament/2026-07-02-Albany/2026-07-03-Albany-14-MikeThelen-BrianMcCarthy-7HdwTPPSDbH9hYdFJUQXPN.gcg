@@ -1,0 +1,79 @@
+#character-encoding UTF-8
+#id io.woogles 7HdwTPPSDbH9hYdFJUQXPN
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 BrianMcCarthy Brian McCarthy
+>MikeThelen: ACEROUS 8C ACEROUS +74 74
+>BrianMcCarthy: OOMIA D3 OOMIA. +20 20
+>MikeThelen: EFHIMXW 9E HEX +45 119
+>BrianMcCarthy: POL 10F POL +32 52
+>MikeThelen: AIRWIFM E2 FIRM +34 153
+>BrianMcCarthy: INQUEST 11H INQUEST +84 136
+>MikeThelen: DWHZAIW L9 WH.W +26 179
+#note 12L WHIZ. I saw the word and completely missed the spot. After this game, I have added to my list of things to check: "weird overlaps with double consonants, particularly involving H or M."
+>BrianMcCarthy: CL 3C C..L +12 148
+>MikeThelen: DRGZADI H10 ..ZARD +78 257
+>BrianMcCarthy: TJ 13G T.J +19 167
+>MikeThelen: DEITDIG 15B GIDDIE. +13 270
+#note How do I see GIDDIED but miss GIDDIER for many more points one row higher, and GIDDIEST for 5 times as many points through a wide open S?
+>BrianMcCarthy: VAG C12 VAG. +16 183
+>MikeThelen: PONT?NE M3 PONTiNE +74 344
+>BrianMcCarthy: AAAIIII -AAAIIII +0 183
+>MikeThelen: EILRTTY N9 TE.RYL +28 372
+>BrianMcCarthy: IF O14 IF +17 200
+>MikeThelen: AAEEOIT O6 TOEA +19 391
+>BrianMcCarthy: A 14B A. +12 212
+>MikeThelen: EEOUAEI 12B U.EA +14 405
+>BrianMcCarthy: NOK 4L N.OK +26 238
+>MikeThelen: EINEEIO 7H NEE +9 414
+#note 100% a blocking play.
+>BrianMcCarthy: EINSSRT K2 INSERTS +77 315
+>BrianMcCarthy: EINSSRT -- -77 238
+>MikeThelen: ?RDEIIO O1 DIR. +27 441
+>BrianMcCarthy: EINRSST 5A STI..ER +11 249
+>BrianMcCarthy: EINRSST -- -11 238
+>MikeThelen: VAY?EIO 6I OY +29 470
+>BrianMcCarthy: EINRSST 6A INT. +6 244
+>MikeThelen: BG?AEIV A3 VIB.nG +36 506
+>BrianMcCarthy: AELSSRU F8 ...EL +15 259
+>MikeThelen: BAE 5J BEA. +22 528
+>MikeThelen: (ARSSU) +10 538
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ACEORSU    8C ACEROUS              8C ACEROUS             0.0%    Early     -
+#note 2     BrianMcCarth  AIMOO      D3 OOMIA.               D3 OOMIA.              0.0%    Early     -
+#note 3     MikeThelen    EFHIMWX    9E HEX                  E2 WHIM                4.4%    Early     Medium
+#note 4     BrianMcCarth  LOP       10F POL                 10F POL                 0.0%    Early     -
+#note 5     MikeThelen    AFIIMRW    E2 FIRM                 E2 FIRM                0.0%    Early     -
+#note 6     BrianMcCarth  EINQSTU   11H INQUEST              C8 .NTIQUES            0.4%    Early     Small
+#note 7     MikeThelen    ADHIWWZ    L9 WH.W                12L WHIZ                14.2%   Early     Large
+#note 8     BrianMcCarth  CL         3C C..L                 3C C..L                0.0%    Early     -
+#note 9     MikeThelen    ADDGIRZ   H10 ..ZARD              H10 ..ZARD              0.0%    Early     -
+#note 10    BrianMcCarth  JT        13G T.J                  C7 T.J                 0.1%    Early     -
+#note 11    MikeThelen    DDEGIIT   15B GIDDIE.              I2 GIDDIE.T            9.6%    Middle    Large     MissedBingo
+#note 12    BrianMcCarth  AGV       C12 VAG.                14F GA.                 0.1%    Middle    -
+#note 13    MikeThelen    ?ENNOPT    M3 PONTiNE              M3 PONTiNE             0.0%    Middle    -
+#note 14    BrianMcCarth  AAAIIII   (exch AAAIIII)          (exch AAAIII)           0.0%    Middle    -
+#note 15    MikeThelen    EILRTTY    N9 TE.RYL               N9 TE.RYL              0.0%    Middle    -
+#note 16    BrianMcCarth  FI        O14 IF                   N6 IF                  0.0% (+4)  Middle    Small
+#note 17    MikeThelen    AAEEIOT    O6 TOEA                 N2 TOEA                0.1%    Middle    -
+#note 18    BrianMcCarth  A         14B A.                  13M A.                  0.0% (+9)  Middle    Small
+#note 19    MikeThelen    AEEEIOU   12B U.EA                12A EA.E                0.1%    Middle    -
+#note 20    BrianMcCarth  KNO        4L N.OK                14F KO.                 0.0% (+8)  Middle    Small
+#note 21    MikeThelen    EEEIINO    7H NEE                 14G I.ONE               0.1% (+21)  Middle    Medium
+#note 22    BrianMcCarth  EINRSST   (Pass)                  (Pass)                  0.0%    Middle    -         Phony(off)
+#note 24    MikeThelen    ?DEIIOR    O1 DIR.                 O1 DIR.                0.0%    Middle    -
+#note 25    BrianMcCarth  EINRSST   (Pass)                   6A INT.S               0.0% (+45)  EarlyPE   Large     Phony(off)
+#note 27    MikeThelen    ?AEIOVY    6I OY                   6J YA                  0.0% (+7)  EarlyPE   Small
+#note 28    BrianMcCarth  EINRSST    6A INT.                 6C N.SI                0.0% (+15)  EarlyPE   Medium
+#note 29    MikeThelen    ?ABEGIV    A3 VIB.nG               5I VEGA.               0.0% (+4)  PEG       Small
+#note 30    BrianMcCarth  AELRSSU    F8 ...EL                5G AURES               +17     Endgame   Large
+#note 31    MikeThelen    ABE        5J BEA.                E11 B.AE.               +2      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       15      6         2.0%            3.60           1720        2/3 (67%)
+#note BrianMcCarthy    14      4         0.0%            3.30           1750        1/1 (100%)

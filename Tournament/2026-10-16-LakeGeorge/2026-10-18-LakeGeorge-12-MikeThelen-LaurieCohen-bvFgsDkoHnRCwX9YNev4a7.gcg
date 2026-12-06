@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles bvFgsDkoHnRCwX9YNev4a7
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 LaurieCohen Laurie Cohen
+>MikeThelen: IRHOTLY 8D HOTLY +30 30
+>LaurieCohen: WEB 7C WEB +21 21
+>MikeThelen: IRURINS E7 ..URN +14 44
+>LaurieCohen: STIDDLE 10C ST.IDDLE +64 85
+>LaurieCohen: Q (challenge) +5 90
+>MikeThelen: IIRSPIN J6 RIPI.NI +11 55
+>LaurieCohen: Q 7I Q. +21 111
+>MikeThelen: SEEAITZ 6B ZE +36 91
+>LaurieCohen: N?RVILY 5C NeRVILY +80 191
+>LaurieCohen: GREX (challenge) +5 196
+>MikeThelen: AEISTFU H1 FUTI.E +30 121
+>LaurieCohen: GREX 12C GREX +32 228
+>MikeThelen: ASCAGMO 4A COAM +35 156
+>LaurieCohen: CIEABLE 3F CI.EABLE +78 306
+#note This play was misscored as 76 instead of 78.
+>MikeThelen: AGSEANU A1 GUA. +21 177
+>LaurieCohen: OO 9G OO +15 321
+>MikeThelen: AENSFAG 8J .AGANS +33 210
+>LaurieCohen: RONTONS 1H .RONTONS +86 407
+>MikeThelen: EFEEPOW 13B FOE +20 230
+>LaurieCohen: KA 2J KA +38 445
+>MikeThelen: EEPWJRV 14A JEEP +45 275
+>LaurieCohen: AE 15A AE +39 484
+>MikeThelen: RVWDAIT M7 V.W +17 292
+>LaurieCohen: STA?IUM 15D STAdIUM +84 568
+>MikeThelen: ADIRTDO 14F DADO +23 315
+>LaurieCohen: EH 11G EH +21 589
+>LaurieCohen: (IRT) +6 595
+>LaurieCohen:  (time) -2 593
+#note -2 adjustment for scoring error on 3F CI.EABLE (scored as 76 instead of 78).
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    HILORTY    8D HOTLY                8D HOTLY               0.0%    Early     -
+#note 2     LaurieCohen   BEW        7C WEB                  7C WEB                 0.0%    Early     -
+#note 3     MikeThelen    IINRRSU    E7 ..URN                H8 .IRR                0.6%    Early     Small
+#note 4     LaurieCohen   DDEILST   10C ST.IDDLE             H7 L.DDITES            0.3%    Early     Small
+#note 6     MikeThelen    IIINPRS    J6 RIPI.NI             D10 .IPI                5.7%    Early     Medium
+#note 7     LaurieCohen   Q          7I Q.                   7I Q.                  0.0%    Early     -
+#note 8     MikeThelen    AEEISTZ    6B ZE                   8J .EAZES              0.9%    Early     Small
+#note 9     LaurieCohen   ?ILNRVY    5C NeRVILY             12F VIRg.NLY            0.3%    Early     Small
+#note 11    MikeThelen    AEFISTU    H1 FUTI.E              H10 .AFTIE              1.7%    Early     Small
+#note 12    LaurieCohen   EGRX      12C GREX                12C GREX                0.0%    Middle    -
+#note 13    MikeThelen    AACGMOS    4A COAM                 4A OGAM                0.3%    Middle    Small     Phony
+#note 14    LaurieCohen   ABCEEIL    3F CI.EABLE             3F CI.EABLE            0.2%    Middle    -         MissedChallenge
+#note 15    MikeThelen    AAEGNSU    A1 GUA.                 L3 .EGUAANS            4.2%    Middle    Medium    MissedBingo
+#note 16    LaurieCohen   OO         9G OO                   4K OO                  0.3%    Middle    Small
+#note 17    MikeThelen    AAEFGNS    8J .AGANS               2J FAENA               0.9%    Middle    Small
+#note 18    LaurieCohen   NNOORST    1H .RONTONS             1H .RONTONS            0.0%    Middle    -
+#note 19    MikeThelen    EEEFOPW   13B FOE                  2J PEE                 0.0% (+6)  Middle    Small
+#note 20    LaurieCohen   AK         2J KA                   2J KA                  0.0%    Middle    -
+#note 21    MikeThelen    EEJPRVW   14A JEEP                14A PERV                0.1%    Middle    -
+#note 22    LaurieCohen   AE        15A AE                  15A AE                  0.0%    Middle    -
+#note 23    MikeThelen    ADIRTVW    M7 V.W                  M8 .VID                0.0% (+3)  EarlyPE   Small
+#note 24    LaurieCohen   ?AIMSTU   15D STAdIUM              O7 U.                  0.0% (+33)  EarlyPE   Large
+#note 25    MikeThelen    ADDIORT   14F DADO                K10 DADO                +2      Endgame   Small
+#note 26    LaurieCohen   EH        11G EH                  11G EH                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      1         1.3%            2.60           1850        0/1 (0%)
+#note LaurieCohen      12      7         0.1%            1.60           2025        4/4 (100%)

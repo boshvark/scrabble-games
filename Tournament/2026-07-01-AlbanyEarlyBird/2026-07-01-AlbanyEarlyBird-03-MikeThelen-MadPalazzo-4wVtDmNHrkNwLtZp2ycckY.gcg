@@ -1,0 +1,88 @@
+#character-encoding UTF-8
+#id io.woogles 4wVtDmNHrkNwLtZp2ycckY
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MadPalazzo Mad Palazzo
+>MikeThelen: AAOOENQ -AAOOQ +0 0
+>MadPalazzo: POND 8G POND +14 14
+>MikeThelen: EEGOREN 7G OGEE +21 21
+>MadPalazzo: WILTYDU 6J WILTY +42 56
+>MadPalazzo: WILTYDU -- -42 14
+>MikeThelen: VAZIENR 6J ZA +64 85
+>MadPalazzo: WILTYDU 5K DUTY +22 36
+>MikeThelen: RYEINRV M3 EN.RY +24 109
+#note F2 VINERY. I totally missed YOGEE.
+>MadPalazzo: WHEIL N2 WHE. +33 69
+>MikeThelen: VIATORS 9A VIATORS +68 177
+>MadPalazzo: JILB B8 J.B +18 87
+>MikeThelen: AENOOSU 11B EAU +16 193
+>MadPalazzo: METALI 12D METAL +24 111
+>MikeThelen: OROGENS L7 OROGENS +73 266
+>MadPalazzo: GIF 13G GIF +20 131
+>MikeThelen: AAILNPR K9 PARIAN +31 297
+>MadPalazzo: IIII -IIII +0 131
+>MikeThelen: AAIMTTL J10 MAT +29 326
+>MadPalazzo: KAF M13 KAF +34 165
+>MikeThelen: OULAILT H12 ..TU +12 338
+>MadPalazzo: EROTC?S 6A EROTiCS +72 237
+>MikeThelen: SXAIOLL M9 XI +44 382
+>MadPalazzo: CUD N10 CUD +28 265
+>MikeThelen: IIALLOS O7 ILLS +23 405
+>MadPalazzo: EH 15M .EH +27 292
+>MikeThelen: BIOWAOI 5C WAB +29 434
+>MadPalazzo: NE 14M .NE +15 307
+>MikeThelen: DEIIIOO 14F DO.E +18 452
+>MadPalazzo: VERLIN? D4 V.. +12 319
+>MikeThelen: QIIIO K4 O.. +4 456
+>MadPalazzo: IE?RNL 15D LIE +7 326
+>MikeThelen: IIIQ D8 I. +3 459
+>MadPalazzo: ?NR A3 RiN. +3 329
+>MadPalazzo: ?NR -- -3 326
+>MikeThelen: IIQ F11 I. +2 461
+>MadPalazzo: ?NR A3 eRN. +4 330
+>MadPalazzo: (IQ) +22 352
+>MadPalazzo: (time) -10 342
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AAENOOQ   (exch AAOOQ)            (exch AAOOQ)            0.0%    Early     -
+#note 2     MadPalazzo    DNOP      8G POND                 8G POND                 0.0%    Early     -
+#note 3     MikeThelen    EEEGNOR   7G OGEE                 7G OGEE                 0.0%    Early     -
+#note 4     MadPalazzo    DILTUWY   (Pass)                  6J WUD                  18.6%   Early     Large     Phony(off)
+#note 6     MikeThelen    AEINRVZ   6J ZA                   6J ZA                   0.0%    Early     -
+#note 7     MadPalazzo    DILTUWY   5K DUTY                 F4 WILY                 0.4%    Early     Small
+#note 8     MikeThelen    EINRRVY   M3 EN.RY                F2 VINERY               3.7%    Early     Medium
+#note 9     MadPalazzo    EHILW     N2 WHE.                 N2 WHE.                 0.0%    Early     -
+#note 10    MikeThelen    AIORSTV   9A VIATORS              9A VIATORS              0.0%    Early     -
+#note 11    MadPalazzo    BIJL      B8 J.B                  8C LIB                  0.3%    Early     Small
+#note 12    MikeThelen    AENOOSU   11B EAU                 9J AEON                 0.9%    Early     Small
+#note 13    MadPalazzo    AEILMT    12D METAL               6G MAT..                1.2%    Early     Small
+#note 14    MikeThelen    EGNOORS   L7 OROGENS              L7 OROGENS              0.0%    Middle    -
+#note 15    MadPalazzo    FGI       13G GIF                 6E GIF                  0.1%    Middle    -
+#note 16    MikeThelen    AAILNPR   K9 PARIAN               K9 NARIAL               0.0%    Middle    -
+#note 17    MadPalazzo    IIII      (exch IIII)             (exch IIII)             0.0%    Middle    -
+#note 18    MikeThelen    AAILMTT   J10 MAT                 J10 MAT                 0.0%    Middle    -
+#note 19    MadPalazzo    AFK       M13 KAF                 M13 KAF                 0.0%    Middle    -
+#note 20    MikeThelen    AILLOTU   H12 ..TU                14D LILO                0.8%    Middle    Small
+#note 21    MadPalazzo    ?CEORST   6A EROTiCS              4G CRETOn..S            0.9%    Middle    Small
+#note 22    MikeThelen    AILLOSX   M9 XI                   M9 XIS                  0.2%    Middle    -
+#note 23    MadPalazzo    CDU       N10 CUD                 N10 CUD                 0.0%    Middle    -
+#note 24    MikeThelen    AIILLOS   O7 ILLS                 A1 LIAIS.               0.2% (+2)  Middle    Small
+#note 25    MadPalazzo    EH        15M .EH                 15M .EH                 0.0%    Middle    -
+#note 26    MikeThelen    ABIIOOW   5C WAB                  5B OBIA                 0.0% (+13)  EarlyPE   Medium
+#note 27    MadPalazzo    EN        14M .NE                 14M .NE                 0.0%    Middle    -
+#note 28    MikeThelen    DEIIIOO   14F DO.E                14H .EI.                0.0% (+11)  PEG       Medium
+#note 29    MadPalazzo    ?EILNRV   D4 V..                  7D EN                   +2      Endgame   Small
+#note 30    MikeThelen    IIIOQ     K4 O..                  E9 .I                   +13     Endgame   Medium
+#note 31    MadPalazzo    ?EILNR    15D LIE                 E8 L.                   +12     Endgame   Medium
+#note 32    MikeThelen    IIIQ      D8 I.                   D8 I.                   +0      Endgame   -
+#note 33    MadPalazzo    ?NR       (Pass)                  B8 ....R                +42     Endgame   Large     Phony(off)
+#note 35    MikeThelen    IIQ       F11 I.                  F11 I.                  +0      Endgame   -
+#note 36    MadPalazzo    ?NR       A3 eRN.                 8D .N                   +28     Endgame   Large
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       17      8         0.4%            2.60           1850        2/2 (100%)
+#note MadPalazzo       17      7         1.7%            4.50           1612        1/1 (100%)

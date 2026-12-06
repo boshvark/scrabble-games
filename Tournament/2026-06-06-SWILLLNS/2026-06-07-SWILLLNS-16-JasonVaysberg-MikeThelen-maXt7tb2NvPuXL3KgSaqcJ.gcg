@@ -1,0 +1,76 @@
+#character-encoding UTF-8
+#id io.woogles maXt7tb2NvPuXL3KgSaqcJ
+#lexicon WOW24
+#game-type classic
+#player1 JasonVaysberg Jason Vaysberg
+#player2 MikeThelen Mike Thelen
+>JasonVaysberg: HURL 8G HURL +14 14
+>MikeThelen: OODEAST G7 O.O +8 8
+>JasonVaysberg: MRRINE? H7 M.RRINEs +66 80
+#note Gah, MURRINE doesn't take the S.
+>MikeThelen: GXADEST I11 TAX +39 47
+>JasonVaysberg: UNAW 14F UN.AW +28 108
+>MikeThelen: AISDEGS F5 GAD +13 60
+#note 12H NAG.
+>JasonVaysberg: ROADEO 4B ROADEO +20 128
+>MikeThelen: IFTEISS H1 FITS +33 93
+>JasonVaysberg: ZEP 3A ZEP +38 166
+>MikeThelen: DYNEEIS A1 YE. +45 138
+>JasonVaysberg: BLNG 2F BL.NG +18 184
+>MikeThelen: RSEINSD J4 RIND.ESS +66 204
+#note Whoops, D3 SARDINES. But RINDLESS had the accidental benefit of being my only prize-winning action at this tournament. It won $50 as the play having the most letters from "SWILLLNS" (5).
+>JasonVaysberg: LIEE 5C LIE.E +27 211
+>MikeThelen: ?ADIORW B1 AW.. +29 233
+#note I do not know what made me think this was good. It seems like there is some other short ??ER word that I must have been thinking of, but I don't know what it is.
+>MikeThelen: ?ADIORW -- -29 204
+>JasonVaysberg: QI I5 QI +24 235
+>MikeThelen: ?ADIORW 13H ..ORDIA +35 239
+>JasonVaysberg: VV N12 V.V +18 253
+>MikeThelen: PUNCH?W 15B PUNCH +18 257
+#note 11E UNWITS.
+>JasonVaysberg: BOOME L8 BOOME. +28 281
+>MikeThelen: JAAKL?W 8L .AWK +39 296
+>JasonVaysberg: CASTITE 15L CAST +37 318
+>MikeThelen: TEU?AJL B12 JAU. +26 322
+#note 6B JET. This is a bad miss.
+>JasonVaysberg: IG 12B .IG +22 340
+>MikeThelen: AFO?ELT 1J AFLOaT +30 352
+#note Missing M2 MEATLOAF. Given all these misses, I don't think I deserved to pull this one out.
+>JasonVaysberg: ETYEIIT 2M EYE +24 364
+>MikeThelen: NEE 6A NEE +11 363
+>MikeThelen: (IITT) +8 371
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JasonVaysber  HLRU       8G HURL                 8G HURL                0.0%    Early     -
+#note 2     MikeThelen    ADEOOST    G7 O.O                  G7 O.O                 0.0%    Early     -
+#note 3     JasonVaysber  ?EIMNRR    H7 M.RRINEs             6G MaRINER             2.8%    Early     Small     Phony
+#note 4     MikeThelen    ADEGSTX   I11 TAX                 I11 DEX                 0.4%    Early     Small     MissedChallenge
+#note 5     JasonVaysber  ANUW      14F UN.AW               14F UN.AW               0.0%    Early     -
+#note 6     MikeThelen    ADEGISS    F5 GAD                 12H ..G                 4.0%    Early     Medium
+#note 7     JasonVaysber  ADEOOR     4B ROADEO              13H ..EDRA              2.9%    Early     Small
+#note 8     MikeThelen    EFIISST    H1 FITS                 H1 FEIST               0.2%    Early     -
+#note 9     JasonVaysber  EPZ        3A ZEP                  B3 P.EZ                1.2%    Early     Small
+#note 10    MikeThelen    DEEINSY    A1 YE.                  A1 YE.                 0.0%    Middle    -
+#note 11    JasonVaysber  BGLN       2F BL.NG                2F BL.NG               0.0%    Early     -
+#note 12    MikeThelen    DEINRSS    J4 RIND.ESS             D3 S.RDINES            1.9%    Middle    Small
+#note 13    JasonVaysber  EEIL       5C LIE.E                5C LIE.E               0.0%    Middle    -
+#note 14    MikeThelen    ?ADIORW   (Pass)                  G11 WAR.                19.1%   Middle    Large     Phony(off)
+#note 16    JasonVaysber  IQ         I5 QI                   I5 QI                  0.0%    Middle    -
+#note 17    MikeThelen    ?ADIORW   13H ..ORDIA             G11 WAR.                1.0%    Middle    Small
+#note 18    JasonVaysber  VV        N12 V.V                 N12 V.V                 0.0%    Middle    -
+#note 19    MikeThelen    ?CHNPUW   15B PUNCH               11E UNW...              5.7%    Middle    Medium
+#note 20    JasonVaysber  BEMOO      L8 BOOME.               L8 BOOME.              0.0%    Middle    -
+#note 21    MikeThelen    ?AAJKLW    8L .AWK                 8L .AWK                0.0%    Middle    -
+#note 22    JasonVaysber  ACEISTT   15L CAST                 K3 TES                 2.4%    Middle    Small
+#note 23    MikeThelen    ?AEJLTU   B12 JAU.                 6B JET                 9.2%    EarlyPE   Large
+#note 24    JasonVaysber  GI        12B .IG                 12B .IG                 0.0%    Middle    -
+#note 25    MikeThelen    ?AEFLOT    1J AFLOaT               M2 mEATLO.F            20.1% (+50)  EarlyPE   Large     MissedBingo
+#note 26    JasonVaysber  EEIITTY    2M EYE                  2M EYE                 +0      Endgame   -
+#note 27    MikeThelen    EEN        6A NEE                  6A NEE                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JasonVaysberg    13      9         0.8%            0.80           2150        1/1 (100%)
+#note MikeThelen       13      4         5.1%            4.60           1600        1/2 (50%)

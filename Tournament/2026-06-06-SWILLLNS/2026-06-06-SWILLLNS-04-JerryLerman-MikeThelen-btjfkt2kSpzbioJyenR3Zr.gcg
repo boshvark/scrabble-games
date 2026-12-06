@@ -1,0 +1,76 @@
+#character-encoding UTF-8
+#id io.woogles btjfkt2kSpzbioJyenR3Zr
+#lexicon WOW24
+#game-type classic
+#player1 JerryLerman Jerry Lerman
+#player2 MikeThelen Mike Thelen
+>JerryLerman: OBI 8F OBI +10 10
+>MikeThelen: ?AEHRTV I2 THRAVEs +72 72
+>JerryLerman: PIZE 4H P.IZE +38 48
+>MikeThelen: CEEFINW K1 WIN.E +34 106
+>JerryLerman: COMD 4E COM.....D +25 73
+>MikeThelen: ARRNCEF 1K .AFER +36 142
+>JerryLerman: TAP 7F TAP. +18 91
+>MikeThelen: AABKCRN H1 KA +20 162
+>JerryLerman: GNHTES 2F GN..H.TES +61 152
+#note Amazing!
+>MikeThelen: IOBARNC 9F ROC +22 184
+#note Totally missed CORBINA. Not good.
+>JerryLerman: U M1 ..U. +16 168
+>MikeThelen: SAWABIN 10E WASABI +35 219
+>JerryLerman: LUXE 11B LUXE +32 200
+>MikeThelen: EJINUNT 12C NUT +32 251
+>JerryLerman: ADROIT 11I ADROIT +21 221
+>MikeThelen: FUGEJIN M8 FEU.NG +22 273
+>JerryLerman: EN?EMIA B4 ENdEMIA. +61 282
+>MikeThelen: QEODDJI N6 JOE +31 304
+#note N6 JOE.
+>JerryLerman: OYSTERS C1 OYSTERS +80 362
+#note Jerry initially laid down 13E STOREYS, but then played OYSTERS here for a higher score. Some unfortunate blank-blindness -- he thought the blank D was an E.
+>JerryLerman: OYSTERS -- -80 282
+>MikeThelen: EOIDDIQ O4 DIODE +57 361
+#note I thought long and hard about this play vs trying to block the bingo or hit A1 QAID. This just scores too much.
+>JerryLerman: OYSTERS A1 TROY +42 324
+#note Macondo likes A7 YO.
+>MikeThelen: AILLLQI 13B QI +28 389
+>JerryLerman: EGSSYNV A7 YES +37 361
+>MikeThelen: LOARLLI 14A LI +26 415
+>JerryLerman: GNSV J9 V..S +8 369
+>MikeThelen: ALLOR C2 LAR +12 427
+>JerryLerman: GN L4 .NG +6 375
+>JerryLerman: (LO) +4 379
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JerryLerman   BIO        8F OBI                  8F BIO                 0.0%    Early     -
+#note 2     MikeThelen    ?AEHRTV    I2 THRAVEs              I7 HARVEsT             0.6%    Early     Small
+#note 3     JerryLerman   EIPZ       4H P.IZE                H1 PIE                 0.5%    Early     Small                                                     4     MikeThelen    CEEFINW    K1 WIN.E                K2 WI.EN               0.8%    Early     Small
+#note 5     JerryLerman   CDMO       4E COM.....D            M2 COD                 3.9%    Early     Medium
+#note 6     MikeThelen    ACEFNRR    1K .AFER                1K .AFER               0.0%    Early     -
+#note 7     JerryLerman   APT        7F TAP.                 7F PAT.                0.2%    Early     -
+#note 8     MikeThelen    AABCKNR    H1 KA                   E2 BA.K                4.3%    Early     Medium
+#note 9     JerryLerman   EGHNST     2F GN..H.TES            2F GN..H.TES           0.0%    Early     -
+#note 10    MikeThelen    ABCINOR    9F ROC                  9A CORBINA             21.0%   Middle    Large     MissedBingo
+#note 11    JerryLerman   U          M1 ..U.                 M1 ..U.                0.0%    Early     -
+#note 12    MikeThelen    AABINSW   10E WASABI              10E WASABI              0.0%    Middle    -
+#note 13    JerryLerman   ELUX      11B LUXE                 E4 .LUE                0.6%    Middle    Small
+#note 14    MikeThelen    EIJNNTU   12C NUT                 12C NUT                 0.0%    Middle    -
+#note 15    JerryLerman   ADIORT    11I ADROIT              11I ADROIT              0.0%    Middle    -
+#note 16    MikeThelen    EFGIJNU    M8 FEU.NG               M9 FE.GN               2.0%    Middle    Small
+#note 17    JerryLerman   ?AEEIMN    B4 ENdEMIA.             8M .EM                 6.4%    Middle    Medium
+#note 18    MikeThelen    DDEIJOQ    N6 JOE                  A4 DIODE               31.0%   Middle    Large
+#note 19    JerryLerman   EORSSTY   (Pass)                   O4 STOREYS             58.8%   Middle    Large     Phony(off) MissedBingo
+#note 21    MikeThelen    DDEIIOQ    O4 DIODE                O4 DIODE               0.0%    Middle    -
+#note 22    JerryLerman   EORSSTY    A1 TROY                 A7 YO                  8.4%    EarlyPE   Large
+#note 23    MikeThelen    AIILLLQ   13B QI                  12G ILL                 3.2%    EarlyPE   Medium
+#note 24    JerryLerman   EGNSSVY    A7 YES                  9J VEG.S               +14     Endgame   Medium
+#note 25    MikeThelen    AILLLOR   14A LI                   J9 L..                 +11     Endgame   Medium
+#note 26    JerryLerman   GNSV       J9 V..S                 J9 V..                 +3      Endgame   Small
+#note 27    MikeThelen    ALLOR      C2 LAR                  C6 ARO                 +6      Endgame   Small
+#note 28    JerryLerman   GN         L4 .NG                  9A ..GN                +1      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JerryLerman      14      3         7.2%            4.30           1638        0/1 (0%)
+#note MikeThelen       13      4         5.7%            4.30           1638        1/2 (50%)

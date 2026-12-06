@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles NyKpYKdsJ8c4fvWTCJmw9T
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 SatyaMahapatra Satya Mahapatra
+>MikeThelen: VIGILOR 8D VIGIL +26 26
+>SatyaMahapatra: ?EAKIER 7G lEAKIER +65 65
+>MikeThelen: ?AIOFDR L4 FOR.sAID +72 98
+#note DISFAVOR.
+>SatyaMahapatra: GIDY 11J GI.DY +22 87
+>MikeThelen: CEENNOT E2 NEOTEN.C +70 168
+>SatyaMahapatra: UI M11 .UI +8 95
+>MikeThelen: AAEMSUY D4 YUM +32 200
+>SatyaMahapatra: OLDE F2 OLDE +23 118
+>MikeThelen: QRHAAES 10K Q. +22 222
+>SatyaMahapatra: CZ 5K C.Z +28 146
+>MikeThelen: OAAHERS M3 HA.E. +41 263
+>SatyaMahapatra: BIN N2 BIN +21 167
+>MikeThelen: POTAORS O1 TOPO +41 304
+>SatyaMahapatra: WRNG 13K WR.NG +9 176
+>MikeThelen: OPENARS 6I PO +18 322
+>SatyaMahapatra: LARI 9H LAR +7 183
+>MikeThelen: AAAENRS O12 A.AR +18 340
+>SatyaMahapatra: BE 10N BE +23 206
+>MikeThelen: VDMAENS O6 DEAV. +27 367
+>SatyaMahapatra: WAXIE 15J WAXIE. +24 230
+>MikeThelen: EIOSMNS 10E SOM +18 385
+#note Nope, no NEOTENICS.
+>SatyaMahapatra: J 5C J... +11 241
+>MikeThelen: FUSEINS 5C ....S +12 397
+>SatyaMahapatra: ET C5 .ET +16 257
+>MikeThelen: AEFINUS B6 FEU +33 430
+>SatyaMahapatra: HOUSE 14F HOUSE +25 282
+>MikeThelen: LATTINS 15B LATTINS +87 517
+>MikeThelen: (RTN) +6 523
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    GIILORV    8D VIGIL                8D VIGIL               0.0%    Early     -
+#note 2     SatyaMahapat  ?AEEIKR    7G lEAKIER              7G KEA                 0.2%    Early     -
+#note 3     MikeThelen    ?ADFIOR    L4 FOR.sAID             D3 DIsFA.OR            2.0%    Early     Small
+#note 4     SatyaMahapat  DGIY      11J GI.DY                K3 DIG                 1.2%    Early     Small
+#note 5     MikeThelen    CEENNOT    E2 NEOTEN.C             E2 NEOTEN.C            0.0%    Early     -
+#note 6     SatyaMahapat  IU        M11 .UI                  2E .U                  0.2%    Early     -
+#note 7     MikeThelen    AAEMSUY    D4 YUM                  D4 YAM                 0.5%    Early     Small
+#note 8     SatyaMahapat  DELO       F2 OLDE                 F2 OLDE                0.0%    Early     -
+#note 9     MikeThelen    AAEHQRS   10K Q.                   3J HAAR                1.0%    Middle    Small
+#note 10    SatyaMahapat  CZ         5K C.Z                  5K C.Z                 0.0%    Early     -
+#note 11    MikeThelen    AAEHORS    M3 HA.E.                M3 HA.E.               0.0%    Middle    -
+#note 12    SatyaMahapat  BIN        N2 BIN                 10N BI                  0.5%    Middle    Small
+#note 13    MikeThelen    AOOPRST    O1 TOPO                 O1 TOPO                0.0%    Middle    -
+#note 14    SatyaMahapat  GNRW      13K WR.NG               13L G.RN                0.1%    Middle    -
+#note 15    MikeThelen    AENOPRS    6I PO                   6C A..N                0.3%    Middle    Small
+#note 16    SatyaMahapat  AILR       9H LAR                 O13 .AR                 0.1%    Middle    -
+#note 17    MikeThelen    AAAENRS   O12 A.AR                 G7 ..ANA               0.0%    Middle    -
+#note 18    SatyaMahapat  BE        10N BE                  10N BE                  0.0%    Middle    -
+#note 19    MikeThelen    ADEMNSV    O6 DEAV.                O6 DEAV.               0.0%    Middle    -
+#note 20    SatyaMahapat  AEIWX     15J WAXIE.               6B WA..                0.1%    Middle    -
+#note 21    MikeThelen    EIMNOSS   10E SOM                  G1 NOMS                0.0% (+7)  Middle    Small     Phony
+#note 22    SatyaMahapat  J          5C J...                 5C J...                0.0%    Middle    -         MissedChallenge
+#note 23    MikeThelen    EFINSSU    5C ....S               14E INFUSE              0.0% (+3)  EarlyPE   Small
+#note 24    SatyaMahapat  ET         C5 .ET                  C5 .ET                 0.0%    Middle    -
+#note 25    MikeThelen    AEFINSU    B6 FEU                  B6 FEU                 0.0%    EarlyPE   -
+#note 26    SatyaMahapat  EHOSU     14F HOUSE               14J OH                  0.0% (+34)  EarlyPE   Large
+#note 27    MikeThelen    AILNSTT   15B LATTINS             15B LATTINS             +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       14      7         0.3%            1.20           2100        3/3 (100%)
+#note SatyaMahapatra   13      5         0.2%            1.40           2067        -

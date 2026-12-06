@@ -1,0 +1,84 @@
+#character-encoding UTF-8
+#id io.woogles 2HbeXhCsDmJe5MRwhfW3pk
+#lexicon WOW24
+#game-type classic
+#player1 SethLipkin Seth Lipkin
+#player2 MikeThelen Mike Thelen
+>SethLipkin: EEGINRU -EU +0 0
+>MikeThelen: ABEENST 8G BE +8 8
+>SethLipkin: EGINORR H8 .RIGERON +80 80
+>MikeThelen: OSAENST 13B SENATO.S +70 78
+>SethLipkin: AACNNRR 10F CA.RN +15 95
+>MikeThelen: ADEIHHO 12A HIDE +33 111
+>SethLipkin: AAEKNRR 11J ARK +16 111
+>MikeThelen: WEMBHAO 11B WOMB +37 148
+>SethLipkin: ?AEENNR L6 gENNA.ER +74 185
+>MikeThelen: JAVSHAE 14B HA +35 183
+>SethLipkin: ACEFIIT 8J FI.ITE +27 212
+>MikeThelen: ?IAJEVS N6 JE. +26 209
+#note FINITE blocked both JIVEASS and JAVELI(NA)S.
+>SethLipkin: ACGIOSU O2 GUACO +18 230
+>MikeThelen: AO?VISA K4 VIA +13 222
+#note Missing VALONIAS.
+>SethLipkin: DEFILQS 14J QIS +44 274
+>MikeThelen: OOOAOS? -OOOO +0 222
+>SethLipkin: DDEFILU 15J IF +21 295
+>MikeThelen: DLXZ?AS N1 ZAX +53 275
+>SethLipkin: DDELRUY 13K D.Y +21 316
+>MikeThelen: TAU?DLS 1K LUT. +14 289
+>SethLipkin: DEILRUU L1 .LU +3 319
+>MikeThelen: MVP?ADS N10 PlASM +36 325
+#note Wow did this feel like a bad move. I could not believe that I couldn't find anything better than this. I was down to like 2 minutes and starting to panic a bit. M7 VIA is best.
+>SethLipkin: DEEINRU J6 DE. +18 337
+>MikeThelen: EEOLYVD O14 YE +22 347
+#note 14B HADE.
+>SethLipkin: EINOORU 2J OI. +7 344
+>MikeThelen: PIDOLVE 3G VOLE +14 361
+#note Another huge error. 3I PI is the play.
+>SethLipkin: EGNORTU H1 TR.GON +27 371
+>MikeThelen: WOLTPID A14 WO +24 385
+>SethLipkin: TEU 6F TU. +5 376
+>MikeThelen: DILPT D8 PIT... +13 398
+#note I was very happy to find this, though 14E LIPO is 5 points better.
+>SethLipkin: E F13 .E +4 380
+>SethLipkin: (DL) +6 386
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     SethLipkin    EEGINRU   (exch EU)               (exch U)                0.3%    Early     Small
+#note 2     MikeThelen    ABEENST    8G BE                   8G BE                  0.0%    Early     -
+#note 3     SethLipkin    EGINORR    H8 .RIGERON             H8 .RIGERON            0.0%    Early     -
+#note 4     MikeThelen    AENOSST   13B SENATO.S            13C SANTE.OS            0.5%    Early     Small
+#note 5     SethLipkin    AACNNRR   10F CA.RN               12C RAN                 3.1%    Early     Medium
+#note 6     MikeThelen    ADEHHIO   12A HIDE                12A HIDE                0.0%    Early     -
+#note 7     SethLipkin    AAEKNRR   11J ARK                 B10 KA..ER              7.1%    Early     Large
+#note 8     MikeThelen    ABEHMOW   11B WOMB                11B WOMB                0.0%    Early     -
+#note 9     SethLipkin    ?AEENNR    L6 gENNA.ER             L6 gENNA.ER            0.0%    Early     -
+#note 10    MikeThelen    AAEHJSV   14B HA                  14B HA                  0.0%    Middle    -
+#note 11    SethLipkin    ACEFIIT    8J FI.ITE               8J FI.ITE              0.0%    Middle    -
+#note 12    MikeThelen    ?AEIJSV    N6 JE.                  N8 .AJ                 0.8%    Middle    Small
+#note 13    SethLipkin    ACGIOSU    O2 GUACO                O2 GUACO               0.0%    Middle    -
+#note 14    MikeThelen    ?AAIOSV    K4 VIA                 15D VAlO.IAS            7.2%    Middle    Large     MissedBingo
+#note 15    SethLipkin    DEFILQS   14J QIS                 14J QIS                 0.0%    Middle    -
+#note 16    MikeThelen    ?AOOOOS   (exch OOOO)              9G O.A                 1.7%    Middle    Small
+#note 17    SethLipkin    DDEFILU   15J IF                  15G U.DID               4.3%    Middle    Medium
+#note 18    MikeThelen    ?ADLSXZ    N1 ZAX                  N1 ZAX                 0.0%    Middle    -
+#note 19    SethLipkin    DDELRUY   13K D.Y                 14B ..UL                2.7%    Middle    Small
+#note 20    MikeThelen    ?ADLSTU    1K LUT.                15A DA                  2.3%    Middle    Small
+#note 21    SethLipkin    DEILRUU    L1 .LU                 (exch DILUU)            9.0%    Middle    Large
+#note 22    MikeThelen    ?ADMPSV   N10 PlASM                M7 V.A                 23.9%   Middle    Large
+#note 23    SethLipkin    DEEINRU    J6 DE.                  J7 E.                  0.8%    Middle    Small
+#note 24    MikeThelen    DEELOVY   O14 YE                  14B ..DE                8.6%    Middle    Large
+#note 25    SethLipkin    EINOORU    2J OI.                  B9 UN....              9.1%    EarlyPE   Large
+#note 26    MikeThelen    DEILOPV    3G VOLE                 3I PI                  44.9%   EarlyPE   Large
+#note 27    SethLipkin    EGNORTU    H1 TR.GON               H1 GR.UT               18.8%   PEG       Large
+#note 28    MikeThelen    DILOPTW   A14 WO                  A14 WO                  +0      Endgame   -
+#note 29    SethLipkin    ETU        6F TU.                 14E TE                  +4      Endgame   Small
+#note 30    MikeThelen    DILPT      D8 PIT...              14E LIP.                +5      Endgame   Small
+#note 31    SethLipkin    E         F13 .E                  15H .E..                +3      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note SethLipkin       16      5         3.9%            6.00           1425        2/2 (100%)
+#note MikeThelen       15      6         6.9%            5.00           1550        1/2 (50%)

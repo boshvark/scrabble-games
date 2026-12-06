@@ -1,0 +1,71 @@
+#character-encoding UTF-8
+#id io.woogles LLTAKnvGcMtEWeFtYFpBtP
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 WilliamBarfuss William Barfuss
+>MikeThelen: PKZOOST 8D ZOOKS +56 56
+>WilliamBarfuss: MANGLE? H1 MANGLEr. +86 86
+>MikeThelen: GREWDPT 2F WR.PT +20 76
+>WilliamBarfuss: HAJE 6D HAJE. +31 117
+>WilliamBarfuss: HAJE -- -31 86
+>MikeThelen: IIRYGED 6D EYRI. +10 86
+#note F7 YOGI.
+>WilliamBarfuss: HAJE 5D HAE +29 115
+>MikeThelen: DUCSGID 5H .UCID +16 102
+#note 4B DISC.
+>WilliamBarfuss: QUOTHJ 4A QUOTH +75 190
+>MikeThelen: CETVDGS K4 C.VET +10 112
+>WilliamBarfuss: JANE 9C JANE +34 224
+>MikeThelen: FIDODGS 10B FOG +37 149
+>WilliamBarfuss: RNG B3 R.NG +9 233
+>MikeThelen: BENDDIS 2B BID +28 177
+>WilliamBarfuss: RET 11A RET +18 251
+>MikeThelen: AOUDENS A4 .UADS +50 227
+>WilliamBarfuss: TAVERNA L7 TAVERNA +77 328
+>MikeThelen: TILEEON 4K .EL +16 243
+>WilliamBarfuss: FOOL K10 FOOL +27 355
+>MikeThelen: AEEINOT A11 .EI +4 247
+>WilliamBarfuss: AL?URSE 12C ALlURES +75 430
+>MikeThelen: DSAENOT 14E DONATES +70 317
+>WilliamBarfuss: WAX 15F WAX +73 503
+>MikeThelen: YIPIIEM M13 YIP +28 345
+>WilliamBarfuss: BIINO 1C BIO +14 517
+>MikeThelen: EIMI M10 ME +15 360
+>WilliamBarfuss: IN 15M .IN +15 532
+>WilliamBarfuss: (II) +4 536
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    KOOPSTZ    8D ZOOKS                8D ZOOKS               0.0%    Early     -
+#note 2     WilliamBarfu  ?AEGLMN    H1 MANGLEr.             E4 MAnG.NEL            1.4%    Early     Small
+#note 3     MikeThelen    DEGPRTW    2F WR.PT                2F WR.PT               0.0%    Early     -
+#note 4     WilliamBarfu  AEHJ      (Pass)                   6F JE.                 13.1%   Early     Large     Phony(off)
+#note 6     MikeThelen    DEGIIRY    6D EYRI.                F7 Y.GI                5.5%    Early     Medium
+#note 7     WilliamBarfu  AEHJ       5D HAE                  E4 JA.                 1.0%    Early     Small
+#note 8     MikeThelen    CDDGISU    5H .UCID                4B DISC                4.8%    Early     Medium
+#note 9     WilliamBarfu  HJOQTU     4A QUOTH                4A QUOTH               0.0%    Early     -
+#note 10    MikeThelen    CDEGSTV    K4 C.VET                K3 EV.CT               0.7%    Early     Small
+#note 11    WilliamBarfu  AEJN       9C JANE                 9C JANE                0.0%    Early     -
+#note 12    MikeThelen    DDFGIOS   10B FOG                 10B FOG                 0.0%    Middle    -
+#note 13    WilliamBarfu  GNR        B3 R.NG                 B3 R.NG                0.0%    Middle    -
+#note 14    MikeThelen    BDDEINS    2B BID                  2B BID                 0.0%    Middle    -
+#note 15    WilliamBarfu  ERT       11A RET                  4K .ERT                0.9%    Middle    Small
+#note 16    MikeThelen    ADENOSU    A4 .UADS                A4 .UADS               0.0%    Middle    -
+#note 17    WilliamBarfu  AAENRTV    L7 TAVERNA             12B TAVERNA             4.3%    Middle    Medium
+#note 18    MikeThelen    EEILNOT    4K .EL                 A11 .EOIL               1.0%    Middle    Small
+#note 19    WilliamBarfu  FLOO      K10 FOOL                K10 FOOL                0.0%    Middle    -
+#note 20    MikeThelen    AEEINOT   A11 .EI                 12B NAOI                2.0%    Middle    Small
+#note 21    WilliamBarfu  ?AELRSU   12C ALlURES             12C SERUmAL             0.0% (+1)  Middle    Small
+#note 22    MikeThelen    ADENOST   14E DONATES             14E DONATES             0.0%    Middle    -
+#note 23    WilliamBarfu  AWX       15F WAX                 15F WAX                 0.0%    EarlyPE   -
+#note 24    MikeThelen    EIIIMPY   M13 YIP                 M13 YIP                 +0      Endgame   -
+#note 25    WilliamBarfu  BIINO      1C BIO                  1C BI                  +3      Endgame   Small
+#note 26    MikeThelen    EIIM      M10 ME                   3L ME                  +3      Endgame   Small
+#note 27    WilliamBarfu  IN        15M .IN                 13I IN...               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      7         1.3%            1.80           1975        1/1 (100%)
+#note WilliamBarfuss   13      5         1.9%            2.50           1867        3/3 (100%)

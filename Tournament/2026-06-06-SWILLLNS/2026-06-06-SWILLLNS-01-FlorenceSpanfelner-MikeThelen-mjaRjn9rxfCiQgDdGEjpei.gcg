@@ -1,0 +1,78 @@
+#character-encoding UTF-8
+#id io.woogles mjaRjn9rxfCiQgDdGEjpei
+#lexicon WOW24
+#game-type classic
+#player1 FlorenceSpanfelner Florence Spanfelner
+#player2 MikeThelen Mike Thelen
+>FlorenceSpanfelner: LIVIER 8C LIVIER +20 20
+>MikeThelen: CGIOORU C5 URO.OGIC +63 63
+>FlorenceSpanfelner: HOLT 7G HOLT +23 43
+>MikeThelen: ADINSUW 9G WAD +29 92
+>FlorenceSpanfelner: IMAGED 8J IMAGED +35 78
+>MikeThelen: OKTSINU 13C STUNK +52 144
+#note Thought it had a chance of staying, and in any case, I wanted to know about the validity of the S hook sooner rather than later.
+>MikeThelen: OKTSINU -- -52 92
+>FlorenceSpanfelner: MY 9K MY +18 96
+>MikeThelen: OKTSINU D1 KNOUT +30 122
+>FlorenceSpanfelner: ORAT 1D .ORAT +27 123
+>MikeThelen: DDIIQIS 3C I.DID +18 140
+>FlorenceSpanfelner: UB 12C .UB +14 137
+>MikeThelen: FATEQIS F10 QIS +40 180
+>FlorenceSpanfelner: OR?AINE O1 ORdAINE. +77 214
+>MikeThelen: JRHAEFT 2J HAFTE. +40 220
+>FlorenceSpanfelner: AL C5 ........AL +26 240
+>MikeThelen: FXPOSJR 3I FOX +31 251
+>FlorenceSpanfelner: PO 1K PO +23 263
+>MikeThelen: EUSPRJS 5B J..S +22 273
+#note 14A JULEPS.
+>FlorenceSpanfelner: EEEE -EEEE +0 263
+>MikeThelen: ?EEPRSU B13 PE +16 289
+#note Missed PLEASURE.
+>FlorenceSpanfelner: BY A14 BY +26 289
+>MikeThelen: ZN?ERSU 4H ZEN +33 322
+>FlorenceSpanfelner: SWEATER 15C SWEATER +106 395
+>FlorenceSpanfelner: SWEATER -- -106 289
+>MikeThelen: AGE?RSU 5H AREG +34 356
+#note Missed N7 REGAUGES, and multiple bingos on row 5.
+>FlorenceSpanfelner: SWEATER 9B W. +5 294
+>MikeThelen: ANNC?US 7L CAN. +21 377
+>FlorenceSpanfelner: EATERSL A6 ELATERS +80 374
+>MikeThelen: VIE?SUN 11F .NfUSIVE +70 447
+>MikeThelen: (TENE) +8 455
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     FlorenceSpan  EIILRV     8C LIVIER               8G VIRILE              2.4%    Early     Small
+#note 2     MikeThelen    CGIOORU    C5 URO.OGIC             C5 URO.OGIC            0.0%    Early     -
+#note 3     FlorenceSpan  HLOT       7G HOLT                 7F THO                 0.7%    Early     Small
+#note 4     MikeThelen    ADINSUW    9G WAD                  9G WADI                0.6%    Early     Small
+#note 5     FlorenceSpan  ADEGIM     8J IMAGED               8J IMAGED              0.0%    Early     -
+#note 6     MikeThelen    IKNOSTU   (Pass)                   N6 KU.                 21.2%   Early     Large     Phony(off)
+#note 8     FlorenceSpan  MY         9K MY                   9K MY                  0.0%    Early     -
+#note 9     MikeThelen    IKNOSTU    D1 KNOUT                D1 KNOUT               0.0%    Early     -
+#note 10    FlorenceSpan  AORT       1D .ORAT                1D .ORAT               0.0%    Early     -
+#note 11    MikeThelen    DDIIIQS    3C I.DID               10E QIS                 1.7%    Middle    Small
+#note 12    FlorenceSpan  BU        12C .UB                 12C .UB                 0.0%    Middle    -
+#note 13    MikeThelen    AEFIQST   F10 QIS                 F10 QIS                 0.0%    Middle    -
+#note 14    FlorenceSpan  ?AEINOR    O1 ORdAINE.             O8 .EbONAIR            0.2%    Middle    -
+#note 15    MikeThelen    AEFHJRT    2J HAFTE.               2J HAFTE.              0.0%    Middle    -
+#note 16    FlorenceSpan  AL         C5 ........AL           C5 ........AL          0.0%    Middle    -
+#note 17    MikeThelen    FJOPRSX    3I FOX                  4F FOX                 1.3%    Middle    Small
+#note 18    FlorenceSpan  OP         1K PO                   1J OP                  0.8%    Middle    Small
+#note 19    MikeThelen    EJPRSSU    5B J..S                14A JU.EPS              11.5%   Middle    Large
+#note 20    FlorenceSpan  EEEE      (exch EEEE)             (exch EEEE)             0.0%    Middle    -
+#note 21    MikeThelen    ?EEPRSU   B13 PE                  14B P.EaSURE            1.6%    Middle    Small     MissedBingo
+#note 22    FlorenceSpan  BY        A14 BY                  A14 BY                  0.0%    Middle    -
+#note 23    MikeThelen    ?ENRSUZ    4H ZEN                 10L SEZ                 5.7%    Middle    Medium
+#note 24    FlorenceSpan  AEERSTW   (Pass)                   5G TAWER               24.1%   Middle    Large     Phony(off)
+#note 26    MikeThelen    ?AEGRSU    5H AREG                 N7 R.GAUgES            13.4% (+15)  Middle    Small     MissedBingo
+#note 27    FlorenceSpan  AEERSTW    9B W.                   B5 .EW                 18.5%   Middle    Large
+#note 28    MikeThelen    ?ACNNSU    7L CAN.                E12 .UN                 2.8%    EarlyPE   Small
+#note 29    FlorenceSpan  AEELRST    A6 ELATERS             E11 A.LE                10.5%   EarlyPE   Large
+#note 30    MikeThelen    ?EINSUV   11F .NfUSIVE            11F .NfUSIVE            +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note FlorenceSpanfelner  14      7         4.1%            3.60           1720        1/1 (100%)
+#note MikeThelen       14      5         4.6%            3.70           1710        2/4 (50%)

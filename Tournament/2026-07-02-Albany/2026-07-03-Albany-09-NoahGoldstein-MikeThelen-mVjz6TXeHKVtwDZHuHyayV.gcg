@@ -1,0 +1,75 @@
+#character-encoding UTF-8
+#id io.woogles mVjz6TXeHKVtwDZHuHyayV
+#lexicon WOW24
+#game-type classic
+#player1 NoahGoldstein Noah Goldstein
+#player2 MikeThelen Mike Thelen
+>NoahGoldstein: MOURN 8D MOURN +20 20
+>MikeThelen: CDEILNT F6 CL.ED +18 18
+>NoahGoldstein: WIR 9C WIR. +17 37
+>MikeThelen: HOIRINT C9 .HORT +22 40
+>NoahGoldstein: VIEXA 12A VI.EX +38 75
+>NoahGoldstein: VIEXA -- -38 37
+>MikeThelen: QVENIIN -IINQV +0 40
+#note 12C GIVEN is worth playing.
+>NoahGoldstein: AEIVX 12A VA.IX +38 75
+>MikeThelen: ?AGOLEN H8 .ONGLArE +77 117
+>NoahGoldstein: DME 11B D.ME +39 114
+>MikeThelen: ADEEPRS 15B RAPESE.D +64 181
+>NoahGoldstein: NN 13G N.N +5 119
+>MikeThelen: AACEITT J12 CAT +11 192
+>NoahGoldstein: BAL 7C BAL. +17 136
+>MikeThelen: NSHAEIT 6F .HANTIES +65 257
+>NoahGoldstein: IENITES M6 .IENITES +70 206
+>MikeThelen: IIYEBWK 8L W.EK +45 302
+>NoahGoldstein: ZEES 5H ZEES +45 251
+>MikeThelen: ?APBIIY L12 YIP +28 330
+>NoahGoldstein: AGFT A14 AG +48 299
+>NoahGoldstein: AGFT -- -48 251
+>MikeThelen: TOY?BAI O4 BATI. +14 344
+>NoahGoldstein: FATG N10 FAT +35 286
+>MikeThelen: AIRL?OY H1 cORY.. +63 407
+>NoahGoldstein: JUI F13 JU. +24 310
+>MikeThelen: GURUAIL O12 IGLU +26 433
+>NoahGoldstein: OGI L8 .OG +16 326
+>MikeThelen: FOODAUR I9 FOO +24 457
+>NoahGoldstein: OEIVQ 3F VI.EO +10 336
+>MikeThelen: ADRU 2J DURA +16 473
+>MikeThelen: (Q) +20 493
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     NoahGoldstei  MNORU     8D MOURN                8D MOURN                0.0%    Early     -
+#note 2     MikeThelen    CDEILNT   F6 CL.ED                F6 CL.ED                0.0%    Early     -
+#note 3     NoahGoldstei  IRW       9C WIR.                 9C WIR.                 0.0%    Early     -
+#note 4     MikeThelen    HIINORT   C9 .HORT                C9 .ITHIN               1.0%    Early     Small
+#note 5     NoahGoldstei  AEIVX     (Pass)                  12A VA.IX               13.4%   Early     Large     Phony(off)
+#note 7     MikeThelen    EIINNQV   (exch IINQV)            12C .IVEN               5.3%    Early     Medium
+#note 8     NoahGoldstei  AEIVX     12A VA.IX               12A VA.IX               0.0%    Early     -
+#note 9     MikeThelen    ?AEGLNO   H8 .ONGLArE             H8 .ONLEGAl             0.7%    Early     Small
+#note 10    NoahGoldstei  DEM       11B D.ME                11B D.ME                0.0%    Early     -
+#note 11    MikeThelen    ADEEPRS   15B RAPESE.D            12G P.EADERS            1.0%    Early     Small
+#note 12    NoahGoldstei  NN        13G N.N                 13G N.N                 0.0%    Early     -
+#note 13    MikeThelen    AACEITT   J12 CAT                 11G A.ITATE             2.3%    Middle    Small
+#note 14    NoahGoldstei  ABL       7C BAL.                 7C BAL.                 0.0%    Middle    -
+#note 15    MikeThelen    AEHINST   6F .HANTIES             6F .HANTIES             0.0%    Middle    -
+#note 16    NoahGoldstei  EEIINST   M6 .IENITES             M6 .IENITES             0.0%    Middle    -
+#note 17    MikeThelen    BEIIKWY   8L W.EK                 L8 WIKI                 1.2%    Middle    Small
+#note 18    NoahGoldstei  EESZ      5H ZEES                 5H ZEES                 0.0%    Middle    -
+#note 19    MikeThelen    ?ABIIPY   L12 YIP                 L10 BAY                 0.0%    Middle    -
+#note 20    NoahGoldstei  AFGT      (Pass)                  N10 FAT                 4.1%    Middle    Medium    Phony(off)
+#note 22    MikeThelen    ?ABIOTY   O4 BATI.                14D OBI                 0.2% (+11)  Middle    Small
+#note 23    NoahGoldstei  AFGT      N10 FAT                 N10 FAT                 0.0%    Middle    -
+#note 24    MikeThelen    ?AILORY   H1 cORY..               H1 cORY..               0.0%    Middle    -
+#note 25    NoahGoldstei  IJU       F13 JU.                 F13 JU.                 0.0%    Middle    -
+#note 26    MikeThelen    AGILRUU   O12 IGLU                O12 IGLU                0.0%    EarlyPE   -
+#note 27    NoahGoldstei  GIO       L8 .OG                  L8 .OG                  0.0%    EarlyPE   -
+#note 28    MikeThelen    ADFOORU   I9 FOO                  I9 FOO                  +0      Endgame   -
+#note 29    NoahGoldstei  EIOQV     3F VI.EO                3E VIE.                 +7      Endgame   Small
+#note 30    MikeThelen    ADRU      2J DURA                 2J DA                   +9      Endgame   Medium
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note NoahGoldstein    14      11        1.3%            1.70           2000        1/1 (100%)
+#note MikeThelen       14      5         1.0%            2.20           1912        3/3 (100%)

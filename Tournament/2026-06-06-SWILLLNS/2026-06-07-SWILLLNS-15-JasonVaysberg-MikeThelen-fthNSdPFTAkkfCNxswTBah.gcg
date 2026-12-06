@@ -1,0 +1,71 @@
+#character-encoding UTF-8
+#id io.woogles fthNSdPFTAkkfCNxswTBah
+#lexicon WOW24
+#game-type classic
+#player1 JasonVaysberg Jason Vaysberg
+#player2 MikeThelen Mike Thelen
+>JasonVaysberg: IIIIII -IIIIII +0 0
+>MikeThelen: JAHESST 8D HAJES +38 38
+>JasonVaysberg: LUMBR E4 LUMB.R +20 20
+>MikeThelen: EECIMTS 6C ME.ETICS +68 106
+>JasonVaysberg: AZAN D8 .AZAN +36 56
+>MikeThelen: ?QEEEER F8 .EE +15 121
+>JasonVaysberg: PALY C3 PAL.Y +32 88
+>MikeThelen: VI?QEER H5 Q. +11 132
+>JasonVaysberg: BORD 11B BO.RD +28 116
+>MikeThelen: ?IEEIRV J2 dERI.IVE +60 192
+>JasonVaysberg: WANION A10 WANION +39 155
+>MikeThelen: EEIIORT D3 OI +14 206
+>JasonVaysberg: GORITAS 2G GOR.ITAS +66 221
+>MikeThelen: FOEEIRT 1M FOE +25 231
+>JasonVaysberg: LCON M1 ..LCON +22 243
+>MikeThelen: UEYRITE 1H YE +32 263
+>JasonVaysberg: DEPAINT K9 DEPAINT +73 316
+>MikeThelen: OUEIRTU 4I U.EI. +14 277
+#note 14I RUNOUT.
+>JasonVaysberg: FIX 15H FIX. +42 358
+>MikeThelen: VANTROU B2 TAV +24 301
+>JasonVaysberg: GG 13K .GG +10 368
+>MikeThelen: DSWOUNR 3F DOW +21 322
+#note I9 WUD. I was keeping URS for FIXTURES if I get the E.
+>JasonVaysberg: K 14A .K +12 380
+>MikeThelen: DOENRSU N6 ENDUROS +66 388
+#note SOUNDER wins +25% over ENDUROS. I went back and forth between the various bingos and didn't fully consider the merits of SOUNDER and the drawback of ENDUROS allowing the huge H comeback. I was also considering FIXTURES in my thought process, but this scores less and seemed very likely to lose.
+>JasonVaysberg: ?AULHRT O11 sHART +43 423
+>MikeThelen: T 5J .T +8 396
+>MikeThelen: (LU) +4 400
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JasonVaysber  IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 2     MikeThelen    AEHJSST    8D HAJES                8G HAJ                 0.0%    Early     -
+#note 3     JasonVaysber  BLMRU      E4 LUMB.R               7G BURL                1.3%    Early     Small
+#note 4     MikeThelen    CEEIMST    6C ME.ETICS             6C ME.ETICS            0.0%    Early     -
+#note 5     JasonVaysber  AANZ       D8 .AZAN                D8 .AZAN               0.0%    Early     -
+#note 6     MikeThelen    ?EEEEQR    F8 .EE                  F8 .EE                 0.0%    Early     -
+#note 7     JasonVaysber  ALPY       C3 PAL.Y                C3 PAL.Y               0.0%    Early     -
+#note 8     MikeThelen    ?EEIQRV    H5 Q.                   D2 QI                  0.6%    Early     Small
+#note 9     JasonVaysber  BDOR      11B BO.RD               11C B.RD                0.4%    Early     Small
+#note 10    MikeThelen    ?EEIIRV    J2 dERI.IVE             I4 VI.E                0.9%    Early     Small
+#note 11    JasonVaysber  AINNOW    A10 WANION              A10 WANION              0.0%    Middle    -
+#note 12    MikeThelen    EEIIORT    D3 OI                   D3 OI                  0.0%    Middle    -
+#note 13    JasonVaysber  AGIORST    2G GOR.ITAS             2G GOR.ITAS            0.0%    Middle    -
+#note 14    MikeThelen    EEFIORT    1M FOE                  1M FOE                 0.0%    Middle    -
+#note 15    JasonVaysber  CLNO       M1 ..LCON               M1 ..LCON              0.0%    Middle    -
+#note 16    MikeThelen    EEIRTUY    1H YE                   1H YE                  0.0%    Middle    -
+#note 17    JasonVaysber  ADEINPT    K9 DEPAINT              I9 PAINTED             0.3%    Middle    Small
+#note 18    MikeThelen    EIORTUU    4I U.EI.               14I RU.OUT              6.7%    Middle    Medium
+#note 19    JasonVaysber  FIX       15H FIX.                L10 FIX                 0.4%    Middle    Small
+#note 20    MikeThelen    ANORTUV    B2 TAV                 J13 TU.                 0.7%    Middle    Small
+#note 21    JasonVaysber  GG        13K .GG                 13A .GG                 0.3%    Middle    Small
+#note 22    MikeThelen    DNORSUW    3F DOW                  I9 WUD                 6.5%    EarlyPE   Medium
+#note 23    JasonVaysber  K         14A .K                  14A .K                  0.0%    Middle    -
+#note 24    MikeThelen    DENORSU    N6 ENDUROS              N5 SOUNDER             25.0%   PEG       Large
+#note 25    JasonVaysber  ?AHLRTU   O11 sHART               O11 RHyTA               +1      Endgame   Small
+#note 26    MikeThelen    T          5J .T                   5J .T                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JasonVaysberg    13      7         0.2%            1.20           2100        2/2 (100%)
+#note MikeThelen       13      6         3.4%            2.60           1850        2/2 (100%)

@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles Lsp4QaFASUjnYHbqrJpWEd
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoshuaPepper Joshua Pepper
+>MikeThelen: HUNAINS 8G HUN +12 12
+>JoshuaPepper: ALLIACE I3 ALLIA.CE +65 65
+>MikeThelen: TOOAINS 4G SO.ATION +68 80
+>JoshuaPepper: URAE K1 URA.E +10 75
+>MikeThelen: GUDWIKS 1H KUD. +27 107
+>JoshuaPepper: ZOR 6F ZOR. +33 108
+>MikeThelen: BANWIGS J10 WAB +29 136
+>JoshuaPepper: PETERED K7 PETERED +84 192
+>MikeThelen: ENTGINS O1 TENSING +87 223
+#note If I just notice and play NESTING, I will avoid having to remember whether the bingo takes an S.
+>JoshuaPepper: QIS 8M QIS +63 255
+#note When I played TENSING, I kind of thought it took an S. Sadly it does not, and I fail to challenge.
+>MikeThelen: ALPOORY L10 ROYAL +45 268
+>JoshuaPepper: CINE??T 15G CINEasT +79 334
+>MikeThelen: IEOSVPO 3C POOVE +25 293
+#note N13 OPE. Another missed hook, and a nice setup for the last S, which I have.
+>JoshuaPepper: BX D2 B.X +24 358
+>MikeThelen: AIIWYIS M13 WI. +28 321
+>JoshuaPepper: HAND N11 HAND +32 390
+>MikeThelen: FTAIISY N1 AYI. +28 349
+#note 14I IF.
+>JoshuaPepper: JLE M3 J.LE +42 432
+>MikeThelen: GEMSIFT 14I IF +28 377
+#note Macondo likes GIF, but I wanted to open the hook for S or -EST.
+>JoshuaPepper: UR E3 .UR +15 447
+>MikeThelen: VEGEMST O10 VEG +19 396
+>JoshuaPepper: FORGED 13D FORGED +21 468
+>MikeThelen: STOMATE E8 TOMAT.ES +70 466
+>MikeThelen: (IM) +8 474
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AHINNSU   8G HUN                  8G HUN                  0.0%    Early     -
+#note 2     JoshuaPepper  AACEILL   I3 ALLIA.CE             I7 A.CILLAE             0.7%    Early     Small
+#note 3     MikeThelen    AINOOST   4G SO.ATION             4G SO.ATION             0.0%    Early     -
+#note 4     JoshuaPepper  AERU      K1 URA.E                G4 .URA.                0.9%    Early     Small
+#note 5     MikeThelen    DGIKSUW   1H KUD.                 H1 KUD.                 0.7%    Early     Small
+#note 6     JoshuaPepper  ORZ       6F ZOR.                 6F ZOR.                 0.0%    Early     -
+#note 7     MikeThelen    ABGINSW   J10 WAB                 J10 WAB                 0.0%    Early     -
+#note 8     JoshuaPepper  DEEEPRT   K7 PETERED              K7 PETERED              0.0%    Early     -
+#note 9     MikeThelen    EGINNST   O1 TENSING              O1 TENSING              0.0%    Middle    -
+#note 10    JoshuaPepper  IQS       8M QIS                  8M QIS                  0.0%    Middle    -         Phony
+#note 11    MikeThelen    ALOOPRY   L10 ROYAL               L10 ROYAL               0.0%    Middle    -         MissedChallenge
+#note 12    JoshuaPepper  ??CEINT   15G CINEasT             15F ClIENTs             0.1%    Middle    -
+#note 13    MikeThelen    EIOOPSV   3C POOVE                N13 OPE                 7.5%    Middle    Large
+#note 14    JoshuaPepper  BX        D2 B.X                  D2 B.X                  0.0%    Middle    -
+#note 15    MikeThelen    AIIISWY   M13 WI.                 3M YI.                  1.8%    Middle    Small
+#note 16    JoshuaPepper  ADHN      N11 HAND                N11 HAND                0.0%    Middle    -
+#note 17    MikeThelen    AFIISTY   N1 AYI.                 14I IF                  3.4%    Middle    Medium
+#note 18    JoshuaPepper  EJL       M3 J.LE                 M3 J.LE                 0.0%    Middle    -
+#note 19    MikeThelen    EFGIMST   14I IF                  14H GIF                 6.5%    Middle    Medium
+#note 20    JoshuaPepper  RU        E3 .UR                  E3 .UR                  0.0%    Middle    -
+#note 21    MikeThelen    EEGMSTV   O10 VEG                 O10 VEG                 0.0%    EarlyPE   -
+#note 22    JoshuaPepper  DEFGOR    13D FORGED              14H G..                 33.4% (+8)  EarlyPE   Medium
+#note 23    MikeThelen    AEMOSTT   E8 TOMAT.ES             E8 TOMAT.ES             +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      7         1.8%            2.40           1883        3/3 (100%)
+#note JoshuaPepper     11      7         3.2%            0.90           2138        3/3 (100%)

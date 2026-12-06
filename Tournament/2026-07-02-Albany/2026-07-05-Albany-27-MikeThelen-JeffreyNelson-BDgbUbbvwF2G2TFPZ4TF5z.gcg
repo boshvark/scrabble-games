@@ -1,0 +1,83 @@
+#character-encoding UTF-8
+#id io.woogles BDgbUbbvwF2G2TFPZ4TF5z
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JeffreyNelson Jeffrey Nelson
+>MikeThelen: ADEFGXS 8D FADGE +28 28
+>JeffreyNelson: OK 7D OK +17 17
+>MikeThelen: ?IIIISX -III +0 28
+>JeffreyNelson: UM F8 .UM +12 29
+>MikeThelen: EAS?XIS 11E tAXISES +109 137
+>JeffreyNelson: MU 10J MU +22 51
+>MikeThelen: ACDHUTY C3 DUCHY +50 187
+>JeffreyNelson: III -III +0 51
+>MikeThelen: BEIOWAT 12J WEB +27 214
+>JeffreyNelson: SIN 12F SIN +24 75
+>MikeThelen: EORIOTA 6C .OO +19 233
+>JeffreyNelson: VARLRNS H11 ..VAR +24 99
+>MikeThelen: PEATIER 7H PEATIER +65 298
+>JeffreyNelson: LOOONRS 6G LOO +10 109
+>MikeThelen: ?ADEFTT 3C .eFATTED +64 362
+#note 5I FLATTED.
+>JeffreyNelson: ZO 14F ZO. +32 141
+>MikeThelen: JIIGGLT M2 JIGGL. +30 392
+>JeffreyNelson: LOR 4A LO.R +12 153
+>MikeThelen: AEITUIT A1 TUI.E +15 407
+>JeffreyNelson: SEH H1 SE.H +33 186
+>JeffreyNelson: SEH -- -33 153
+>MikeThelen: IRNTAIT 4F TAIN +14 421
+#note Missing IRRITANT. I think maybe I looked for a bingo for two seconds with this rack, and needed to look more closely.
+>JeffreyNelson: EH 2E EH +32 185
+>MikeThelen: TROPINV 1F TROPIN +31 452
+>JeffreyNelson: WVY -VWY +0 185
+>MikeThelen: AABCDQV K5 QA. +24 476
+>JeffreyNelson: Y 2D Y.. +14 199
+>MikeThelen: WEABCDV 8M DEV +40 516
+>JeffreyNelson: INLIERS 2M .IN +20 219
+>MikeThelen: ANEABCW O1 A.EW +33 549
+>JeffreyNelson: REILSEN 13K REI +14 233
+>MikeThelen: BRNCA 15E CAR. +19 568
+>JeffreyNelson: ELNS N11 LENS +12 245
+>JeffreyNelson: (BN) +8 253
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ADEFGSX    8D FADGE                8D FAXED               2.5%    Early     Small
+#note 2     JeffreyNelso  KO         7D OK                   7D OK                  0.0%    Early     -
+#note 3     MikeThelen    ?IIIISX   (exch III)              (exch III)              0.0%    Early     -
+#note 4     JeffreyNelso  MU         F8 .UM                  7H MU                  0.3%    Early     Small
+#note 5     MikeThelen    ?AEISSX   11E tAXISES             11E tAXISES             0.0%    Early     -
+#note 6     JeffreyNelso  MU        10J MU                  10I UM                  0.0%    Early     -
+#note 7     MikeThelen    ACDHTUY    C3 DUCHY                C3 DUCHY               0.0%    Early     -
+#note 8     JeffreyNelso  III       (exch III)              (exch III)              0.0%    Early     -
+#note 9     MikeThelen    ABEIOTW   12J WEB                 H10 T.BIAE              0.8%    Early     Small
+#note 10    JeffreyNelso  INS       12F SIN                 12F SIN                 0.0%    Early     -
+#note 11    MikeThelen    AEIOORT    6C .OO                  6C .OOTIER             0.0%    Early     -
+#note 12    JeffreyNelso  ALNRRSV   H11 ..VAR               H11 ..VAR               0.0%    Early     -
+#note 13    MikeThelen    AEEIPRT    7H PEATIER              7H PEATIER             0.0%    Early     -
+#note 14    JeffreyNelso  LNOOORS    6G LOO                  D1 LOON                0.2%    Middle    -
+#note 15    MikeThelen    ?ADEFTT    3C .eFATTED             5I FlATTED             0.1% (+17)  Middle    Medium
+#note 16    JeffreyNelso  OZ        14F ZO.                  F2 Z.                  0.0%    Middle    -
+#note 17    MikeThelen    GGIIJLT    M2 JIGGL.               M2 JIGGL.              0.0%    Middle    -
+#note 18    JeffreyNelso  LOR        4A LO.R                 N1 LO                  0.0% (+11)  Middle    Small
+#note 19    MikeThelen    AEIITTU    A1 TUI.E                A1 TUI.E               0.0%    Middle    -
+#note 20    JeffreyNelso  EHS       (Pass)                   2E EH                  0.0% (+15)  Middle    Small     Phony(off)
+#note 22    MikeThelen    AIINRTT    4F TAIN                 N6 I.RITANT            0.0% (+46)  Middle    Large     MissedBingo
+#note 23    JeffreyNelso  EH         2E EH                   2F HE                  0.0% (+3)  Middle    Small
+#note 24    MikeThelen    INOPRTV    1F TROPIN               1F TROPIN              0.0%    Middle    -
+#note 25    JeffreyNelso  VWY       (exch VWY)               L7 .VY                 0.0% (+23)  Middle    Medium
+#note 26    MikeThelen    AABCDQV    K5 QA.                  K5 QA.                 0.0%    Middle    -
+#note 27    JeffreyNelso  Y          2D Y..                  2D Y..                 0.0%    Middle    -
+#note 28    MikeThelen    ABCDEVW    8M DEV                  8M DEW                 0.0% (+2)  EarlyPE   Small
+#note 29    JeffreyNelso  EIILNRS    2M .IN                  2M .IN                 0.0%    EarlyPE   -
+#note 30    MikeThelen    AABCENW    O1 A.EW                 O1 A.EW                0.0%    PEG       -
+#note 31    JeffreyNelso  EEILNRS   13K REI                  6K .L.EE               +6      Endgame   Small
+#note 32    MikeThelen    ABCNR     15E CAR.                N11 BANC                +2      Endgame   Small
+#note 33    JeffreyNelso  ELNS      N11 LENS                N11 LENS                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       16      9         0.2%            2.30           1900        3/4 (75%)
+#note JeffreyNelson    16      7         0.0%            1.50           2050        -

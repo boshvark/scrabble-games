@@ -1,0 +1,79 @@
+#character-encoding UTF-8
+#id io.woogles Md3Ps6A8oisq3nRYXu5q2z
+#lexicon NWL23
+#game-type classic
+#player1 MikeBaron Mike Baron
+#player2 MikeThelen Mike Thelen
+>MikeBaron: II -II +0 0
+>MikeThelen: ACEGIUR 8D CAURI +20 20
+>MikeBaron: SNACKED 7H SNACKED +68 68
+>MikeThelen: IIINRGE L4 REI.I +20 40
+>MikeBaron: BIONI D3 BIONI. +20 88
+>MikeThelen: OEUSGIN N7 .UO +4 44
+>MikeBaron: BEVL 5I BEV.L +20 108
+>MikeThelen: LRGIENS O9 SLINGER +79 123
+>MikeBaron: FAH C2 FAH +31 139
+>MikeThelen: QAMEDOR 7C Q. +21 144
+>MikeBaron: YO E5 YO +22 161
+>MikeThelen: DADEMOR B2 ODA +30 174
+>MikeBaron: OTSERVE F7 O.TSERVE +65 226
+>MikeThelen: TOYDERM 15F DOTY +37 211
+#note I held OUTSERVE for a while and really wanted to get rid of it so I could play UDOMETRY. Alas, it had to stay.
+>MikeBaron: NOTATE M9 NOTATE +18 244
+>MikeThelen: ADINMER 11E M.ANDER +40 251
+>MikeBaron: JEP J10 J.EP +29 273
+>MikeThelen: AAEGHWI N13 AWA +30 281
+#note L12 HAW scores 5 more and is +3 win%.
+>MikeBaron: LEPSX? H7 ..X +10 283
+>MikeThelen: GEIGEIH 14B GIGH. +20 301
+>MikeBaron: PELTNS? B8 PELTiN.S +62 345
+>MikeBaron: PELTNS? -- -62 283
+#note Only PESTLING in NWL. But PELTINGS#!
+>MikeThelen: FRIZEEI 15A RIF +26 327
+#note 12A FRIZER.
+>MikeBaron: PELTNS? N2 PENS +29 312
+#note This play was misscored as 29 instead of 23.
+>MikeThelen: MWLEEIZ O1 WILE +33 360
+>MikeBaron: ??UUALT A4 mUTUALs +71 383
+>MikeBaron: ??UUALT -- -71 312
+>MikeThelen: OEZTM 12L Z. +22 382
+>MikeBaron: ??UUALT 12A UvULA. +16 328
+>MikeThelen: EMOT J1 EMOT. +13 395
+>MikeThelen: (?T) +2 397
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeBaron     II        (exch II)               (exch II)               0.0%    Early     -
+#note 2     MikeThelen    ACEGIRU   8D CAURI                8E GUAC                 0.2%    Early     -
+#note 3     MikeBaron     ACDEKNS   7H SNACKED              I8 SNACKED              2.5%    Early     Small
+#note 4     MikeThelen    EGIIINR   L4 REI.I                L4 REI.I                0.0%    Early     -
+#note 5     MikeBaron     BIINO     D3 BIONI.               D3 BIONI.               0.0%    Early     -
+#note 6     MikeThelen    EGINOSU   N7 .UO                  4J OU.                  0.3%    Early     Small
+#note 7     MikeBaron     BELV      5I BEV.L                5I BEV.L                0.0%    Early     -
+#note 8     MikeThelen    EGILNRS   O9 SLINGER              O9 SLINGER              0.0%    Early     -
+#note 9     MikeBaron     AFH       C2 FAH                  C2 FAH                  0.0%    Early     -
+#note 10    MikeThelen    ADEMOQR   7C Q.                   7C Q.                   0.0%    Middle    -
+#note 11    MikeBaron     OY        E5 YO                   N14 YO                  0.5%    Early     Small
+#note 12    MikeThelen    ADDEMOR   B2 ODA                  B1 MOD                  0.6%    Middle    Small
+#note 13    MikeBaron     EEORSTV   F7 O.TSERVE             K7 .OVETERS             8.6%    Middle    Large
+#note 14    MikeThelen    DEMORTY   15F DOTY                15F DORMY               1.9%    Middle    Small
+#note 15    MikeBaron     AENOTT    M9 NOTATE               M9 NATTO                1.1%    Middle    Small
+#note 16    MikeThelen    ADEIMNR   11E M.ANDER             11E D.MINER             3.0%    Middle    Medium
+#note 17    MikeBaron     EJP       J10 J.EP                J10 J.EP                0.0%    Middle    -
+#note 18    MikeThelen    AAEGHIW   N13 AWA                 L12 HAW                 3.4%    Middle    Medium
+#note 19    MikeBaron     ?ELPSX    H7 ..X                  14B PLEX.S              14.5%   Middle    Large
+#note 20    MikeThelen    EEGGHII   14B GIGH.               14B GIGH.               0.0%    Middle    -
+#note 21    MikeBaron     ?ELNPST   (Pass)                  C10 LEPT.N              18.6%   Middle    Large     Phony(off)
+#note 23    MikeThelen    EEFIIRZ   15A RIF                 12C FRE.E               29.2%   Middle    Large
+#note 24    MikeBaron     ?ELNPST   N2 PENS                 J2 TEL.                 35.7%   EarlyPE   Large
+#note 25    MikeThelen    EEILMWZ   O1 WILE                 O1 MEW                  10.8% (+7)  EarlyPE   Small
+#note 26    MikeBaron     ??ALTUU   (Pass)                  I3 TA.U.s               +39     Endgame   Large     Phony(off)
+#note 28    MikeThelen    EMOTZ     12L Z.                  C11 MOT..               +1      Endgame   Small
+#note 29    MikeBaron     ??ALTUU   12A UvULA.              12A UvULA.s             +1      Endgame   Small
+#note 30    MikeThelen    EMOT      J1 EMOT.                J1 EMOT.                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeBaron        14      5         6.8%            5.80           1450        2/2 (100%)
+#note MikeThelen       14      5         4.1%            3.00           1788        1/1 (100%)

@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f3d87eafad59b011000005
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 benjamin Benjamin Bloom
+#player2 boshvark Mike Thelen
+>benjamin: AEJN 8G JEAN +22 22
+>boshvark: BILOORV H2 BOILOV.R +64 64
+>benjamin: APU G8 .AUP +17 39
+>boshvark: ABEHRTY 5G B.ATHERY +82 146
+#note Oops, no good. TYPEBAR is a double double.
+>benjamin: COW I1 COW +25 64
+>boshvark: AEIOPTX H11 EXPAT +70 216
+>benjamin: ACEFRT M2 REC.AFT +32 96
+>benjamin: ACEFRT -- -32 64
+#note I held this for a while, and finally landed on relative certainty that it is only CRAFTER and REFRACT, and I have incorrectly guessed RECRAFT* enough times to know that.
+>boshvark: AIIIOSZ M3 ZO.I +26 242
+>benjamin: ACEFRT N1 TEAR. +29 93
+>boshvark: ?AGIISS 1L GI.S +21 263
+#note 15B IMAGISTS is the bingo. But GITS is not far behind. Almost everything is 99% to win.
+>benjamin: CEFGINR 14E REF.CING +68 161
+>boshvark: ??AIISU -UI +0 263
+#note I looked for a bingo here for several minutes. Instead of exchanging UI, I can play AI at I11 and score 16 points.
+>benjamin: MW 4L W..M +34 195
+>boshvark: ??ADINS L7 DeAShIN. +64 327
+#note Not the highest scoring bingo, but I had spent so much time looking for something better and was down to 6 minutes. I also misscored this as 64 instead of 66.
+>benjamin: LMNOT F10 MOLT.N +29 224
+>boshvark: EEGORSS E8 EGER +27 354
+>benjamin: FIKN 8A KNIF. +48 272
+>boshvark: DNOQSSU 10L .UQ +32 386
+>benjamin: ARTU N10 .UART +28 300
+>boshvark: DEINOSS A4 DOES.INS +65 451
+>benjamin: EOTUY 15M YET +33 333
+>boshvark: AAEEIOV 4A .EAVE +18 469
+>benjamin: DEILLOU 15A DULLE. +26 359
+#note I really did not like this, but thought it might be a 6 that I haven't reviewed yet. Not worth losing a turn when I have a 30 point play coming up.
+>boshvark: ADHIO B4 .DH +31 500
+#note Turns out I had a 41-point play coming up, HONDA. Missed it. Super low on time.
+>benjamin: IO 6J OI +13 372
+>benjamin: (AIO) +6 378

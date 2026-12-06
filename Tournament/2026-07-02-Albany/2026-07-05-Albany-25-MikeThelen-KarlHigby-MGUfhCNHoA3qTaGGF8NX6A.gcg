@@ -1,0 +1,66 @@
+#character-encoding UTF-8
+#id io.woogles MGUfhCNHoA3qTaGGF8NX6A
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 KarlHigby Karl Higby
+>MikeThelen: LTVINIC 8D VINIC +28 28
+>KarlHigby: DDIIITT F8 .ITID +8 8
+>MikeThelen: PEIUTLT E11 PIT +21 49
+>KarlHigby: ISTERNA H8 .ISTERNA +83 91
+>MikeThelen: INRLUET 15A RETINUL. +77 126
+>KarlHigby: ANE I11 ANE +11 102
+>MikeThelen: CAGOLRY 14B YAG +29 155
+>KarlHigby: TAE 13A TAE +18 120
+>MikeThelen: ?OLCLOR J5 CRiOLLO +65 220
+>KarlHigby: TSARENA D3 TSARE.NA +72 192
+>MikeThelen: AOPUWYZ A8 PAYOU. +36 256
+>KarlHigby: LOWEERS 6F LOWE.ERS +63 255
+>KarlHigby: LOWEERS -- -63 192
+>MikeThelen: HAIMUWZ B6 WHIM +28 284
+>KarlHigby: EELORSW A4 WOE +15 207
+>MikeThelen: ?BOVAUZ C2 VAU +18 302
+>KarlHigby: LERSNBS 5C S.BLE +21 228
+>MikeThelen: HOD?BOZ H1 BOZOs +55 357
+>KarlHigby: JNKRS 7I J.NK +22 250
+>MikeThelen: DDDEEFH 1H .EDDED +12 369
+>KarlHigby: GORSIER M4 GORSIER +76 326
+>MikeThelen: QOFGXFH F3 FO.X +30 399
+#note 2L FOX scores more with the same letters and doesn't set up FUZEE.
+>KarlHigby: AEEMU G7 A. +3 329
+>MikeThelen: GQHF 3B Q.. +12 411
+>KarlHigby: EEMU 2K EMEU +22 351
+>KarlHigby: (FGH) +20 371
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    CIILNTV    8D VINIC                8D CIVIL               0.0%    Early     -
+#note 2     KarlHigby     DDIIITT    F8 .ITID                F6 DI.T                0.7%    Early     Small
+#note 3     MikeThelen    EILPTTU   E11 PIT                 12A PUTTE.              2.9%    Early     Small
+#note 4     KarlHigby     AEINRST    H8 .ISTERNA             H8 .ISTERNA            0.0%    Early     -
+#note 5     MikeThelen    EILNRTU   15A RETINUL.            15A RETINUL.            0.0%    Early     -
+#note 6     KarlHigby     AEN       I11 ANE                 14A ANE                 1.2%    Early     Small
+#note 7     MikeThelen    ACGLORY   14B YAG                 14B YAG                 0.0%    Early     -
+#note 8     KarlHigby     AET       13A TAE                 13B TE                  0.6%    Early     Small
+#note 9     MikeThelen    ?CLLOOR    J5 CRiOLLO              J5 CRiOLLO             0.0%    Early     -
+#note 10    KarlHigby     AAENRST    D3 TSARE.NA             D3 TSARE.NA            0.0%    Middle    -
+#note 11    MikeThelen    AOPUWYZ    A8 PAYOU.               A8 PAYOU.              0.0%    Middle    -
+#note 12    KarlHigby     EELORSW   (Pass)                   B7 LOWE                13.0%   Middle    Large     Phony(off)
+#note 14    MikeThelen    AHIMUWZ    B6 WHIM                 6B ZI.AM               0.0%    Middle    -
+#note 15    KarlHigby     EELORSW    A4 WOE                  E4 OW                  1.9%    Middle    Small
+#note 16    MikeThelen    ?ABOUVZ    C2 VAU                  5H VO.AB               0.2%    Middle    -
+#note 17    KarlHigby     BELNRSS    5C S.BLE                5C S.BLE               0.0%    Middle    -
+#note 18    MikeThelen    ?BDHOOZ    H1 BOZOs                H1 BOZOs               0.0%    Middle    -
+#note 19    KarlHigby     JKNRS      7I J.NK                 7I J.NK                0.0%    Middle    -
+#note 20    MikeThelen    DDDEEFH    1H .EDDED              12D H..D..              0.3%    Middle    Small
+#note 21    KarlHigby     EGIORRS    M4 GORSIER              M1 .OG                 4.7%    EarlyPE   Medium
+#note 22    MikeThelen    FFGHOQX    F3 FO.X                 2L FOX                 +10     Endgame   Medium
+#note 23    KarlHigby     AEEMU      G7 A.                   3F .U.EE               +8      Endgame   Medium
+#note 24    MikeThelen    FGHQ       3B Q..                  3B Q..                 +0      Endgame   -
+#note 25    KarlHigby     EEMU       2K EMEU                 2K EMEU                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      6         0.3%            0.90           2138        2/2 (100%)
+#note KarlHigby        12      5         2.2%            2.80           1817        2/2 (100%)

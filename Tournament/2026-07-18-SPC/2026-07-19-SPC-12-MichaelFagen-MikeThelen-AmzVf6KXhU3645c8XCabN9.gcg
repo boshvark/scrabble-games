@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles AmzVf6KXhU3645c8XCabN9
+#lexicon NWL23
+#game-type classic
+#player1 MichaelFagen Michael Fagen
+#player2 MikeThelen Mike Thelen
+>MichaelFagen: BLUING 8D BLUING +24 24
+>MikeThelen: EIUUTYZ F7 Y.TZ +36 36
+>MichaelFagen: LOOM D8 .LOOM +18 42
+>MikeThelen: QEREIUU H7 U.IQUE +16 52
+>MichaelFagen: XI E11 XI +40 82
+>MikeThelen: EIOSYER 13E SOIREE +34 86
+>MichaelFagen: CAM C11 CAM +31 113
+>MikeThelen: AEDINVY J10 VIN.Y +27 113
+#note Um whoops, just VEINY.
+>MichaelFagen: DARTLIN I1 DARTLIN. +65 178
+>MikeThelen: DEEFART 3G FE.RATED +82 195
+#note Um whoops, two phonies in a row. I saw REFLATED but FERRATED scored more. FERRATE is a noun, and Michael starting talking to himself about "a chemical salt" while he held the play... but the existence of REFLATED convinced him to let it go.
+>MichaelFagen: TW?DL?S 1E TWiD.LeS +86 264
+>MikeThelen: ACHEGOK 4C CHOKE +33 228
+#note B12 KEG. Chalk this one up in the column of not looking at the whole board, as well as missing hooks.
+>MichaelFagen: BOOGIE 2A BOOGIE +31 295
+>MikeThelen: PENDWGA 1A AWN +37 265
+#note omg 5E WANGLED is 70 points. This is a huge miss.
+>MichaelFagen: PNER 12G P.N.ER +22 317
+>MikeThelen: ROTPEGD 14I G.P +13 278
+>MichaelFagen: AFAR 5D AFAR +41 358
+>MikeThelen: AOTRODE J5 OD +16 294
+#note Missing TOREADOR. I actually did see TOREADOR, but for some reason thought I had to play through an E and it didn't fit. No, the missing letter was an R and it fits just fine. This is not the first time I have seen a bingo, thought I needed the wrong letter, and missed that I could play the bingo. Yes, I am cataloguing these errors so I can remind myself of all 12 categories of things I mess up and try to avoid them on each turn.
+>MichaelFagen: ANTES 15E ANTES +20 378
+>MikeThelen: JSAEORT D4 ..J +13 307
+>MichaelFagen: AEHIIUE 2M HIE +23 401
+>MikeThelen: EAVTROS 15K AVERT +40 347
+>MichaelFagen: AEIU 3A AE +13 414
+>MikeThelen: OS 4L OS +14 361
+>MikeThelen: (IU) +4 365
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MichaelFagen  BGILNU     8D BLUING               8G LUBING              0.7%    Early     Small
+#note 2     MikeThelen    EITUUYZ    F7 Y.TZ                 F7 Y.TZ                0.0%    Early     -
+#note 3     MichaelFagen  LMOO       D8 .LOOM                D8 .LOOM               0.0%    Early     -
+#note 4     MikeThelen    EEIQRUU    H7 U.IQUE              12C U.                  0.3%    Early     Small
+#note 5     MichaelFagen  IX        E11 XI                  E11 XI                  0.0%    Early     -
+#note 6     MikeThelen    EEIORSY   13E SOIREE              13C OY                  2.8%    Early     Small
+#note 7     MichaelFagen  ACM       C11 CAM                 C11 CAM                 0.0%    Early     -
+#note 8     MikeThelen    ADEINVY   J10 VIN.Y               J10 VIN.Y               0.0%    Early     -         Phony
+#note 9     MichaelFagen  ADILNRT    I1 DARTLIN.             I1 DARTLIN.            0.0%    Early     -         MissedChallenge
+#note 10    MikeThelen    ADEEFRT    3G FE.RATED             3G FE.RATED            0.0%    Middle    -         Phony
+#note 11    MichaelFagen  ??DLSTW    1E TWiD.LeS             1E TWiD.LeS            0.0%    Middle    -         MissedChallenge
+#note 12    MikeThelen    ACEGHKO    4C CHOKE               B12 KEG                 3.7%    Middle    Medium
+#note 13    MichaelFagen  BEGIOO     2A BOOGIE               2A BOOGIE              0.0%    Middle    -
+#note 14    MikeThelen    ADEGNPW    1A AWN                  5E WANG.ED             22.7%   Middle    Large
+#note 15    MichaelFagen  ENPR      12G P.N.ER               2M PER                 8.2%    Middle    Large
+#note 16    MikeThelen    DEGOPRT   14I G.P                  2K TOPED               7.6%    Middle    Large
+#note 17    MichaelFagen  AAFR       5D AFAR                 5D AFAR                0.0%    Middle    -
+#note 18    MikeThelen    ADEOORT    J5 OD                   L5 TOREADO.            12.0%   Middle    Large     MissedBingo
+#note 19    MichaelFagen  AENST     15E ANTES                4K NATES               1.1%    Middle    Small
+#note 20    MikeThelen    AEJORST    D4 ..J                 13B A.                  12.5%   PEG       Large
+#note 21    MichaelFagen  AEEHIIU    2M HIE                  N2 A.IEU               +27     Endgame   Large
+#note 22    MikeThelen    AEORSTV   15K AVERT               15K OVERS               +2      Endgame   Small
+#note 23    MichaelFagen  AEIU       3A AE                   3A AE                  +0      Endgame   -
+#note 24    MikeThelen    OS         4L OS                   4L OS                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MichaelFagen     12      8         1.0%            2.40           1883        2/2 (100%)
+#note MikeThelen       12      4         6.1%            5.10           1538        1/2 (50%)

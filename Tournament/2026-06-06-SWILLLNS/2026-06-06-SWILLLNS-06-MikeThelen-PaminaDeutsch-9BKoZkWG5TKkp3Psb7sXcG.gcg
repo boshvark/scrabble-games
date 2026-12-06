@@ -1,0 +1,87 @@
+#character-encoding UTF-8
+#id io.woogles 9BKoZkWG5TKkp3Psb7sXcG
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 PaminaDeutsch Pamina Deutsch
+>MikeThelen: EEGOJMS 8G JOG +22 22
+>PaminaDeutsch: UG G8 .UG +12 12
+>MikeThelen: EPIEEMS 10G .EE +4 26
+>PaminaDeutsch: ADLIBVO 11G ADLIB +33 45
+>PaminaDeutsch: ADLIBVO -- -33 12
+>MikeThelen: BEEIPMS 11I MIB +18 44
+#note 9F PUBE.
+>PaminaDeutsch: ADLIBVO 11C VIOLA +28 40
+>MikeThelen: ENRPEES 12J NEEP +18 62
+>PaminaDeutsch: UM C11 .UM +16 56
+>MikeThelen: EIOUERS 13C .EOU +6 68
+>PaminaDeutsch: CLND D9 CL.N.D +22 78
+>PaminaDeutsch: CLND -- -22 56
+>MikeThelen: EARWIGS J2 EARWIGS +77 145
+>PaminaDeutsch: CLND D10 L.N.D +16 72
+>MikeThelen: HLVRRTT 6I T.LTH +8 153
+>PaminaDeutsch: K 10G ...K +36 108
+>MikeThelen: PAINVRR 3I V.RNA +24 177
+>PaminaDeutsch: OX 4L OX +31 139
+>MikeThelen: FAIIPRI M8 PRIA.I +22 199
+>PaminaDeutsch: AC 8M .AC +21 160
+>MikeThelen: NOOZTFI 2M ZIN +43 242
+#note 2M FIZ.
+>PaminaDeutsch: BR?NH?D O4 BRaN.HeD +67 227
+>MikeThelen: EOSFOOT 1N TO +14 256
+>PaminaDeutsch: AA 5I A.A +18 245
+>MikeThelen: AYFOOES 13I FAY +29 285
+#note Macondo likes FOE here, but Macondo doesn't know about OFAY.
+>PaminaDeutsch: WD 10L W.D. +11 256
+>MikeThelen: FYEEOOS H12 FOYS +52 337
+>PaminaDeutsch: T 12B T.. +3 259
+>MikeThelen: ECROEEO 10B CO. +20 357
+>PaminaDeutsch: SIDE A12 SIDE +23 282
+>MikeThelen: ANEEEOR G14 OE +9 366
+>PaminaDeutsch: QUT 15E QU..T +14 296
+>MikeThelen: RTAEENR 15E .....ER +16 382
+>PaminaDeutsch: LIESEI L14 IS +21 317
+>MikeThelen: AENRT B5 TANRE. +10 392
+>MikeThelen: (EEIL) +8 400
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEGJMOS    8G JOG                  8G JOG                 0.0%    Early     -
+#note 2     PaminaDeutsc  GU         G8 .UG                  G8 .UG                 0.0%    Early     -
+#note 3     MikeThelen    EEEIMPS   10G .EE                 11D PEISE               2.0%    Early     Small
+#note 4     PaminaDeutsc  ABDILOV   (Pass)                  11E VIAL                11.1%   Early     Large     Phony(off)
+#note 6     MikeThelen    BEEIMPS   11I MIB                  9F P.BE                5.0%    Early     Medium
+#note 7     PaminaDeutsc  ABDILOV   11C VIOLA               11C VIOLA               0.0%    Early     -
+#note 8     MikeThelen    EEENPRS   12J NEEP                C11 .EEP                0.7%    Early     Small
+#note 9     PaminaDeutsc  MU        C11 .UM                 C11 .UM                 0.0%    Early     -
+#note 10    MikeThelen    EEIORSU   13C .EOU                F11 .IEU                1.2%    Early     Small
+#note 11    PaminaDeutsc  CDLN      (Pass)                   D9 CL.N.               9.5%    Early     Large     Phony(off)
+#note 13    MikeThelen    AEGIRSW    J2 EARWIGS              N6 EARWIGS             0.5%    Early     Small
+#note 14    PaminaDeutsc  CDLN      D10 L.N.D                D9 CL.N.               0.2%    Early     -
+#note 15    MikeThelen    HLRRTTV    6I T.LTH               (exch LRRTV)            3.3%    Early     Medium
+#note 16    PaminaDeutsc  K         10G ...K                10G ...K                0.0%    Early     -
+#note 17    MikeThelen    AINPRRV    3I V.RNA                3I V.RNA               0.0%    Middle    -
+#note 18    PaminaDeutsc  OX         4L OX                   4L OX                  0.0%    Middle    -
+#note 19    MikeThelen    AFIIIPR    M8 PRIA.I               M8 PRIA.I              0.0%    Middle    -
+#note 20    PaminaDeutsc  AC         8M .AC                  8M .AC                 0.0%    Middle    -
+#note 21    MikeThelen    FINOOTZ    2M ZIN                  2M FIZ                 4.3%    Middle    Medium
+#note 22    PaminaDeutsc  ??BDHNR    O4 BRaN.HeD            13H BRaND.sH            5.0%    Middle    Medium
+#note 23    MikeThelen    EFOOOST    1N TO                  13H FOOTS.E             7.1%    Middle    Large
+#note 24    PaminaDeutsc  AA         5I A.A                  5I A.A                 0.0%    Middle    -
+#note 25    MikeThelen    AEFOOSY   13I FAY                 13I FOE                 3.2%    Middle    Medium
+#note 26    PaminaDeutsc  DW        10L W.D.                10L W.D.                0.0%    Middle    -
+#note 27    MikeThelen    EEFOOSY   H12 FOYS                H12 YOOF                6.5%    Middle    Medium
+#note 28    PaminaDeutsc  T         12B T..                 F13 .T                  0.8%    Middle    Small
+#note 29    MikeThelen    CEEEOOR   10B CO.                 (exch EEEOOR)           1.2%    Middle    Small
+#note 30    PaminaDeutsc  DEIS      A12 SIDE                15G I.                  0.4%    Middle    Small
+#note 31    MikeThelen    AEEENOR   G14 OE                  N13 NEE                 10.2%   EarlyPE   Large
+#note 32    PaminaDeutsc  QTU       15E QU..T               15E QU..T               0.0%    EarlyPE   -
+#note 33    MikeThelen    AEENRRT   15E .....ER              7F RAN                 +13     Endgame   Medium
+#note 34    PaminaDeutsc  EEIILS    L14 IS                  12F EL.                 +4      Endgame   Small
+#note 35    MikeThelen    AENRT      B5 TANRE.               7F RAN                 +3      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       17      3         3.0%            6.20           1400        1/1 (100%)
+#note PaminaDeutsch    16      9         1.8%            3.10           1775        1/1 (100%)

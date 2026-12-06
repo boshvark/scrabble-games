@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles M6UW69geBGnQXULGvDngor
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JonathanLindh Jonathan Lindh
+>MikeThelen: ACEMNOX 8D COXAE +34 34
+>JonathanLindh: PUG 9E PUG +26 26
+>MikeThelen: ADEHIMN 7G HAD +26 60
+>JonathanLindh: DUNNESS 10B DUNS +14 40
+>MikeThelen: METEMIN J6 MEM +21 81
+>JonathanLindh: EANIES 8J .EANIE +27 67
+>MikeThelen: EENNIET 9K NEE +11 92
+#note Missing NINETEEN. At least have to *check* for bingos on every turn.
+>JonathanLindh: AERIEST 6B AERIEST +72 139
+>MikeThelen: AEIEINT K2 TINEA +14 106
+>JonathanLindh: LOVY C3 LOV.Y +30 169
+>MikeThelen: FLOESIE 4G FELO.IES +74 180
+>JonathanLindh: TROTIG? 2G TROT.InG +70 239
+>MikeThelen: AEOORTY 1H OY +26 206
+>JonathanLindh: QI 1L QI +43 282
+>MikeThelen: DIAEORT D2 ROD +16 222
+>JonathanLindh: BLLS C9 B.LLS +20 302
+>MikeThelen: ZONAEIT 1A ZEATIN +54 276
+>JonathanLindh: CUT 12A CU.T +20 322
+#note This play was misscored as 20 instead of 18.
+>MikeThelen: BOKIW?O A12 .OOK +27 303
+#note Missing VIEWBOOK. I was looking for WI?E-BOOK type words and just missed it.
+#note This play was misscored as 27 instead of 30.
+>JonathanLindh: JUP O5 JUP. +13 335
+>MikeThelen: WIR?WIB 10M BI +11 314
+>JonathanLindh: FARD 10H FARD +14 349
+>MikeThelen: AH?IWWR 2A AW +31 345
+>JonathanLindh: GNAVR B12 .RN +13 362
+>MikeThelen: ?HIRW I10 .WHIRl +12 357
+>MikeThelen: (AGV) +14 371
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ACEMNOX   8D COXAE                8G COX                  1.1%    Early     Small
+#note 2     JonathanLind  GPU       9E PUG                  9E PUG                  0.0%    Early     -
+#note 3     MikeThelen    ADEHIMN   7G HAD                  9E ...H                 2.6%    Early     Small
+#note 4     JonathanLind  DENNSSU   10B DUNS                6B DUNNESS              22.3%   Early     Large     MissedBingo
+#note 5     MikeThelen    EEIMMNT   J6 MEM                  9B EM                   0.9%    Early     Small
+#note 6     JonathanLind  AEEINS    8J .EANIE               8J .EANIE               0.0%    Early     -
+#note 7     MikeThelen    EEEINNT   9K NEE                  M6 NI.ETEEN             21.5%   Early     Large     MissedBingo
+#note 8     JonathanLind  AEEIRST   6B AERIEST              O8 .ATERIES             2.2%    Early     Small
+#note 9     MikeThelen    AEEIINT   K2 TINEA                D3 IAT.I.               1.7%    Early     Small
+#note 10    JonathanLind  LOVY      C3 LOV.Y                C3 LOV.Y                0.0%    Early     -
+#note 11    MikeThelen    EEFILOS   4G FELO.IES             4G FELO.IES             0.0%    Middle    -
+#note 12    JonathanLind  ?GIORTT   2G TROT.InG             2G TROT.InG             0.0%    Middle    -
+#note 13    MikeThelen    AEOORTY   1H OY                   D3 OY                   4.3%    Middle    Medium
+#note 14    JonathanLind  IQ        1L QI                   1L QI                   0.0%    Middle    -
+#note 15    MikeThelen    ADEIORT   D2 ROD                  D1 ROID                 0.9%    Middle    Small
+#note 16    JonathanLind  BLLS      C9 B.LLS                C9 B.LLS                0.0%    Middle    -
+#note 17    MikeThelen    AEINOTZ   1A ZEATIN               1A ZEATIN               0.0%    Middle    -
+#note 18    JonathanLind  CTU       12A CU.T                12A CU.T                0.0%    Middle    -
+#note 19    MikeThelen    ?BIKOOW   A12 .OOK                O6 vI.WBOOK             30.0%   Middle    Large     MissedBingo
+#note 20    JonathanLind  JPU       O5 JUP.                 O5 JUP.                 0.0%    Middle    -
+#note 21    MikeThelen    ?BIIRWW   10M BI                  15A .RuBI               4.6%    EarlyPE   Medium
+#note 22    JonathanLind  ADFR      10H FARD                2A AD                   15.2%   EarlyPE   Large
+#note 23    MikeThelen    ?AHIRWW   2A AW                   I9 W.AH                 +10     Endgame   Medium
+#note 24    JonathanLind  AGNRV     B12 .RN                 I9 V.N                  +24     Endgame   Large     BlownEG
+#note 25    MikeThelen    ?HIRW     I10 .WHIRl              I9 R.WIsH               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      2         6.1%            4.50           1612        1/3 (33%)
+#note JonathanLindh    12      8         3.6%            3.20           1762        2/3 (67%)

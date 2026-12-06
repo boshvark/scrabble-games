@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles h7RxDSdWbjhaBp9nG87aEM
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 OrrySwift Orry Swift
+>MikeThelen: AVPTTOO 8G TAV +12 12
+#note POTTO. I almost played PATOOT but I thought it needed a sticky S (it doesn't).
+>OrrySwift: CASEMTE H3 CASEM.TE +63 63
+#note 11E POOD. CASEMATE takes a D?!
+>MikeThelen: DENOOPT 3H .OOPTED +26 38
+>OrrySwift: WOO?IER 5D WOOd.IER +90 153
+>MikeThelen: TURBINN G10 BURNT +12 50
+>OrrySwift: MOLTIER 4C MOLT +26 179
+>MikeThelen: EEHHPIN 3B HEH +35 85
+>OrrySwift: EERYOIU 6C EERY +42 221
+>MikeThelen: VINPINE B6 VENIN +37 122
+#note I went back and forth between VIN and VENIN and I was pretty sure Macondo would prefer VIN but it felt way too volatile. I guess I need volatility but I didn't really want *that* much.
+>OrrySwift: FOLIA A7 FOLIA +39 260
+>MikeThelen: AGUIRPI 2A PUG +28 150
+#note 2M PIU.
+>OrrySwift: TAUINES 12D TAU.INES +68 328
+>MikeThelen: DALAIIR 4J LAID +25 175
+#note Missing RADIALIA. The crazy thing is I saw RADIALIA immediately after my draw. Then I couldn't remember if RADIALE was the singular or the plural, and somehow I thought I needed an extra I to play through, so I ignored the open A. Just silly. Missing the bingo is only a "small" error in terms of win% but that's only because even if I play it, I'm winning 1.3%.
+>OrrySwift: GUY 11C GUY +26 354
+>MikeThelen: CANEAIR 14A CARINA.E +74 249
+>OrrySwift: XI 15H XI +54 408
+>MikeThelen: AAZONKS 2M ZA +41 290
+>OrrySwift: JED J10 JE.D +28 436
+>MikeThelen: LRKAONS A13 A.K +27 317
+#note K7 KAROSS is a bit better. I considered KORS in that spot. DORK gives more chances for bingos and apparently somehow wins 0.1% of the time? There must have been a single miraculous sequence somewhere in the simulation.
+>OrrySwift: FOB 15D FOB +27 463
+>MikeThelen: WSLORNS K9 ROW. +33 350
+#note 7A FENS.
+>OrrySwift: GRIDEQI 8K GRIDE +33 496
+>MikeThelen: NS?SL O7 L.NSeS +6 356
+#note Oops, instead of going out immediately there are many, many more points to be had by simply playing M7 LI and then sticking my esses one by one on all the high-point words on the board. I had about 10 seconds left and probably wasn't physically capable of doing that quickly enough. Even if I lose 10 points for overtime, still worth it.
+>MikeThelen: (IQ) +22 378
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AOOPTTV    8G TAV                  8D POTTO               1.7%    Early     Small
+#note 2     OrrySwift     ACEEMST    H3 CASEM.TE             H3 CASEM.TE            0.0%    Early     -
+#note 3     MikeThelen    DENOOPT    3H .OOPTED             11E POOD                3.9%    Early     Medium
+#note 4     OrrySwift     ?EIOORW    5D WOOd.IER            11E WOOdIER             1.9%    Early     Small
+#note 5     MikeThelen    BINNRTU   G10 BURNT                4J RUIN                1.0%    Early     Small
+#note 6     OrrySwift     EILMORT    4C MOLT                 2J MOIRE               2.8%    Early     Small
+#note 7     MikeThelen    EEHHINP    3B HEH                  3B HEH                 0.0%    Early     -
+#note 8     OrrySwift     EEIORUY    6C EERY                 6C EERY                0.0%    Early     -
+#note 9     MikeThelen    EIINNPV    B6 VENIN                B6 VIN                 0.5%    Middle    Small
+#note 10    OrrySwift     AFILO      A7 FOLIA                A7 FOLIA               0.0%    Middle    -
+#note 11    MikeThelen    AGIIPRU    2A PUG                  2M PIU                 0.3%    Middle    Small
+#note 12    OrrySwift     AEINSTU   12D TAU.INES            12F U.ANITES            0.0%    Middle    -
+#note 13    MikeThelen    AADIILR    4J LAID                 E8 RADI.LIA            1.0%    Middle    Small     MissedBingo
+#note 14    OrrySwift     GUY       11C GUY                 11C GUY                 0.0%    Middle    -
+#note 15    MikeThelen    AACEINR   14A CARINA.E            14A CARINA.E            0.0%    Middle    -
+#note 16    OrrySwift     IX        15H XI                  15H XI                  0.0%    Middle    -
+#note 17    MikeThelen    AAKNOSZ    2M ZA                  11K OAK                 0.0%    Middle    -
+#note 18    OrrySwift     DEJ       J10 JE.D                J10 JE.D                0.0%    Middle    -
+#note 19    MikeThelen    AKLNORS   A13 A.K                  K7 KAROS.              0.0% (+13)  EarlyPE   Medium
+#note 20    OrrySwift     BFO       15D FOB                 15D FOB                 0.0%    Middle    -
+#note 21    MikeThelen    LNORSSW    K9 ROW.                 7A ..NS                0.0% (+9)  PEG       Medium
+#note 22    OrrySwift     DEGIIQR    8K GRIDE                8K GRID                +4      Endgame   Small
+#note 23    MikeThelen    ?LNSS      O7 L.NSeS               M7 L.                  +35     Endgame   Large
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      2         0.8%            3.50           1730        1/2 (50%)
+#note OrrySwift        11      7         0.5%            0.60           2183        3/3 (100%)

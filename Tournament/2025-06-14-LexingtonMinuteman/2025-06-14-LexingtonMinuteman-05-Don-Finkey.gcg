@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 686594a1afad59bfd2000012
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 don Don Finkey
+#player2 boshvark Mike Thelen
+>don: ACERZ 8D CRAZE +38 38
+>boshvark: ADHIQST I6 QADI +34 34
+>don: ?AEILOS 10C LOIAsES +73 111
+>boshvark: AGHIKST C10 .IGHT +18 52
+#note I noticed after hitting the clock that ALIGHT scores 4 more and opens the board more. J5 KIT is better than either play, though.
+>don: BNS 11B B.NS +18 129
+>boshvark: AKNNSUV 9G AK.N +28 80
+#note This is not too bad, but 14B STUNK is better.
+>don: EJST 15A JEST +46 175
+>boshvark: FNRSUVY 14C .URFY +21 101
+>don: ADIMX 15G ADMIX +50 225
+>boshvark: GNNSTVV -GNNVV +0 101
+>don: OOP 14J POO +30 255
+>boshvark: ABILOST J5 BI +19 120
+#note Scoring plays with the B at 9C are better, like BOA.
+>don: AEW 12A WA.E +34 289
+>boshvark: ADLOSTU 9B DAL +24 144
+>don: ?EHIOOR 4H HOOtIER +81 370
+>boshvark: AGOSTTU 3B TAUTOGS +75 219
+>don: DEEY M11 EYED +23 393
+>boshvark: CILLRTV 12H TRILL. +20 239
+#note This play sims best if it's valid.
+>boshvark: CILLRTV -- -20 219
+#note Oops.
+>don: EFIW 12I WIFE. +28 421
+>boshvark: CILLRTV 11J LIR. +22 241
+>don: AEINTU 5C AUNTIE +18 439
+>boshvark: CELTUVV F2 V.L. +15 256
+>don: OR 13F OR +15 454
+>boshvark: CEGNTUV M3 V.NGE +20 276
+>don: EMNNOPR 6A MORN +12 466
+>boshvark: CETU K2 CU.E +18 294
+>don: ENP 2A PEN +16 482
+>don: (T) +2 484

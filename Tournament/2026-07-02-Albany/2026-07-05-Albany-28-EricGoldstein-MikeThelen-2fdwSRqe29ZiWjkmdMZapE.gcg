@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles 2fdwSRqe29ZiWjkmdMZapE
+#lexicon WOW24
+#game-type classic
+#player1 EricGoldstein Eric Goldstein
+#player2 MikeThelen Mike Thelen
+>EricGoldstein: GIRTHGR 8H GIRTH +26 26
+>MikeThelen: EIILNRW K5 LIN.IER +28 28
+>EricGoldstein: GRP I6 GR.P +11 37
+>MikeThelen: AAOUNYW J10 WAY +32 60
+>EricGoldstein: CAN?LAS M2 CANoLAS +78 115
+>MikeThelen: ENOANOU H7 A.ONE +12 72
+>EricGoldstein: EVE L11 EVE +15 130
+>MikeThelen: EEIOONU -EIOOU +0 72
+>EricGoldstein: JADEOIS 10F JI. +26 156
+>MikeThelen: INGOTED E4 INGOTED +80 152
+>EricGoldstein: BOASTED 14I BOASTED +81 237
+>MikeThelen: FLNTOOO 15G LOOF +30 182
+>EricGoldstein: VENU O11 VEN.U +30 267
+>MikeThelen: AAUUNOT 8A TAUN. +18 200
+>EricGoldstein: WRPT B6 WR.PT +20 287
+>MikeThelen: FIMSAOU D1 MIAOU +26 226
+>EricGoldstein: QURK 2B QU.RK +56 343
+>MikeThelen: AAHIXFS N5 FAX +32 258
+>EricGoldstein: SEZDEL? O6 SEZ +49 392
+>MikeThelen: BEOAHIS C1 H.B +29 287
+#note This was misscored as 29 instead of 31.
+>EricGoldstein: DYECLT? G1 DYE +30 422
+>MikeThelen: DIAEIOS 1F O.A +18 305
+>EricGoldstein: LE?CITE 14A LEuCITE +72 494
+>MikeThelen: MRDEIIS 12C MIRIDS +28 333
+>EricGoldstein: O A14 .O +6 500
+>EricGoldstein: (E) +2 502
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     EricGoldstei  GGHIRRT    8H GIRTH                8H GRITH               0.2%    Early     -
+#note 2     MikeThelen    EIILNRW    K5 LIN.IER              L7 W.INIER             2.1%    Early     Small
+#note 3     EricGoldstei  GPR        I6 GR.P                10J R.G                 0.3%    Early     Small
+#note 4     MikeThelen    AANOUWY   J10 WAY                  J8 .OWAN               4.1%    Early     Medium
+#note 5     EricGoldstei  ?AACLNS    M2 CANoLAS              M8 SCANdAL             1.1%    Early     Small
+#note 6     MikeThelen    AENNOOU    H7 A.ONE               L10 NOO                 3.3%    Early     Medium
+#note 7     EricGoldstei  EEV       L11 EVE                  J3 VEE                 0.4%    Early     Small
+#note 8     MikeThelen    EEINOOU   (exch EIOOU)            (exch EOOU)             0.5%    Early     Small
+#note 9     EricGoldstei  ADEIJOS   10F JI.                  J2 JADE                0.9%    Early     Small
+#note 10    MikeThelen    DEGINOT    E4 INGOTED              E4 INGOTED             0.0%    Early     -
+#note 11    EricGoldstei  ABDEOST   14I BOASTED             14I BOASTED             0.0%    Middle    -
+#note 12    MikeThelen    FLNOOOT   15G LOOF                15G LOOF                0.0%    Middle    -
+#note 13    EricGoldstei  ENUV      O11 VEN.U               O11 VEN.U               0.0%    Middle    -
+#note 14    MikeThelen    AANOTUU    8A TAUN.                2J TOU.AN              3.1%    Middle    Medium
+#note 15    EricGoldstei  PRTW       B6 WR.PT                4C TW.RP               2.0%    Middle    Small
+#note 16    MikeThelen    AFIMOSU    D1 MIAOU                4K FA.UM               2.3%    Middle    Small
+#note 17    EricGoldstei  KQRU       2B QU.RK                2B QU.RK               0.0%    Middle    -
+#note 18    MikeThelen    AAFHISX    N5 FAX                  J4 FAH                 0.7%    Middle    Small
+#note 19    EricGoldstei  ?DEELSZ    O6 SEZ                  O6 SEZ                 0.0%    Middle    -
+#note 20    MikeThelen    ABEHIOS    C1 H.B                  C1 H.B                 0.0%    Middle    -
+#note 21    EricGoldstei  ?CDELTY    G1 DYE                  G2 YELD                0.0% (+16)  EarlyPE   Large
+#note 22    MikeThelen    ADEIIOS    1F O.A                  F6 OI                  0.0% (+14)  EarlyPE   Medium
+#note 23    EricGoldstei  ?CEEILT   14A LEuCITE             14A LEuCITE             0.0%    PEG       -
+#note 24    MikeThelen    DEIIMRS   12C MIRIDS              12C MIRIDS              +0      Endgame   -
+#note 25    EricGoldstei  O         A14 .O                  A14 .O                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note EricGoldstein    13      6         0.4%            2.00           1938        3/3 (100%)
+#note MikeThelen       12      4         1.5%            2.80           1817        1/1 (100%)

@@ -1,0 +1,71 @@
+#character-encoding UTF-8
+#id io.woogles WsTp6AbN282CFw962fC2qF
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoelHorn Joel Horn
+>MikeThelen: DEEINRY 8H RINDY +26 26
+>JoelHorn: FAH 7G FAH +28 28
+>MikeThelen: ?EENSEE 9I NEE +16 42
+>JoelHorn: DISTORT 10C DISTORT +67 95
+>MikeThelen: QEV?EES 6F VEE +22 64
+>JoelHorn: FAVE 5H FAVE +27 122
+>MikeThelen: SLW?QES K8 ..WS +16 80
+>JoelHorn: COMA 9B COMA +19 141
+>MikeThelen: AI?EQLS L1 QuEASIL. +119 199
+>JoelHorn: KP G9 K.P +14 155
+>MikeThelen: BMNNOTU K2 NON.T +12 211
+#note 2J MOUNT.
+>JoelHorn: ORG L11 ORG +10 165
+>MikeThelen: WARDBUM 1L .UAD +42 253
+>JoelHorn: GELATO? 12A GELATOs +77 242
+>MikeThelen: ILOBMRW A12 .LOW +24 277
+>JoelHorn: JAN B11 J.AN +28 270
+>MikeThelen: GEXBRIM 2K ..MB +26 303
+#note 13I BIGGER.
+>JoelHorn: RIHTY 13J RI.HTY +26 296
+>MikeThelen: ESGERIX N9 EXER.S +58 361
+>JoelHorn: CEDI O7 CEDI +33 329
+>MikeThelen: PEIITGI O13 .IP +26 387
+>JoelHorn: AZO 8D AZO +31 360
+>MikeThelen: AUEGIIT J12 I.E +5 392
+>JoelHorn: BURNOLE 7B BUR +12 372
+>MikeThelen: IUTAIGU 14E AUGIT. +9 401
+#note J3 TAV.
+>JoelHorn: ELNO 15D LENO +12 384
+>JoelHorn: (IU) +4 388
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DEEINRY   8H RINDY                8G YE                   2.9%    Early     Small
+#note 2     JoelHorn      AFH       7G FAH                  7G FAH                  0.0%    Early     -
+#note 3     MikeThelen    ?EEEENS   9I NEE                  9I NEE                  0.0%    Early     -
+#note 4     JoelHorn      DIORSTT   10C DISTORT             10C DISTORT             0.0%    Early     -
+#note 5     MikeThelen    ?EEEQSV   6F VEE                  6F VEE                  0.0%    Early     -
+#note 6     JoelHorn      AEFV      5H FAVE                 5H FAVE                 0.0%    Early     -
+#note 7     MikeThelen    ?ELQSSW   K8 ..WS                 D9 Q.                   2.1%    Early     Small
+#note 8     JoelHorn      ACMO      9B COMA                 9B CAMO                 0.4%    Early     Small
+#note 9     MikeThelen    ?AEILQS   L1 QuEASIL.             L1 QuEASIL.             0.0%    Early     -
+#note 10    JoelHorn      KP        G9 K.P                  K4 K.P                  1.8%    Early     Small
+#note 11    MikeThelen    BMNNOTU   K2 NON.T                2J MO.NT                4.1%    Middle    Medium
+#note 12    JoelHorn      GOR       L11 ORG                 3J G..R                 0.4%    Middle    Small
+#note 13    MikeThelen    ABDMRUW   1L .UAD                 1L .UAD                 0.0%    Middle    -
+#note 14    JoelHorn      ?AEGLOT   12A GELATOs             12A GELATOs             0.0%    Middle    -
+#note 15    MikeThelen    BILMORW   A12 .LOW                13B LIB                 0.1%    Middle    -
+#note 16    JoelHorn      AJN       B11 J.AN                B11 J.AN                0.0%    Middle    -
+#note 17    MikeThelen    BEGIMRX   2K ..MB                 13I BIG.ER              3.3%    Middle    Medium
+#note 18    JoelHorn      HIRTY     13J RI.HTY              13A ..IR                2.8%    Middle    Small
+#note 19    MikeThelen    EEGIRSX   N9 EXER.S               O12 G.RI                1.0%    Middle    Small
+#note 20    JoelHorn      CDEI      O7 CEDI                 O7 CEDI                 0.0%    Middle    -
+#note 21    MikeThelen    EGIIIPT   O13 .IP                 O13 .IP                 0.0%    EarlyPE   -
+#note 22    JoelHorn      AOZ       8D AZO                  11F O.                  1.0%    Middle    Small
+#note 23    MikeThelen    AEGIITU   J12 I.E                 13D AI                  0.0% (+4)  EarlyPE   Small
+#note 24    JoelHorn      BELNORU   7B BUR                  13D BEN                 +3      Endgame   Small
+#note 25    MikeThelen    AGIITUU   14E AUGIT.              J3 TA.                  +9      Endgame   Medium
+#note 26    JoelHorn      ELNO      15D LENO                15H NE                  +9      Endgame   Medium
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         1.1%            2.30           1900        1/1 (100%)
+#note JoelHorn         13      6         0.6%            1.70           2000        2/2 (100%)

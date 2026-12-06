@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles HtCNedbuYcADy8aR9PHTHZ
+#lexicon CSW24
+#game-type classic
+#player1 NityaChagti Nitya Chagti
+#player2 MikeThelen Mike Thelen
+>NityaChagti: AEEGIRU 8B EUGARIE +70 70
+>MikeThelen: BAALLZR F7 B.AZA +36 36
+>NityaChagti: AFGOSTT 12A FAGOTS +45 115
+>MikeThelen: LLRDORE B2 REROLL.D +72 108
+>MikeThelen: DEEFNRQ (challenge) +5 113
+>NityaChagti: ?IILOTW A12 .OIL +21 136
+#note [Nits] didn't consider 13C IWI at all, and misevaluated the equity of A12 (F)OWL #visionsadder #tacticssadder
+>MikeThelen: DEEFNRQ A1 DEF +28 141
+>NityaChagti: ?INOOTW H2 TWOONI.s +61 197
+#note [Nits] oops, D1 WhOOTIN(G) and D1 WrOOTIN(G) #knowledgesaddest
+>MikeThelen: ENQREEN C1 NENE +25 166
+>NityaChagti: ?HNPTTT D4 PHT +26 223
+>MikeThelen: EQRDIVY B11 Q.ID +36 202
+>NityaChagti: ?ELNNTT 5G N.NTiTLE +64 287
+#note [Nits] i picked the wrong O to play through #strategysad because 4G N(O)NTiTLE gives back less
+>MikeThelen: ERVYOUX 6M OX +52 254
+>NityaChagti: EIJOOSU 11D JI.O +35 322
+#note [Nits] E1 JOUSEI saw the word but not the spot #visionsadder
+>MikeThelen: ERUVYVM O6 YUM +37 291
+>NityaChagti: EEKOSUW E3 WOE +28 350
+#note [Nits] 4J UKE might be better for controlling the board
+>MikeThelen: ERVVHAY 3H .AVERY +32 323
+>NityaChagti: CEKPSSU H11 SPECK +60 410
+>MikeThelen: HVGARRS -GRV +0 323
+>NityaChagti: AAEIISU 14G A.AI +8 418
+#note [Nits] 6G U(N)AI #findingsaddest
+>MikeThelen: AHRSCIB M2 B. +7 330
+>NityaChagti: ADEISUV 1L VADE +44 462
+#note [Nits] chickened out of 15J DAVIES #knowledgesadder
+>MikeThelen: ACHIRST J8 RACHIT.S +69 399
+>MikeThelen: MNE (challenge) +5 404
+>NityaChagti: GIIRSUU 7K RIG +12 474
+#note [Nits] 12H (P)R(I)GS is best #endgamesad
+>MikeThelen: MNE N8 MEN +13 417
+>MikeThelen: (ISUU) +8 425
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     NityaChagti   AEEGIRU    8B EUGARIE              8B EUGARIE             0.0%    Early     -
+#note 2     MikeThelen    AABLLRZ    F7 B.AZA                F3 BLAZA.              3.4%    Early     Medium
+#note 3     NityaChagti   AFGOSTT   12A FAGOTS              12A FAGOTS              0.0%    Early     -
+#note 4     MikeThelen    DELLORR    B2 REROLL.D             B2 REROLL.D            0.0%    Early     -
+#note 6     NityaChagti   ?IILOTW   A12 .OIL                13C IWI                 4.5%    Early     Medium
+#note 7     MikeThelen    DEEFNQR    A1 DEF                  A1 REFED               7.8%    Early     Large
+#note 8     NityaChagti   ?INOOTW    H2 TWOONI.s             D1 WhOOTIN.            9.1%    Early     Large
+#note 9     MikeThelen    EEENNQR    C1 NENE                 C2 REEN                0.9%    Middle    Small
+#note 10    NityaChagti   ?HNPTTT    D4 PHT                  D4 PHT                 0.0%    Middle    -
+#note 11    MikeThelen    DEIQRVY   B11 Q.ID                B11 Q.ID                0.0%    Middle    -
+#note 12    NityaChagti   ?ELNNTT    5G N.NTiTLE             4G N.NTiTLE            1.5%    Middle    Small
+#note 13    MikeThelen    EORUVXY    6M OX                   6N XU                  0.8%    Middle    Small
+#note 14    NityaChagti   EIJOOSU   11D JI.O                 E1 JOUSEI              3.2%    Middle    Medium
+#note 15    MikeThelen    EMRUVVY    O6 YUM                  O6 YUM                 0.0%    Middle    -
+#note 16    NityaChagti   EEKOSUW    E3 WOE                  4J UKE                 0.3%    Middle    Small
+#note 17    MikeThelen    AEHRVVY    3H .AVERY               1C .AVVY               0.6%    Middle    Small
+#note 18    NityaChagti   CEKPSSU   H11 SPECK               H11 SPECK               0.0%    Middle    -
+#note 19    MikeThelen    AGHRRSV   (exch GRV)              13G R.V                 6.7%    Middle    Medium
+#note 20    NityaChagti   AAEIISU   14G A.AI                 6G U.AI                1.6%    Middle    Small
+#note 21    MikeThelen    ABCHIRS    M2 B.                   2K RABIC               13.5%   Middle    Large
+#note 22    NityaChagti   ADEISUV    1L VADE                15J DAVIES              0.0% (+9)  EarlyPE   Medium
+#note 23    MikeThelen    ACHIRST    J8 RACHIT.S             N4 R..                 1.7%    EarlyPE   Small
+#note 25    NityaChagti   GIIRSUU    7K RIG                 12H .R.GS               +4      Endgame   Small
+#note 26    MikeThelen    EMN        N8 MEN                  N8 MEN                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note NityaChagti      12      4         1.8%            3.30           1750        3/3 (100%)
+#note MikeThelen       12      4         3.2%            3.80           1700        1/1 (100%)

@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles nkZLcWHhSbFNZzCfop2x8v
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MenachemRosenberg Menachem Rosenberg
+>MikeThelen: JEIORXI 8G XI +18 18
+>MenachemRosenberg: OKE 7G OKE +25 25
+>MikeThelen: ELEJIOR 9F JO +21 39
+>MenachemRosenberg: NUN 6I NUN +7 32
+>MikeThelen: BUEEILR H7 ..BEI +23 62
+>MenachemRosenberg: ICENSED K5 I.CENSED +94 126
+>MikeThelen: HLFRULE 8J R.FUEL +39 101
+>MenachemRosenberg: GIAUOR? 12B GIAOURs +75 201
+>MikeThelen: AILVSLH 5E VILLA +19 120
+>MenachemRosenberg: OTRATE M7 O.TRATE +18 219
+>MikeThelen: BSTP?SH I9 SH +25 145
+>MenachemRosenberg: FLUID L1 FLUID +29 248
+>MikeThelen: AA?BPTS C6 BAPTiS.A +76 221
+>MenachemRosenberg: VAER 8A VA.ER +33 281
+>MikeThelen: POOZNTS F11 P.TZ +35 256
+#note 10B PINTO is +5 win%. Not sure why yet.
+>MenachemRosenberg: AGIDITY O7 A.GIDITY +64 345
+>MikeThelen: GMYNOOS 1L .OGY +33 289
+>MenachemRosenberg: OE 2N OE +15 360
+>MikeThelen: QARMONS B2 QORMA +42 331
+>MikeThelen: QARMONS -- -42 289
+#note QORMA#. This word is still in my head from 15 years ago. Did I see it on a recent live stream or something? Why did I think I had seen it recently?
+>MenachemRosenberg: WHEE H1 WHEE. +36 396
+>MikeThelen: QARMONS 10B Q. +31 320
+#note This was misscored as 31 instead of 30.
+>MenachemRosenberg: ORECTIE A2 ORECTI.E +64 460
+>MikeThelen: NAMNORS L11 ROMAN +31 351
+>MenachemRosenberg: NADWM 3E MAW.D +17 477
+>MikeThelen: NS 3L .NS +10 361
+>MikeThelen: (N) +2 363
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EIIJORX    8G XI                   8G JOE                 0.1%    Early     -
+#note 2     MenachemRose  EKO        7G OKE                  7G OKE                 0.0%    Early     -
+#note 3     MikeThelen    EEIJLOR    9F JO                   9F LORE                0.6%    Early     Small
+#note 4     MenachemRose  NNU        6I NUN                  F9 .UN                 0.2%    Early     -
+#note 5     MikeThelen    BEEILRU    H7 ..BEI                K6 .UBILE              1.6%    Early     Small
+#note 6     MenachemRose  CDEEINS    K5 I.CENSED             K5 I.CENSED            0.0%    Early     -
+#note 7     MikeThelen    EFHLLRU    8J R.FUEL               8J R.FUEL              0.0%    Early     -
+#note 8     MenachemRose  ?AGIORU   12B GIAOURs             12B GIAOURs             0.0%    Early     -
+#note 9     MikeThelen    AHILLSV    5E VILLA               11C LAH                 1.2%    Early     Small
+#note 10    MenachemRose  AEORTT     M7 O.TRATE              9K .ATTO               0.8%    Middle    Small
+#note 11    MikeThelen    ?BHPSST    I9 SH                  11C PHT                 2.7%    Middle    Small
+#note 12    MenachemRose  DFILU      L1 FLUID                C9 FLU.D               0.7%    Middle    Small
+#note 13    MikeThelen    ?AABPST    C6 BAPTiS.A             C6 BAPTiS.A            0.0%    Middle    -
+#note 14    MenachemRose  AERV       8A VA.ER                2J VE.AR               1.5%    Middle    Small
+#note 15    MikeThelen    NOOPSTZ   F11 P.TZ                10B P.NTO               5.5%    Middle    Medium
+#note 16    MenachemRose  ADGIITY    O7 A.GIDITY             O7 A.GIDITY            0.0%    Middle    -
+#note 17    MikeThelen    GMNOOSY    1L .OGY                 1L .OGY                0.0%    Middle    -
+#note 18    MenachemRose  EO         2N OE                   2N OE                  0.0%    Middle    -
+#note 19    MikeThelen    AMNOQRS   (Pass)                  10B Q.                  14.9%   Middle    Large     Phony(off)
+#note 21    MenachemRose  EEHW       H1 WHEE.                H1 WHEE.               0.0%    Middle    -
+#note 22    MikeThelen    AMNOQRS   10B Q.                  10B Q.                  0.0%    EarlyPE   -
+#note 23    MenachemRose  CEEIORT    A2 ORECTI.E             A2 ORECTI.E            0.0%    EarlyPE   -
+#note 24    MikeThelen    AMNNORS   L11 ROMAN               L11 ROMAN               +0      Endgame   -
+#note 25    MenachemRose  ADMNW      3E MAW.D                3E MAW.D               +0      Endgame   -
+#note 26    MikeThelen    NS         3L .NS                  F5 .NS                 +3      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         2.4%            2.50           1867        1/1 (100%)
+#note MenachemRosenberg  12      8         0.3%            0.60           2183        4/4 (100%)

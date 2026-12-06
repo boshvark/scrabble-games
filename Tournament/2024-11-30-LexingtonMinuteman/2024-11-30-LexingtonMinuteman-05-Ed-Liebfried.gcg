@@ -1,0 +1,41 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 674cc913d4abd006ac000008
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 ed Ed Liebfried
+#player2 boshvark Mike Thelen
+>ed: UX 8G XU +18 18
+>boshvark: BCLNQRY H7 B.RLY +10 10
+#note I should have exchanged and I ended up paying the price.
+>ed: AGLZ 11D GLAZ. +36 54
+>boshvark: ACFNPQS D8 FAN.S +26 36
+>ed: EGU 10H .UGE +9 63
+>boshvark: CEEEPPQ E5 CEPE +21 57
+#note Oops, wrong CEPE. C7 is better.
+>ed: ??AEEIT 5D A.IEraTE +66 129
+>boshvark: AEEELPQ H1 LEPE. +21 78
+>ed: ILOO 7G O.OLI +19 148
+>boshvark: AEIKQST F10 Q.T +32 110
+#note At long last, the big 30-point payoff from holding onto the Q for 5 turns.
+>ed: AU K10 .AU +6 154
+>boshvark: AEEIKNS 8A KNI.. +36 146
+>ed: AEGINOR 1A GERANIO. +80 234
+>boshvark: AEEORSW 3E SEA.OWER +65 211
+#note I didn't really like this when I played it. I thought I would have seen it before. But I was feeling the pressure of being down 100 after a misguided escapade and I somehow got away with one.
+>ed: EOW 4J OWE +28 262
+>boshvark: ACDEHNO 8K NACHO +35 246
+>ed: ADIM 4A MAID +26 288
+>boshvark: DEIJRTT 12J J.T +20 266
+>ed: ADIINOT B8 .IDATION +76 364
+>boshvark: DDEIRRT 2G R.D +10 276
+#note This and 13A RID both get about a 7% win percentage, double the next highest plays. Which is still not, you know, a high win percentage.
+>ed: MU A14 MU +22 386
+>boshvark: BDEIRRT B4 .RB +11 287
+#note This is not the winningest play, which is 6D BED, giving a 10% win percentage.
+>ed: FHISST 15A ..SHIFTS +54 440
+>boshvark: DEIORTV M11 DEV +25 312
+>ed: NVY 6D Y.N +19 459
+>boshvark: IORT 14L RIOT +16 328
+>boshvark: (V) +8 336

@@ -1,0 +1,71 @@
+#character-encoding UTF-8
+#id io.woogles PauioojEiKRnDgfAAcEySt
+#lexicon WOW24
+#game-type classic
+#player1 KarlHigby Karl Higby
+#player2 MikeThelen Mike Thelen
+>KarlHigby: AMICII 8D AMICI +20 20
+>MikeThelen: EEEFKOQ 9C KEEF +27 27
+>KarlHigby: HILII 7H HILI +13 33
+>MikeThelen: AAOSEOQ J6 A.OE +6 33
+>KarlHigby: JW 9I J.W +21 54
+>MikeThelen: EMBQOAS K9 .OMB +22 55
+>KarlHigby: DENTIL? 13E DENTILs +70 124
+>MikeThelen: OOTAEQS 12D QAT +29 84
+>KarlHigby: WACH H11 WA.CH +42 166
+>MikeThelen: NRVEOOS L10 NOO +20 104
+>KarlHigby: BAP M11 BAP +26 192
+>MikeThelen: FAUVERS 10F FAS +45 149
+>KarlHigby: TED 7D TED +23 215
+>MikeThelen: AEOERUV K3 AURE. +12 161
+>KarlHigby: DISANNL 4E DISANN.L +70 285
+>MikeThelen: ?EINEOV 5B VINE +20 181
+>KarlHigby: GRD F2 GR.D +19 304
+>MikeThelen: PIST?EO 15H .OpPIEST +89 270
+>KarlHigby: UUVYY -UUVYY +0 304
+>MikeThelen: ELNORTX H1 REL.X +36 306
+>KarlHigby: RUSTY M2 RUSTY +26 330
+>MikeThelen: GOUZNOT 14B OUZO +30 336
+>KarlHigby: AUREIYE N6 AUREI +16 346
+>MikeThelen: GORGENT O7 TEN +19 355
+#note Macondo says this blows the game, should play TERN in the same spot, leaving two spots for out plays with GGO.
+>KarlHigby: YEV 15A YE +17 363
+#note Macando thinks this *also* blows the game, should play REV in the upper right to shed the V.
+>MikeThelen: GGOR 2B GROG. +16 371
+#note This play *also* blows the game, making the third game-losing play in a row by us. At this point I should have played a real word (I thought I did, but no). Karl let this phony go because both of us missed the out spot for the V, and we thought he was stuck with it.
+>MikeThelen: (V) +8 379
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     KarlHigby     ACIIIM     8D AMICI                8F AMICI               0.0%    Early     -
+#note 2     MikeThelen    EEEFKOQ    9C KEEF                 9C KEEF                0.0%    Early     -
+#note 3     KarlHigby     HIIIL      7H HILI                10B LI                  0.7%    Early     Small
+#note 4     MikeThelen    AAEOOQS    J6 A.OE                (exch AAOOQ)            3.4%    Early     Medium
+#note 5     KarlHigby     JW         9I J.W                  9I J.W                 0.0%    Early     -
+#note 6     MikeThelen    ABEMOQS    K9 .OMB                 L9 SAMBO               1.2%    Early     Small
+#note 7     KarlHigby     ?DEILNT   13E DENTILs              E5 aLI..NTED           7.2%    Early     Large
+#note 8     MikeThelen    AEOOQST   12D QAT                 12D QAT                 0.0%    Early     -
+#note 9     KarlHigby     ACHW      H11 WA.CH               H11 WA.CH               0.0%    Early     -
+#note 10    MikeThelen    ENOORSV   L10 NOO                 L10 NOO                 0.0%    Early     -
+#note 11    KarlHigby     ABP       M11 BAP                 M11 BAP                 0.0%    Early     -
+#note 12    MikeThelen    AEFRSUV   10F FAS                 10F FA                  0.2%    Middle    -
+#note 13    KarlHigby     DET        7D TED                  7D TED                 0.0%    Middle    -
+#note 14    MikeThelen    AEEORUV    K3 AURE.               14B EURO                4.0%    Middle    Medium
+#note 15    KarlHigby     ADILNNS    4E DISANN.L             N5 INLANDS             0.1%    Middle    -
+#note 16    MikeThelen    ?EEINOV    5B VINE                14D VOE                 2.5%    Middle    Small
+#note 17    KarlHigby     DGR        F2 GR.D                 F2 GR.D                0.0%    Middle    -
+#note 18    MikeThelen    ?EIOPST   15H .OpPIEST            15A ISOPlET.            1.3%    Middle    Small
+#note 19    KarlHigby     UUVYY     (exch UUVYY)            (exch UUVY)             2.1%    Middle    Small
+#note 20    MikeThelen    ELNORTX    H1 REL.X                H1 REL.X               0.0%    Middle    -
+#note 21    KarlHigby     RSTUY      M2 RUSTY                M2 RUSTY               0.0%    Middle    -
+#note 22    MikeThelen    GNOOTUZ   14B OUZO                 1K OUTGO               17.5%   EarlyPE   Large
+#note 23    KarlHigby     AEEIRUY    N6 AUREI                N6 AUREI               0.0%    PEG       -
+#note 24    MikeThelen    EGGNORT    O7 TEN                  O7 TERN                +19     Endgame   Large     BlownEG
+#note 25    KarlHigby     EVY       15A YE                   2M .EV                 +28     Endgame   Large     BlownEG
+#note 26    MikeThelen    GGOR       2B GROG.               C13 O.R                 +9      Endgame   Medium    Phony
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note KarlHigby        13      7         0.9%            2.40           1883        2/2 (100%)
+#note MikeThelen       13      4         2.7%            4.10           1662        1/1 (100%)

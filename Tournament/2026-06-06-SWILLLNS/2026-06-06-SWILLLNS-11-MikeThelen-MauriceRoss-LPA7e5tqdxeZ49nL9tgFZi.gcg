@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles LPA7e5tqdxeZ49nL9tgFZi
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MauriceRoss Maurice Ross
+>MikeThelen: AADNNTU 8D DAUNT +16 16
+>MauriceRoss: VOW E8 .VOW +20 20
+>MikeThelen: AEINSAN 7F NA +8 24
+>MauriceRoss: FATTIR? 6G FATTIeR +67 87
+>MikeThelen: ELAEINS L3 ALI.NEES +66 90
+>MauriceRoss: DGE 8L .DGE +18 105
+>MikeThelen: BEEGLOU H1 BELUG. +30 120
+>MauriceRoss: RAINIST O3 RAINI.ST +59 164
+>MikeThelen: VALIDOE 1C VOIDA.LE +65 185
+>MauriceRoss: WIPED K9 WIPED +29 193
+>MikeThelen: AEERRTU 3A URETERA. +68 253
+>MauriceRoss: GORE D10 GORE +18 211
+>MikeThelen: QUIMORS A2 Q.ORUMS +57 310
+>MauriceRoss: JI 10D ..JI +28 239
+>MikeThelen: ZOCKELI 12H CLE.K +28 338
+>MauriceRoss: AFE H12 .AFE +27 266
+>MikeThelen: PHONZOI G13 ZOO +50 388
+>MauriceRoss: ?I B1 aI. +40 306
+>MikeThelen: AOYPHIN J8 NAP +28 416
+>MauriceRoss: X 5K X. +36 342
+>MikeThelen: YOHIMBO B6 HI +30 446
+#note C11 BOOMY now, the chance will be gone next turn.
+>MauriceRoss: EHYCNST C11 HEY +39 381
+>MikeThelen: BYOMO N1 BOOM +22 468
+#note M2 OM is even better.
+>MauriceRoss: CNST 11B C... +12 393
+>MikeThelen: Y 1N .Y +21 489
+>MikeThelen: (NST) +6 495
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AADNNTU    8D DAUNT                8D DAUNT               0.0%    Early     -
+#note 2     MauriceRoss   OVW        E8 .VOW                 9C VOW                 1.7%    Early     Small
+#note 3     MikeThelen    AAEINNS    7F NA                  10C AN.A                2.4%    Early     Small
+#note 4     MauriceRoss   ?AFIRTT    6G FATTIeR              9G TARTuFI             0.9%    Early     Small
+#note 5     MikeThelen    AEEILNS    L3 ALI.NEES             L1 ALIEN.ES            1.1%    Early     Small
+#note 6     MauriceRoss   DEG        8L .DGE                 K5 G.ED                3.8%    Early     Medium
+#note 7     MikeThelen    BEEGLOU    H1 BELUG.               H1 BELUG.              0.0%    Early     -
+#note 8     MauriceRoss   AIINRST    O3 RAINI.ST             2B SATINI.R            5.0%    Early     Medium
+#note 9     MikeThelen    ADEILOV    1C VOIDA.LE             J2 DOVE.AIL            2.6%    Middle    Small
+#note 10    MauriceRoss   DEIPW      K9 WIPED               F10 WED                 1.6%    Middle    Small
+#note 11    MikeThelen    AEERRTU    3A URETERA.             3A URETERA.            0.0%    Middle    -
+#note 12    MauriceRoss   EGOR      D10 GORE                 A1 ER.GO               1.7%    Middle    Small
+#note 13    MikeThelen    IMOQRSU    A2 Q.ORUMS              A2 Q.ORUMS             0.0%    Middle    -
+#note 14    MauriceRoss   IJ        10D ..JI                10D ..JI                0.0%    Middle    -
+#note 15    MikeThelen    CEIKLOZ   12H CLE.K                J8 ZEK                 2.1%    Middle    Small
+#note 16    MauriceRoss   AEF       H12 .AFE                C12 EF                  0.2% (+4)  Middle    Small
+#note 17    MikeThelen    HINOOPZ   G13 ZOO                  J9 OH                  0.6%    Middle    Small
+#note 18    MauriceRoss   ?I         B1 aI.                  B1 aI.                 0.0%    Middle    -
+#note 19    MikeThelen    AHINOPY    J8 NAP                  J8 YAH                 0.0% (+8)  EarlyPE   Medium
+#note 20    MauriceRoss   X          5K X.                   5K X.                  0.0%    EarlyPE   -
+#note 21    MikeThelen    BHIMOOY    B6 HI                  C11 BOOMY               +43     Endgame   Large
+#note 22    MauriceRoss   CEHNSTY   C11 HEY                 13C H.Y                 +25     Endgame   Large
+#note 23    MikeThelen    BMOOY      N1 BOOM                 4D OM                  +5      Endgame   Small
+#note 24    MauriceRoss   CNST      11B C...                14F C..T                +5      Endgame   Small
+#note 25    MikeThelen    Y          1N .Y                   1N .Y                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         0.9%            2.70           1833        3/3 (100%)
+#note MauriceRoss      12      3         1.5%            3.20           1762        2/2 (100%)

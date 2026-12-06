@@ -1,0 +1,77 @@
+#character-encoding UTF-8
+#id io.woogles MqLaqYh2uYodqb9kLeqNLi
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoeyMallick Joey Mallick
+>MikeThelen: EEEPLUV 8D PEEVE +26 26
+>JoeyMallick: ?AAHOOZ F6 ZO.A +33 33
+>MikeThelen: BANQKUL H4 QUAK. +28 54
+#note [Mike] 10E BLANK.
+>JoeyMallick: ?AHINOT D4 ANTI.HOn +74 107
+#note [Joey] The only bingo.  Didn't expect both THIONATE and HOATZINS to be foiled, but Ohtani is unbeaten.
+>MikeThelen: AIGRBLN I3 BING +26 80
+#note [Mike] ANTIPHONAL!
+>JoeyMallick: HLRTTUY 12D YURT +46 153
+>MikeThelen: BOOULAR H11 LABOR +33 113
+>JoeyMallick: HIILTTV 4A VIT.L +12 165
+#note [Joey] VOLTI gets rid of the same stuff more safely.
+>MikeThelen: DMLNSOU 10C M.ULD +26 139
+>JoeyMallick: ADHIMTU 9H DUH +28 193
+>MikeThelen: AEEONOS A4 .ENAE +24 163
+#note [Mike] DUH was just in time to block SEAQUAKE.
+>JoeyMallick: ACIMNST 14G M.NASTIC +78 271
+>MikeThelen: CEEOOOS C2 CO.E +14 177
+>JoeyMallick: EFIJNTW K11 JEW. +28 299
+#note [Joey] I'd be forced to find TWINJET in NWL, which I hopefully would.
+>MikeThelen: AEIEOOS -AEIO +0 177
+>JoeyMallick: FINRTTY 12J F.RITY +32 331
+#note [Joey] This looks weird as its plural is used a lot more often.
+>MikeThelen: ADEREOS O8 DEAR. +27 204
+>JoeyMallick: ?ANORST 2A AN.eSTOR +72 403
+#note [Joey] Maybe a little greedy, but nothing else scores more than 65.
+>MikeThelen: PEXWOES 1G POX +46 250
+>JoeyMallick: DEIIIOR 3I .IRDIE +18 421
+#note [Joey] SOLDI deserves an honorable mention. I guess I'm far enough ahead that I don't need to worry about defense.
+>MikeThelen: ELOEESW 3F EW +23 273
+#note [Mike] L1 WEDEL.
+>JoeyMallick: AFGIIOS O1 IFS +28 449
+>MikeThelen: OEESNLG N6 GLEN +14 287
+#note [Mike] 8J OGLE, which also blocks both spots for AGIO.
+>JoeyMallick: AGIO 2J GOA +20 469
+>MikeThelen: EOS B6 OES +13 300
+>MikeThelen: (I) +2 302
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEELPUV    8D PEEVE                8D PEEVE               0.0%    Early     -
+#note 2     JoeyMallick   ?AAHOOZ    F6 ZO.A                 7C ZOA                 0.7%    Early     Small
+#note 3     MikeThelen    ABKLNQU    H4 QUAK.               10E BLANK               6.4%    Early     Medium
+#note 4     JoeyMallick   ?AHINOT    D4 ANTI.HOn             D4 ANTI.HOn            0.0%    Early     -
+#note 5     MikeThelen    ABGILNR    I3 BING                 D4 ........AL          2.3%    Early     Small
+#note 6     JoeyMallick   HLRTTUY   12D YURT                12D YURT                0.0%    Early     -
+#note 7     MikeThelen    ABLOORU   H11 LABOR               10F LABOUR              2.2%    Early     Small
+#note 8     JoeyMallick   HIILTTV    4A VIT.L               14G V.LTI               3.6%    Early     Medium
+#note 9     MikeThelen    DLMNOSU   10C M.ULD               10C M.ULD               0.0%    Middle    -
+#note 10    JoeyMallick   ADHIMTU    9H DUH                  9H DHUTI               0.1%    Middle    -
+#note 11    MikeThelen    AEENOOS    A4 .ENAE                7H .OA                 0.8%    Middle    Small
+#note 12    JoeyMallick   ACIMNST   14G M.NASTIC            14G M.NASTIC            0.0%    Middle    -
+#note 13    MikeThelen    CEEOOOS    C2 CO.E                11G O.EO                1.6%    Middle    Small
+#note 14    JoeyMallick   EFIJNTW   K11 JEW.                 L8 TWINJE.             2.7%    Middle    Small
+#note 15    MikeThelen    AEEIOOS   (exch AEIO)             (exch AEIOO)            0.3%    Middle    Small
+#note 16    JoeyMallick   FINRTTY   12J F.RITY              12J F.RITY              0.0%    Middle    -
+#note 17    MikeThelen    ADEEORS    O8 DEAR.                O8 READ.               0.0%    Middle    -
+#note 18    JoeyMallick   ?ANORST    2A AN.eSTOR             2A AN.eSTOR            0.0%    Middle    -
+#note 19    MikeThelen    EEOPSWX    1G POX                  1G POX                 0.0%    Middle    -
+#note 20    JoeyMallick   DEIIIOR    3I .IRDIE               E2 .O.DI               0.0% (+8)  EarlyPE   Medium
+#note 21    MikeThelen    EEELOSW    3F EW                   L1 WE.EL               0.0% (+14)  EarlyPE   Medium
+#note 22    JoeyMallick   AFGIIOS    O1 IFS                  O1 IFS                 +0      Endgame   -
+#note 23    MikeThelen    EEGLNOS    N6 GLEN                 8J OGLE                +3      Endgame   Small
+#note 24    JoeyMallick   AGIO       2J GOA                  2J GOA                 +0      Endgame   -
+#note 25    MikeThelen    EOS        B6 OES                  B6 OES                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      4         1.2%            2.20           1912        -
+#note JoeyMallick      12      7         0.7%            1.40           2067        3/3 (100%)

@@ -1,0 +1,66 @@
+#character-encoding UTF-8
+#id io.woogles i3C2jpzGNpMPSiNLmgN2J9
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 KarlHigby Karl Higby
+>MikeThelen: JIVESGH 8D JIVES +46 46
+>KarlHigby: UNEAIY? H4 UNEA.IlY +61 61
+>MikeThelen: FATVOGH I6 FAT +31 77
+>KarlHigby: MOULT J2 MOULT +23 84
+>MikeThelen: AAEGHOV 11D HEAV. +28 105
+>KarlHigby: PERP 10C PERP +31 115
+>MikeThelen: ZERTAGO 10H .EZ +31 136
+>KarlHigby: III -III +0 115
+>MikeThelen: AOGATOR 11J AGO +19 155
+>KarlHigby: NETROTS L6 NETRO.TS +68 183
+>MikeThelen: ERNAROT 13F ANTROR.E +70 225
+>KarlHigby: COKED 14B COKED +39 222
+>MikeThelen: DEHTIWX 14I EX +52 277
+>KarlHigby: FAWN K1 FAWN +21 243
+>MikeThelen: ORWIDTH 1K .IRTH +36 313
+>KarlHigby: BIB 15G BIB +26 269
+>MikeThelen: DLGIDOW 13C WO +26 339
+>KarlHigby: AD I2 AD +19 288
+>MikeThelen: ELGDDIL 1D GILDED +38 377
+>KarlHigby: SIRENIA 5A SIRENIA. +66 354
+>MikeThelen: QIIOMEL A5 .LIM +18 395
+>KarlHigby: YOU 9A YOU +22 376
+>MikeThelen: ?CUQEIO B1 COQU. +32 427
+>KarlHigby: NSALG 15C GAN +22 398
+>MikeThelen: ?EI 2E tIE +12 439
+>MikeThelen: (LS) +4 443
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EGHIJSV    8D JIVES                8D JIVES               0.0%    Early     -
+#note 2     KarlHigby     ?AEINUY    H4 UNEA.IlY             H4 UNEA.IlY            0.0%    Early     -
+#note 3     MikeThelen    AFGHOTV    I6 FAT                  G7 F.H                 0.3%    Early     Small
+#note 4     KarlHigby     LMOTU      J2 MOULT                J2 MOULT               0.0%    Early     -
+#note 5     MikeThelen    AAEGHOV   11D HEAV.               11F VO.AGE              2.2%    Early     Small
+#note 6     KarlHigby     EPPR      10C PERP                10C REPP                0.9%    Early     Small
+#note 7     MikeThelen    AEGORTZ   10H .EZ                 10H .EZ                 0.0%    Early     -
+#note 8     KarlHigby     III       (exch III)              (exch III)              0.0%    Early     -
+#note 9     MikeThelen    AAGOORT   11J AGO                 11J AGRO                0.5%    Early     Small
+#note 10    KarlHigby     ENORSTT    L6 NETRO.TS             M8 STENTOR             0.3%    Early     Small
+#note 11    MikeThelen    AENORRT   13F ANTROR.E            13F ANTROR.E            0.0%    Middle    -
+#note 12    KarlHigby     CDEKO     14B COKED               14B COKED               0.0%    Middle    -
+#note 13    MikeThelen    DEHITWX   14I EX                   M2 WHITED              3.5%    Middle    Medium
+#note 14    KarlHigby     AFNW       K1 FAWN                 I1 NAW                 2.9%    Middle    Small
+#note 15    MikeThelen    DHIORTW    1K .IRTH                1K .RITH               0.0%    Middle    -
+#note 16    KarlHigby     BBI       15G BIB                 15G BIB                 0.0%    Middle    -
+#note 17    MikeThelen    DDGILOW   13C WO                   I1 LOW                 1.8%    Middle    Small
+#note 18    KarlHigby     AD         I2 AD                  15D AD                  1.0%    Middle    Small
+#note 19    MikeThelen    DDEGILL    1D GILDED               1D GILDED              0.0%    Middle    -
+#note 20    KarlHigby     AEIINRS    5A SIRENIA.             5A SIRENIA.            0.0%    Middle    -
+#note 21    MikeThelen    EIILMOQ    A5 .LIM                 A1 MOIL.               3.4%    EarlyPE   Medium
+#note 22    KarlHigby     OUY        9A YOU                  9A YOU                 0.0%    EarlyPE   -
+#note 23    MikeThelen    ?CEIOQU    B1 COQU.                B1 COQU.               +0      Endgame   -
+#note 24    KarlHigby     AGLNS     15C GAN                 15C GAN                 +0      Endgame   -
+#note 25    MikeThelen    ?EI        2E tIE                  2E tIE                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      6         1.1%            1.80           1975        1/1 (100%)
+#note KarlHigby        12      8         0.5%            0.80           2150        3/3 (100%)

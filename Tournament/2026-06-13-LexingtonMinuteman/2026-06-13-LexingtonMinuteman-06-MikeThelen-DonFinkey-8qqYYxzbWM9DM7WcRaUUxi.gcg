@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles 8qqYYxzbWM9DM7WcRaUUxi
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 DonFinkey Don Finkey
+>MikeThelen: ?BEIFOT 8G FOB +16 16
+>DonFinkey: AHI 9G AHI +24 24
+>MikeThelen: AEL?EIT 10I TEALIkE +63 79
+#note 10A ATELIER is better, I didn't find it.
+>DonFinkey: LOZNGES O7 LOZ.NGES +110 134
+>MikeThelen: DDAOURY K6 AOUD.D +16 95
+#note 11J DYAD, pretty big mistake.
+>DonFinkey: CAWED L3 CAWED +27 161
+>MikeThelen: RISKJRY J3 RISKY +46 141
+>DonFinkey: FA 2J FA +37 198
+>MikeThelen: PNMVTJR M9 J.MP +23 164
+>DonFinkey: MINCE 1K MINCE +34 232
+>MikeThelen: EOONRTV 14J VOTER. +34 198
+>DonFinkey: WAX 15K WAX +31 263
+>MikeThelen: GLRUUON N1 .LUNG +16 214
+>DonFinkey: DIVING 5D DIVING. +24 287
+>MikeThelen: QOIROUR H1 QUOI. +45 259
+>DonFinkey: BLITHE 11D BLITHE +28 315
+>MikeThelen: PANSORR H11 .ARPS +33 292
+#note D8 PROBS.
+>DonFinkey: EER D11 .EER +12 327
+>MikeThelen: ?TORNOR 12B OR. +3 295
+#note BEER heavily implied to me that Don has the Y. There are 6 in the bag. I thought it was pretty clever to make a 2-tile play to tempt him to make a Y play to the triple, using 4 tiles and emptying the bag. I was low on time and didn't calculate in detail, but I thought bingoing out would very likely win.
+#note Macondo likes 4A TORO instead.
+>DonFinkey: YOU A12 YOU +21 348
+>MikeThelen: AE?NORT E2 RAT.ONEd +57 352
+#note TEARDOWN is 13 points better, and wins 6/8 compared to 1/8. Given Don's actual rack, TEARDOWN also would have won the game.
+>DonFinkey: TEEINST 15A SET +30 378
+>MikeThelen: A 4D A. +10 362
+>MikeThelen: (EINT) +8 370
+>DonFinkey: (time) -20 358
+#note I was very lucky to win this game on a time penalty.
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ?BEFIOT    8G FOB                  8G FOB                 0.0%    Early     -
+#note 2     DonFinkey     AHI        9G AHI                  9G AHI                 0.0%    Early     -
+#note 3     MikeThelen    ?AEEILT   10I TEALIkE             10A ATELIEr             1.7%    Early     Small
+#note 4     DonFinkey     EGLNOSZ    O7 LOZ.NGES             O7 LOZ.NGES            0.0%    Early     -
+#note 5     MikeThelen    ADDORUY    K6 AOUD.D              11J DYAD                6.4%    Early     Medium
+#note 6     DonFinkey     ACDEW      L3 CAWED               N12 AWED                0.0%    Early     -
+#note 7     MikeThelen    IJKRRSY    J3 RISKY                J3 RISKY               0.0%    Early     -
+#note 8     DonFinkey     AF         2J FA                   2J FA                  0.0%    Early     -
+#note 9     MikeThelen    JMNPRTV    M9 J.MP                 M9 J.MP                0.0%    Middle    -
+#note 10    DonFinkey     CEIMN      1K MINCE                1K MINCE               0.0%    Middle    -
+#note 11    MikeThelen    ENOORTV   14J VOTER.              14J VOTER.              0.0%    Middle    -
+#note 12    DonFinkey     AWX       15K WAX                  3L .AW                 0.2%    Middle    -
+#note 13    MikeThelen    GLNORUU    N1 .LUNG                N1 .LOUR               0.2%    Middle    -
+#note 14    DonFinkey     DGIINV     5D DIVING.              5D DIVING.             0.0%    Middle    -
+#note 15    MikeThelen    IOOQRRU    H1 QUOI.                H1 QUOI.               0.0%    Middle    -
+#note 16    DonFinkey     BEHILT    11D BLITHE              11E BLITE               0.1%    Middle    -
+#note 17    MikeThelen    ANOPRRS   H11 .ARPS                D8 PRO.S               3.5%    Middle    Medium
+#note 18    DonFinkey     EER       D11 .EER                D11 .EER                0.0%    Middle    -
+#note 19    MikeThelen    ?NOORRT   12B OR.                  4A TORO                14.0%   EarlyPE   Large
+#note 20    DonFinkey     OUY       A12 YOU                 A12 YOU                 0.0%    Middle    -
+#note 21    MikeThelen    ?AENORT    E2 RAT.ONEd             D1 TEAR.OwN            62.5%   PEG       Large
+#note 22    DonFinkey     EEINSTT   15A SET                 15A SEE                 +0      Endgame   -
+#note 23    MikeThelen    A          4D A.                   4D A.                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      6         8.0%            3.20           1762        2/2 (100%)
+#note DonFinkey        11      7         0.0%            0.00           2300        1/1 (100%)

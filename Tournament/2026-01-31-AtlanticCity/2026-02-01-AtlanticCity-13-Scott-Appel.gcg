@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69802e7e43272733e8000011
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 scott Scott Appel
+>boshvark: DFNRRST -DFNRT +0 0
+>scott: ADIOU 8H AUDIO +14 14
+>boshvark: EFLQRRS L7 R.LFER +18 18
+>scott: EEPW - +0 14
+#note #unsuccessful-challenge
+>boshvark: ?EINQRS 11F SQuIRE.N +82 100
+#note This gives S hooks, but gives back less by not putting E next to a triple letter, or Q above the triple word.
+>scott: EEPW 9F WEEP +22 36
+>boshvark: ?EMMTVX 7E VEXT +25 125
+>scott: BO 6F BO +29 65
+>boshvark: ?DEGHMM H11 .MMED +36 161
+>scott: AORT - +0 65
+#note #unsuccessful-challenge
+>boshvark: ?AACGHN 14B GANACH.s +88 249
+>scott: AORT 15A TORA +23 88
+>boshvark: AAHIOPZ 13C PAH +34 283
+>scott: OY 10L .OY +19 107
+>boshvark: AGIIOOZ 5G GAZOO +41 324
+>scott: ELNRSSU O4 RUNLESS +84 191
+>boshvark: BDIIIJT 4K JIB +33 357
+>scott: ILLV H1 VILL. +27 218
+>boshvark: CDEIITT I2 TI +8 365
+>scott: GNSU 13L SUNG +20 238
+>boshvark: CDEEINT O13 .ED +15 380
+#note Everything is now geared to stopping any possible bingo. I was looking at plays making JIBER, but missed DIENE which scores a huge 36 points. Had I seen it, I would have played it.
+>scott: EW 6J WE +36 274
+>boshvark: CEEINOT 13G O.IT +16 396
+#note Whoa, this actually sims best.
+>scott: AINT 10C ANTI +14 288
+>boshvark: AACEENY N2 EYEN +30 426
+>scott: DEFIKTU 9A KUFI +26 314
+>boshvark: AACIOR A5 CROA. +33 459
+>scott: DET 11A TED +11 325
+>scott: (AI) +4 329

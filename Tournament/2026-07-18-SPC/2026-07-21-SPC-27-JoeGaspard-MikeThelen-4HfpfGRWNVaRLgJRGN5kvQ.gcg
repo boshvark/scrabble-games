@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles 4HfpfGRWNVaRLgJRGN5kvQ
+#lexicon NWL23
+#game-type classic
+#player1 JoeGaspard Joe Gaspard
+#player2 MikeThelen Mike Thelen
+>JoeGaspard: IIIIII -IIIIII +0 0
+>MikeThelen: AEDLORU 8G ROULADE +70 70
+>JoeGaspard: IIIIII -IIIIII +0 0
+>MikeThelen: AAEEFPP 9F PEEP +24 94
+>JoeGaspard: ODEON 10I ODEON +15 15
+>MikeThelen: ?AEEAAF 11K FEE +26 120
+>JoeGaspard: TIKI N11 TIKI +23 38
+>MikeThelen: RTT?AAA 7B RAtATAT +65 185
+>JoeGaspard: AQU?VIS D1 AQUaVI.S +90 128
+>MikeThelen: BEMNSUY 1C B.YMEN +39 224
+>JoeGaspard: ZOOIE B2 ZOOIE. +34 162
+>MikeThelen: BDRSSUS 12G DRUBS +15 239
+#note 15L BUSS. I was keeping all the S lines open since I have all the esses, but I guess this is a fine time to cash one.
+>JoeGaspard: HWAN A3 HWAN +32 194
+>MikeThelen: AAGRWSS 5D .AW +18 257
+>JoeGaspard: UNLIVE 13B UNLIVE +24 218
+>MikeThelen: ERGARSS 2F AREG +17 274
+#note G1 ERG is best.
+>JoeGaspard: COIC D11 CO.IC +24 242
+>MikeThelen: GEIYRSS B12 G.Y +14 288
+>JoeGaspard: OX M13 OX +39 281
+>MikeThelen: FTRIESS N2 STRIFES +95 383
+>JoeGaspard: HM 7M H.M +21 302
+>MikeThelen: JINLAND 14G NINJA +32 415
+#note 5I DJINNI. I played NINJA to block CLOTTIER, didn't notice that GROTTIER is also a thing.
+>JoeGaspard: GLITTER 4H GLITTE. +20 322
+>MikeThelen: ODL 15J OLD +17 432
+>MikeThelen: (R) +2 434
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JoeGaspard    IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 2     MikeThelen    ADELORU    8G ROULADE              8D ROULADE             0.5%    Early     Small
+#note 3     JoeGaspard    IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 4     MikeThelen    AAEEFPP    9F PEEP                 7K PAP                 1.4%    Early     Small
+#note 5     JoeGaspard    DENOO     10I ODEON                7K NOO                 0.3%    Early     Small
+#note 6     MikeThelen    ?AAAEEF   11K FEE                 11K FEE                 0.0%    Early     -
+#note 7     JoeGaspard    IIKT      N11 TIKI                N11 TIKI                0.0%    Early     -
+#note 8     MikeThelen    ?AAARTT    7B RAtATAT             12E RAtATAT             0.3%    Early     Small
+#note 9     JoeGaspard    ?AIQSUV    D1 AQUaVI.S             C7 .QUAVItS            0.1%    Early     -
+#note 10    MikeThelen    BEMNSUY    1C B.YMEN              15L BUSY                1.2%    Middle    Small
+#note 11    JoeGaspard    EIOOZ      B2 ZOOIE.               B2 ZOOIE.              0.0%    Middle    -
+#note 12    MikeThelen    BDRSSSU   12G DRUBS               15L BUSS                2.9%    Middle    Small
+#note 13    JoeGaspard    AHNW       A3 HWAN                 A3 HWAN                0.0%    Middle    -
+#note 14    MikeThelen    AAGRSSW    5D .AW                  2G WAGS                2.6%    Middle    Small
+#note 15    JoeGaspard    EILNUV    13B UNLIVE               M3 UNLIV.              1.7%    Middle    Small
+#note 16    MikeThelen    AEGRRSS    2F AREG                 G1 .RG                 5.3%    Middle    Medium
+#note 17    JoeGaspard    CCIO      D11 CO.IC               13L IC.                 0.7%    Middle    Small
+#note 18    MikeThelen    EGIRSSY   B12 G.Y                 B10 GYR.S               1.5%    Middle    Small
+#note 19    JoeGaspard    OX        M13 OX                  M13 OX                  0.0%    Middle    -
+#note 20    MikeThelen    EFIRSST    N2 STRIFES              N2 STRIFES             0.0%    Middle    -
+#note 21    JoeGaspard    HM         7M H.M                  7M H.M                 0.0%    Middle    -
+#note 22    MikeThelen    ADIJLNN   14G NINJA                5I DJINN.              0.0% (+15)  PEG       Medium
+#note 23    JoeGaspard    EGILRTT    4H GLITTE.              3F REGILT              +6      Endgame   Small
+#note 24    MikeThelen    DLO       15J OLD                 15J OLD                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JoeGaspard       12      7         0.3%            0.80           2150        1/1 (100%)
+#note MikeThelen       12      3         1.4%            2.40           1883        3/3 (100%)

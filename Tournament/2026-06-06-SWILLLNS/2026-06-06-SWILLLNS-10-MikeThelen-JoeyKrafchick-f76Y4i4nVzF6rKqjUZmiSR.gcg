@@ -1,0 +1,75 @@
+#character-encoding UTF-8
+#id io.woogles f76Y4i4nVzF6rKqjUZmiSR
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoeyKrafchick Joey Krafchick
+>MikeThelen: BAHNMUX 8G MUX +24 24
+>JoeyKrafchick: NIQAB 9H NIQAB +29 29
+>MikeThelen: STTBAHN 8K BATHS +42 66
+>JoeyKrafchick: MIDLIST O1 MIDLIST. +86 115
+>MikeThelen: ?EEGNOT 6H TElOGEN. +60 126
+#note 7B TELOGEN scores more.
+>JoeyKrafchick: JOINE 3J JOINE. +28 143
+>MikeThelen: DGIVVNZ K2 G.NZ. +30 156
+>JoeyKrafchick: COPLO H1 COPLO. +33 176
+>MikeThelen: EEUDIVV 7D VIVE +16 172
+>JoeyKrafchick: FS M6 .F.S +30 206
+>MikeThelen: WURDDUE K8 ..WD +20 192
+#note (exch DUU)
+>JoeyKrafchick: ARRI?RS D3 ARRI.eRS +70 276
+>MikeThelen: OTDUUER 8A OUT.D +18 210
+>JoeyKrafchick: OON L8 ..OON +22 298
+>MikeThelen: AEUYERU M11 EAU +12 222
+>JoeyKrafchick: OP N1 OP. +22 320
+>MikeThelen: AELERUY C2 RYE +24 246
+>JoeyKrafchick: AERY B1 AERY +30 350
+>MikeThelen: CHIAELU A1 AH +27 273
+>JoeyKrafchick: DITT A4 DITT. +18 368
+>MikeThelen: RAECILU C8 .AU +9 282
+>JoeyKrafchick: GNAW N12 GNAW +22 390
+>MikeThelen: KICIELR 15L KI.I +48 330
+>JoeyKrafchick: EEFAEEL 10B F..EE +18 408
+>MikeThelen: CLER 5D .EC +10 340
+>JoeyKrafchick: LEAE 5M LE. +13 421
+>MikeThelen: LR 14N .L +4 344
+#note Dictionary confusion again. I suddenly thought that LOR was Collins-only. It used to be, but now it's ours as well.
+>JoeyKrafchick: AE B6 EA. +11 432
+>JoeyKrafchick: (R) +2 434
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ABHMNUX    8G MUX                  8H MUX                 0.4%    Early     Small
+#note 2     JoeyKrafchic  ABINQ      9H NIQAB                9F BANI                1.4%    Early     Small
+#note 3     MikeThelen    ABHNSTT    8K BATHS                8K BATHS               0.0%    Early     -
+#note 4     JoeyKrafchic  DIILMST    O1 MIDLIST.             O1 MIDLIST.            0.0%    Early     -
+#note 5     MikeThelen    ?EEGNOT    6H TElOGEN.             7B TElOGEN             1.8%    Early     Small
+#note 6     JoeyKrafchic  EIJNO      3J JOINE.               3J JOINE.              0.0%    Early     -
+#note 7     MikeThelen    DGINVVZ    K2 G.NZ.                K2 G.NZ.               0.0%    Early     -
+#note 8     JoeyKrafchic  CLOOP      H1 COPLO.               H1 COPLO.              0.0%    Early     -
+#note 9     MikeThelen    DEEIUVV    7D VIVE                 1M VU.                 1.4%    Middle    Small
+#note 10    JoeyKrafchic  FS         M6 .F.S                 M6 .F.S                0.0%    Middle    -
+#note 11    MikeThelen    DDERUUW    K8 ..WD                (exch DUU)              5.6%    Middle    Medium
+#note 12    JoeyKrafchic  ?AIRRRS    D3 ARRI.eRS             D3 ARRI.eRS            0.0%    Middle    -
+#note 13    MikeThelen    DEORTUU    8A OUT.D                3G U.                  3.1%    Middle    Medium
+#note 14    JoeyKrafchic  NOO        L8 ..OON                L8 ..OON               0.0%    Middle    -
+#note 15    MikeThelen    AEERUUY   M11 EAU                 (exch EEUU)             0.8%    Middle    Small
+#note 16    JoeyKrafchic  OP         N1 OP.                  N1 OP.                 0.0%    Middle    -
+#note 17    MikeThelen    AEELRUY    C2 RYE                  5H .YE.                0.5%    Middle    Small
+#note 18    JoeyKrafchic  AERY       B1 AERY                 B1 AERY                0.0%    Middle    -
+#note 19    MikeThelen    ACEHILU    A1 AH                   G2 HUE                 0.1%    Middle    -
+#note 20    JoeyKrafchic  DITT       A4 DITT.                A4 DITT.               0.0%    Middle    -
+#note 21    MikeThelen    ACEILRU    C8 .AU                 C10 UREA                1.7%    EarlyPE   Small
+#note 22    JoeyKrafchic  AGNW      N12 GNAW                 6C W.G                 0.0% (+3)  EarlyPE   Small
+#note 23    MikeThelen    CEIIKLR   15L KI.I                15L KI.I                +0      Endgame   -
+#note 24    JoeyKrafchic  AEEEEFL   10B F..EE                1D FLEE.E              +11     Endgame   Medium
+#note 25    MikeThelen    CELR       5D .EC                  5M LE.                 +8      Endgame   Medium
+#note 26    JoeyKrafchic  AEEL       5M LE.                  F2 ALE.                +1      Endgame   Small
+#note 27    MikeThelen    LR        14N .L                   2G L.R                 +16     Endgame   Large
+#note 28    JoeyKrafchic  AE         B6 EA.                  B6 EA.                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       14      3         1.4%            3.70           1710        1/1 (100%)
+#note JoeyKrafchick    14      10        0.1%            1.10           2112        2/2 (100%)

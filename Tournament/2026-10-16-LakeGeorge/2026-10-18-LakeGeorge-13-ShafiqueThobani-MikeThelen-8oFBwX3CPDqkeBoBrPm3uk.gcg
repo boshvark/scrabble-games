@@ -1,0 +1,60 @@
+#character-encoding UTF-8
+#id io.woogles 8oFBwX3CPDqkeBoBrPm3uk
+#lexicon CSW24
+#game-type classic
+#player1 ShafiqueThobani Shafique Thobani
+#player2 MikeThelen Mike Thelen
+>ShafiqueThobani: HEX 8G HEX +26 26
+>MikeThelen: NORTENA 7C NORTENA +78 78
+>ShafiqueThobani: GUY 8A GUY +26 52
+>MikeThelen: PEAHENS 9H PEAHENS +80 158
+>ShafiqueThobani: FIV L6 FIV. +14 66
+>MikeThelen: ADELONZ 6L .EZ +35 193
+>ShafiqueThobani: MIACL?S E5 MI.ACLeS +94 160
+>MikeThelen: ADLNOJB M3 JOB.D +39 232
+>ShafiqueThobani: DISOUNT 5B DIS.OUNT +61 221
+>MikeThelen: ALNEINO 12E .OLANINE +68 300
+>ShafiqueThobani: WAR 10J WAR +43 264
+>MikeThelen: BDKPGOU 4L B.UK +30 330
+>ShafiqueThobani: DOW O1 DOW. +36 300
+>MikeThelen: DGOPQIR 4C QI +37 367
+>ShafiqueThobani: LEALISE A6 LE.ALISE +60 360
+>MikeThelen: DGOPRET H11 P.GOD +27 394
+>ShafiqueThobani: GREE H1 GREE. +21 381
+>MikeThelen: ERTVMAT N9 .MATTER +30 424
+>ShafiqueThobani: FIE 15L FI.E +33 414
+>MikeThelen: VAAIIR? 3D VIRA.mIA +67 491
+>ShafiqueThobani: COOTTUY N2 YO. +35 449
+>MikeThelen: R 7K R.. +4 495
+>MikeThelen: (COTTU) +14 509
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     ShafiqueThob  EHX        8G HEX                  8G HEX                 0.0%    Early     -
+#note 2     MikeThelen    AENNORT    7C NORTENA              7C NORTENA             0.0%    Early     -
+#note 3     ShafiqueThob  GUY        8A GUY                  8B GUY                 1.0%    Early     Small
+#note 4     MikeThelen    AEEHNPS    9H PEAHENS              9H PEAHENS             0.0%    Early     -
+#note 5     ShafiqueThob  FIV        L6 FIV.                 8N IF                  0.1%    Early     -
+#note 6     MikeThelen    ADELNOZ    6L .EZ                  6B ZOL                 2.7%    Early     Small
+#note 7     ShafiqueThob  ?ACILMS    E5 MI.ACLeS             E5 Ch.ISMAL            0.3%    Early     Small
+#note 8     MikeThelen    ABDJLNO    M3 JOB.D                M3 JOB.D               0.0%    Early     -
+#note 9     ShafiqueThob  DINOSTU    5B DIS.OUNT             5B DIS.OUNT            0.0%    Middle    -
+#note 10    MikeThelen    AEILNNO   12E .OLANINE            12E .OLANINE            0.0%    Middle    -
+#note 11    ShafiqueThob  ARW       10J WAR                 10J WAR                 0.0%    Middle    -
+#note 12    MikeThelen    BDGKOPU    4L B.UK                 4L G.UK                0.4%    Middle    Small
+#note 13    ShafiqueThob  DOW        O1 DOW.                 O1 DOW.                0.0%    Middle    -         Phony
+#note 14    MikeThelen    DGIOPQR    4C QI                   4C QI                  0.0%    Middle    -         MissedChallenge
+#note 15    ShafiqueThob  AEEILLS    A6 LE.ALISE             A8 .ALILEES            14.0%   Middle    Large
+#note 16    MikeThelen    DEGOPRT   H11 P.GOD               H11 P.GOD               0.0%    Middle    -
+#note 17    ShafiqueThob  EEGR       H1 GREE.                H1 GREE.               0.0%    Middle    -
+#note 18    MikeThelen    AEMRTTV    N9 .MATTER              N9 .MATTER             0.0%    Middle    -
+#note 19    ShafiqueThob  EFI       15L FI.E                15L FI.E                0.0%    Middle    -
+#note 20    MikeThelen    ?AAIIRV    3D VIRA.mIA             3D VIRA.mIA            0.0%    PEG       -
+#note 21    ShafiqueThob  COOTTUY    N2 YO.                  N2 YO.                 +0      Endgame   -
+#note 22    MikeThelen    R          7K R..                  K9 ..R.                +10     Endgame   Medium
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note ShafiqueThobani  11      7         1.5%            1.40           2067        3/3 (100%)
+#note MikeThelen       11      8         0.3%            0.90           2138        4/4 (100%)

@@ -1,0 +1,75 @@
+#character-encoding UTF-8
+#id io.woogles ML8XbBkEXKwRyUAgJeKMiz
+#lexicon NWL23
+#game-type classic
+#player1 MariaWenglinski Maria Wenglinski
+#player2 MikeThelen Mike Thelen
+>MariaWenglinski: COWL H7 COWL +18 18
+>MikeThelen: AEGLNNT 8G L.NG +5 5
+>MariaWenglinski: RUMBLE? 11B RUMBLEs +79 97
+>MikeThelen: DERANTE C6 DENAT.RE +72 77
+>MariaWenglinski: PIT 8A PI.T +21 118
+>MikeThelen: AAEIOTZ 12A ZE.O +56 133
+>MariaWenglinski: AX 13A AX. +31 149
+>MikeThelen: JETAAIT J6 JA. +27 160
+>MariaWenglinski: PO K5 PO +17 166
+>MikeThelen: EVAEITT 10H .EVITATE +71 231
+>MariaWenglinski: TI O8 TI. +9 175
+>MikeThelen: BEEFORT A12 ..RF +48 279
+>MariaWenglinski: OUR 15A .OUR +8 183
+>MikeThelen: UGBEEOT L4 GOB +28 307
+>MariaWenglinski: OIKNE D2 KOINE +21 204
+>MikeThelen: FAIUEET 11K FETA +30 337
+>MariaWenglinski: YO C3 YO +22 226
+>MikeThelen: EAUHIDE E1 EAU +15 352
+>MariaWenglinski: RRS 1E .RRS +12 238
+>MikeThelen: DISHIDE 2H HID +16 368
+>MariaWenglinski: OI 1J OI +5 243
+>MikeThelen: GSYISED M3 GIDS +30 398
+#note This was misscored as 30 instead of 34.
+>MariaWenglinski: QU?I F6 QUaI +37 280
+>MikeThelen: WANNYES 12L WEN +30 428
+>MariaWenglinski: DALE O12 DALE +31 311
+>MikeThelen: AMISANY M9 M...Y +26 454
+>MariaWenglinski: ECSHVN I2 .NCH +10 321
+>MikeThelen: AAINS N2 AINS +22 476
+>MariaWenglinski: ESV G11 .VES +8 329
+>MariaWenglinski: (A) +2 331
+
+# ================================================================================
+# Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+# -----------------------------------------------------------------------------------------------------------------------------
+# 1     MariaWenglin  CLOW       H7 COWL                 8G COWL                0.0%    Early     -
+# 2     MikeThelen    AEGLNNT    8G L.NG                (exch N)                2.9%    Early     Small
+# 3     MariaWenglin  ?BELMRU   11B RUMBLEs              K3 jUMBLER             1.3%    Early     Small
+# 4     MikeThelen    ADEENRT    C6 DENAT.RE             C6 DENAT.RE            0.0%    Early     -
+# 5     MariaWenglin  IPT        8A PI.T                 8A PI.T                0.0%    Early     -
+# 6     MikeThelen    AAEIOTZ   12A ZE.O                12A ZE.O                0.0%    Early     -
+# 7     MariaWenglin  AX        13A AX.                 13A AX.                 0.0%    Early     -
+# 8     MikeThelen    AAEIJTT    J6 JA.                  J6 JA.                 0.0%    Early     -
+# 9     MariaWenglin  OP         K5 PO                  10A OP.                 8.4%    Early     Large
+# 10    MikeThelen    AEEITTV   10H .EVITATE            10H .EVITATE            0.0%    Early     -
+# 11    MariaWenglin  IT         O8 TI.                  L5 IT                  0.2%    Early     -
+# 12    MikeThelen    BEEFORT   A12 ..RF                A12 ..RF                0.0%    Middle    -
+# 13    MariaWenglin  ORU       15A .OUR                 4J OUR                 0.3%    Middle    Small
+# 14    MikeThelen    BEEGOTU    L4 GOB                  L4 TOGUE               1.9%    Middle    Small
+# 15    MariaWenglin  EIKNO      D2 KOINE                9K OIK                 0.6%    Middle    Small
+# 16    MikeThelen    AEEFITU   11K FETA                11K FIE                 0.8%    Middle    Small
+# 17    MariaWenglin  OY         C3 YO                   C2 OY                  0.0%    Middle    -
+# 18    MikeThelen    ADEEHIU    E1 EAU                  9K DUH                 1.0%    Middle    Small
+# 19    MariaWenglin  RRS        1E .RRS                 1E .RRS                0.0%    Middle    -
+# 20    MikeThelen    DDEHIIS    2H HID                  M3 HID                 0.4%    Middle    Small
+# 21    MariaWenglin  IO         1J OI                   N8 IO..                0.0% (+8)  Middle    Small
+# 22    MikeThelen    DEGISSY    M3 GIDS                 M3 GIDS                0.0%    Middle    -
+# 23    MariaWenglin  ?IQU       F6 QUaI                 F6 QUaI                0.0%    Middle    -
+# 24    MikeThelen    AENNSWY   12L WEN                  3G WYN                 0.0% (+8)  EarlyPE   Medium
+# 25    MariaWenglin  ADEL      O12 DALE                O12 DALE                0.0%    EarlyPE   -
+# 26    MikeThelen    AAIMNSY    M9 M...Y               N14 AM                  +17     Endgame   Large
+# 27    MariaWenglin  CEHNSV     I2 .NCH                 I2 .CHS                +5      Endgame   Small
+# 28    MikeThelen    AAINS      N2 AINS                 N2 AINS                +0      Endgame   -
+# 29    MariaWenglin  ESV       G11 .VES                F11 .EVS                +1      Endgame   Small
+# 
+# Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+# --------------------------------------------------------------------------------------------------------------
+# MariaWenglinski  15      6         0.8%            2.20           1912        1/1 (100%)
+# MikeThelen       14      7         0.6%            2.50           1867        2/2 (100%)

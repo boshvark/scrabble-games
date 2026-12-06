@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f63b558136f3f1fb000005
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 ed Ed Liebfried
+>boshvark: ?FKLOOR 8H KLOOF +32 32
+>ed: BDEW K7 B.WED +22 22
+>boshvark: ?ELRTUY 10E fLUTEY.R +68 100
+#note What a ridiculous word. This was misscored as 68 instead of 70.
+>ed: INPR H4 PRIN. +14 36
+>boshvark: EHIORSU 5E HUR.IES +40 140
+#note Missing HOURLIES through the L.
+>ed: CDORW D1 CROWD +40 76
+>boshvark: AEEEFNO 1A FEN.E +30 170
+>ed: AEISX H10 .AXIES +63 139
+>boshvark: AEGIMOR 2C A.MIGERO +71 241
+>ed: EO 4C O.E +11 150
+>boshvark: ?AEIJQT 1H TAJ +47 288
+>ed: EO 11J O.E +11 161
+>boshvark: ?AEIQST F4 S.Q +39 327
+#note EQUISETA.
+>ed: EGRY 3J GREY +27 188
+>boshvark: ?AEINNT A1 .AINEaNT +83 410
+>ed: IIIIUU -IIIIUU +0 188
+>boshvark: AAGOTUV B6 GUAVA +25 435
+>ed: EINTV 13H .NVITE +20 208
+>boshvark: ACDILOT N7 LACTOID +73 508
+#note Why do I always always always think this is a word? I know the word in there. I think my brain is conflating LACTOSE with LENTOID.
+>boshvark: ACDILOT -- -73 435
+>ed: AABIZ C10 BAIZA +36 244
+>boshvark: ACDILOT N9 COTIDAL +85 520
+>ed: HLU 15L HU.L +33 277
+>boshvark: DOST 15A DOST +35 555
+>boshvark: (IMNP) +16 571

@@ -1,0 +1,73 @@
+#character-encoding UTF-8
+#id io.woogles cxDakmYrbRSTLaYVo9LWan
+#lexicon WOW24
+#game-type classic
+#player1 StanMiranda Stan Miranda
+#player2 MikeThelen Mike Thelen
+>StanMiranda: FANNED 8D FANNED +28 28
+>MikeThelen: AEEEIRT 7F AERIE +18 18
+>StanMiranda: CRI?GES K6 CRInGES +74 102
+>MikeThelen: BISAET? 13G BArITES +82 100
+>StanMiranda: DLE H12 D.LE +21 123
+>MikeThelen: OUTLOVE M6 OUTLOVE. +63 163
+>StanMiranda: IRONY N2 IRONY +45 168
+>MikeThelen: ACHOULJ L2 JOUAL +33 196
+>StanMiranda: IF 6E IF +27 195
+>MikeThelen: AQNRVCH E5 Q. +22 218
+>StanMiranda: U 3L .U. +6 201
+>MikeThelen: TRANCHV 15G V.TCH +13 231
+>StanMiranda: AU 8M .AU +9 210
+>MikeThelen: WEEIANR 9C WANE +25 256
+>StanMiranda: RITE C9 .RITE +16 226
+>MikeThelen: AAEXIER D12 AX +31 287
+>StanMiranda: OW E11 OW +16 242
+>MikeThelen: DOAEEIR 14B OREAD +39 326
+>StanMiranda: GON 6B GON.. +13 255
+>MikeThelen: BMOSTIE B1 MISBE.OT +76 402
+>StanMiranda: IP - +0 255
+#note #unsuccessful-challenge
+>MikeThelen: PARDMTZ A8 ADZ +45 447
+>StanMiranda: IP 1A I.P +21 276
+>MikeThelen: EYSMPRT O6 SP.MY +22 469
+>StanMiranda: KIGHLN 12K .H.IK +44 320
+>MikeThelen: RTE A8 ...E +14 483
+>StanMiranda: GLN B13 L.G +14 334
+>MikeThelen: RT 11E .RT +3 486
+>MikeThelen: (N) +2 488
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     StanMiranda   ADEFNN     8D FANNED               8D FANNED              0.0%    Early     -
+#note 2     MikeThelen    AEEEIRT    7F AERIE                D8 .AERIE              1.6%    Early     Small
+#note 3     StanMiranda   ?CEGIRS    K6 CRInGES              K6 CRInGES             0.0%    Early     -
+#note 4     MikeThelen    ?ABEIST   13G BArITES              6B BAtISTE             0.1%    Early     -         Phony
+#note 5     StanMiranda   DEL       H12 D.LE                H12 D.LE                0.0%    Early     -         MissedChallenge
+#note 6     MikeThelen    ELOOTUV    M6 OUTLOVE.             M6 OUTLOVE.            0.0%    Early     -
+#note 7     StanMiranda   INORY      N2 IRONY                N2 IRONY               0.0%    Early     -
+#note 8     MikeThelen    ACHJLOU    L2 JOUAL                L2 JOUAL               0.0%    Middle    -
+#note 9     StanMiranda   FI         6E IF                   6E IF                  0.0%    Middle    -
+#note 10    MikeThelen    ACHNQRV    E5 Q.                   E5 Q.                  0.0%    Middle    -
+#note 11    StanMiranda   U          3L .U.                  3L .U.                 0.0%    Middle    -
+#note 12    MikeThelen    ACHNRTV   15G V.TCH               L12 H.NT                7.7%    Middle    Large
+#note 13    StanMiranda   AU         8M .AU                  8M .AU                 0.0%    Middle    -
+#note 14    MikeThelen    AEEINRW    9C WANE                12K .W.ER               3.0%    Middle    Medium
+#note 15    StanMiranda   EIRT       C9 .RITE               10D TI                  1.5%    Middle    Small
+#note 16    MikeThelen    AAEEIRX   D12 AX                  14B ARIE                2.3%    Middle    Small
+#note 17    StanMiranda   OW        E11 OW                  E11 OW                  0.0%    Middle    -
+#note 18    MikeThelen    ADEEIOR   14B OREAD               14B OREAD               0.0%    Middle    -
+#note 19    StanMiranda   GNO        6B GON..               12H .OG.                0.6%    Middle    Small
+#note 20    MikeThelen    BEIMOST    B1 MISBE.OT             B1 MISBE.OT            0.0%    Middle    -
+#note 21    StanMiranda   IP        (Pass)                   A7 PI                  0.0% (+37)  Middle    Large
+#note 22    MikeThelen    ADMPRTZ    A8 ADZ                  A1 MA                  0.6%    EarlyPE   Small
+#note 23    StanMiranda   IP         1A I.P                  1A I.P                 0.0%    EarlyPE   -
+#note 24    MikeThelen    EMPRSTY    O6 SP.MY               12K .P.RM               +20     Endgame   Large
+#note 25    StanMiranda   GHIKLN    12K .H.IK               12K .H.IK               +0      Endgame   -
+#note 26    MikeThelen    ERT        A8 ...E                B13 R.T                 +9      Endgame   Medium
+#note 27    StanMiranda   GLN       B13 L.G                 B13 L.G                 +0      Endgame   -
+#note 28    MikeThelen    RT        11E .RT                  C5 T.R                 +6      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note StanMiranda      14      11        0.2%            1.40           2067        1/1 (100%)
+#note MikeThelen       14      5         1.4%            3.80           1700        3/3 (100%)

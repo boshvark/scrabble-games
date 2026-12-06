@@ -1,0 +1,46 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6897f9fdafad59092b000004
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 natalie Natalie Dicou
+#player2 boshvark Mike Thelen
+>natalie: AGIO 8H AGIO +10 10
+>boshvark: LOOTTVV K7 V.LTO +16 16
+#note No VOLTO, what am I *doing*. VOLVA is the play.
+>natalie: AEX L10 AXE +31 41
+>boshvark: EIMOOTV M10 VOMIT +40 56
+>natalie: EEJ 14K JE.E +22 63
+>boshvark: DEFOOTY 15M OFT +34 90
+#note I thought for several minutes here and didn't play DOTY or TODY or FOOTY or YOOF. I honestly don't know what was wrong with my brain.
+>natalie: ?CHIMST 7B CHeMIST +70 133
+>boshvark: ADEOTYY E4 ETY.A +20 110
+>natalie: FI D3 IF +20 153
+>boshvark: DGOSSSY 2B DOGY +23 133
+#note This was misscored as 23 instead of 25.
+>natalie: EEEEEEE -EEEEEEE +0 153
+>boshvark: AADKSSS 3A SAK. +31 164
+#note I considered SAKI and ASKS. They're neck and neck in a sim.
+>natalie: DW 8D W.D +22 175
+>boshvark: ADELNSS N4 SENDALS +71 235
+>natalie: AEINORT B7 .REATION +74 249
+>boshvark: CDEPRUZ 8M Z.P +42 277
+>natalie: BGILNU 1E BLUING +34 283
+>boshvark: CDERRUW A13 WUD +28 305
+>natalie: AEHILOR 4G AIRHOLE. +74 357
+>boshvark: ACEIRRU M1 CUR. +12 317
+>natalie: EENN C10 NENE +26 383
+>boshvark: ?ABEEIR A8 AB +22 339
+#note Gotta find INEBRIATE.
+>natalie: INQ 2L Q.IN +26 409
+>boshvark: ?EEIPRR 12B ..tERPIER +72 411
+>boshvark: ?EEIPRR -- -72 339
+#note Had to try something.
+>natalie: AEORU 9G ARO +12 421
+>boshvark: ?EEIPRR 10F PE +12 351
+#note Already over time by 2 minutes, I didn't see 5I EMPIRE or anything scoring anything, really.
+>natalie: EU J4 .UE +7 428
+#note This was scored as 7 instead of 8.
+>natalie: (?EIRR) +8 436
+>boshvark: (time) -20 331

@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles 2kNNWUi27QntDrYXAqyRUq
+#lexicon CSW24
+#game-type classic
+#player1 BenSchoenbrun Ben Schoenbrun
+#player2 MikeThelen Mike Thelen
+>BenSchoenbrun: VEG 8G VEG +14 14
+>MikeThelen: ADDOTY? 7I AThODYD +68 68
+>BenSchoenbrun: FARS O4 FAR.S +39 53
+>MikeThelen: BGIQORR 6F BRIG +18 86
+>BenSchoenbrun: ENDW L4 END.W +26 79
+>MikeThelen: OQRIOEN 5J QI. +24 110
+>BenSchoenbrun: TOED N5 TO.ED +19 98
+>MikeThelen: ENOORUI 7C OURIE +18 128
+>BenSchoenbrun: ?NCENTS B2 iNCENTS +76 174
+>BenSchoenbrun: OWO (challenge) +5 179
+>MikeThelen: NOAEIOH A8 OHIA +27 155
+>BenSchoenbrun: OWO B10 OWO +17 196
+>MikeThelen: ENOPLKR C10 NERK +27 182
+>MikeThelen: LOPHAUT (challenge) +5 187
+>BenSchoenbrun: U 3B .U +4 200
+>MikeThelen: LOPHAUT 4B .HOP +27 214
+>BenSchoenbrun: JA A1 JA +28 228
+>MikeThelen: ALTUEIU -IUU +0 214
+>BenSchoenbrun: IENTERS 12B ..IENTERS +70 298
+>MikeThelen: AELTMAN 11E MA +18 232
+>BenSchoenbrun: UVA 10E UVA +33 331
+>MikeThelen: AELNTBL 13H NETBALL +77 309
+>BenSchoenbrun: ZEAL 12L ZEAL +54 385
+>MikeThelen: AUGITES 14C AUGITES +75 384
+>BenSchoenbrun: PIIIOMX E2 PI.I +16 401
+>MikeThelen: YECRLF 14M FLY +30 414
+>BenSchoenbrun: IMOX M1 OXIM +30 431
+>BenSchoenbrun: (CER) +10 441
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     BenSchoenbru  EGV        8G VEG                  8G VEG                 0.0%    Early     -
+#note 2     MikeThelen    ?ADDOTY    7I AThODYD              J5 AThODYD             5.6%    Early     Medium
+#note 3     BenSchoenbru  AFRS       O4 FAR.S                O4 FAR.S               0.0%    Early     -
+#note 4     MikeThelen    BGIOQRR    6F BRIG                 6I BIOG                1.2%    Early     Small
+#note 5     BenSchoenbru  DENW       L4 END.W                L4 END.W               0.0%    Early     -
+#note 6     MikeThelen    EINOOQR    5J QI.                  M3 OROI.E              0.2%    Early     -
+#note 7     BenSchoenbru  DEOT       N5 TO.ED                N5 TO.ED               0.0%    Early     -
+#note 8     MikeThelen    EINOORU    7C OURIE                M6 O.EON               4.0%    Early     Medium
+#note 9     BenSchoenbru  ?CENNST    B2 iNCENTS              C6 c.NCENTS            0.0%    Early     -
+#note 11    MikeThelen    AEHINOO    A8 OHIA                 A8 OHIA                0.0%    Middle    -
+#note 12    BenSchoenbru  OOW       B10 OWO                  A1 WOO                 2.2%    Middle    Small
+#note 13    MikeThelen    EKLNOPR   C10 NERK                 D4 PLO.K               8.5%    Middle    Large
+#note 15    BenSchoenbru  U          3B .U                   3A U.                  0.1%    Middle    -
+#note 16    MikeThelen    AHLOPTU    4B .HOP                D12 TOPH                4.9%    Middle    Medium
+#note 17    BenSchoenbru  AJ         A1 JA                  14B JA                  1.0%    Middle    Small
+#note 18    MikeThelen    AEILTUU   (exch IUU)              D12 AITU                4.0%    Middle    Medium
+#note 19    BenSchoenbru  EEINRST   12B ..IENTERS           12B ..IENTERS           0.0%    Middle    -
+#note 20    MikeThelen    AAELMNT   11E MA                   M9 AMENTAL             18.3%   Middle    Large     MissedBingo
+#note 21    BenSchoenbru  AUV       10E UVA                 10E UVA                 0.0%    Middle    -
+#note 22    MikeThelen    ABELLNT   13H NETBALL             13H NETBALL             0.0%    Middle    -
+#note 23    BenSchoenbru  AELZ      12L ZEAL                12L ZEAL                0.0%    Middle    -
+#note 24    MikeThelen    AEGISTU   14C AUGITES             14C AUGITES             0.0%    EarlyPE   -
+#note 25    BenSchoenbru  IIIMOPX    E2 PI.I                 M1 OXIM                +15     Endgame   Large     BlownEG
+#note 26    MikeThelen    CEFLRY    14M FLY                  M1 CLEF                +29     Endgame   Large     BlownEG
+#note 27    BenSchoenbru  IMOX       M1 OXIM                 M1 OXIM                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note BenSchoenbrun    13      8         0.3%            1.40           2067        2/2 (100%)
+#note MikeThelen       12      3         4.2%            5.20           1525        3/4 (75%)

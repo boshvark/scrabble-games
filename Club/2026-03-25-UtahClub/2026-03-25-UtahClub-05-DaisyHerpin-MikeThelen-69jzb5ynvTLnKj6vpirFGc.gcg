@@ -1,0 +1,93 @@
+#character-encoding UTF-8
+#id io.woogles 69jzb5ynvTLnKj6vpirFGc
+#lexicon NWL23
+#game-type classic
+#player1 DaisyHerpin Daisy Herpin
+#player2 MikeThelen Mike Thelen
+>DaisyHerpin: HERD 8G HERD +16 16
+>MikeThelen: QUAMVST F8 SUQ +41 41
+>DaisyHerpin: WEAR 7H WEAR +19 35
+>MikeThelen: EITTAMV 6J MAT +25 66
+>DaisyHerpin: FOO L3 FOO. +14 49
+>MikeThelen: AIOEITV 2J VIA +22 88
+>DaisyHerpin: PT 5K P.T +20 69
+>MikeThelen: PNDEIOT 9E D.IT +18 106
+>DaisyHerpin: TINSLED 11C TINSLED +79 148
+>DaisyHerpin: TINSLED -- -79 69
+>MikeThelen: EINOPEN 3L .E +10 116
+>DaisyHerpin: TINSLED M2 L.N. +13 82
+>MikeThelen: IEINNOP -EIINNOP +0 116
+>DaisyHerpin: DETIS H7 ...TED +12 94
+>MikeThelen: ABFOONR 1M BRO +22 138
+>DaisyHerpin: HIS G11 HI +13 107
+>MikeThelen: KSLFANO 13C FOLKS +33 171
+>DaisyHerpin: SD O1 .D +3 110
+>MikeThelen: WRINCAN 14F IN +19 190
+>DaisyHerpin: SJIN 15D JIN +25 135
+>MikeThelen: MICRAWN -CMW +0 190
+>DaisyHerpin: ROTS 12B ROT +15 150
+>MikeThelen: GEXAINR 15A GAI... +42 232
+>DaisyHerpin: AUN?S A9 AUNt +6 156
+>MikeThelen: CAPENRX B7 CRAP +26 258
+>DaisyHerpin: SALE 7A S.ALE +8 164
+>MikeThelen: BUNTENX 2J ....E. +24 282
+>DaisyHerpin: ?OYO A3 yOYO. +8 172
+>DaisyHerpin: ?OYO -- -8 164
+>MikeThelen: ZBUNNTX B14 Z. +22 304
+>DaisyHerpin: ?OYOG C4 YOG. +8 172
+>MikeThelen: GBUNNTX A3 BUNG. +9 313
+>DaisyHerpin: O?SIREE N5 SOIREEs +66 238
+>MikeThelen: AEOMNXT O7 NEXT +52 365
+>DaisyHerpin: WYE D2 WYE +28 266
+>MikeThelen: AIIVOMA E4 AMI. +18 383
+>DaisyHerpin: EECLU 11J CLUE. +12 278
+>MikeThelen: AIOV L9 VA. +6 389
+>DaisyHerpin: E 2D .E +5 283
+>DaisyHerpin: (IO) +4 287
+>DaisyHerpin: (time) -20 267
+
+# ================================================================================
+# Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+# -----------------------------------------------------------------------------------------------------------------------------
+# 1     DaisyHerpin   DEHR       8G HERD                 8G HERD                0.0%    Early     -
+# 2     MikeThelen    AMQSTUV    F8 SUQ                  F8 SUQ                 0.0%    Early     -
+# 3     DaisyHerpin   AERW       7H WEAR                 9H WEAR                2.3%    Early     Small
+# 4     MikeThelen    AEIMTTV    6J MAT                  6J MAVIE               1.2%    Early     Small
+# 5     DaisyHerpin   FOO        L3 FOO.                 6F FOO                 0.9%    Early     Small
+# 6     MikeThelen    AEIIOTV    2J VIA                  2J VIA                 0.0%    Early     -
+# 7     DaisyHerpin   PT         5K P.T                  5K P.T                 0.0%    Early     -
+# 8     MikeThelen    DEINOPT    9E D.IT                 3L .OP                 0.9%    Early     Small
+# 9     DaisyHerpin   DEILNST   (Pass)                   2J ...ND               12.2%   Early     Large     Phony(off)
+# 11    MikeThelen    EEINNOP    3L .E                   3L .OIN                19.0%   Early     Large
+# 12    DaisyHerpin   DEILNST    M2 L.N.                 2J ...ND               4.8%    Early     Medium
+# 13    MikeThelen    EIINNOP   (exch EIINNOP)           M2 ....EN              0.9%    Early     Small
+# 14    DaisyHerpin   DEIST      H7 ...TED               N1 EST                 6.0%    Early     Medium
+# 15    MikeThelen    ABFNOOR    1M BRO                 12D FRON.               3.3%    Early     Medium
+# 16    DaisyHerpin   HIS       G11 HI                  11F SH.                 1.7%    Early     Small
+# 17    MikeThelen    AFKLNOS   13C FOLKS               F12 KAF                 2.0%    Middle    Small
+# 18    DaisyHerpin   DS         O1 .D                  11F S..                 2.2%    Middle    Small
+# 19    MikeThelen    ACINNRW   14F IN                  12A WAIN                4.3%    Middle    Medium
+# 20    DaisyHerpin   IJNS      15D JIN                 12B JIN                 1.7%    Middle    Small
+# 21    MikeThelen    ACIMNRW   (exch CMW)              12A WAIN                14.4%   Middle    Large
+# 22    DaisyHerpin   ORST      12B ROT                 I10 ORS                 0.2%    Middle    -
+# 23    MikeThelen    AEGINRX   15A GAI...               A7 RAXING              4.2%    Middle    Medium
+# 24    DaisyHerpin   ?ANSU      A9 AUNt                11E AS..N               9.0%    Middle    Large
+# 25    MikeThelen    ACENPRX    B7 CRAP                 B6 RECAP               2.0%    Middle    Small
+# 26    DaisyHerpin   AELS       7A S.ALE                N1 .ES                 1.8%    Middle    Small
+# 27    MikeThelen    BENNTUX    2J ....E.               N1 .ET                 0.9%    Middle    Small
+# 28    DaisyHerpin   ?OOY      (Pass)                  I10 OY                  0.9%    Middle    Small     Phony(off)
+# 30    MikeThelen    BNNTUXZ   B14 Z.                   3L ..Z                 0.1%    Middle    -
+# 31    DaisyHerpin   ?GOOY      C4 YOG.                 D4 GOO.Y               0.4%    Middle    Small
+# 32    MikeThelen    BGNNTUX    A3 BUNG.                B2 NUB                 0.4% (+7)  Middle    Small
+# 33    DaisyHerpin   ?EEIORS    N5 SOIREEs              D4 OE                  4.3%    Middle    Medium
+# 34    MikeThelen    AEMNOTX    O7 NEXT                 O7 NEXT                0.0%    EarlyPE   -
+# 35    DaisyHerpin   EWY        D2 WYE                  D2 WYE                 0.0%    EarlyPE   -
+# 36    MikeThelen    AAIIMOV    E4 AMI.                 B1 OVA                 +3      Endgame   Small
+# 37    DaisyHerpin   CEELU     11J CLUE.                B1 CUE                 +10     Endgame   Medium
+# 38    MikeThelen    AIOV       L9 VA.                  B1 AVO                 +12     Endgame   Medium
+# 39    DaisyHerpin   E          2D .E                   3L ..E                 +4      Endgame   Small
+# 
+# Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+# --------------------------------------------------------------------------------------------------------------
+# DaisyHerpin      19      3         2.8%            5.80           1450        -
+# MikeThelen       18      3         3.4%            5.60           1475        -

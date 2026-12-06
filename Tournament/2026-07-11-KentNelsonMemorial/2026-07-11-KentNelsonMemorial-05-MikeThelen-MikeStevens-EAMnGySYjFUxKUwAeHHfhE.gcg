@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles EAMnGySYjFUxKUwAeHHfhE
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MikeStevens Mike Stevens
+>MikeThelen: HOLMEGD 8D HOLME +28 28
+>MikeStevens: VOG 7C VOG +19 19
+>MikeThelen: AEEGRGD E5 DE..RGE +40 68
+>MikeStevens: WUZ D11 WUZ +35 54
+>MikeThelen: ?CNRSAG I2 CARiNGS +73 141
+#note CRAZINGS.
+>MikeStevens: TREF F3 TREF +31 85
+>MikeThelen: CIINRST 13B TI. +24 165
+>MikeStevens: YOB H3 YOB +20 105
+>MikeThelen: QLCIRNS 12A QI +23 188
+>MikeStevens: WAN J3 WAN +22 127
+>MikeThelen: ETCLNRS K5 TEC +20 208
+#note B10 CLIT. That play was hard to find.
+>MikeStevens: DUN F11 DUN +11 138
+>MikeThelen: AISLNRS G8 .ILS +15 223
+>MikeStevens: HEN 8K HEN +16 154
+>MikeThelen: AIUANRS N2 URANIAS +75 298
+>MikeStevens: JO D4 JO +22 176
+>MikeThelen: FIILOPY 4L OF.Y +28 326
+>MikeStevens: DEBITE? 14E DEBITEd +70 246
+>MikeThelen: SIMIILP 15H SIM +27 353
+>MikeStevens: AVA 13K AVA +13 259
+>MikeThelen: EORIILP 15A PROLE +27 380
+>MikeStevens: RUTK 10G .URK +18 277
+>MikeThelen: AADNXII 14M XI +27 407
+>MikeStevens: TOE 12M TOE +14 291
+>MikeThelen: ELAADIN 15L DINE +34 441
+>MikeStevens: IEOTAP 9C TO.I. +14 305
+>MikeThelen: AAL K1 AAL +13 454
+>MikeThelen: (AEP) +10 464
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DEGHLMO    8D HOLME                8D HOLME               0.0%    Early     -
+#note 2     MikeStevens   GOV        7C VOG                  7C VOG                 0.0%    Early     -
+#note 3     MikeThelen    ADEEGGR    E5 DE..RGE              E5 DE..RGE             0.0%    Early     -
+#note 4     MikeStevens   UWZ       D11 WUZ                 D11 WUZ                 0.0%    Early     -
+#note 5     MikeThelen    ?ACGNRS    I2 CARiNGS             13A CRA.iNGS            3.8%    Early     Medium
+#note 6     MikeStevens   EFRT       F3 TREF                 F3 TREF                0.0%    Early     -
+#note 7     MikeThelen    CIINRST   13B TI.                 13B TI.                 0.0%    Early     -
+#note 8     MikeStevens   BOY        H3 YOB                  H3 YOB                 0.0%    Early     -
+#note 9     MikeThelen    CILNQRS   12A QI                  12A QI                  0.0%    Early     -
+#note 10    MikeStevens   ANW        J3 WAN                  J3 WAN                 0.0%    Early     -
+#note 11    MikeThelen    CELNRST    K5 TEC                 B10 CL..                3.9%    Middle    Medium
+#note 12    MikeStevens   DNU       F11 DUN                  9G UN                  1.0%    Middle    Small
+#note 13    MikeThelen    AILNRSS    G8 .ILS                 8K SLAIN               1.5%    Middle    Small
+#note 14    MikeStevens   EHN        8K HEN                  3H ...N                2.0%    Middle    Small
+#note 15    MikeThelen    AAINRSU    N2 URANIAS              N2 URANIAS             0.0%    Middle    -
+#note 16    MikeStevens   JO         D4 JO                   D4 JO                  0.0%    Middle    -
+#note 17    MikeThelen    FIILOPY    4L OF.Y                 K5 ....ILY             0.5%    Middle    Small
+#note 18    MikeStevens   ?BDEEIT   14E DEBITEd              M4 .IB                 0.4%    Middle    Small
+#note 19    MikeThelen    IIILMPS   15H SIM                 13J PILIS               0.5%    Middle    Small
+#note 20    MikeStevens   AAV       13K AVA                 15C AVA                 0.2%    Middle    -
+#note 21    MikeThelen    EIILOPR   15A PROLE                K5 ....IER             0.0%    Middle    -
+#note 22    MikeStevens   KRTU      10G .URK                 M7 K.UR                0.0% (+7)  Middle    Small
+#note 23    MikeThelen    AADIINX   14M XI                  14M XI                  0.0%    EarlyPE   -
+#note 24    MikeStevens   EOT       12M TOE                  3L TO.                 0.0% (+10)  EarlyPE   Medium
+#note 25    MikeThelen    AADEILN   15L DINE                15L DINE                +0      Endgame   -
+#note 26    MikeStevens   AEIOPT     9C TO.I.                3L PE.                 +13     Endgame   Medium
+#note 27    MikeThelen    AAL        K1 AAL                  K1 AAL                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       14      8         0.9%            1.60           2025        2/2 (100%)
+#note MikeStevens      13      6         0.3%            1.80           1975        -

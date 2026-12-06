@@ -1,0 +1,81 @@
+#character-encoding UTF-8
+#id io.woogles f9sTNrc8EsySnBLBCzEDyz
+#lexicon CSW24
+#game-type classic
+#player1 MarkFrancillon Mark Francillon
+#player2 MikeThelen Mike Thelen
+>MarkFrancillon: IIIIII -IIIIII +0 0
+>MikeThelen: AAAEENS -AAE +0 0
+>MarkFrancillon: CREW 8F CREW +18 18
+>MikeThelen: AENSTHL E2 HANTLES +80 80
+>MarkFrancillon: JEE D3 JEE +35 53
+>MikeThelen: AABHNQR 3C A..R +22 102
+>MarkFrancillon: FUG C5 FUG +15 68
+>MikeThelen: ABHNQRT 2A QAT +26 128
+>MarkFrancillon: IG F8 .IG +10 78
+>MikeThelen: BHNRDUE 6B B.R. +23 151
+>MarkFrancillon: Z?NDERS J2 ZaNDERS +99 177
+>MikeThelen: DEHNUIY A1 E.UID +48 199
+>MarkFrancillon: LOOT K3 LOOT +19 196
+>MikeThelen: HNYPXON L3 PHO +36 235
+>MarkFrancillon: WA 7H WA. +18 214
+>MikeThelen: NNXYLUA F5 AY +38 273
+>MarkFrancillon: AIO 10E A.IO +5 219
+>MikeThelen: LNNUX?O 11C LUX +38 311
+>MarkFrancillon: AIA 12A AIA +6 225
+>MikeThelen: NNO?EIG A7 NONIm.GE +74 385
+>MarkFrancillon: FONDLES 11G FONDLES +79 304
+>MikeThelen: AEIIOST 12H TOEAS +27 412
+>MarkFrancillon: CRUMB 13C CRUMB +38 342
+>MikeThelen: IIVEIRT J10 I..E +7 419
+>MarkFrancillon: PE 10L PE +11 353
+>MikeThelen: IIRTVIT M6 TIVI.. +11 430
+>MikeThelen: IIRTVIT -- -11 419
+>MarkFrancillon: NY 14E NY +30 383
+>MikeThelen: IIIRTTV M7 IVI.. +10 429
+>MarkFrancillon: KOEDMV 8M .OM +24 407
+>MikeThelen: IRTT 13L TIT +12 441
+>MarkFrancillon: DEKV 7L K.D +11 418
+>MikeThelen: R 8A .R +2 443
+>MikeThelen: (EV) +10 453
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MarkFrancill  IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 2     MikeThelen    AAAEENS   (exch AAE)              (exch AAE)              0.0%    Early     -
+#note 3     MarkFrancill  CERW       8F CREW                 8F CREW                0.0%    Early     -
+#note 4     MikeThelen    AEHLNST    E2 HANTLES              E2 HANTLES             0.0%    Early     -
+#note 5     MarkFrancill  EEJ        D3 JEE                  D3 JEE                 0.0%    Early     -
+#note 6     MikeThelen    AABHNQR    3C A..R                 3B RA..H               5.3%    Early     Medium
+#note 7     MarkFrancill  FGU        C5 FUG                  G7 F.UG                0.4%    Early     Small
+#note 8     MikeThelen    ABHNQRT    2A QAT                  6B H.R.BAT             7.4%    Early     Large
+#note 9     MarkFrancill  GI         F8 .IG                  A2 .I                  0.5%    Early     Small
+#note 10    MikeThelen    BDEHNRU    6B B.R.                 1B HUB                 2.2%    Early     Small
+#note 11    MarkFrancill  ?DENRSZ    J2 ZaNDERS              J2 ZaNDERS             0.0%    Early     -
+#note 12    MikeThelen    DEHINUY    A1 E.UID                A1 E.UID               0.0%    Early     -
+#note 13    MarkFrancill  LOOT       K3 LOOT                 K3 LOOT                0.0%    Early     -
+#note 14    MikeThelen    HNNOPXY    L3 PHO                  L3 PYX                 9.1%    Middle    Large
+#note 15    MarkFrancill  AW         7H WA.                  7H WA.                 0.0%    Middle    -
+#note 16    MikeThelen    ALNNUXY    F5 AY                   F5 AY                  0.0%    Middle    -
+#note 17    MarkFrancill  AIO       10E A.IO                 2E .OI                 2.4%    Middle    Small
+#note 18    MikeThelen    ?LNNOUX   11C LUX                 11C NOX                 0.1%    Middle    -
+#note 19    MarkFrancill  AAI       12A AIA                  F1 AI.                 0.5%    Middle    Small
+#note 20    MikeThelen    ?EGINNO    A7 NONIm.GE            13B OmENING             0.5%    Middle    Small
+#note 21    MarkFrancill  DEFLNOS   11G FONDLES             11G FONDLES             0.0%    Middle    -
+#note 22    MikeThelen    AEIIOST   12H TOEAS               15A STOAI               0.7% (+26)  Middle    Medium
+#note 23    MarkFrancill  BCMRU     13C CRUMB               13C CRUMB               0.0%    Middle    -
+#note 24    MikeThelen    EIIIRTV   J10 I..E                 6I V..TER              1.2% (+13)  EarlyPE   Medium
+#note 25    MarkFrancill  EP        10L PE                  I11 ..PE                0.0% (+19)  Middle    Medium
+#note 26    MikeThelen    IIIRTTV   (Pass)                  13L TITI                0.0%    PEG       -         Phony(off)
+#note 28    MarkFrancill  NY        14E NY                  14E NY                  0.0%    EarlyPE   -
+#note 29    MikeThelen    IIIRTTV    M7 IVI..                M7 VIR..               +3      Endgame   Small
+#note 30    MarkFrancill  DEKMOV     8M .OM                 13J .VOKED              +12     Endgame   Medium
+#note 31    MikeThelen    IRTT      13L TIT                  6I T..                 +8      Endgame   Medium
+#note 32    MarkFrancill  DEKV       7L K.D                  B8 KED                 +18     Endgame   Large
+#note 33    MikeThelen    R          8A .R                   6I R..                 +7      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MarkFrancillon   16      9         0.3%            2.80           1817        2/2 (100%)
+#note MikeThelen       16      4         2.0%            4.80           1575        2/2 (100%)

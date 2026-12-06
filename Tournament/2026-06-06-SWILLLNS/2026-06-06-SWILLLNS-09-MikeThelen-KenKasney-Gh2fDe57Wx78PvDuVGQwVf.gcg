@@ -1,0 +1,75 @@
+#character-encoding UTF-8
+#id io.woogles Gh2fDe57Wx78PvDuVGQwVf
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 KenKasney Ken Kasney
+>MikeThelen: RELENDN 8G RELEND +18 18
+>KenKasney: REMAINE L1 REMAINE. +74 74
+>MikeThelen: ACHELYN 1I CHA.LEY +45 63
+>KenKasney: BUN K5 BUN. +24 98
+>MikeThelen: AEOOWXN M3 OXO +42 105
+>KenKasney: VLDT H7 V.LDT +9 107
+>MikeThelen: FARWANE 2N FA +25 130
+#note J6 FAENA.
+>KenKasney: UNSIDED 12F UNSIDED +81 188
+>KenKasney: UNSIDED -- -81 107
+>MikeThelen: ANWANER 10H .AWN +16 146
+#note Macondo likes J1 HWAN, but not sure if it is using Ken's rack. DAWN blocks DISTEND.
+>KenKasney: UNSIDED 12H SUDDEN +29 136
+>MikeThelen: CABERNE 11A CABERNE. +74 220
+>KenKasney: SPEKIA A8 SPE.K +54 190
+>MikeThelen: ?AIGRTT D4 AIGReTT. +66 286
+>KenKasney: UAI F10 U.AI +6 196
+>MikeThelen: OIOFGTT C3 OFT +19 305
+#note I1 COGITO.
+>KenKasney: QIS 2A QIS +31 227
+>MikeThelen: AEOGIOT 13B ATIG. +12 317
+#note I1 COGITO, still.
+>KenKasney: J 6J J.. +26 253
+>MikeThelen: LOVSEOO E2 LOVE +29 346
+>KenKasney: OYER F2 OYER +32 285
+>MikeThelen: EIIWOOS B6 WOO +16 362
+#note 11K OWIE.
+>KenKasney: ZP B1 Z.P +18 303
+>MikeThelen: OUIEIIS M8 SI +11 373
+>KenKasney: ?GHITMR 14B HIT +26 329
+>MikeThelen: EUIIOA 15A AI +12 385
+#note A2 QUAI.
+>KenKasney: ?GMR 13L MaRG +18 347
+>KenKasney: (EIOU) +8 355
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DEELNNR    8G RELEND              (exch N)                1.4%    Early     Small
+#note 2     KenKasney     AEEIMNR    L1 REMAINE.             L1 REMAINE.            0.0%    Early     -
+#note 3     MikeThelen    ACEHLNY    1I CHA.LEY              M2 HYENA               0.4%    Early     Small
+#note 4     KenKasney     BNU        K5 BUN.                 K5 BUN.                0.0%    Early     -
+#note 5     MikeThelen    AENOOWX    M3 OXO                  M3 OXO                 0.0%    Early     -
+#note 6     KenKasney     DLTV       H7 V.LDT                H7 V.T                 0.7%    Early     Small
+#note 7     MikeThelen    AAEFNRW    2N FA                   J6 FA.NA               6.6%    Early     Medium
+#note 8     KenKasney     DDEINSU   (Pass)                  10H .UD                 19.2%   Early     Large     Phony(off)
+#note 10    MikeThelen    AAENNRW   10H .AWN                 J1 .WAN                6.1%    Early     Medium
+#note 11    KenKasney     DDEINSU   12H SUDDEN               O1 ..UD                3.9%    Early     Medium
+#note 12    MikeThelen    ABCEENR   11A CABERNE.            11A CABERNE.            0.0%    Middle    -
+#note 13    KenKasney     AEIKPS     A8 SPE.K                A8 SPI.K               2.2%    Middle    Small
+#note 14    MikeThelen    ?AGIRTT    D4 AIGReTT.             D5 AGlITT.R            1.1%    Middle    Small
+#note 15    KenKasney     AIU       F10 U.AI                10D .AU                 0.1%    Middle    -
+#note 16    MikeThelen    FGIOOTT    C3 OFT                  J6 FO.                 3.6%    Middle    Medium
+#note 17    KenKasney     IQS        2A QIS                 N10 QIS                 0.4%    Middle    Small
+#note 18    MikeThelen    AEGIOOT   13B ATIG.                I1 .OGITO              5.3%    Middle    Medium
+#note 19    KenKasney     J          6J J..                  6J J..                 0.0%    Middle    -
+#note 20    MikeThelen    ELOOOSV    E2 LOVE                 E2 LOVE                0.0%    Middle    -
+#note 21    KenKasney     EORY       F2 OYER                 F2 OYER                0.0%    Middle    -
+#note 22    MikeThelen    EIIOOSW    B6 WOO                  B6 OWIE                7.6%    EarlyPE   Large
+#note 23    KenKasney     PZ         B1 Z.P                  B1 Z.P                 0.0%    Middle    -
+#note 24    MikeThelen    EIIIOSU    M8 SI                   N4 ES                  0.0% (+1)  PEG       Small
+#note 25    KenKasney     ?GHIMRT   14B HIT                 10M MI                  +8      Endgame   Medium
+#note 26    MikeThelen    AEIIOU    15A AI                   A2 .UAI                +9      Endgame   Medium
+#note 27    KenKasney     ?GMR      13L MaRG                13L MaRG                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      3         2.7%            4.30           1638        2/2 (100%)
+#note KenKasney        13      6         2.4%            2.60           1850        1/1 (100%)

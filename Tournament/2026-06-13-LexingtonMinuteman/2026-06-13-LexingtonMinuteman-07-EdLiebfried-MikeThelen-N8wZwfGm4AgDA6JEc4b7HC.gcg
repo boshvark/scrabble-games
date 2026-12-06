@@ -1,0 +1,64 @@
+#character-encoding UTF-8
+#id io.woogles N8wZwfGm4AgDA6JEc4b7HC
+#lexicon WOW24
+#game-type classic
+#player1 EdLiebfried Ed Liebfried
+#player2 MikeThelen Mike Thelen
+>EdLiebfried: TRIABLE 8H TRIABLE +74 74
+>MikeThelen: CLNNOTX K4 NONT.X +26 26
+>EdLiebfried: YAUD L2 YAUD +23 97
+>MikeThelen: EEIIICL 7D CEILI +10 36
+>EdLiebfried: LACWOD? E4 LAC.WOoD +102 199
+>MikeThelen: AEISZEI 6H ZEI. +27 63
+>EdLiebfried: OOOV 4B OVO.O +16 215
+>MikeThelen: EITAEIS 9G TIE +21 84
+>EdLiebfried: STRIDOR 12E STRIDOR +73 288
+>MikeThelen: FMNAEIS M7 F.AMINES +86 170
+>EdLiebfried: UP L10 UP +12 300
+>MikeThelen: AAKPRWE F10 KA. +35 205
+>EdLiebfried: GORGE M1 GORGE +31 331
+>MikeThelen: STPAWER N2 WE +31 236
+>EdLiebfried: ELAN O1 ELAN +29 360
+>MikeThelen: EFPARTS B3 F.REPAST +67 303
+>EdLiebfried: OY A7 OY +34 394
+>MikeThelen: ENJAMBS A10 ENJAMB +77 380
+>EdLiebfried: I?QUIRE 14F InQUIRE. +70 464
+>MikeThelen: ADGHVNS C9 HANGS +38 418
+#note Should play 13L DEV first.
+>EdLiebfried: ETHU 15K EH +20 484
+>MikeThelen: DV 13A .D. +4 422
+#note Felt pretty weird to play the D here instead of the V with REV, but I did the math and this is the optimal play. Blocking UT / JUG / ATS is more valuable than playing off the V.
+>EdLiebfried: TU N12 UT +6 490
+>EdLiebfried: (V) +8 498
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     EdLiebfried   ABEILRT    8H TRIABLE              8H TRIABLE             0.0%    Early     -
+#note 2     MikeThelen    CLNNOTX    K4 NONT.X               K6 CL.XON              0.0%    Early     -
+#note 3     EdLiebfried   ADUY       L2 YAUD                 L2 YAUD                0.0%    Early     -
+#note 4     MikeThelen    CEEIIIL    7D CEILI                M1 LEI                 1.3%    Early     Small
+#note 5     EdLiebfried   ?ACDLOW    E4 LAC.WOoD             E4 LAC.WOoD            0.0%    Early     -
+#note 6     MikeThelen    AEEIISZ    6H ZEI.                 L8 .IZE                0.2%    Early     -
+#note 7     EdLiebfried   OOOV       4B OVO.O                4B OVO.O               0.0%    Early     -
+#note 8     MikeThelen    AEEIIST    9G TIE                  9G AI                  0.2%    Early     -
+#note 9     EdLiebfried   DIORRST   12E STRIDOR             12E STRIDOR             0.0%    Middle    -
+#note 10    MikeThelen    AEFIMNS    M7 F.AMINES             M7 F.AMINES            0.0%    Middle    -
+#note 11    EdLiebfried   PU        L10 UP                   F9 UP                  3.9%    Middle    Medium
+#note 12    MikeThelen    AAEKPRW   F10 KA.                 F10 WA.APE              0.3%    Middle    Small
+#note 13    EdLiebfried   EGGOR      M1 GORGE                M1 GORGE               0.0%    Middle    -
+#note 14    MikeThelen    AEPRSTW    N2 WE                  G11 W.AP                0.8%    Middle    Small
+#note 15    EdLiebfried   AELN       O1 ELAN                 O1 LEAN                0.0%    Middle    -
+#note 16    MikeThelen    AEFPRST    B3 F.REPAST             B3 F.REPAST            0.0%    Middle    -
+#note 17    EdLiebfried   OY         A7 OY                   A8 YO                  1.9%    Middle    Small
+#note 18    MikeThelen    ABEJMNS   A10 ENJAMB              A10 ENJAMB              0.0%    Middle    -
+#note 19    EdLiebfried   ?EIIQRU   14F InQUIRE.            14F InQUIRE.            0.0%    EarlyPE   -
+#note 20    MikeThelen    ADGHNSV    C9 HANGS               13L D.V                 +25     Endgame   Large
+#note 21    EdLiebfried   EHTU      15K EH                  13L H.                  +4      Endgame   Small
+#note 22    MikeThelen    DV        13A .D.                 13A .D.                 +0      Endgame   -
+#note 23    EdLiebfried   TU        N12 UT                   I8 ..T                 +2      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note EdLiebfried      12      7         0.6%            1.10           2112        4/4 (100%)
+#note MikeThelen       11      4         0.3%            1.60           2025        2/2 (100%)

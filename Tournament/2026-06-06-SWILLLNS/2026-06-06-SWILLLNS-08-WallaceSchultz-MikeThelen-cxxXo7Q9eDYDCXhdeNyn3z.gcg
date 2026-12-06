@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles cxxXo7Q9eDYDCXhdeNyn3z
+#lexicon WOW24
+#game-type classic
+#player1 WallaceSchultz Wallace Schultz
+#player2 MikeThelen Mike Thelen
+>WallaceSchultz: PEEVE H4 PEEVE +26 26
+>MikeThelen: ?AEERXY 4H .YREX +34 34
+>WallaceSchultz: FILTH 5K FILTH +41 67
+>MikeThelen: JOOT?AE 6F JO. +26 60
+>WallaceSchultz: HITC O1 HITC. +48 115
+>MikeThelen: ON?AEOT 9G OdONATE +69 129
+>WallaceSchultz: MEW 8M MEW +28 143
+>MikeThelen: ADDETUU J8 U.DUE +10 139
+>WallaceSchultz: OMA N1 OMA +25 168
+>MikeThelen: AICNADT 10A ANTACID +67 206
+>WallaceSchultz: FOOTGE A6 FOOT.GE +36 204
+>MikeThelen: AAGKNRR D8 KN.RR +28 234
+#note I kinda thought this was the phony one... (it is)
+>WallaceSchultz: I 9C I. +6 210
+>MikeThelen: ?QILAAG 11I Q.AG +28 262
+>WallaceSchultz: ALPINES B1 ALPINES +81 291
+>MikeThelen: ZEO?AIL A1 ZA +68 330
+>WallaceSchultz: ROW 3B .ROW +18 309
+>MikeThelen: GI?EIOL 12H GI. +17 347
+>WallaceSchultz: D 6A ..D +7 316
+>MikeThelen: ST?EIOL 2E ESTrIOL +65 412
+>WallaceSchultz: IRD H12 .IRD +18 334
+>MikeThelen: BEILRUS 15D BUIL.ERS +64 476
+>WallaceSchultz: AEBNNSV M1 NAV +35 369
+>MikeThelen: YUA 7N YA +15 491
+>WallaceSchultz: BENS 4D NEB +20 389
+>MikeThelen: U L9 .U. +4 495
+>MikeThelen: (S) +2 497
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     WallaceSchul  EEEPV      H4 PEEVE                8D PEEVE               0.0%    Early     -
+#note 2     MikeThelen    ?AEERXY    4H .YREX                4H .YREX               0.0%    Early     -
+#note 3     WallaceSchul  FHILT      5K FILTH                5K FIT                 2.0%    Early     Small
+#note 4     MikeThelen    ?AEJOOT    6F JO.                  O5 .OOT                0.6%    Early     Small
+#note 5     WallaceSchul  CHIT       O1 HITC.                O1 HITC.               0.0%    Early     -
+#note 6     MikeThelen    ?AENOOT    9G OdONATE              9G OdONATE             0.0%    Early     -
+#note 7     WallaceSchul  EMW        8M MEW                  8M MEW                 0.0%    Early     -
+#note 8     MikeThelen    ADDETUU    J8 U.DUE                N1 UTA                 3.2%    Early     Medium
+#note 9     WallaceSchul  AMO        N1 OMA                  N1 OMA                 0.0%    Early     -
+#note 10    MikeThelen    AACDINT   10A ANTACID             10A ANTACID             0.0%    Middle    -
+#note 11    WallaceSchul  EFGOOT     A6 FOOT.GE              A6 FOOT.GE             0.0%    Middle    -
+#note 12    MikeThelen    AAGKNRR    D8 KN.RR                B6 ARK                 2.8%    Middle    Small     Phony
+#note 13    WallaceSchul  I          9C I.                   7A .I                  1.0%    Middle    Small     MissedChallenge
+#note 14    MikeThelen    ?AAGILQ   11I Q.AG                11I Q.AIL               0.8%    Middle    Small
+#note 15    WallaceSchul  AEILNPS    B1 ALPINES              B1 ALPINES             0.0%    Middle    -
+#note 16    MikeThelen    ?AEILOZ    A1 ZA                   A1 ZA                  0.0%    Middle    -
+#note 17    WallaceSchul  ORW        3B .ROW                 C5 OW                  0.1%    Middle    -
+#note 18    MikeThelen    ?EGIILO   12H GI.                  F4 GO.I                0.9%    Middle    Small
+#note 19    WallaceSchul  D          6A ..D                  M8 ..D                 0.4%    Middle    Small
+#note 20    MikeThelen    ?EILOST    2E ESTrIOL              O8 .OoLIEST            3.7%    Middle    Medium
+#note 21    WallaceSchul  DIR       H12 .IRD                H12 .RID                0.0% (+1)  Middle    Small
+#note 22    MikeThelen    BEILRSU   15D BUIL.ERS            15B REBUIL.S            0.0%    EarlyPE   -
+#note 23    WallaceSchul  ABENNSV    M1 NAV                  4A V.ES                +4      Endgame   Small
+#note 24    MikeThelen    AUY        7N YA                  13C AY                  +10     Endgame   Medium
+#note 25    WallaceSchul  BENS       4D NEB                 B12 NEBS                +2      Endgame   Small
+#note 26    MikeThelen    U          L9 .U.                  L9 .U.                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note WallaceSchultz   13      6         0.3%            1.20           2100        1/1 (100%)
+#note MikeThelen       13      5         1.1%            2.30           1900        4/4 (100%)

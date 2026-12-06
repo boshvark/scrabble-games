@@ -1,0 +1,49 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 692b44b343272700c6000004
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 james James Donnelly
+#player2 boshvark Mike Thelen
+>james: AAEEGLT 8D GALEATE +70 70
+>boshvark: EGHIIUW E8 .WEIGH +26 26
+>james: ADEENOS 7G ADENOSE +72 142
+#note [James] Not going to talk about this...
+#note [Mike] I looked at this for a second, but I guess I was thinking of ARENOSE or something and did not challenge. ADENOSES yes, ADENOSE* no.
+>boshvark: DINPTTU M1 INPUTT.D +72 98
+#note [Mike] I first saw UNPITTED, didn't really like it, saw INPUTTED and was sure of it. Turns out they're both good.
+>james: AIIRVWZ 5K ZI. +24 166
+#note [James] Struggled to find 10B WAR(E)Z. Tough word
+>boshvark: ?DFOORV 2G OVeRFO.D +82 180
+>james: AIORUVW 3C VROUW +39 205
+>boshvark: AAGINQS 4L Q.A +46 226
+>james: AIMRRTU 8M .UM +18 223
+#note [James] O3 RIM is a better way to address the spot
+>boshvark: AAGIINS O3 AI +17 243
+>james: AINORRT 10B ANT.RIOR +62 285
+#note [James] Looks marginally better than URINATOR, especially when specifying a good leave
+>boshvark: AGIMNST 1A TAMINGS +89 332
+#note [Mike] Making another mistake, thinking this is a triad with MATINGS and MASTING. It's not. (It is, in Collins.)
+>boshvark: AGIMNST -- -89 243
+>james: DFIINOS E2 F.IN +14 299
+#note [James] I need to block MATINGS on row 1 and MASTING/MATINGS on row 6. This looks pretty good
+>boshvark: AGIMNST 9J GI +7 250
+#note [Mike] Just dropping the M on L1 is best.
+>james: CDEIOSX H10 .XIDES +45 344
+#note [James] Was between this, F5 OX, and C9 I(N)DEX. I couldn't deny the points, but sim says that OX is comparable. However, knowing that Michael has AMNST means that giving him the E and I as floaters is huge, and 13C OX(H)IDE jumps to the top
+>boshvark: AHMNSTY 4G THY +19 269
+#note [Mike] N8 UNHASTY.
+>james: CEJOPUY 14F JO.Y +30 374
+#note [James] Sim slightly prefers 13A POUC(H)Y which I saw but preferred the blocking that JOEY does
+>boshvark: ?AEMNNS 1L M.EN +37 306
+#note [Mike] I missed the available bingos, but MIEN sims best anyway. If I had seen a bingo, I would have made a worse play.
+>james: BCEIPTU L9 PUBIC +28 402
+>boshvark: ?ABLNOS B8 AB.LONeS +68 374
+#note [Mike] N7 SUBNODAL is better. I looked for a long time for anything along the bottom triple (there's nothing).
+>james: ACEEKOT A5 TEAK +42 444
+#note [James] Mayble OKA?
+>boshvark: AEELRRS 11J RE.AR +14 388
+#note [Mike] Very low on time. Missed the valid plays to A15. This is one of the worst plays, giving him a nice high scoring out.
+>james: CEELO N10 C.EOLE +28 472
+>james: (ELS) +6 478

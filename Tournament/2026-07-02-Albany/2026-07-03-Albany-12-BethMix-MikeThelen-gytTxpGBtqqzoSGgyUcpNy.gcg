@@ -1,0 +1,80 @@
+#character-encoding UTF-8
+#id io.woogles gytTxpGBtqqzoSGgyUcpNy
+#lexicon WOW24
+#game-type classic
+#player1 BethMix Beth Mix
+#player2 MikeThelen Mike Thelen
+>BethMix: IIIIII -IIIIII +0 0
+>MikeThelen: ADEMNOV 8D VENOM +28 28
+>BethMix: MISDONE 9G MISDONE +76 76
+>MikeThelen: EWXYYAD 8M WAX +44 72
+#note After playing WAX and hitting my clock, I noticed DEWAX. But even better than either of those is YAWEY!
+>BethMix: TIT 10M TIT +11 87
+>MikeThelen: PETEDYY 7E DEY +28 100
+>BethMix: LIGATES 11G LIGATES +73 160
+>MikeThelen: BFZTYPE F6 Z.. +32 132
+>BethMix: CIER H11 .CIER +30 190
+>MikeThelen: STYPEBF 14F BE.FY +27 159
+>BethMix: KA G13 K.A +25 215
+>MikeThelen: JQBTSPT -BJPQT +0 159
+>BethMix: OURIE 13J OURIE +15 230
+>MikeThelen: ?ORVGST N12 V.G +14 173
+>BethMix: OOOOO -OOOOO +0 230
+>MikeThelen: PGORST? O6 GO. +11 184
+#note Missing POSTGRAD.
+>BethMix: IRL D8 .IRL +7 237
+>MikeThelen: ?A?PRST 12C ASP +26 210
+#note 15L PRAT.
+>BethMix: FN 9C F.N +14 251
+>MikeThelen: ALR??RT 13B AR +8 218
+#note 15M LAR.
+>BethMix: PIONTES A8 PINTOES +83 334
+>MikeThelen: DILRT?? I2 DIRTLes. +68 286
+#note Not a word. B2 TRINDLE is a word.
+>BethMix: HEAL 15L HEAL +41 375
+>MikeThelen: AAHEEJU B5 AJEE +31 317
+>BethMix: QUI 2F QUI. +34 409
+>MikeThelen: BURTAHU B13 .HA +22 339
+>BethMix: ADOWN A1 ADOWN +41 450
+>MikeThelen: OOBRTUU 5I .URBOT +16 355
+#note C3 ROBOT is way better.
+>BethMix: NEC 3H N.CE +8 458
+>BethMix: (OU) +4 462
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     BethMix       IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 2     MikeThelen    ADEMNOV   8D VENOM                8D MOVED                0.4%    Early     Small
+#note 3     BethMix       DEIMNOS   9G MISDONE              H1 DEMONIS.             6.8%    Early     Medium
+#note 4     MikeThelen    ADEWXYY   8M WAX                  8K YAWEY                9.2%    Early     Large
+#note 5     BethMix       ITT       10M TIT                 7E TIT                  0.8%    Early     Small
+#note 6     MikeThelen    DEEPTYY   7E DEY                  7E DEY                  0.0%    Early     -
+#note 7     BethMix       AEGILST   11G LIGATES             K4 LATIG.ES             3.7%    Early     Medium
+#note 8     MikeThelen    BEFPTYZ   F6 Z..                  F6 Z..                  0.0%    Early     -
+#note 9     BethMix       CEIR      H11 .CIER               H11 .CIER               0.0%    Early     -
+#note 10    MikeThelen    BEFPSTY   14F BE.FY               14F BE.FY               0.0%    Early     -
+#note 11    BethMix       AK        G13 K.A                 G13 K.A                 0.0%    Early     -
+#note 12    MikeThelen    BJPQSTT   (exch BJPQT)            E7 ..BTS                0.6%    Middle    Small
+#note 13    BethMix       EIORU     13J OURIE               13J OURIE               0.0%    Middle    -
+#note 14    MikeThelen    ?GORSTV   N12 V.G                 N12 R.V                 4.2%    Middle    Medium
+#note 15    BethMix       OOOOO     (exch OOOOO)            (exch OOOOO)            0.0%    Middle    -
+#note 16    MikeThelen    ?GOPRST   O6 GO.                  J2 POSTGRa.             17.6%   Middle    Large     MissedBingo
+#note 17    BethMix       ILR       D8 .IRL                 15E LI..                2.2%    Middle    Small
+#note 18    MikeThelen    ??APRST   12C ASP                 15L PRAT                20.2%   Middle    Large
+#note 19    BethMix       FN        9C F.N                  9C F.N                  0.0%    Middle    -
+#note 20    MikeThelen    ??ALRRT   13B AR                  15M LAR                 21.2%   Middle    Large
+#note 21    BethMix       EINOPST   A8 PINTOES              A9 PINTOES              0.6%    Middle    Small
+#note 22    MikeThelen    ??DILRT   I2 DIRTLes.             B2 TRInDLe              1.7%    Middle    Small     Phony
+#note 23    BethMix       AEHL      15L HEAL                15L HEAL                0.0%    Middle    -         MissedChallenge
+#note 24    MikeThelen    AAEEHJU   B5 AJEE                 4I .AJA                 1.2%    Middle    Small
+#note 25    BethMix       IQU       2F QUI.                 2F QUI.                 0.0%    Middle    -
+#note 26    MikeThelen    ABHRTUU   B13 .HA                 B13 .HA                 0.0%    EarlyPE   -
+#note 27    BethMix       ADNOW     A1 ADOWN                A1 ADOWN                0.0%    EarlyPE   -
+#note 28    MikeThelen    BOORTUU   5I .URBOT               C3 ROBOT                +19     Endgame   Large
+#note 29    BethMix       CEN       3H N.CE                 5A ..NCE                +6      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note BethMix          15      9         1.0%            1.80           1975        3/3 (100%)
+#note MikeThelen       14      4         5.9%            6.30           1388        1/2 (50%)

@@ -1,0 +1,60 @@
+#character-encoding UTF-8
+#id io.woogles AZrUsCmkbEVzxpwCmXwLk9
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MattCanik Matt Canik
+>MikeThelen: QZDJINN 8D DJINN +30 30
+>MattCanik: OWAR E8 .OWAR +30 30
+>MikeThelen: EINORQZ 12A ZONE. +48 78
+>MattCanik: FUDS 13B FUDS +44 74
+>MikeThelen: BEITQIR I7 QI +35 113
+>MattCanik: BFA B11 B..F +24 98
+>MikeThelen: TRILBIE D1 TRILBIE. +74 187
+>MattCanik: GADI J4 GADI +21 119
+>MikeThelen: AEMOSTS 3B AM.TOSES +74 261
+#note I forgot that STOMATE takes an S. Also F4 ATOMISES gives back less, but I didn't see it.
+>MattCanik: LUNCH 4J .LUNCH +32 151
+>MikeThelen: ?EEORTU 1B OU.sTEER +71 332
+>MattCanik: COLERA O3 C.OLERA +36 187
+>MikeThelen: AIVUTTY M2 TA.TIVY +34 366
+>MattCanik: WDENS F7 W.DENS +39 226
+>MikeThelen: ?OUGHEN 15A tOUGHEN +99 465
+>MattCanik: ER 15A .......ER +36 262
+#note I thought about playing ROUGHEN, turns out TOUGHENER is valid but ROUGHENER* is not.
+>MikeThelen: AAGLOPP 14F PAPAL +35 500
+>MattCanik: AXIE 4A AXI.E +28 290
+>MikeThelen: KEIMYGO 13G GOY +34 534
+>MattCanik: RITAVEO A4 .VIATOR +30 320
+>MikeThelen: EIKM L8 MIKE +23 557
+>MikeThelen: (E) +2 559
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    DIJNNQZ    8D DJINN                8D DJINN               0.0%    Early     -
+#note 2     MattCanik     AORW       E8 .OWAR                E8 .OWAR               0.0%    Early     -
+#note 3     MikeThelen    EINOQRZ   12A ZONE.                I7 QI                  1.5%    Early     Small
+#note 4     MattCanik     DFSU      13B FUDS                13B FUDS                0.0%    Early     -
+#note 5     MikeThelen    BEIIQRT    I7 QI                   I7 QI                  0.0%    Early     -
+#note 6     MattCanik     ABF       B11 B..F                D10 AB..                1.7%    Early     Small
+#note 7     MikeThelen    BEIILRT    D1 TRILBIE.             D1 TRILBIE.            0.0%    Early     -
+#note 8     MattCanik     ADGI       J4 GADI                 E4 AID                 0.5%    Early     Small
+#note 9     MikeThelen    AEMOSST    3B AM.TOSES             1C S.OMATES            2.2%    Early     Small
+#note 10    MattCanik     CHLNU      4J .LUNCH               B2 L.UNCH              0.6%    Middle    Small
+#note 11    MikeThelen    ?EEORTU    1B OU.sTEER             O3 T.EREOUt            0.3%    Middle    Small
+#note 12    MattCanik     ACELOR     O3 C.OLERA             15A COALER              0.0% (+5)  Middle    Small
+#note 13    MikeThelen    AITTUVY    M2 TA.TIVY              M2 TA.TIVY             0.0%    Middle    -
+#note 14    MattCanik     DENSW      F7 W.DENS               F7 W.DENS              0.0%    Middle    -
+#note 15    MikeThelen    ?EGHNOU   15A tOUGHEN             15A rOUGHEN             0.0% (+2)  Middle    Small
+#note 16    MattCanik     ER        15A .......ER           15A .......ER           0.0%    Middle    -
+#note 17    MikeThelen    AAGLOPP   14F PAPAL               14F PAPA                0.0% (+1)  Middle    Small
+#note 18    MattCanik     AEIX       4A AXI.E                K1 AXI.E               0.0% (+2)  EarlyPE   Small
+#note 19    MikeThelen    EGIKMOY   13G GOY                 13G GOY                 +0      Endgame   -
+#note 20    MattCanik     AEIORTV    A4 .VIATOR              N7 OATER               +4      Endgame   Small
+#note 21    MikeThelen    EIKM       L8 MIKE                 L8 MIKE                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       11      6         0.4%            1.00           2125        4/4 (100%)
+#note MattCanik        10      4         0.3%            1.20           2100        -

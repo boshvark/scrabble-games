@@ -1,0 +1,69 @@
+#character-encoding UTF-8
+#id io.woogles 8roibcL6BaraZPf8Fw6jZb
+#lexicon CSW24
+#game-type classic
+#player1 JamieRyan Jamie Ryan
+#player2 MikeThelen Mike Thelen
+>JamieRyan: III -III +0 0
+>MikeThelen: DIMNRRT 8F TRIM +12 12
+>JamieRyan: VE F6 VE. +14 14
+>MikeThelen: DNRAIIR 6F .IRID +13 25
+>JamieRyan: STOITER J8 STOITER +68 82
+>JamieRyan: CAWNG (challenge) +5 87
+>MikeThelen: ANRFUIR 13D UNFAIR.R +63 88
+>JamieRyan: CAWNG H10 CAW.NG +48 135
+>MikeThelen: ?EEOOSV 9E VOE +17 105
+>JamieRyan: AY 14E AY +31 166
+>MikeThelen: EOS?DOT D4 bOOSTED +73 178
+>JamieRyan: QEEMA 12A QEEMA +63 229
+>MikeThelen: AIINOSW 8A WAI. +21 199
+>JamieRyan: EUAL A11 E.UAL +42 271
+>MikeThelen: INOSLIN 5I LIN +11 210
+>JamieRyan: OXO K9 OXO +35 306
+>MikeThelen: INOSBEE L3 EBONISE +77 287
+>JamieRyan: PUNY M1 PUNY +29 335
+>MikeThelen: HONKEZ? 1M .OZ +42 329
+>JamieRyan: JERS B10 JE.RS +64 399
+>MikeThelen: EHKN?IL E3 LEK +27 356
+>JamieRyan: DUCAT M9 DUCAT +27 426
+>MikeThelen: HIN?DGH 12L H.N +12 368
+>JamieRyan: PAABFLT 10M .P +10 436
+>MikeThelen: ?DGHIEG O1 .IGGED +20 388
+>JamieRyan: AABFLT N5 FAB +20 456
+>MikeThelen: ?H 8N sH +20 408
+>MikeThelen: (ALT) +6 414
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JamieRyan     III       (exch III)              (exch III)              0.0%    Early     -
+#note 2     MikeThelen    DIMNRRT    8F TRIM                (exch DMR)              1.1%    Early     Small
+#note 3     JamieRyan     EV         F6 VE.                  F6 VE.                 0.0%    Early     -
+#note 4     MikeThelen    ADIINRR    6F .IRID                F3 DRI...RAIN          20.0%   Early     Large     MissedBingo
+#note 5     JamieRyan     EIORSTT    J8 STOITER              5A TORTIES             2.2%    Early     Small
+#note 7     MikeThelen    AFINRRU   13D UNFAIR.R            13D UNFAIR.R            0.0%    Early     -
+#note 8     JamieRyan     ACGNW     H10 CAW.NG              H10 CAW.NG              0.0%    Early     -
+#note 9     MikeThelen    ?EEOOSV    9E VOE                  H1 SOEVE.              10.1%   Early     Large
+#note 10    JamieRyan     AY        14E AY                  14E AY                  0.0%    Early     -
+#note 11    MikeThelen    ?DEOOST    D4 bOOSTED              D4 STOODEn             1.1%    Early     Small
+#note 12    JamieRyan     AEEMQ     12A QEEMA               12A QEEMA               0.0%    Middle    -
+#note 13    MikeThelen    AIINOSW    8A WAI.                15A WINOS               0.4%    Middle    Small
+#note 14    JamieRyan     AELU      A11 E.UAL               A11 E.UAL               0.0%    Middle    -
+#note 15    MikeThelen    IILNNOS    5I LIN                 K10 NOI.                1.0%    Middle    Small
+#note 16    JamieRyan     OOX        K9 OXO                  K9 OXO                 0.0%    Middle    -
+#note 17    MikeThelen    BEEINOS    L3 EBONISE              L3 EBONISE             0.0%    Middle    -
+#note 18    JamieRyan     NPUY       M1 PUNY                 M1 PUNY                0.0%    Middle    -
+#note 19    MikeThelen    ?EHKNOZ    1M .OZ                  1M .OZ                 0.0%    Middle    -
+#note 20    JamieRyan     EJRS      B10 JE.RS               B10 JE.RS               0.0%    Middle    -
+#note 21    MikeThelen    ?EHIKLN    E3 LEK                  2M .KE                 7.6%    Middle    Large
+#note 22    JamieRyan     ACDTU      M9 DUCAT                M9 DUCT                2.9%    Middle    Small
+#note 23    MikeThelen    ?DGHHIN   12L H.N                  3K H..D                29.4%   EarlyPE   Large
+#note 24    JamieRyan     AABFLPT   10M .P                   O8 ABAFT               +49     Endgame   Large
+#note 25    MikeThelen    ?DEGGHI    O1 .IGGED              O11 IGGED               +22     Endgame   Large
+#note 26    JamieRyan     AABFLT     N5 FAB                  N5 BAFT                +2      Endgame   Small
+#note 27    MikeThelen    ?H         8N sH                   E9 .aH...              +4      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JamieRyan        13      9         0.5%            1.60           2025        1/1 (100%)
+#note MikeThelen       13      3         6.4%            6.00           1425        3/4 (75%)

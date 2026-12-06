@@ -1,0 +1,65 @@
+#character-encoding UTF-8
+#id io.woogles JWejfMgegR9ZQDWf6shWyM
+#lexicon WOW24
+#game-type classic
+#player1 NickPurifoy Nick Purifoy
+#player2 MikeThelen Mike Thelen
+>NickPurifoy: VILAYET 8D VILAYET +84 84
+>MikeThelen: EGLNNIW G6 WE.NLING +66 66
+>NickPurifoy: QA J6 QA. +32 116
+>MikeThelen: DEERRSS E5 RES.DERS +86 152
+>NickPurifoy: YA I7 Y.A +20 136
+>MikeThelen: AEHITTU D8 .ITAE +27 179
+>NickPurifoy: DUI H11 DUI +14 150
+>MikeThelen: ?PIEHUT K5 HIP +35 214
+>NickPurifoy: FORUM L1 FORUM +35 185
+>MikeThelen: JWB?UET 6B JUB. +29 243
+>NickPurifoy: CZ C5 C.Z +24 209
+>MikeThelen: ?ID?EWT 2H WIDE.uTs +78 321
+#note 14B WILDEST.
+>NickPurifoy: COX 1G COX +60 269
+>MikeThelen: ANDLERS O2 .LANDERS +77 398
+>NickPurifoy: EH N9 EH +15 284
+>MikeThelen: KAFOMPT C9 KAF +37 435
+>NickPurifoy: LANTERN 3B LANTERN +72 356
+>MikeThelen: OOSOPMT M9 MOO +21 456
+>NickPurifoy: BAG D1 BA.G +20 376
+>MikeThelen: OOUOPTS 14H TOPO +17 473
+>NickPurifoy: GENII L11 GENII +24 400
+>MikeThelen: AEOROUS 15D AROUSE +44 517
+#note This was misscored as 44 instead of 41.
+>NickPurifoy: EVTI K9 VIE +20 420
+>MikeThelen: O 1K O. +7 521
+>MikeThelen: (T) +2 523
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     NickPurifoy   AEILTVY   8D VILAYET              8D VILAYET              0.0%    Early     -
+#note 2     MikeThelen    EGILNNW   G6 WE.NLING             G6 WE.NLING             0.0%    Early     -
+#note 3     NickPurifoy   AQ        J6 QA.                  J6 QA.                  0.0%    Early     -
+#note 4     MikeThelen    DEERRSS   E5 RES.DERS             E5 DES.RERS             0.2%    Early     -
+#note 5     NickPurifoy   AY        I7 Y.A                  7I Y.                   0.2%    Early     -
+#note 6     MikeThelen    AEHITTU   D8 .ITAE                D10 HAUT                1.7%    Early     Small
+#note 7     NickPurifoy   DIU       H11 DUI                 K4 DUI                  0.4%    Early     Small
+#note 8     MikeThelen    ?EHIPTU   K5 HIP                  C9 HUP                  1.3%    Early     Small
+#note 9     NickPurifoy   FMORU     L1 FORUM                L1 FORUM                0.0%    Early     -
+#note 10    MikeThelen    ?BEJTUW   6B JUB.                 D4 JEW                  0.8%    Middle    Small
+#note 11    NickPurifoy   CZ        C5 C.Z                  4K C.Z                  0.5%    Middle    Small
+#note 12    MikeThelen    ??DEITW   2H WIDE.uTs             14B WIlDEsT             6.3%    Middle    Medium
+#note 13    NickPurifoy   COX       1G COX                  1G COX                  0.0%    Middle    -
+#note 14    MikeThelen    ADELNRS   O2 .LANDERS             3C DARNELS              0.8%    Middle    Small
+#note 15    NickPurifoy   EH        N9 EH                   C11 EH                  0.2%    Middle    -
+#note 16    MikeThelen    AFKMOPT   C9 KAF                  C9 KAF                  0.0%    Middle    -
+#note 17    NickPurifoy   AELNNRT   3B LANTERN              M9 LANTERN              1.4%    Middle    Small
+#note 18    MikeThelen    MOOOPST   M9 MOO                  M9 TOPO                 0.2%    Middle    -
+#note 19    NickPurifoy   ABG       D1 BA.G                 B10 BAG                 0.2% (+10)  Middle    Small
+#note 20    MikeThelen    OOOPSTU   14H TOPO                14G STOUP               0.8%    EarlyPE   Small
+#note 21    NickPurifoy   EGIIN     L11 GENII               O1 I........            0.0% (+3)  EarlyPE   Small
+#note 23    NickPurifoy   EITV      K9 VIE                  K10 VET                 +2      Endgame   Small
+#note 24    MikeThelen    O         1K O.                   1K O.                   +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note NickPurifoy      12      4         0.3%            1.20           2100        2/2 (100%)
+#note MikeThelen       11      3         1.2%            1.50           2050        4/4 (100%)

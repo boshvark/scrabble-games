@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles BFSH4nWaBFyutSYjqVz58t
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MarkFrancillon Mark Francillon
+>MikeThelen: TANGIER 8F ARETING +70 70
+>MikeThelen: TANGIER -- -70 0
+>MarkFrancillon: POJIES? 8D POtJIES +86 86
+>MarkFrancillon: FIZ (challenge) +5 91
+>MikeThelen: TANGIER D6 TA.ERING +72 72
+>MarkFrancillon: FIZ C5 FIZ +48 139
+>MikeThelen: VLYGRIN 11D .VY +18 90
+>MarkFrancillon: UNTIL B2 UNTIL +24 163
+>MikeThelen: GILNRRE I4 LING.RER +62 152
+>MarkFrancillon: KAIF A5 KAIF +47 210
+>MikeThelen: AAELNOU H1 AULA +18 170
+>MarkFrancillon: EX J8 .EX +53 263
+>MikeThelen: ENOWEEU H10 WEE +22 192
+>MarkFrancillon: TOROID 13H TOROID +23 286
+>MikeThelen: ENOUANS A1 UN +8 200
+>MarkFrancillon: WOO 12K WOO +24 310
+>MikeThelen: AENOSAY C1 ANY +25 225
+>MarkFrancillon: REDDENS N7 REDDENS +76 386
+#note This play was misscored as 76 instead of 78.
+>MarkFrancillon: MEG (challenge) +10 396
+>MikeThelen: AEOS?AT M2 AErOSAT +69 294
+>MarkFrancillon: MEG O6 MEG +33 429
+>MikeThelen: ABCHIMP F6 PA.CH. +29 323
+>MarkFrancillon: QDI 2L Q.DI +28 457
+>MikeThelen: BIMVEET O1 B. +12 335
+>MarkFrancillon: CU 10B CU. +11 468
+>MikeThelen: EEIMTVO 13B VO.IE +18 353
+>MarkFrancillon: BHLSORA 2F BL.SH +24 492
+>MikeThelen: EMTT C9 M.T +25 378
+>MarkFrancillon: AOR L5 OAR +11 503
+>MarkFrancillon: (ET) +4 507
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AEGINRT   (Pass)                   8B INGRATE             10.4%   Early     Large     Phony(off) MissedBingo
+#note 3     MarkFrancill  ?EIJOPS    8D POtJIES              8H JOE                 7.1%    Early     Large
+#note 5     MikeThelen    AEGINRT    D6 TA.ERING             D4 RETA.ING            0.3%    Early     Small
+#note 6     MarkFrancill  FIZ        C5 FIZ                  C5 FIZ                 0.0%    Early     -
+#note 7     MikeThelen    GILNRVY   11D .VY                 11C V.RGINLY            22.3%   Early     Large     MissedBingo
+#note 8     MarkFrancill  ILNTU      B2 UNTIL                B2 UNLIT               1.9%    Early     Small
+#note 9     MikeThelen    EGILNRR    I4 LING.RER             I2 LINGER.R            0.4%    Early     Small
+#note 10    MarkFrancill  AFIK       A5 KAIF                 A5 KAIF                0.0%    Early     -
+#note 11    MikeThelen    AAELNOU    H1 AULA                 5E AEOL.AN             2.5%    Early     Small
+#note 12    MarkFrancill  EX         J8 .EX                  J8 .EX                 0.0%    Early     -
+#note 13    MikeThelen    EEENOUW   H10 WEE                  K9 WOE                 0.8%    Middle    Small
+#note 14    MarkFrancill  DIOORT    13H TOROID              13H TOROID              0.0%    Middle    -
+#note 15    MikeThelen    AENNOSU    A1 UN                  L11 UN.ON               3.0%    Middle    Small
+#note 16    MarkFrancill  OOW       12K WOO                 12K WOO                 0.0%    Middle    -
+#note 17    MikeThelen    AAENOSY    C1 ANY                  J4 ANY                 1.1%    Middle    Small
+#note 18    MarkFrancill  DDEENRS    N7 REDDENS              2G S.NDERED            0.5%    Middle    Small
+#note 20    MikeThelen    ?AAEOST    M2 AErOSAT              O8 TOEAS               0.3%    Middle    Small
+#note 21    MarkFrancill  EGM        O6 MEG                  O6 MEG                 0.0%    Middle    -
+#note 22    MikeThelen    ABCHIMP    F6 PA.CH.               2J BIM.H               0.5%    Middle    Small
+#note 23    MarkFrancill  DIQ        2L Q.DI                 2L Q.ID                0.2% (+3)  Middle    Small
+#note 24    MikeThelen    BEEIMTV    O1 B.                  K12 ..VE                1.0%    EarlyPE   Small
+#note 25    MarkFrancill  CU        10B CU.                  4K CU.                 0.1%    Middle    -
+#note 26    MikeThelen    EEIMOTV   13B VO.IE               B10 .OVET               0.0% (+11)  PEG       Medium
+#note 27    MarkFrancill  ABHLORS    2F BL.SH               14D SOH                 +5      Endgame   Small
+#note 28    MikeThelen    EMTT       C9 M.T                  C9 M.T                 +0      Endgame   -
+#note 29    MarkFrancill  AOR        L5 OAR                  E2 ARO                 +3      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      1         3.5%            4.30           1637        2/4 (50%)
+#note MarkFrancillon   13      6         0.9%            2.00           1938        1/1 (100%)

@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles FTEo8PNCPNSrmakc7Z7pDo
+#lexicon NWL23
+#game-type classic
+#player1 PeterSchwartzman Peter Schwartzman
+#player2 MikeThelen Mike Thelen
+>PeterSchwartzman: QI 8G QI +22 22
+>MikeThelen: JALEXIT 9G IT +17 17
+>PeterSchwartzman: POKY F9 POKY +20 42
+>MikeThelen: UOJALEX E10 JO +39 56
+>PeterSchwartzman: TUFTN 12B TUFT. +32 74
+>MikeThelen: AMALEXU 13C MA +21 77
+#note LAMA straight up scores more, and sets up LUX.
+>PeterSchwartzman: NEUTRON 14D NEUTRON +67 141
+>MikeThelen: DRAELUX 15A LUREX +56 133
+>PeterSchwartzman: VEY H12 VE.Y +42 183
+>MikeThelen: AEGIRAD 13H .GAD +15 148
+#note I9 AGA.
+>PeterSchwartzman: CODING 12J CODING +32 215
+>MikeThelen: DETAIER N7 RETAI.ED +72 220
+>PeterSchwartzman: FLAWIES B5 FLAWIES. +68 283
+>MikeThelen: ABDINRT A7 BAT +36 256
+>PeterSchwartzman: GA?EMEN O4 GAtEMEN +101 384
+>MikeThelen: HORDIEN C1 HORDEIN +87 343
+>PeterSchwartzman: SWB 2A SW.B +18 402
+>MikeThelen: ?ALLOVR M2 ALLOVeR +75 418
+>PeterSchwartzman: CHIO 2J CHI.O +32 434
+>MikeThelen: AAENPRS K2 .ANAPERS +76 494
+#note Four bingos in five turns for me, and seven bingos overall for both of us. What a shootout.
+>PeterSchwartzman: EIIOSUZ E2 SIZE +36 470
+>MikeThelen: E 8A ..E +18 512
+>MikeThelen: E -- -18 494
+>PeterSchwartzman: IOU O14 OI +9 479
+>MikeThelen: E H11 E.... +11 505
+>MikeThelen: (U) +2 507
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     PeterSchwart  IQ         8G QI                   8G QI                  0.0%    Early     -
+#note 2     MikeThelen    AEIJLTX    9G IT                   9F XI                  0.5%    Early     Small
+#note 3     PeterSchwart  KOPY       F9 POKY                 9F P..Y                0.7%    Early     Small
+#note 4     MikeThelen    AEJLOUX   E10 JO                  E10 JO                  0.0%    Early     -
+#note 5     PeterSchwart  FNTTU     12B TUFT.               12B TUFT.               0.0%    Early     -
+#note 6     MikeThelen    AAELMUX   13C MA                  13A LAMA                1.2%    Early     Small
+#note 7     PeterSchwart  ENNORTU   14D NEUTRON             14D NEUTRON             0.0%    Early     -
+#note 8     MikeThelen    ADELRUX   15A LUREX               15A LUREX               0.0%    Early     -
+#note 9     PeterSchwart  EVY       H12 VE.Y                H12 VE.Y                0.0%    Early     -
+#note 10    MikeThelen    AADEGIR   13H .GAD                 I9 AGA                 3.7%    Early     Medium
+#note 11    PeterSchwart  CDGINO    12J CODING              12J CODING              0.0%    Early     -
+#note 12    MikeThelen    ADEEIRT    N7 RETAI.ED             N7 RETAI.ED            0.0%    Middle    -
+#note 13    PeterSchwart  AEFILSW    B5 FLAWIES.             B5 FLAWIES.            0.0%    Middle    -
+#note 14    MikeThelen    ABDINRT    A7 BAT                  A7 DAB                 2.0%    Middle    Small
+#note 15    PeterSchwart  ?AEEGMN    O4 GAtEMEN              O4 GlEEMAN             0.0%    Middle    -
+#note 16    MikeThelen    DEHINOR    C1 HORDEIN              C1 HORDEIN             0.0%    Middle    -
+#note 17    PeterSchwart  BSW        2A SW.B                K11 B..S                2.3%    Middle    Small
+#note 18    MikeThelen    ?ALLORV    M2 ALLOVeR              M2 ALLOVeR             0.0%    Middle    -
+#note 19    PeterSchwart  CHIO       2J CHI.O                2J CHI.O               0.0%    Middle    -
+#note 20    MikeThelen    AAENPRS    K2 .ANAPERS             K2 .ANAPERS            0.0%    PEG       -
+#note 21    PeterSchwart  EIIOSUZ    E2 SIZE                 E2 SIZE                +0      Endgame   -
+#note 22    MikeThelen    E         (Pass)                  H11 E....               +15     Endgame   Medium    Phony(off)
+#note 24    PeterSchwart  IOU       O14 OI                  O14 OI                  +0      Endgame   -
+#note 25    MikeThelen    E         H11 E....               H11 E....               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note PeterSchwartzman  12      9         0.3%            0.40           2217        3/3 (100%)
+#note MikeThelen       12      7         0.7%            1.60           2025        4/4 (100%)

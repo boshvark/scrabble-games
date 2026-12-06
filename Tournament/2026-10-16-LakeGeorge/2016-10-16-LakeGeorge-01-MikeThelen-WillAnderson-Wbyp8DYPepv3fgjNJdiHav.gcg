@@ -1,0 +1,65 @@
+#character-encoding UTF-8
+#id io.woogles Wbyp8DYPepv3fgjNJdiHav
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 WillAnderson Will Anderson
+>MikeThelen: EEFGIPT 8G FEG +14 14
+>WillAnderson: AIOLI 7C AIOLI +13 13
+>MikeThelen: EIPTDMH 8A PHT +26 40
+>WillAnderson: EYE?IAD 6A EYElIAD +87 100
+>WillAnderson: DELAPE? (challenge) +5 105
+>MikeThelen: DEIMLIT 9H LIMITED +68 108
+>WillAnderson: DELAPE? O4 DELAPsE +93 198
+>MikeThelen: EEOOGRT 10H TOE +18 126
+>WillAnderson: CANGU A1 CANGU. +33 231
+>MikeThelen: EGORRAN A8 .ARERGON +86 212
+>WillAnderson: BUBA N1 BUBA +19 250
+>MikeThelen: ENOVVUS 13A .UV +14 226
+>WillAnderson: ANOW M1 ANOW +35 285
+>MikeThelen: ENOSVRT 1A .ONVERTS +101 327
+>WillAnderson: UO N8 U.O +14 299
+>MikeThelen: LOQRRSY 1M ..Y +24 351
+>WillAnderson: SONNE L4 SONNE. +30 329
+>MikeThelen: LOQRRSM 4A .ORM +14 365
+>WillAnderson: DIFICES 11A .DIFICES +82 411
+>MikeThelen: LQRSJAK K5 JA +38 403
+>WillAnderson: X 2A .X +36 447
+>MikeThelen: KLQRSIR 10C QI +27 430
+>WillAnderson: IWZHEAT 11J WIZ +38 485
+>MikeThelen: KLRRST E10 S.LK +20 450
+>WillAnderson: AEHT 12L EATH +44 529
+>WillAnderson: (RRT) +6 535
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEFGIPT    8G FEG                  8D GIFTEE              0.6%    Early     Small
+#note 2     WillAnderson  AIILO      7C AIOLI                7G IO                  2.4%    Early     Small
+#note 3     MikeThelen    DEHIMPT    8A PHT                  8A MEITH               4.5%    Early     Medium
+#note 4     WillAnderson  ?ADEEIY    6A EYElIAD              6A EYElIAD             0.0%    Early     -
+#note 6     MikeThelen    DEIILMT    9H LIMITED              9H LIMITED             0.0%    Early     -
+#note 7     WillAnderson  ?ADEELP    O4 DELAPsE              O4 DELAPsE             0.0%    Early     -
+#note 8     MikeThelen    EEGOORT   10H TOE                 10I GOO                 2.7%    Early     Small
+#note 9     WillAnderson  ACGNU      A1 CANGU.               A1 CANGU.              0.0%    Early     -
+#note 10    MikeThelen    AEGNORR    A8 .ARERGON             A8 .ARERGON            0.0%    Middle    -
+#note 11    WillAnderson  ABBU       N1 BUBA                 N7 BU.A                5.5%    Middle    Medium
+#note 12    MikeThelen    ENOSUVV   13A .UV                  H1 VENOUS              1.5%    Middle    Small
+#note 13    WillAnderson  ANOW       M1 ANOW                 M1 ANOW                0.0%    Middle    -
+#note 14    MikeThelen    ENORSTV    1A .ONVERTS             1A .ONVERTS            0.0%    Middle    -
+#note 15    WillAnderson  OU         N8 U.O                  N8 U.O                 0.0%    Middle    -
+#note 16    MikeThelen    LOQRRSY    1M ..Y                 11J LORY                11.1%   Middle    Large
+#note 17    WillAnderson  ENNOS      L4 SONNE.               L4 SONNE.              0.0%    Middle    -
+#note 18    MikeThelen    LMOQRRS    4A .ORM                11I SLORM               9.9%    Middle    Large
+#note 19    WillAnderson  CDEFIIS   11A .DIFICES            11A .DIFICES            0.0%    Middle    -
+#note 20    MikeThelen    AJKLQRS    K5 JA                  11K JAKS                2.0%    EarlyPE   Small
+#note 21    WillAnderson  X          2A .X                   2A .X                  0.0%    Middle    -
+#note 22    MikeThelen    IKLQRRS   10C QI                   K8 R.SK                0.0% (+5)  PEG       Small
+#note 23    WillAnderson  AEHITWZ   11J WIZ                 11J WIZ                 +0      Endgame   -
+#note 24    MikeThelen    KLRRST    E10 S.LK                 E4 SK..                +2      Endgame   Small
+#note 25    WillAnderson  AEHT      12L EATH                12L EATH                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      3         2.9%            3.70           1710        3/3 (100%)
+#note WillAnderson     12      10        0.8%            0.70           2167        3/3 (100%)

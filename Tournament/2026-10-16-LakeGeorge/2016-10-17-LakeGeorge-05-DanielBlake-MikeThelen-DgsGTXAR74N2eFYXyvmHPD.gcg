@@ -1,0 +1,64 @@
+#character-encoding UTF-8
+#id io.woogles DgsGTXAR74N2eFYXyvmHPD
+#lexicon CSW24
+#game-type classic
+#player1 DanielBlake Daniel Blake
+#player2 MikeThelen Mike Thelen
+>DanielBlake: DIR?IER H4 DIRtIER +68 68
+>MikeThelen: CEEEGHN 4D ECHE. +22 22
+>DanielBlake: OATIO?S 6G O.ATIOnS +61 129
+>MikeThelen: EGNTOVI E4 .OVETING +106 128
+>DanielBlake: ZED G9 ZED +46 175
+>MikeThelen: AEHNNOT 7H .HON +23 151
+>DanielBlake: INLE 8A INLE. +18 193
+>MikeThelen: AENTIIA 5K ANI +15 166
+>DanielBlake: LEWD I9 LEWD +25 218
+>MikeThelen: AEITPAY H12 APAY +34 200
+>DanielBlake: GERMLNE A3 GERML.NE +62 280
+>MikeThelen: EITAEEX B10 XI +50 250
+>DanielBlake: FOG 4K FOG +30 310
+>MikeThelen: AEEETOU B2 AUE +11 261
+>DanielBlake: UMU D11 UMU +13 323
+>MikeThelen: EEOTRIN N6 .EROTINE +60 321
+>DanielBlake: CIQ 12L CI.Q +50 373
+>MikeThelen: ABYSSFR C1 FRY +34 355
+>DanielBlake: BAD 8L BA.D +30 403
+>MikeThelen: ABSSSRT O12 .ATS +41 396
+>DanielBlake: JAAULTW M8 .WA +21 424
+>MikeThelen: BRSSPTK 14F SP.RK +23 419
+>DanielBlake: AJLTUOV 15D JOT +20 444
+>MikeThelen: BSTO N1 BOTS +20 439
+>MikeThelen: (ALUV) +14 453
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     DanielBlake   ?DEIIRR    H4 DIRtIER              8G RIDgIER             0.1%    Early     -
+#note 2     MikeThelen    CEEEGHN    4D ECHE.                G8 GHEE                2.4%    Early     Small
+#note 3     DanielBlake   ?AIOOST    6G O.ATIOnS             C3 ATIShOO             4.4%    Early     Medium
+#note 4     MikeThelen    EGINOTV    E4 .OVETING             E4 .OVETING            0.0%    Early     -
+#note 5     DanielBlake   DEZ        G9 ZED                  G9 ZED                 0.0%    Early     -
+#note 6     MikeThelen    AEHNNOT    7H .HON                 7H .HON                0.0%    Early     -
+#note 7     DanielBlake   EILN       8A INLE.                C4 LINE                0.8%    Early     Small
+#note 8     MikeThelen    AAEIINT    5K ANI                 12G AI                  4.9%    Early     Medium
+#note 9     DanielBlake   DELW       I9 LEWD                 C3 LEWD                3.1%    Early     Medium
+#note 10    MikeThelen    AAEIPTY   H12 APAY                 C3 APETA.Y             3.3%    Middle    Medium
+#note 11    DanielBlake   EEGLMNR    A3 GERML.NE             A3 GERML.NE            0.0%    Middle    -
+#note 12    MikeThelen    AEEEITX   B10 XI                   8K EXEAT               11.9%   Middle    Large
+#note 13    DanielBlake   FGO        4K FOG                  4K FOG                 0.0%    Middle    -
+#note 14    MikeThelen    AEEEOTU    B2 AUE                  C2 TOEA                3.2%    Middle    Medium
+#note 15    DanielBlake   MUU       D11 UMU                 I14 MU                  1.3%    Middle    Small
+#note 16    MikeThelen    EEINORT    N6 .EROTINE             N6 .EROTINE            0.0%    Middle    -
+#note 17    DanielBlake   CIQ       12L CI.Q                12L CI.Q                0.0%    Middle    -
+#note 18    MikeThelen    ABFRSSY    C1 FRY                  M9 BAS.FY              18.6%   Middle    Large
+#note 19    DanielBlake   ABD        8L BA.D                 8L BA.D                0.0%    Middle    -
+#note 20    MikeThelen    ABRSSST   O12 .ATS                14J BRATS               4.7%    EarlyPE   Medium
+#note 21    DanielBlake   AAJLTUW    M8 .WA                  M8 .WA                 0.0%    EarlyPE   -
+#note 22    MikeThelen    BKPRSST   14F SP.RK               14F KB.RS               0.0% (+3)  PEG       Small
+#note 23    DanielBlake   AJLOTUV   15D JOT                  G1 JUV.                +4      Endgame   Small
+#note 24    MikeThelen    BOST       N1 BOTS                 N1 BOTS                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note DanielBlake      12      6         0.9%            1.60           2025        3/3 (100%)
+#note MikeThelen       12      4         4.5%            4.40           1625        2/2 (100%)

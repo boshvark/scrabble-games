@@ -1,0 +1,38 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689b7912afad59092b000019
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 evan Evan Chester
+#player2 boshvark Mike Thelen
+>evan: ADGLLOP H7 GALLOP +24 24
+>boshvark: AFRRTUW 11H .UTWAR +18 18
+#note FURROW.
+>evan: ADEIOUW 12K OWE +29 53
+>boshvark: CCFNPRR 8F FR.NC +10 28
+>evan: ADILNOT J1 DALTONI. +65 118
+>boshvark: ACHMPRX 5H CH.MP +28 56
+#note CAMPHOR 64. Oops.
+>evan: DEENNSZ 13J ZENS +44 162
+>boshvark: AABERUX 1F AUBA.E +27 83
+#note REDUX 63. OMG.
+>evan: ??DEENS M3 rESiNED +83 245
+#note RESINED is fine, but .... ENFRANCHISED for 101! Wow.
+>boshvark: EFKRRUX 8L K.RF +48 131
+>evan: MOOOQTU F6 MO.O +15 260
+>boshvark: AEGIRUX 2E AX +50 181
+>evan: EEOQTUY D2 TOQUE +38 298
+>boshvark: EGIILRU O4 UGLI.IER +63 244
+>evan: DDEETVY 3C T.YED +37 335
+>boshvark: BEINOOR E2 ..IN +29 273
+>evan: DEEJTVY E9 JETE +31 366
+>boshvark: BEIOORS D12 BIO +18 291
+>evan: ADGIIVY 15B VIGIA +20 386
+>boshvark: AEIORSV J13 .A +13 304
+#note L4 OP apparently has a 4% winning chance, with ZA at <1%. I basically had to draw ... maybe VISORED and hope he has exactly the wrong tiles to not be able to block.
+>evan: DHIRSTY 15J SHIRTY +51 437
+>boshvark: AEIORSV C8 VIREOS +29 333
+#note I didn't calculate VIREOS vs GALLOPERS, but GALLOPERS is better by a few points. I should have done the math.
+>evan: DEN B10 END +19 456
+>evan: (A) +2 458

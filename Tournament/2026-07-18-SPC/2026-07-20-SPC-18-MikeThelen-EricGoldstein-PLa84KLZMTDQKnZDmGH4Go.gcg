@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles PLa84KLZMTDQKnZDmGH4Go
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 EricGoldstein Eric Goldstein
+>MikeThelen: CEFJNRR 8G FERN +14 14
+>EricGoldstein: LOOENYI K4 LOONY +27 27
+>MikeThelen: ?ERGCJR 6J J.G +27 41
+>EricGoldstein: VEIED 4H VEI.ED +28 55
+>MikeThelen: ED?CERR 9B DECRiER +69 110
+>EricGoldstein: MA?STOS E4 MAeST.OS +86 141
+>MikeThelen: ALVOWTY F4 YAW +38 148
+#note Thought about VOW and took the 5 extra points. But VOW is nice since it gets rid of the V and keeps LY together.
+>EricGoldstein: XIA F9 .XIA +53 194
+>MikeThelen: FITVOLT 4B FIL.. +26 174
+>EricGoldstein: CURE H1 CUR.E +30 224
+>MikeThelen: APTVOTT C3 P.VOT +22 196
+#note VITTATE. I saw VITTA which probably also would have been better.
+>EricGoldstein: UTO J6 .U.TO +16 240
+>MikeThelen: ZARDATT 8A ZA +36 232
+>EricGoldstein: BEING B6 BE..ING +31 271
+>MikeThelen: INDRATT 2G T.RD +9 241
+>EricGoldstein: BE 3L BE +18 289
+>MikeThelen: EMGAINT 1A MAGNETI. +94 335
+#note Very happy when I saw that I had either MAGNETIC or G(ER)MINATE, for a minimum of 89 points on this turn.
+>EricGoldstein: ORETOUL 2L ORE +15 304
+>MikeThelen: AADHHOW K10 HOWDAH +37 372
+#note Scary to play this, up by less than a bingo, but it scores so well, cleans up the rack, and goes for esses.
+>EricGoldstein: ULLSSOT 15K .ULLS +27 331
+>MikeThelen: AEUNPQA O12 PEN. +9 381
+#note Blocking the easiest lane for KAINITES or something like that, leaving 1 in the bag, and keeping AQUA. The QUA also fits alongside BEADING if I happen to get something like QUAINT for even more. Macondo prefers 14J PANE but Macondo be crazy.
+>EricGoldstein: OIK J12 OIK +41 372
+>MikeThelen: INEAQUA A12 AQUA +46 427
+>EricGoldstein: SATII L10 SIT +26 398
+>MikeThelen: EIN B14 NE +10 437
+#note OXEN.
+>EricGoldstein: AI 2A AI +12 410
+>EricGoldstein: (I) +2 412
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    CEFJNRR    8G FERN                (exch FJR)              2.5%    Early     Small
+#note 2     EricGoldstei  EILNOOY    K4 LOONY                K4 LOOEY               2.0%    Early     Small
+#note 3     MikeThelen    ?CEGJRR    6J J.G                  6J J.G                 0.0%    Early     -
+#note 4     EricGoldstei  DEEIV      4H VEI.ED               4H VEI.ED              0.0%    Early     -
+#note 5     MikeThelen    ?CDEERR    9B DECRiER              7B REDuCER             0.7%    Early     Small
+#note 6     EricGoldstei  ?AMOSST    E4 MAeST.OS             E4 OSTMA.kS            1.0%    Early     Small
+#note 7     MikeThelen    ALOTVWY    F4 YAW                  8A VOW                 3.8%    Early     Medium
+#note 8     EricGoldstei  AIX        F9 .XIA                 F9 .XIA                0.0%    Early     -
+#note 9     MikeThelen    FILOTTV    4B FIL..                8A FIT                 2.9%    Middle    Small
+#note 10    EricGoldstei  CERU       H1 CUR.E                H1 CUR.E               0.0%    Middle    -
+#note 11    MikeThelen    AOPTTTV    C3 P.VOT                C3 V.TTA               1.1%    Middle    Small
+#note 12    EricGoldstei  OTU        J6 .U.TO                J6 .U.TO               0.0%    Middle    -
+#note 13    MikeThelen    AADRTTZ    8A ZA                   8A ZA                  0.0%    Middle    -
+#note 14    EricGoldstei  BEGIN      B6 BE..ING              B6 BE..ING             0.0%    Middle    -
+#note 15    MikeThelen    ADINRTT    2G T.RD                A12 ADIT                9.5%    Middle    Large
+#note 16    EricGoldstei  BE         3L BE                   3L BE                  0.0%    Middle    -
+#note 17    MikeThelen    AEGIMNT    1A MAGNETI.             1A MAGNETI.            0.0%    Middle    -
+#note 18    EricGoldstei  ELOORTU    2L ORE                  2M LOO                 7.9%    Middle    Large
+#note 19    MikeThelen    AADHHOW   K10 HOWDAH              K10 HOWDAH              0.0%    Middle    -
+#note 20    EricGoldstei  LLOSSTU   15K .ULLS                M6 SOUL                2.7%    Middle    Small
+#note 21    MikeThelen    AAENPQU   O12 PEN.                14J P.NE                7.7%    EarlyPE   Large
+#note 22    EricGoldstei  IKO       J12 OIK                 J12 OIK                 0.0%    EarlyPE   -
+#note 23    MikeThelen    AAEINQU   A12 AQUA                A12 AQUA                +0      Endgame   -
+#note 24    EricGoldstei  AIIST     L10 SIT                 L10 SIT                 +0      Endgame   -
+#note 25    MikeThelen    EIN       B14 NE                  10E ..EN                +10     Endgame   Medium
+#note 26    EricGoldstei  AI         2A AI                   2A AI                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         2.6%            3.80           1700        2/2 (100%)
+#note EricGoldstein    13      9         1.2%            1.60           2025        1/1 (100%)

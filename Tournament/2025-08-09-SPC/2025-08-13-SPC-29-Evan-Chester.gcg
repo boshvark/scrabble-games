@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689cc96cafad59092b00001f
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 evan Evan Chester
+#player2 boshvark Mike Thelen
+>evan: EGIPSTY H7 GYP +18 18
+>boshvark: BDLRRSW -BDLRRW +0 0
+>evan: EIIISTT I4 TITI +9 27
+>boshvark: CDILRSS 10F CIS +21 21
+>evan: DEEEINS H1 DENE +21 48
+>boshvark: DILORSZ 2D DOZI.R +36 57
+>evan: EIIORSU D2 .UI +8 56
+>boshvark: AKLMOPS J7 POLKA +27 84
+>evan: EHIOORS K11 HOO +22 78
+>boshvark: AEMOSTT 13F TOMAT.ES +74 158
+>evan: ABEGIRS H13 .IB +21 99
+>boshvark: ?EFIOTV M6 OVErFIT. +67 225
+>boshvark: ?EFIOTV -- -67 158
+#note I was completely shocked when this was challenged off. I knew OVERFIT, and I know it as a verb from machine learning. One danger of training an ML model is that you will overfit the training data.
+>evan: AEEGRSU F12 U. +2 101
+>boshvark: ?EFIOTV C4 OVErFIT +65 223
+>evan: AEEGLRS B9 GALERES +77 178
+>boshvark: AINNORY A12 YONI +52 275
+>evan: ILMNRUV L10 VIM.N +34 212
+>boshvark: AAEGNRW C12 WAG +33 308
+>evan: JLQRUUX 6B J.U +26 238
+>boshvark: ABDEENR F2 .ANDER +18 326
+#note Always enjoy it when the best play doesn't show up in the top 15 and I find it.
+>evan: AELQRUX 10L .EX +29 267
+>boshvark: ABEFNRS 9M FAB +30 356
+>evan: ADLNQRU O6 DRA. +21 288
+>boshvark: ?CENRRS K1 CoRNERS +73 429
+>evan: HLLNQTU I12 Q.T +14 302
+>boshvark: AAEEEOW L2 EEEW +26 455
+>evan: HLLNU G12 H.N +14 316
+>boshvark: AAO 9G O.A. +11 466
+>evan: LLU 8N L. +12 328
+>boshvark: A 12K ..A +7 473
+>boshvark: (LU) +4 477

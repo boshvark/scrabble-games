@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles 75otE8VeNdbEjz6fBjjbcY
+#lexicon NWL23
+#game-type classic
+#player1 IanWeinstein Ian Weinstein
+#player2 MikeThelen Mike Thelen
+>IanWeinstein: REFECT 8H REFECT +28 28
+>MikeThelen: DEHIRYY 8H ......ED +42 42
+>IanWeinstein: EZ J8 .EZ +35 63
+>MikeThelen: NVHIRYY N5 VIN.RY +22 64
+#note Missing CHIVY.
+>IanWeinstein: OAHNG?? H8 .OAcHiNG +92 155
+>MikeThelen: QUOPEHY K5 HYP. +24 88
+>IanWeinstein: MEWL M10 MEWL +25 180
+>MikeThelen: LLSQUOE 14J QUESO +78 166
+>IanWeinstein: TEST O12 TEST +30 210
+>MikeThelen: APGOXLL G12 OX +39 205
+#note This play was misscored as 39 instead of 38.
+>IanWeinstein: VTR 9G V.T.R +29 239
+>MikeThelen: ESAGLLP F10 GAP +18 223
+#note Saw PLAGE and doubted it.
+>IanWeinstein: INN 15J INN +20 259
+>MikeThelen: JIELLES L4 JEE +30 253
+>IanWeinstein: CAF 3K CAF +27 286
+>MikeThelen: AIDILLS E7 ILIAD +21 274
+>IanWeinstein: ETOIE 8A ETOI.E +21 307
+>MikeThelen: AMNORLS A3 ALMON.RS +61 335
+>IanWeinstein: GAE N1 GAE +17 324
+>MikeThelen: AOORTUW O1 OW +29 364
+>IanWeinstein: KI B2 KI +14 338
+>MikeThelen: AOAORTU C2 ARO +18 382
+#note I was happy setting up my own T and blocking the SKI hook. Macondo likes B10 OUTRO. I guess the G is a bigger threat?
+>IanWeinstein: DI 2B ..DI +9 347
+>MikeThelen: OUTLAID 1E OUTLAID +76 458
+>IanWeinstein: BUUIRNS C7 B.URSIN +26 373
+>MikeThelen: AB L11 BA +22 480
+>MikeThelen: (U) +2 482
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     IanWeinstein  CEEFRT    8H REFECT               8H REFECT               0.0%    Early     -
+#note 2     MikeThelen    DEHIRYY   8H ......ED             7I HEY                  2.1%    Early     Small
+#note 3     IanWeinstein  EZ        J8 .EZ                  J8 .EZ                  0.0%    Early     -
+#note 4     MikeThelen    HINRVYY   N5 VIN.RY               L8 .HIVY                3.8%    Early     Medium
+#note 5     IanWeinstein  ??AGHNO   H8 .OAcHiNG             K4 HOGm.NAy             2.4%    Early     Small
+#note 6     MikeThelen    EHOPQUY   K5 HYP.                 10F QU.                 2.4%    Early     Small
+#note 7     IanWeinstein  ELMW      M10 MEWL                J5 EM                   2.5%    Early     Small
+#note 8     MikeThelen    ELLOQSU   14J QUESO               14J QUESO               0.0%    Early     -
+#note 9     IanWeinstein  ESTT      O12 TEST                O12 TEST                0.0%    Early     -
+#note 10    MikeThelen    AGLLOPX   G12 OX                  12H .ALLO.              0.4%    Middle    Small
+#note 11    IanWeinstein  RTV       9G V.T.R                9G V.T.R                0.0%    Middle    -
+#note 12    MikeThelen    AEGLLPS   F10 GAP                 L1 PLAGE                6.8%    Middle    Medium
+#note 13    IanWeinstein  INN       15J INN                 15J INN                 0.0%    Middle    -
+#note 14    MikeThelen    EEIJLLS   L4 JEE                  6F JEESL.               0.4%    Middle    Small
+#note 15    IanWeinstein  ACF       3K CAF                  3K CAF                  0.0%    Middle    -
+#note 16    MikeThelen    ADIILLS   E7 ILIAD                E7 ILIAD                0.0%    Middle    -
+#note 17    IanWeinstein  EEIOT     8A ETOI.E               8A ETOI.E               0.0%    Middle    -
+#note 18    MikeThelen    ALMNORS   A3 ALMON.RS             A3 ALMON.RS             0.0%    Middle    -
+#note 19    IanWeinstein  AEG       N1 GAE                  7A .EG                  4.4%    Middle    Medium
+#note 20    MikeThelen    AOORTUW   O1 OW                   B5 OW                   1.6%    Middle    Small
+#note 21    IanWeinstein  IK        B2 KI                   6A .I                   2.1%    Middle    Small
+#note 22    MikeThelen    AAOORTU   C2 ARO                  B10 OUTRO               8.1%    EarlyPE   Large
+#note 23    IanWeinstein  DI        2B ..DI                 (exch I)                0.8%    Middle    Small
+#note 24    MikeThelen    ADILOTU   1E OUTLAID              1E OUTLAID              0.0%    EarlyPE   -
+#note 25    IanWeinstein  BINRSUU   C7 B.URSIN              C7 B.URSIN              +0      Endgame   -
+#note 26    MikeThelen    AB        L11 BA                  L11 BA                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note IanWeinstein     13      8         1.0%            1.30           2083        1/1 (100%)
+#note MikeThelen       13      5         2.1%            3.00           1788        2/2 (100%)

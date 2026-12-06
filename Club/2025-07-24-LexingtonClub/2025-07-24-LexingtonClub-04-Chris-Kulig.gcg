@@ -1,0 +1,44 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68837aa9afad59931c00000f
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 chris Chris Kulig
+#player2 boshvark Mike Thelen
+>chris: IIIII -IIIII +0 0
+>boshvark: BCNNOPV 8G CONN +12 12
+#note Yeah, exchange 7 is better.
+>chris: IIIII -IIIII +0 0
+>boshvark: BEGLOPV H7 V.G +7 19
+>chris: ?AAERTU J4 AERo.AUT +61 61
+>boshvark: BEGLOOP K10 POGO +22 41
+>chris: RUY 13J Y.UR +14 75
+>boshvark: ABDEFLU 5F FUEL.D +20 61
+#note I spent a lot of time looking for a double-double here. I saw FABLED through the E, why didn't I see it at K2? Macondo likes 3K DEF a bit better but it's close.
+>chris: DEEIMNS 4A SIDEMEN +79 154
+>boshvark: ABDNOOT A1 BOD. +21 82
+>chris: AAITW 6B AWAIT +20 174
+>boshvark: AILNOST D6 .LATIONS +68 150
+>chris: EX B1 EX +40 214
+>boshvark: ABGHIOT C1 GOA. +28 178
+#note Thought a lot about E8 BOTH or GOTH. I liked scoring here with the G and keeping TH for next turn. But BOTH sims best.
+>chris: FMR 11B FR.M +18 232
+>boshvark: ABHILST 8A ALB. +18 196
+#note C10 BRAIL, didn't even look there.
+>chris: ?IJNOQT N10 JOINT +64 296
+>boshvark: EEHIIST K2 HIE. +10 206
+#note Desperation time.
+>chris: ?IQW L1 QI +26 322
+>boshvark: EEIOSTV 15L VISE +46 252
+>chris: ?AELRWY M2 tRAWLEY +81 403
+>boshvark: AEIOSTZ O8 AZO +45 297
+>chris: EEKR 13C E.KER +20 423
+>boshvark: EEISTTU 14H TIES +21 318
+#note Super low on time.
+>chris: CDHINPR 15F CHID +39 462
+>boshvark: ETU B10 E.T +8 326
+>chris: NPR F12 P.R. +10 472
+>boshvark: U 12B .U. +6 332
+>boshvark: (N) +2 334
+>boshvark: (time) -10 324

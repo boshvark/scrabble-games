@@ -1,0 +1,72 @@
+#character-encoding UTF-8
+#id io.woogles EQwzwaFsjJuCpv2RjXgWxA
+#lexicon WOW24
+#game-type classic
+#player1 SamTowne Sam Towne
+#player2 MikeThelen Mike Thelen
+>SamTowne: IIIIII -IIIIII +0 0
+>MikeThelen: ??AEINU 8F qUINAtE +62 62
+>SamTowne: FEE 9H FEE +17 17
+>MikeThelen: WITIERQ K6 WI.TIER +25 87
+>SamTowne: TROVE L2 TROVE +21 38
+>MikeThelen: BUNHERQ 3I QUE.N +48 135
+>SamTowne: FIRNS 1H FIRNS +37 75
+>MikeThelen: DDLVBHR 11J V.LD +8 143
+>SamTowne: AIT 4H AIT +17 92
+>MikeThelen: ESTBHDR 5D BERTHS +39 182
+>SamTowne: ACERITY D1 ACER.ITY +90 182
+>MikeThelen: AABEOPD 2B BE.AP +34 216
+>SamTowne: JEWL 3A JEW.L +46 228
+>MikeThelen: ROLYODA 8A DOR. +24 240
+>SamTowne: POIUMSH M9 PO.IUM +28 256
+>MikeThelen: KETOALY 12K .O.LY +28 268
+#note N9 OK.
+>SamTowne: SCHIZOS 15G SCHIZOS +128 384
+#note Whoa!
+>MikeThelen: GNDTAKE N8 DAK +38 306
+>SamTowne: AMA O8 AMA +38 422
+>MikeThelen: OONGENT 1A NOT. +23 329
+>SamTowne: UGA O12 .UGA +24 446
+>MikeThelen: ANIEGON 14I AG +19 348
+>SamTowne: GLOXED 13E GOXED +33 479
+>SamTowne: GLOXED -- -33 446
+>MikeThelen: NNEOI A3 .OINE. +15 363
+#note Missing B5 IONINE.
+>SamTowne: GLOXED 13E LOXED +32 478
+>MikeThelen: N 6K ..N +6 369
+>MikeThelen: (G) +4 373
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     SamTowne      IIIIII    (exch IIIIII)           (exch IIIIII)           0.0%    Early     -
+#note 2     MikeThelen    ??AEINU   8F qUINAtE              8F qUINAtE              0.0%    Early     -
+#note 3     SamTowne      EEF       9H FEE                  9H FEE                  0.0%    Early     -
+#note 4     MikeThelen    EIIQRTW   K6 WI.TIER              K6 WI.TIER              0.0%    Early     -
+#note 5     SamTowne      EORTV     L2 TROVE                L3 REVOT.               2.1%    Early     Small
+#note 6     MikeThelen    BEHNQRU   3I QUE.N                3I QUE.N                0.0%    Early     -
+#note 7     SamTowne      FINRS     1H FIRNS                1H FIRNS                0.0%    Early     -
+#note 8     MikeThelen    BDDHLRV   11J V.LD                11J V.LD                0.0%    Early     -
+#note 9     SamTowne      AIT       4H AIT                  4H TI                   0.8%    Early     Small
+#note 10    MikeThelen    BDEHRST   5D BERTHS               5D BERTHS               0.0%    Middle    -
+#note 11    SamTowne      ACEIRTY   D1 ACER.ITY             D1 ACER.ITY             0.0%    Middle    -
+#note 12    MikeThelen    AABDEOP   2B BE.AP                2B BE.AP                0.0%    Middle    -
+#note 13    SamTowne      EJLW      3A JEW.L                3A JEW.L                0.0%    Middle    -
+#note 14    MikeThelen    ADLOORY   8A DOR.                 8A OLD.                 1.8%    Middle    Small
+#note 15    SamTowne      HIMOPSU   M9 PO.IUM               1A HOM.                 8.3%    Middle    Large
+#note 16    MikeThelen    AEKLOTY   12K .O.LY               N9 OK                   10.5%   Middle    Large
+#note 17    SamTowne      CHIOSSZ   15G SCHIZOS             15G SCHIZOS             0.0%    Middle    -
+#note 18    MikeThelen    ADEGKNT   N8 DAK                  N8 DAK                  0.0%    Middle    -
+#note 19    SamTowne      AAM       O8 AMA                  O8 AMA                  0.0%    Middle    -
+#note 20    MikeThelen    EGNNOOT   1A NOT.                 4A ON                   1.2%    EarlyPE   Small
+#note 21    SamTowne      AGU       O12 .UGA                I12 AUG.                9.1% (+21)  EarlyPE   Large
+#note 22    MikeThelen    AEGINNO   14I AG                  I12 NIG.                +27     Endgame   Large
+#note 23    SamTowne      DEGLOX    (Pass)                  6B GL.DE                +70     Endgame   Large     Phony(off)
+#note 25    MikeThelen    EINNO     A3 .OINE.               B5 ION.NE               +47     Endgame   Large
+#note 26    SamTowne      DEGLOX    13E LOXED               13E LOXED               +0      Endgame   -
+#note 27    MikeThelen    N         6K ..N                  6K ..N                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note SamTowne         13      8         1.8%            3.40           1740        2/2 (100%)
+#note MikeThelen       13      8         1.4%            3.40           1740        1/1 (100%)

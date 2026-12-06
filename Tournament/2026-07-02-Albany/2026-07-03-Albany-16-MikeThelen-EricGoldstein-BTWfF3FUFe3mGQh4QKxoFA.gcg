@@ -1,0 +1,70 @@
+#character-encoding UTF-8
+#id io.woogles BTWfF3FUFe3mGQh4QKxoFA
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 EricGoldstein Eric Goldstein
+>MikeThelen: ZEKWALE 8G ZEK +32 32
+>EricGoldstein: ARDOUR? J2 ARDOURs +77 77
+>MikeThelen: ONSWALE K4 OWN +27 59
+>EricGoldstein: GESTTES 2F GEST.TES +63 140
+>MikeThelen: DINAELS L6 SNAILED +71 130
+>EricGoldstein: RR L2 .RR +14 154
+>MikeThelen: ABEEIJV 1M AJI +32 162
+>EricGoldstein: GET K9 GET +17 171
+>MikeThelen: PODBEEV I6 PO.ED +23 185
+#note 10H DEVELOP.
+>EricGoldstein: GLARE 1D GLARE +35 206
+>MikeThelen: TOMYBEV 3E YOM +23 208
+>EricGoldstein: MW H7 M.W +18 224
+>MikeThelen: SDPBEVT M11 DEV +21 229
+>EricGoldstein: NTH?ONE O1 .NTHrONE +92 316
+>MikeThelen: QILBPTS 14L QIS +32 260
+#note This was misscored as 31 instead of 32.
+>EricGoldstein: YIN N6 YIN +31 347
+>MikeThelen: AOUBLPT 10F BOL. +22 282
+>EricGoldstein: TIX 11E TIX +33 380
+>MikeThelen: CHFAPTU 4A CHUFA +37 319
+#note I nearly played CHUFA in the lower spot for fewer points. In addition to scoring more, the higher placement is farther from the existing (though very difficult) bingo lines near the bottom. Just shedding the junk and hoping for a miracle.
+>EricGoldstein: BLINIUI 15H BLINI +36 416
+>MikeThelen: PARETIC A1 PRA.TICE +176 495
+#note A miracle occurred! It turns out Eric's best play would have been IN(C)UBI, scoring almost zero to block the triple-triple. That's a hard play to see and an even harder play to make when you have BLINI for 36.
+>EricGoldstein: AAAIUUV 12C AVA +14 430
+>MikeThelen: FOEEO B1 OE +12 507
+>EricGoldstein: AIUU 13M .AU +8 438
+>MikeThelen: EFO B12 FOE +22 529
+>MikeThelen: (IU) +4 533
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AEEKLWZ    8G ZEK                  8G ZEK                 0.0%    Early     -
+#note 2     EricGoldstei  ?ADORRU    J2 ARDOURs              J2 ARDOURs             0.0%    Early     -
+#note 3     MikeThelen    AELNOSW    K4 OWN                  9G AW                  1.3%    Early     Small
+#note 4     EricGoldstei  EEGSSTT    2F GEST.TES             2F GEST.TES            0.0%    Early     -
+#note 5     MikeThelen    ADEILNS    L6 SNAILED              L6 SNAILED             0.0%    Early     -
+#note 6     EricGoldstei  RR         L2 .RR                  L2 .RR                 0.0%    Early     -
+#note 7     MikeThelen    ABEEIJV    1M AJI                  1G BAE                 1.6%    Early     Small
+#note 8     EricGoldstei  EGT        K9 GET                  K9 GET                 0.0%    Early     -
+#note 9     MikeThelen    BDEEOPV    I6 PO.ED               10H DEV..OP             5.8%    Early     Medium
+#note 10    EricGoldstei  AEGLR      1D GLARE                1D GLARE               0.0%    Middle    -
+#note 11    MikeThelen    BEMOTVY    3E YOM                 M11 TOBY                2.7%    Middle    Small
+#note 12    EricGoldstei  MW         H7 M.W                  H7 M.W                 0.0%    Middle    -
+#note 13    MikeThelen    BDEPSTV   M11 DEV                  M8 BED                 1.3%    Middle    Small
+#note 14    EricGoldstei  ?EHNNOT    O1 .NTHrONE             O1 .NTHrONE            0.0%    Middle    -
+#note 15    MikeThelen    BILPQST   14L QIS                  N6 PIT                 1.9%    Middle    Small
+#note 16    EricGoldstei  INY        N6 YIN                  N6 YIN                 0.0%    Middle    -
+#note 17    MikeThelen    ABLOPTU   10F BOL.                 E3 .UP                 3.5%    Middle    Medium
+#note 18    EricGoldstei  ITX       11E TIX                 11E TIX                 0.0%    Middle    -
+#note 19    MikeThelen    ACFHPTU    4A CHUFA                4A CHUFA               0.0%    Middle    -
+#note 20    EricGoldstei  BIIILNU   15H BLINI                A2 IN.UBI              1.4%    Middle    Small
+#note 21    MikeThelen    ACEIPRT    A1 PRA.TICE             A1 PRA.TICE            0.0%    EarlyPE   -
+#note 22    EricGoldstei  AAAIUUV   12C AVA                 14F VIA                 +6      Endgame   Small
+#note 23    MikeThelen    EEFOO      B1 OE                  12G OE                  +0      Endgame   -
+#note 24    EricGoldstei  AIUU      13M .AU                 13B AI                  +1      Endgame   Small
+#note 25    MikeThelen    EFO       B12 FOE                 B12 FOE                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      5         1.6%            2.00           1938        2/2 (100%)
+#note EricGoldstein    12      9         0.1%            0.60           2183        3/3 (100%)

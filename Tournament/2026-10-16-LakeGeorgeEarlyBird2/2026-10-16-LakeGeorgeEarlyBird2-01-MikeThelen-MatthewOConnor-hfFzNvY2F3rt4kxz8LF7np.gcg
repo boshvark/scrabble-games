@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles hfFzNvY2F3rt4kxz8LF7np
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 MatthewOConnor Matthew O'Connor
+>MikeThelen: EIIFOON 8H ONIE +8 8
+>MatthewOConnor: UWU 7G UWU +16 16
+>MikeThelen: FIOEMIR 9F REFI +22 30
+>MatthewOConnor: LOANEE 8A LOANEE +23 39
+>MikeThelen: IMOJXWM 7C JOW +45 75
+>MatthewOConnor: EGO 9B EGO +24 63
+>MikeThelen: IMMXIRT 10F MM +27 102
+>MatthewOConnor: GIER C7 ...GIER +32 95
+>MikeThelen: IIRTXHL K5 LIR. +8 110
+>MatthewOConnor: DECADE L2 DECADE +27 122
+>MikeThelen: HITXAAL M1 LAX +41 151
+>MatthewOConnor: LOADERS N2 LOADERS +88 210
+>MikeThelen: AHITUST O8 HAUT +36 187
+>MatthewOConnor: QUEAN J2 QUEAN +45 255
+>MikeThelen: ISTAPIS O1 PI +17 204
+>MatthewOConnor: YARCO N10 YARCO +51 306
+>MatthewOConnor: BIEPZBI (challenge) +5 311
+>MikeThelen: AISSTDN 12B D.STAINS +70 274
+>MatthewOConnor: BIEPZBI O14 BI +16 327
+>MikeThelen: ?GYVEKR H12 .ERK +24 298
+>MikeThelen: GVY?IOT (challenge) +5 303
+>MatthewOConnor: BEIPZAN 14G B.AZEN +37 364
+>MikeThelen: GVY?IOT L12 VI.Y +28 331
+>MatthewOConnor: IPH D5 PH... +10 374
+>MikeThelen: GOT??VT O4 GOT +16 347
+>MatthewOConnor: ITTOSNF E2 TIFO +22 396
+>MikeThelen: ??TV A4 ViTa. +10 357
+>MikeThelen: (NST) +6 363
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EFIINOO    8H ONIE                 8D FONIO               8.2%    Early     Large
+#note 2     MatthewOConn  UUW        7G UWU                  9G UWU                 0.1%    Early     -
+#note 3     MikeThelen    EFIIMOR    9F REFI                 9G REIF                1.9%    Early     Small
+#note 4     MatthewOConn  AEELNO     8A LOANEE               8A LOANEE              0.0%    Early     -
+#note 5     MikeThelen    IJMMOWX    7C JOW                  7C JOW                 0.0%    Early     -
+#note 6     MatthewOConn  EGO        9B EGO                  9B EGO                 0.0%    Early     -
+#note 7     MikeThelen    IIMMRTX   10F MM                  10I TRIMIX              5.4%    Early     Medium
+#note 8     MatthewOConn  EGIR       C7 ...GIER              C7 ...GIER             0.0%    Early     -
+#note 9     MikeThelen    HIILRTX    K5 LIR.                12B H.LIX               11.8%   Early     Large
+#note 10    MatthewOConn  ACDDEE     L2 DECADE               J2 CEDED               3.1%    Early     Medium
+#note 11    MikeThelen    AAHILTX    M1 LAX                  M1 TAX                 0.1%    Middle    -
+#note 12    MatthewOConn  ADELORS    N2 LOADERS              N2 LOADERS             0.0%    Middle    -
+#note 13    MikeThelen    AHISTTU    O8 HAUT                 O8 TUATH               4.3%    Middle    Medium
+#note 14    MatthewOConn  AENQU      J2 QUEAN               12A QU.AN               5.7%    Middle    Medium
+#note 15    MikeThelen    AIIPSST    O1 PI                  12C .PITASIS            17.5%   Middle    Large     MissedBingo
+#note 16    MatthewOConn  ACORY     N10 YARCO               N10 YARCO               0.0%    Middle    -
+#note 18    MikeThelen    ADINSST   12B D.STAINS            12B D.STAINS            0.0%    Middle    -
+#note 19    MatthewOConn  BBEIIPZ   O14 BI                  I12 .IBB                0.6%    Middle    Small
+#note 20    MikeThelen    ?EGKRVY   H12 .ERK                I12 .KY                 11.4%   Middle    Large
+#note 22    MatthewOConn  ABEINPZ   14G B.AZEN              14G P.EZ                5.0%    Middle    Medium
+#note 23    MikeThelen    ?GIOTVY   L12 VI.Y                 4G GYV.                30.2%   EarlyPE   Large
+#note 24    MatthewOConn  HIP        D5 PH...                D5 PH...               0.0%    EarlyPE   -
+#note 25    MikeThelen    ??GOTTV    O4 GOT                  I3 GOT                 +1      Endgame   Small
+#note 26    MatthewOConn  FINOSTT    E2 TIFO                 E2 INFO                +0      Endgame   -
+#note 27    MikeThelen    ??TV       A4 ViTa.                M9 TaVa                +12     Endgame   Medium
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      2         8.3%            6.90           1312        1/2 (50%)
+#note MatthewOConnor   12      6         1.3%            1.70           2000        1/1 (100%)

@@ -1,0 +1,40 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689b73b5afad59092b000017
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 boshvark Mike Thelen
+#player2 robert Robert DeSimone
+>boshvark: AGIOOUX -AGIOOU +0 0
+>robert: FIZ 8G FIZ +30 30
+>boshvark: BEHLLVX 7F VEX +29 29
+>robert: BGNO H5 BO..NG +16 46
+>boshvark: BEEHLLW I3 BLEW +21 50
+>robert: AET 9F ET.A +25 71
+>boshvark: AHHILRU 10D HUH +30 80
+>robert: DE J5 DE +19 90
+>boshvark: AILOQRT J2 QI +35 115
+>robert: ?CEEILS D8 vE.ICLES +76 166
+>boshvark: ALOORTT 15D .ORTAL +18 133
+>robert: OOOOO -OOOOO +0 166
+>boshvark: CEEFOPT 13C C.EFT +22 155
+>robert: JN 11C J.N +24 190
+>boshvark: EILOOOP K1 OIL +19 174
+#note A total brain fart. I think I wasn't even looking at the 3-letter word being formed, BIL*. Super lucky that he didn't notice it either.
+>robert: DDER 1K .DDER +27 217
+>boshvark: EOOPRTY M1 .ROOPY +24 198
+>robert: DOOR L4 DOOR +25 242
+>boshvark: AAEGITU 8A GUA.A +15 213
+>robert: AAM 7A AMA +16 258
+>boshvark: EINOTVY K7 ENVOY +24 237
+>robert: EKN 14H KEN +17 275
+>boshvark: ?IIPTUW 3F TWI... +15 242
+#note This play was misadded as 242 instead of 252.
+>robert: AMR J10 MAR +26 301
+>boshvark: ?AIPSTU 2B UToPIAS +81 323
+>robert: EEIRSTU L11 ETUIS +18 319
+>boshvark: AGIINNS 1A SNAG +29 352
+>robert: ER 6A RE +15 334
+>robert: (IIN) +6 340
+#note We thought I had won by 2, with a score of 352 to 350. On a recount, we discovered a 10-point addition error we had both made on his side. But we both missed a 10-point addition error we had both made on my side\! So we thought I won by 2, I actually won by 12, but I should have won by 22.

@@ -1,0 +1,67 @@
+#character-encoding UTF-8
+#id io.woogles AuwXUPXLPv7QyNMMyqvpzz
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JemBurch Jem Burch
+>MikeThelen: BPAWNED 8D PAWNED +30 30
+>JemBurch: FOLIOED 7H FOLIOED +72 72
+>MikeThelen: UTIESCV - +0 30
+#note #unsuccessful-challenge
+#note I felt like FOLIO was a verb, and so FOLIOED must be good, but it looked *so weird*. And when I wrote FOLIOING on my sheet, it looked *even weirder* and not familiar at all. So I actually went against my instinct and challenged. It didn't make sense before the challenge, and it still doesn't make sense.
+>JemBurch: ANAE?BE L2 ANAEr.BE +74 146
+>MikeThelen: LUSTTTB 3I BLU.T +20 50
+#note M2 BUTT. Not sure how I so often miss spots to play stuff like this.
+>JemBurch: PTYREGI E1 PTERYGI. +78 224
+>MikeThelen: MNTXSTT 9K T.XT +19 69
+>JemBurch: ROW 1E .ROW +27 251
+>MikeThelen: EIRMNST C2 MINTERS +83 152
+>JemBurch: VIMN 5I VIM.N +20 271
+>MikeThelen: AAEIIOJ H7 ..IJOA +17 169
+>JemBurch: RECOOKQ 8N OK +22 293
+>MikeThelen: CULSAEI 11E EUS.CIAL +90 259
+>JemBurch: QRECO J10 Q. +31 324
+>MikeThelen: GLIZEND 10B ZEIN +35 294
+>JemBurch: CORVEES 13B CORVEES +93 417
+>MikeThelen: IOTHGLD B10 .IL.H +38 332
+>JemBurch: YO 10N YO +29 446
+>MikeThelen: ADUDOGT O10 .GDOAD +33 365
+>JemBurch: AAINRS? N14 NA +11 457
+>MikeThelen: FAUGHTU B1 FUGU +29 394
+>JemBurch: ?AEIRRS 12J SEARe. +30 487
+>MikeThelen: AHET A1 EH +38 432
+>JemBurch: IR 2L .IR +8 495
+>JemBurch: (AT) +4 499
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ABDENPW    8D PAWNED               8G PWN                 0.3%    Early     Small
+#note 2     JemBurch      DEFILOO    7H FOLIOED              7H FOLIOED             0.0%    Early     -
+#note 3     MikeThelen    CEISTUV   (Pass)                   K4 UVE.TIC             17.1%   Early     Large
+#note 4     JemBurch      ?AABEEN    L2 ANAEr.BE             9B AmEBEAN             2.5%    Early     Small
+#note 5     MikeThelen    BLSTTTU    3I BLU.T                M2 BUTT                1.6%    Early     Small
+#note 6     JemBurch      EGIPRTY    E1 PTERYGI.             E1 PTERYGI.            0.0%    Early     -
+#note 7     MikeThelen    MNSTTTX    9K T.XT                 5K T.XT                0.1%    Early     -
+#note 8     JemBurch      ORW        1E .ROW                 1E .ROW                0.0%    Early     -
+#note 9     MikeThelen    EIMNRST    C2 MINTERS              C2 MINTERS             0.0%    Middle    -
+#note 10    JemBurch      IMNV       5I VIM.N                5I VIM.N               0.0%    Middle    -
+#note 11    MikeThelen    AAEIIJO    H7 ..IJOA              10I AJI                 0.1%    Middle    -
+#note 12    JemBurch      CEKOOQR    8N OK                   D8 .RECOOK             4.7%    Middle    Medium
+#note 13    MikeThelen    ACEILSU   11E EUS.CIAL            11E EUS.CIAL            0.0%    Middle    -
+#note 14    JemBurch      CEOQR     J10 Q.                   D3 COR                 3.3%    Middle    Medium
+#note 15    MikeThelen    DEGILNZ   10B ZEIN                12K DIZEN               3.3%    Middle    Medium
+#note 16    JemBurch      CEEORSV   13B CORVEES             13B CORVEES             0.0%    Middle    -
+#note 17    MikeThelen    DGHILOT   B10 .IL.H               D12 G.ID                1.5%    Middle    Small
+#note 18    JemBurch      OY        10N YO                  10N YO                  0.0%    Middle    -
+#note 19    MikeThelen    ADDGOTU   O10 .GDOAD              O10 .GDOAD              0.0%    Middle    -
+#note 20    JemBurch      ?AAINRS   N14 NA                  F11 .R.A                0.0% (+50)  EarlyPE   Large
+#note 21    MikeThelen    AFGHTUU    B1 FUGU                 B1 FUGU                0.0%    PEG       -
+#note 22    JemBurch      ?AEIRRS   12J SEARe.              12J SEARe.              +0      Endgame   -
+#note 23    MikeThelen    AEHT       A1 EH                   A1 EH                  +0      Endgame   -
+#note 24    JemBurch      IR         2L .IR                  2L .IR                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      5         2.2%            2.10           1925        2/2 (100%)
+#note JemBurch         12      8         1.0%            2.20           1912        4/4 (100%)

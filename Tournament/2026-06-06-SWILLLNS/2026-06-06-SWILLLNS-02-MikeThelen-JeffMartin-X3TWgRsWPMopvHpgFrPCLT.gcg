@@ -1,0 +1,64 @@
+#character-encoding UTF-8
+#id io.woogles X3TWgRsWPMopvHpgFrPCLT
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JeffMartin Jeff Martin
+>MikeThelen: CARANGB 8D CARANG +24 24
+#note Not sure why I thought this was a word. I mean, CARANGID, but... still.
+>JeffMartin: FU F6 FU. +14 14
+>MikeThelen: HOQNTTB G7 H.NT +21 45
+>JeffMartin: PIE E4 PIE +15 29
+>MikeThelen: DLRBOTQ D3 BOLD +29 74
+#note This was misscored as 29 instead 31.
+>JeffMartin: NIDGETS J2 NIDGETS +73 102
+>MikeThelen: ENOUQRT 3F REQU.NTO +88 162
+>JeffMartin: BLO 3A BLO. +16 118
+>MikeThelen: ?FJLEMR C1 FR.M +16 178
+>JeffMartin: ZII L1 ZI.I +46 164
+>MikeThelen: SWT?JEL 1C .JELdS +69 247
+>JeffMartin: ONE 1L .ONE +39 203
+>MikeThelen: WISERWT A1 WE. +24 271
+>JeffMartin: OULAY 10E OU.LAY +19 222
+>MikeThelen: ?EIRSTW 11I WaRIEST +77 348
+>JeffMartin: CAR O8 CAR. +18 240
+>MikeThelen: AAEPKTX 11C PAX +42 390
+>JeffMartin: GAROTES 12B GAROTES +86 326
+>MikeThelen: AIMAEKT 13A MIKE +44 434
+>JeffMartin: OI A13 .OI +15 341
+>MikeThelen: VIEDAAT 14D AVIATED +71 505
+>JeffMartin: AEONDUY 15G YOD +35 376
+>MikeThelen: IVHE N11 .HIVE +22 527
+>MikeThelen: (AENU) +8 535
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    AABCGNR    8D CARANG               8D BARCA               1.8%    Early     Small     Phony
+#note 2     JeffMartin    FU         F6 FU.                  F6 FU.                 0.0%    Early     -         MissedChallenge
+#note 3     MikeThelen    BHNOQTT    G7 H.NT                 G7 H.NT                0.0%    Early     -
+#note 4     JeffMartin    EIP        E4 PIE                  E5 PI                  1.4%    Early     Small
+#note 5     MikeThelen    BDLOQRT    D3 BOLD                 D3 BOLD                0.9%    Early     Small
+#note 6     JeffMartin    DEGINST    J2 NIDGETS              J2 NIDGETS             0.0%    Early     -         Phony
+#note 7     MikeThelen    ENOQRTU    3F REQU.NTO             3F REQU.NTO            0.0%    Early     -         MissedChallenge
+#note 8     JeffMartin    BLO        3A BLO.                 5J .LOB                0.6%    Early     Small
+#note 9     MikeThelen    ?EFJLMR    C1 FR.M                 C1 FR.M                0.0%    Early     -
+#note 10    JeffMartin    IIZ        L1 ZI.I                 L1 ZI.I                0.0%    Early     -
+#note 11    MikeThelen    ?EJLSTW    1C .JELdS              11D JEWS                3.3%    Middle    Medium
+#note 12    JeffMartin    ENO        1L .ONE                 1L .ONE                0.0%    Middle    -
+#note 13    MikeThelen    EIRSTWW    A1 WE.                  A1 WE.                 0.0%    Middle    -
+#note 14    JeffMartin    ALOUY     10E OU.LAY               D8 .OYAU               1.5%    Middle    Small
+#note 15    MikeThelen    ?EIRSTW   11I WaRIEST              N3 SWIThER             1.2%    Middle    Small
+#note 16    JeffMartin    ACR        O8 CAR.                 O8 CAR.                0.0%    Middle    -
+#note 17    MikeThelen    AAEKPTX   11C PAX                 11B APEX                0.0% (+4)  Middle    Small
+#note 18    JeffMartin    AEGORST   12B GAROTES             12B GAROTES             0.0%    Middle    -
+#note 19    MikeThelen    AAEIKMT   13A MIKE                13A MIKE                0.0%    Middle    -
+#note 20    JeffMartin    IO        A13 .OI                 A13 .OI                 0.0%    Middle    -
+#note 21    MikeThelen    AADEITV   14D AVIATED             14D AVIATED             0.0%    EarlyPE   -
+#note 22    JeffMartin    ADENOUY   15G YOD                 13I NOYAU               +21     Endgame   Large
+#note 23    MikeThelen    EHIV      N11 .HIVE               N11 .HIVE               +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       12      7         0.7%            1.30           2083        3/3 (100%)
+#note JeffMartin       11      7         0.3%            1.60           2025        2/2 (100%)

@@ -1,0 +1,64 @@
+#character-encoding UTF-8
+#id io.woogles dyMHCamrzBHPZp54Swk8p8
+#lexicon WOW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 CarlJohnson Carl Johnson
+>MikeThelen: EEEIOJV 8G JIVE +28 28
+>CarlJohnson: ME?ORZE H3 MEmOR.ZE +69 69
+>MikeThelen: TOWELED 11B TOWELED +92 120
+>CarlJohnson: BEFLEAS K2 BEFLEAS +89 158
+>MikeThelen: DHOOPSY J6 PH.O +30 150
+#note 12C YOD.
+>CarlJohnson: BEGUILR 4B BEGUIL.R +72 230
+>MikeThelen: DINSODY D11 .IDDY +34 184
+>CarlJohnson: WAIR L3 WAIR +36 266
+>MikeThelen: URANNOS H1 UN......... +66 250
+#note Passing up UNREASON. Either of us would have played UNMEMORIZED*, and neither of us would have challenged it. REMEMORIZED* would have been similar. Neither one is valid.
+>CarlJohnson: OULIE B9 OU.LIE +16 282
+>MikeThelen: AMANORS 2A SONARMA. +82 332
+>CarlJohnson: UH 1A UH +26 308
+>MikeThelen: AIIPNTV A5 PAVIN +32 364
+>CarlJohnson: NRETIRD E4 .NRETIR.D +73 381
+#note Beautiful.
+>MikeThelen: ?AOXSIT B1 ..T.OX +63 427
+#note Love it. This game is nuts.
+>CarlJohnson: TACAN L8 TACAN +33 414
+#note I hate dictionary confusion, and I hate that we have to deal with it even between NWL and WOW. I thought JIVEST was one of those superlatives that is NWL-only.
+>MikeThelen: FGY?AIS - +0 427
+#note #unsuccessful-challenge
+>CarlJohnson: TOCK K11 TOCK +26 440
+>MikeThelen: FGY?AIS A13 GAY +26 453
+#note GAY is a huge error. Macondo likes 12J GONIF?! These plays both empty the bag. I considered 15H FAYS for a long time but I was scared of a Q-bomb on column A. I need to dive deeper into the analysis here.
+>CarlJohnson: GOASTIN 14F GOATS.IN +69 509
+#note Carl said he suddenly had a notion that TOCK was phony, and didn't want to throw away the game by hooking AGONIST onto it. Seems like there is *something* like TOCK that is surprisingly phony, but neither of us could think of what it is... Hell of a game. This one was intense.
+>CarlJohnson: (Q?SIFEE) +36 545
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    EEEIJOV    8G JIVE                 8E JIVE                0.7%    Early     Small
+#note 2     CarlJohnson   ?EEMORZ    H3 MEmOR.ZE             J6 ZE.                 2.0%    Early     Small
+#note 3     MikeThelen    DEELOTW   11B TOWELED             11B TOWELED             0.0%    Early     -
+#note 4     CarlJohnson   ABEEFLS    K2 BEFLEAS              K2 BEFLEAS             0.0%    Early     -
+#note 5     MikeThelen    DHOOPSY    J6 PH.O                12C YOD                 5.1%    Early     Medium
+#note 6     CarlJohnson   BEGILRU    4B BEGUIL.R             E5 BEGUIL.R            0.3%    Early     Small
+#note 7     MikeThelen    DDINOSY   D11 .IDDY               12C YOD                 1.3%    Early     Small
+#note 8     CarlJohnson   AIRW       L3 WAIR                 L3 WAIR                0.0%    Middle    -
+#note 9     MikeThelen    ANNORSU    H1 UN.........          H1 UN.........         0.0%    Middle    -         Phony
+#note 10    CarlJohnson   EILOU      B9 OU.LIE              C10 L.OIE               2.2%    Middle    Small     MissedChallenge
+#note 11    MikeThelen    AAMNORS    2A SONARMA.             2A SONARMA.            0.0%    Middle    -
+#note 12    CarlJohnson   HU         1A UH                   1A UH                  0.0%    Middle    -
+#note 13    MikeThelen    AIINPTV    A5 PAVIN                A5 PAVIN               0.0%    Middle    -
+#note 14    CarlJohnson   DEINRRT    E4 .NRETIR.D            E4 .NRETIR.D           0.0%    Middle    -
+#note 15    MikeThelen    ?AIOSTX    B1 ..T.OX               B1 ..T.OX              0.0%    Middle    -
+#note 16    CarlJohnson   AACNT      L8 TACAN                L8 TACAN               0.0%    Middle    -
+#note 17    MikeThelen    ?AFGISY   (Pass)                  13J GASIFY              38.4%   EarlyPE   Large
+#note 18    CarlJohnson   CKOT      K11 TOCK                A14 OK                  3.7%    Middle    Medium
+#note 19    MikeThelen    ?AFGISY   A13 GAY                 15G YAGIS               12.0%   EarlyPE   Large
+#note 20    CarlJohnson   AGINOST   14F GOATS.IN            15F AGONIST             +19     Endgame   Large
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       10      5         5.7%            2.90           1800        2/2 (100%)
+#note CarlJohnson      10      5         0.9%            2.10           1925        4/4 (100%)

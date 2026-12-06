@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles RgCuwY6GydqMEcHszKaSrZ
+#lexicon CSW24
+#game-type classic
+#player1 BradleyWhitmarsh Bradley Whitmarsh
+#player2 MikeThelen Mike Thelen
+>BradleyWhitmarsh: FINAL 8D FINAL +24 24
+>MikeThelen: BEEEGIS I7 BESIEGE +74 74
+>BradleyWhitmarsh: COROIAL F4 CORO.IAL +64 88
+>BradleyWhitmarsh: YAWED (challenge) +5 93
+>MikeThelen: ?AEGUVT J3 VAGUEsT +77 151
+>BradleyWhitmarsh: YAWED H11 YAWED +53 146
+>MikeThelen: AADGNNY E5 YAG. +31 182
+>BradleyWhitmarsh: AQIR D8 .AQIR +34 180
+>MikeThelen: ADNNEOO J11 NANO +22 204
+>BradleyWhitmarsh: KEMPT C11 KEMPT +34 214
+>MikeThelen: DEOXBRO 15A DE.OX +42 246
+>BradleyWhitmarsh: LAV E11 LAV +31 245
+>MikeThelen: BORSOON K4 BORN +29 275
+>BradleyWhitmarsh: ADD L4 ADD +29 274
+>MikeThelen: OOSLIEU -ILOOU +0 275
+>BradleyWhitmarsh: TUT K13 TUT +12 286
+>MikeThelen: ESWHIPN 15K .WINE +36 311
+>BradleyWhitmarsh: HEM 14M HEM +29 315
+>MikeThelen: HPSFURS G6 FR.S +23 334
+>BradleyWhitmarsh: T 9C T. +3 318
+>MikeThelen: HPSUZIL B7 PHIZ +41 375
+>BradleyWhitmarsh: ENTICE? M6 ENTICEs +65 383
+>MikeThelen: LSUJIRO A6 JOUR +56 431
+>MikeThelen: LSUJIRO -- -56 375
+>BradleyWhitmarsh: SOREUOI C3 OURIE +17 400
+>MikeThelen: LSUJIRO D1 JOUR +44 419
+>BradleyWhitmarsh: OS A7 OS +26 426
+>BradleyWhitmarsh: (ILS) +6 432
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     BradleyWhitm  AFILN      8D FINAL                8D FINAL               0.0%    Early     -
+#note 2     MikeThelen    BEEEGIS    I7 BESIEGE              I7 BESIEGE             0.0%    Early     -
+#note 3     BradleyWhitm  ACILOOR    F4 CORO.IAL             F4 CORO.IAL            0.0%    Early     -
+#note 5     MikeThelen    ?AEGTUV    J3 VAGUEsT              J3 VAGUEsT             0.0%    Early     -
+#note 6     BradleyWhitm  ADEWY     H11 YAWED               H11 YAWED               0.0%    Early     -
+#note 7     MikeThelen    AADGNNY    E5 YAG.                J11 NANG                0.9%    Early     Small
+#note 8     BradleyWhitm  AIQR       D8 .AQIR                D8 .AQIR               0.0%    Early     -
+#note 9     MikeThelen    ADENNOO   J11 NANO                G12 DONA                0.6%    Middle    Small
+#note 10    BradleyWhitm  EKMPT     C11 KEMPT               C11 KEMPT               0.0%    Middle    -
+#note 11    MikeThelen    BDEOORX   15A DE.OX               15A BO.OX               7.6%    Middle    Large
+#note 12    BradleyWhitm  ALV       E11 LAV                 E11 LAV                 0.0%    Middle    -
+#note 13    MikeThelen    BNOOORS    K4 BORN                 K4 BORN                0.0%    Middle    -
+#note 14    BradleyWhitm  ADD        L4 ADD                  L4 ADD                 0.0%    Middle    -
+#note 15    MikeThelen    EILOOSU   (exch ILOOU)             L4 ...IO               3.4%    Middle    Medium
+#note 16    BradleyWhitm  TTU       K13 TUT                  G7 T.T                 1.9%    Middle    Small
+#note 17    MikeThelen    EHINPSW   15K .WINE               15K .WINE               0.0%    Middle    -
+#note 18    BradleyWhitm  EHM       14M HEM                 14M HEM                 0.0%    Middle    -
+#note 19    MikeThelen    FHPRSSU    G6 FR.S                L10 FURS                1.0%    Middle    Small
+#note 20    BradleyWhitm  T          9C T.                  14G T.                  1.1%    Middle    Small
+#note 21    MikeThelen    HILPSUZ    B7 PHIZ                B13 HU.                 8.9%    Middle    Large
+#note 22    BradleyWhitm  ?CEEINT    M6 ENTICEs              C1 NECkTIE             24.2%   EarlyPE   Large
+#note 23    MikeThelen    IJLORSU   (Pass)                   A6 JUS                 +36     Endgame   Large     Phony(off) BlownEG
+#note 25    BradleyWhitm  EIOORSU    C3 OURIE                A5 ROUE                +16     Endgame   Large
+#note 26    MikeThelen    IJLORSU    D1 JOUR                 D1 JOUR                +0      Endgame   -
+#note 27    BradleyWhitm  OS         A7 OS                   A7 OS                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note BradleyWhitmarsh  13      9         2.5%            2.40           1883        2/2 (100%)
+#note MikeThelen       12      5         2.3%            4.10           1662        2/2 (100%)

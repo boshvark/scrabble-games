@@ -1,0 +1,68 @@
+#character-encoding UTF-8
+#id io.woogles LaTz4t7aJSHCFXxSgNwQya
+#lexicon NWL23
+#game-type classic
+#player1 LisaOdom Lisa Odom
+#player2 MikeThelen Mike Thelen
+>LisaOdom: BLOUSED 8D BLOUSED +76 76
+>MikeThelen: AAEMVWT 7G MAW +33 33
+>LisaOdom: IIIII -IIIII +0 76
+>MikeThelen: INNAETV 6H VAN +20 53
+>LisaOdom: EX 9F EX +39 115
+>MikeThelen: CATEINT J8 .ICTA +14 67
+>LisaOdom: WHPS 12H WH.PS +34 149
+>MikeThelen: JOLDNET H10 JO.LED +51 118
+>LisaOdom: Q?RY 14F Qu.RY +44 193
+>MikeThelen: EEVAGNT K1 VENTAGE +80 198
+>LisaOdom: FRNS 2J F.RNS +32 225
+>MikeThelen: ACDGILT E6 GA.LIC +28 226
+>LisaOdom: G?NITIE 1E GeNITI.E +94 319
+>MikeThelen: AEENRDT 4H RAT.ENED +74 300
+>LisaOdom: OOH 2D OOH +29 348
+>MikeThelen: ABEPIFT O4 .EFAT +27 327
+#note 3C FIB.
+>LisaOdom: KUDO 3B KUDO +25 373
+>MikeThelen: AALUBIP 15J ABULIA +32 359
+>LisaOdom: ZITI N7 ZITI +28 401
+>MikeThelen: EEOOMPS B1 PO.E +20 379
+#note 11L OES is best? What in the world? I haven't analyzed this in detail yet.
+>LisaOdom: IOUNRRR 5B RUN +14 415
+>MikeThelen: EOSMEIY 11L EMS +21 400
+>LisaOdom: IORR 11G R.O. +9 424
+>MikeThelen: EIOY A1 OY +32 432
+>LisaOdom: IR L9 IR.. +4 428
+>LisaOdom: (EI) +4 432
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     LisaOdom      BDELOSU    8D BLOUSED              8F BLOUSED             0.6%    Early     Small
+#note 2     MikeThelen    AAEMTVW    7G MAW                  7G MAW                 0.0%    Early     -
+#note 3     LisaOdom      IIIII     (exch IIIII)            (exch IIIII)            0.0%    Early     -
+#note 4     MikeThelen    AEINNTV    6H VAN                  6F NAVE                2.4%    Early     Small
+#note 5     LisaOdom      EX         9F EX                   9F EX                  0.0%    Early     -
+#note 6     MikeThelen    ACEINTT    J8 .ICTA                K5 TEC                 2.8%    Early     Small
+#note 7     LisaOdom      HPSW      12H WH.PS               12H WH.PS               0.0%    Early     -
+#note 8     MikeThelen    DEJLNOT   H10 JO.LED              H10 JO.LED              0.0%    Early     -
+#note 9     LisaOdom      ?QRY      14F Qu.RY               14F Qu.RY               0.0%    Early     -
+#note 10    MikeThelen    AEEGNTV    K1 VENTAGE              K1 VENTAGE             0.0%    Early     -
+#note 11    LisaOdom      FNRS       2J F.RNS                2J F.RNS               0.0%    Middle    -
+#note 12    MikeThelen    ACDGILT    E6 GA.LIC               E6 GA.LIC              0.0%    Middle    -
+#note 13    LisaOdom      ?EGIINT    1E GeNITI.E             1E GeNITI.E            0.0%    Middle    -
+#note 14    MikeThelen    ADEENRT    4H RAT.ENED             4H RAT.ENED            0.0%    Middle    -
+#note 15    LisaOdom      HOO        2D OOH                  2E OHO                 2.5%    Middle    Small
+#note 16    MikeThelen    ABEFIPT    O4 .EFAT                3C FIB                 4.3%    Middle    Medium
+#note 17    LisaOdom      DKOU       3B KUDO                 N7 KUDO                2.0%    Middle    Small
+#note 18    MikeThelen    AABILPU   15J ABULIA              15J ABULIA              0.0%    Middle    -
+#note 19    LisaOdom      IITZ       N7 ZITI                 9D I...                0.0%    Middle    -
+#note 20    MikeThelen    EEMOOPS    B1 PO.E                11L OES                 23.8%   EarlyPE   Large
+#note 21    LisaOdom      INORRRU    5B RUN                  5A URN                 +0      Endgame   -
+#note 22    MikeThelen    EEIMOSY   11L EMS                 11L EMS                 +0      Endgame   -
+#note 23    LisaOdom      IORR      11G R.O.                 9D I...                +7      Endgame   Large     BlownEG
+#note 24    MikeThelen    EIOY       A1 OY                   A1 OY                  +0      Endgame   -
+#note 25    LisaOdom      IR         L9 IR..                 L9 IR..                +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note LisaOdom         13      7         0.5%            1.60           2025        2/2 (100%)
+#note MikeThelen       12      8         3.3%            1.90           1950        2/2 (100%)

@@ -1,0 +1,74 @@
+#character-encoding UTF-8
+#id io.woogles 9xTV8m4q8fGxoa2H244jxh
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JerryLerman Jerry Lerman
+>MikeThelen: ?SSGNTZ 8D ZiNGS +48 48
+#note An interesting opening rack. Exchange? Burn the blank and an S for 48? Macondo likes my play here by about 5%.
+>JerryLerman: ARRO D4 ARRO. +28 28
+>MikeThelen: AAGRTST G5 TAG.ARTS +63 111
+#note STAGGART, not TAGGARTS. I had a childhood friend named Taggart, so my instinct is always wrong on this one. Maybe to remember his name is not valid, I have to start thinking of him as a real jerk. Which... he actually kind of was, but haven't we all been at some point?
+#note At any rate, Macondo doesn't even want me to bingo. I should play GRAZINGS.
+>JerryLerman: WICKED H1 WICKED +68 96
+>MikeThelen: AADEEHV H12 HAVE +51 162
+>JerryLerman: ROW I11 ROW +25 121
+>MikeThelen: AMNUADE F2 DUNAM +33 195
+#note Very disappointed to see UNA(SH)AMED blocked.
+>JerryLerman: OY C6 OY +20 141
+>MikeThelen: BECT?AE 10F C.AB +23 218
+#note Missing BRACELET. I was even looking for BRAC- words in that spot. Bad miss.
+>JerryLerman: ERATOSE 4H .ERATOSE +76 217
+>MikeThelen: GUI?EET K4 .GUE +10 228
+>JerryLerman: PIIL O1 PIL.I +21 238
+>MikeThelen: TOILIE? L7 TOILIEr +66 294
+#note I have no excused for this play, just embarrassing.
+>MikeThelen: TOILIE? -- -66 228
+>JerryLerman: JOHNLID C1 JOHN +30 268
+>MikeThelen: OILIET? B2 TO +13 241
+>JerryLerman: QEY 6J Q.EY +36 304
+>MikeThelen: DT?EIIL 15H .LIcITED +77 318
+#note DELIMIT. I totally didn't even look on the A column, even though I had just opened it up. This falls into the "not looking at the board" variety of errors that I make so often.
+>JerryLerman: DUNLIN A3 DUNLIN +31 335
+>MikeThelen: EILNOPU N1 OPE. +26 344
+>JerryLerman: BX M3 B.X. +42 377
+>MikeThelen: EERLINU 1C .EU +11 355
+>JerryLerman: STOVE 8K STOVE +33 410
+>MikeThelen: MIIELNR 14L LIME +27 382
+>JerryLerman: IAFEAF 13M FE +27 437
+>MikeThelen: INR O7 R.IN +4 386
+>MikeThelen: (AAFI) +14 400
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     MikeThelen    ?GNSSTZ   8D ZiNGS                8D ZiNGS                0.0%    Early     -
+#note 2     JerryLerman   AORR      D4 ARRO.                D4 ARRO.                0.0%    Early     -
+#note 3     MikeThelen    AAGRSTT   G5 TAG.ARTS             8A GRA.....             1.1%    Early     Small     Phony
+#note 4     JerryLerman   CDEIKW    H1 WICKED               H1 WICKED               0.0%    Early     -         MissedChallenge
+#note 5     MikeThelen    AADEEHV   H12 HAVE                H12 HAVE                0.0%    Early     -
+#note 6     JerryLerman   ORW       I11 ROW                 I11 ROW                 0.0%    Early     -
+#note 7     MikeThelen    AADEMNU   F2 DUNAM                F2 DUNAM                0.0%    Early     -
+#note 8     JerryLerman   OY        C6 OY                   C6 OY                   0.0%    Early     -
+#note 9     MikeThelen    ?ABCEET   10F C.AB                10F B.ACElET            3.1%    Middle    Medium    MissedBingo
+#note 10    JerryLerman   AEEORST   4H .ERATOSE             4H .ERATOSE             0.0%    Middle    -
+#note 11    MikeThelen    ?EEGITU   K4 .GUE                 3K TEGU                 5.5%    Middle    Medium
+#note 12    JerryLerman   IILP      O1 PIL.I                O1 PIL.I                0.0%    Middle    -
+#note 13    MikeThelen    ?EIILOT   (Pass)                  2B OILE.                21.8%   Middle    Large     Phony(off)
+#note 15    JerryLerman   DHIJLNO   C1 JOHN                 N1 OH                   9.3%    Middle    Large
+#note 16    MikeThelen    ?EIILOT   B2 TO                   D1 OI                   10.5%   Middle    Large
+#note 17    JerryLerman   EQY       6J Q.EY                 6J Q.EY                 0.0%    Middle    -
+#note 18    MikeThelen    ?DEIILT   15H .LIcITED            A3 DELImIT              2.8%    Middle    Small
+#note 19    JerryLerman   DILNNU    A3 DUNLIN               A3 DUNLIN               0.0%    Middle    -
+#note 20    MikeThelen    EILNOPU   N1 OPE.                 N1 UP                   4.2%    Middle    Medium
+#note 21    JerryLerman   BX        M3 B.X.                 M3 B.X.                 0.0%    Middle    -
+#note 22    MikeThelen    EEILNRU   1C .EU                  1G L.EI                 1.9%    EarlyPE   Small
+#note 23    JerryLerman   EOSTV     8K STOVE                8K STOVE                0.0%    EarlyPE   -
+#note 24    MikeThelen    EIILMNR   14L LIME                14L MINI                +4      Endgame   Small
+#note 25    JerryLerman   AAEFFI    13M FE                  7I FI.F                 +12     Endgame   Medium
+#note 26    MikeThelen    INR       O7 R.IN                 O7 R.IN                 +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note MikeThelen       13      4         4.6%            4.30           1638        1/2 (50%)
+#note JerryLerman      12      10        0.8%            1.50           2050        1/1 (100%)

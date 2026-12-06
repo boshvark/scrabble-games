@@ -1,0 +1,73 @@
+#character-encoding UTF-8
+#id io.woogles fRsdMTH2bg4UAwLzxrEMEK
+#lexicon WOW24
+#game-type classic
+#player1 OrrySwift Orry Swift
+#player2 MikeThelen Mike Thelen
+>OrrySwift: VOW 8G VOW +18 18
+>MikeThelen: CEGOKUQ 7H GO +13 13
+#note All options kind of suck. GOWK is best but not by much. I saw if I play GO and get an A, then I have QUACK two ways. If I didn't do this, then I knew I was sure to get an A as punishment. So I said screw it, make the play and see what happens. QUECK isn't the worst. Macondo thinks this loses 1.3% WP, from 42.9% to 41.6%.
+>OrrySwift: INFOS J4 INFOS +30 48
+>MikeThelen: ANQUECK F6 QUACK +61 74
+#note Orry said, "I didn't expect QUACK after GO," and I said, "I play like a maniac." And then I couldn't stop laughing for at least a couple of minutes.
+>OrrySwift: ODEA K3 ODEA +22 70
+>MikeThelen: AILTUEN 6B ANTI.UE +22 96
+>OrrySwift: OY 11E OY +34 104
+>MikeThelen: VARMEDL D1 VARLE. +26 122
+#note E5 VIM.
+>OrrySwift: HEAINGS 3A HEA.INGS +78 182
+>MikeThelen: JFPTSDM -DFJMP +0 122
+#note I looked and looked for something on the B column and did not find JETSAM. I also saw PST in my rack, and the best play of L3 PST was very findable. I seem to have a problem of knowing and seeing playable words and missing the spots to play them.
+>OrrySwift: WN E5 W.N +26 208
+#note This was misscored as 26 instead of 24.
+>MikeThelen: BEEERST 1A BRE.ET +33 155
+>OrrySwift: JET H1 JE.T +36 244
+>MikeThelen: ?DLMXES 12C DEX +31 186
+>OrrySwift: THIRL L5 THIRL +21 265
+#note After my previous play, I accidentally swiped the remaining 4 tiles off my rack while reaching for the bag, including a face-up blank. Oops. Orry said he was going to make this defensive play anyway, but was nice to visually confirm that I had the blank and defense was called for.
+>MikeThelen: IMU?LMS 7B MU +12 198
+#note 10C MILK is not nearly as aggressive. I was setting up two lines and didn't love giving this much counterplay but didn't see what to do. (I also saw MIMULUS and SLUMISM which didn't play.)
+>OrrySwift: RIND 8A RIND +29 294
+>MikeThelen: PLLIMS? 10H PLIMSoL +73 271
+>OrrySwift: ADYTA 13C ADYTA +42 336
+>MikeThelen: BIOFIZE 8L .IFE +21 292
+#note BIZE. When I played PLIMSOL, I remembered for sure that it took an L. I thought about the E for a while but couldn't remember it for sure, so I decided it did not take an E. I was wrong.
+>OrrySwift: EGROUP? A8 .EGROUPs +83 419
+>MikeThelen: AERBIOZ 14G BRAZE +40 332
+>OrrySwift: ATONIES 15J ATONES +34 453
+>MikeThelen: OCI N5 COI. +11 343
+#note Missing an extra point by breaking my rule to look at the entire board on every turn.
+>MikeThelen: (I) +2 345
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     OrrySwift     OVW        8G VOW                  8G VOW                 0.0%    Early     -
+#note 2     MikeThelen    CEGKOQU    7H GO                   I6 GO.K                1.3%    Early     Small
+#note 3     OrrySwift     FINOS      J4 INFOS                J4 INFOS               0.0%    Early     -
+#note 4     MikeThelen    ACEKNQU    F6 QUACK                4H QU.CK               0.1%    Early     -
+#note 5     OrrySwift     ADEO       K3 ODEA                 K3 ODEA                0.0%    Early     -
+#note 6     MikeThelen    AEILNTU    6B ANTI.UE              6B ANTI.UE             0.0%    Early     -
+#note 7     OrrySwift     OY        11E OY                  11E OY                  0.0%    Early     -
+#note 8     MikeThelen    ADELMRV    D1 VARLE.               E5 V.M                 4.5%    Early     Medium
+#note 9     OrrySwift     AEGHINS    3A HEA.INGS             3A HEA.INGS            0.0%    Early     -
+#note 10    MikeThelen    DFJMPST   (exch DFJMP)             L3 PST                 2.0%    Middle    Small
+#note 11    OrrySwift     NW         E5 W.N                  E5 W.N                 0.0%    Early     -
+#note 12    MikeThelen    BEEERST    1A BRE.ET               1A BRE.E               0.5%    Middle    Small
+#note 13    OrrySwift     EJT        H1 JE.T                 H1 JE.T                0.0%    Middle    -
+#note 14    MikeThelen    ?DELMSX   12C DEX                  L4 SEX                 0.2%    Middle    -
+#note 15    OrrySwift     HILRT      L5 THIRL                L5 THIRL               0.0%    Middle    -
+#note 16    MikeThelen    ?ILMMSU    7B MU                  10C MIL.                7.8%    Middle    Large
+#note 17    OrrySwift     DINR       8A RIND                 8A RIND                0.0%    Middle    -
+#note 18    MikeThelen    ?ILLMPS   10H PLIMSoL             10H PLIMSoL             0.0%    Middle    -
+#note 19    OrrySwift     AADTY     13C ADYTA               13C ADYTA               0.0%    Middle    -
+#note 20    MikeThelen    BEFIIOZ    8L .IFE                 O7 BIZE                8.5%    Middle    Large
+#note 21    OrrySwift     ?EGOPRU    A8 .EGROUPs             A8 .EGROUPs            0.0%    Middle    -
+#note 22    MikeThelen    ABEIORZ   14G BRAZE               14G BRAZE               0.0%    PEG       -
+#note 23    OrrySwift     AEINOST   15J ATONES              15J ATONES              +0      Endgame   -
+#note 24    MikeThelen    CIO        N5 COI.                M12 CIO.                +1      Endgame   Small
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note OrrySwift        12      12        0.0%            0.00           2300        2/2 (100%)
+#note MikeThelen       12      3         2.3%            3.30           1750        1/1 (100%)

@@ -1,0 +1,103 @@
+#character-encoding UTF-8
+#id io.woogles WRo6noDHsDUfQZgTVaDcGy
+#lexicon WOW24
+#game-type classic
+#player1 JoeRoberdeau Joe Roberdeau
+#player2 MikeThelen Mike Thelen
+>JoeRoberdeau: IIIII -IIIII +0 0
+>MikeThelen: ?ERISXW -W +0 0
+>JoeRoberdeau: CULT H7 CULT +12 12
+>MikeThelen: A?EIRSX 11E vARIXES +109 109
+#note Whoa, I had no idea this was phony.
+>JoeRoberdeau: PENLITE K4 PENLITE. +70 82
+>MikeThelen: AAENNSU L4 AN +14 123
+>JoeRoberdeau: BO 10F BO. +23 105
+>MikeThelen: EIAENSU J7 EAU +9 132
+>JoeRoberdeau: FF J11 .FF +9 114
+>MikeThelen: IVE 13J .IVE +20 152
+>JoeRoberdeau: ARK N12 ARK +25 139
+>MikeThelen: OTTPONS 15L POST +35 187
+#note POTSTONE. How do I not see this? Not looking for bingos, I suppose.
+>JoeRoberdeau: Q?AYS O8 QuAYS +54 193
+>MikeThelen: COVUNOT 10M OV. +14 201
+>JoeRoberdeau: IIII -IIII +0 193
+>MikeThelen: DNCOUNT I8 NO +12 213
+#note M3 UNDO.
+>JoeRoberdeau: YE 12F YE +16 209
+>MikeThelen: UZDUNCT G9 C...D +23 236
+#note 3L CUZ.
+>JoeRoberdeau: MR M9 M.R +8 217
+>MikeThelen: GGNTUUZ M5 GNU +9 245
+#note M2 TUNG.
+>JoeRoberdeau: III -III +0 217
+>MikeThelen: HEOGUZT 3L GUT +12 257
+>JoeRoberdeau: RASED O1 RASED +26 243
+>MikeThelen: ENDHEOZ N2 N.H +21 278
+#note H13 EDH.
+>JoeRoberdeau: I 12I I. +14 257
+>MikeThelen: AOEEDOZ J2 ZOO +37 315
+>JoeRoberdeau: AIN E11 .AIN +9 266
+>MikeThelen: EELADEE H13 EEL +12 327
+>JoeRoberdeau: BI 2H BI. +14 280
+>MikeThelen: ALMADEE I1 D.M +16 343
+#note 10D EDEMA.
+>JoeRoberdeau: OE H1 O.E +29 309
+>MikeThelen: JDAAEEL 14B JEA. +22 365
+>JoeRoberdeau: WOW 15A WOW +41 350
+>MikeThelen: GTTAEDL C13 T.. +12 377
+>JoeRoberdeau: HIIIRR I14 HI +12 362
+>MikeThelen: GTDEAL K1 TE +17 394
+>JoeRoberdeau: IIRR 14N .I +8 370
+>MikeThelen: DGAL G3 DAG +16 410
+>JoeRoberdeau: IRR 5E RI. +8 378
+>MikeThelen: L 4F L. +4 414
+>MikeThelen: (R) +2 416
+
+#note ================================================================================
+#note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note
+#note -----------------------------------------------------------------------------------------------------------------------------
+#note 1     JoeRoberdeau  IIIII     (exch IIIII)            (exch IIIII)            0.0%    Early     -
+#note 2     MikeThelen    ?EIRSWX   (exch W)                 8G XI                  4.1%    Early     Medium
+#note 3     JoeRoberdeau  CLTU       H7 CULT                 8G CULT                0.0%    Early     -
+#note 4     MikeThelen    ?AEIRSX   11E vARIXES             11E vARIXES             0.0%    Early     -         Phony
+#note 5     JoeRoberdeau  EEILNPT    K4 PENLITE.             K4 PLENTIE.            0.2%    Early     -         MissedChallenge
+#note 6     MikeThelen    AAENNSU    L4 AN                   4K .UNA                2.9%    Early     Small
+#note 7     JoeRoberdeau  BO        10F BO.                 10F BO.                 0.0%    Early     -
+#note 8     MikeThelen    AEEINSU    J7 EAU                  J7 EAU                 0.0%    Early     -
+#note 9     JoeRoberdeau  FF        J11 .FF                  7J ..F                 2.7%    Early     Small
+#note 10    MikeThelen    EIV       13J .IVE                13J .IVE                0.0%    Early     -
+#note 11    JoeRoberdeau  AKR       N12 ARK                  6K .ARK                0.8%    Early     Small
+#note 12    MikeThelen    NOOPSTT   15L POST                 M6 POTSTON.            14.3%   Early     Large     MissedBingo
+#note 13    JoeRoberdeau  ?AQSY      O8 QuAYS                O8 QuAYS               0.0%    Early     -
+#note 14    MikeThelen    CNOOTUV   10M OV.                 10M OV.                 0.0%    Middle    -
+#note 15    JoeRoberdeau  IIII      (exch IIII)             (exch IIII)             0.0%    Middle    -
+#note 16    MikeThelen    CDNNOTU    I8 NO                   M3 UNDO                6.0%    Middle    Medium
+#note 17    JoeRoberdeau  EY        12F YE                  12F YE                  0.0%    Middle    -
+#note 18    MikeThelen    CDNTUUZ    G9 C...D                3L CUZ                 4.1%    Middle    Medium
+#note 19    JoeRoberdeau  MR         M9 M.R                  M9 M.R                 0.0%    Middle    -
+#note 20    MikeThelen    GGNTUUZ    M5 GNU                  M2 TUNG                3.3%    Middle    Medium
+#note 21    JoeRoberdeau  III       (exch III)              12I I.                  2.2%    Middle    Small
+#note 22    MikeThelen    EGHOTUZ    3L GUT                 H13 ETH                 1.7%    Middle    Small
+#note 23    JoeRoberdeau  ADERS      O1 RASED               H13 ERA                 0.3%    Middle    Small
+#note 24    MikeThelen    DEEHNOZ    N2 N.H                 H13 EDH                 3.1%    Middle    Medium
+#note 25    JoeRoberdeau  I         12I I.                  12I I.                  0.0%    Middle    -
+#note 26    MikeThelen    ADEEOOZ    J2 ZOO                 H13 AZO                 1.5%    Middle    Small
+#note 27    JoeRoberdeau  AIN       E11 .AIN                 2J .A                  3.6%    Middle    Medium
+#note 28    MikeThelen    ADEEEEL   H13 EEL                 H13 EEL                 0.0%    Middle    -
+#note 29    JoeRoberdeau  BI         2H BI.                 14N .I                  0.9%    Middle    Small
+#note 30    MikeThelen    AADEELM    I1 D.M                  1D EDEMA               3.6%    Middle    Medium
+#note 31    JoeRoberdeau  EO         H1 O.E                  H1 O.E                 0.0%    Middle    -
+#note 32    MikeThelen    AADEEJL   14B JEA.                 G3 DE                  3.5% (+3)  EarlyPE   Small
+#note 33    JoeRoberdeau  OWW       15A WOW                 15A WOW                 0.0%    EarlyPE   -
+#note 34    MikeThelen    ADEGLTT   C13 T..                 C13 D..                 +0      Endgame   -
+#note 35    JoeRoberdeau  HIIIRR    I14 HI                  15J RI....              +6      Endgame   Small
+#note 36    MikeThelen    ADEGLT     K1 TE                   1G G..                 +5      Endgame   Small
+#note 37    JoeRoberdeau  IIRR      14N .I                   1G R..                 +5      Endgame   Small
+#note 38    MikeThelen    ADGL       G3 DAG                  1G G..                 +19     Endgame   Large
+#note 39    JoeRoberdeau  IRR        5E RI.                  4E RI.                 +7      Endgame   Small
+#note 40    MikeThelen    L          4F L.                   4F L.                  +0      Endgame   -
+#note 
+#note Player           Turns   Optimal   Avg Win% Loss   Mistake Index  Est. ELO    Bingo Rate
+#note --------------------------------------------------------------------------------------------------------------
+#note JoeRoberdeau     20      10        0.6%            2.10           1925        1/1 (100%)
+#note MikeThelen       20      6         3.0%            6.00           1425        1/2 (50%)
