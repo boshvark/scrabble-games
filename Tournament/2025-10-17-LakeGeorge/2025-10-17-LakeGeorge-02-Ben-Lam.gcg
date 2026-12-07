@@ -31,7 +31,9 @@
 >ben: EF E5 FE +15 378
 >boshvark: ABDEOPT B9 BA. +9 323
 >ben: FNORSTU D3 FROST +27 405
->boshvark: DEKOPST N9 SPOKE +29 352
+>boshvark: DEKOPST N9 SPOKE +30 353
 #note This was misscored as 29 instead of 30.
 >ben: NTU 14A TUN +8 413
 >ben: (DT) +6 419
+>boshvark:  (time) -1 352
+#note -1 adjustment for scoring error on N9 SPOKE (scored as 29 instead of 30).

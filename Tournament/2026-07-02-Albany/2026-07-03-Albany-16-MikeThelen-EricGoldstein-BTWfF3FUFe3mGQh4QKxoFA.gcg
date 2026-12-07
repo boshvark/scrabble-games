@@ -19,21 +19,23 @@
 >EricGoldstein: MW H7 M.W +18 224
 >MikeThelen: SDPBEVT M11 DEV +21 229
 >EricGoldstein: NTH?ONE O1 .NTHrONE +92 316
->MikeThelen: QILBPTS 14L QIS +32 260
+>MikeThelen: QILBPTS 14L QIS +32 261
 #note This was misscored as 31 instead of 32.
 >EricGoldstein: YIN N6 YIN +31 347
->MikeThelen: AOUBLPT 10F BOL. +22 282
+>MikeThelen: AOUBLPT 10F BOL. +22 283
 >EricGoldstein: TIX 11E TIX +33 380
->MikeThelen: CHFAPTU 4A CHUFA +37 319
+>MikeThelen: CHFAPTU 4A CHUFA +37 320
 #note I nearly played CHUFA in the lower spot for fewer points. In addition to scoring more, the higher placement is farther from the existing (though very difficult) bingo lines near the bottom. Just shedding the junk and hoping for a miracle.
 >EricGoldstein: BLINIUI 15H BLINI +36 416
->MikeThelen: PARETIC A1 PRA.TICE +176 495
+>MikeThelen: PARETIC A1 PRA.TICE +176 496
 #note A miracle occurred! It turns out Eric's best play would have been IN(C)UBI, scoring almost zero to block the triple-triple. That's a hard play to see and an even harder play to make when you have BLINI for 36.
 >EricGoldstein: AAAIUUV 12C AVA +14 430
->MikeThelen: FOEEO B1 OE +12 507
+>MikeThelen: FOEEO B1 OE +12 508
 >EricGoldstein: AIUU 13M .AU +8 438
->MikeThelen: EFO B12 FOE +22 529
->MikeThelen: (IU) +4 533
+>MikeThelen: EFO B12 FOE +22 530
+>MikeThelen: (IU) +4 534
+>MikeThelen:  (time) -1 533
+#note -1 adjustment for scoring error on 14L QIS (scored as 31 instead of 32).
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

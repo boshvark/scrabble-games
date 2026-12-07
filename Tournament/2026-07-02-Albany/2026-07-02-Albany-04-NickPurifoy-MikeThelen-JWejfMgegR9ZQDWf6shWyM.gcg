@@ -26,11 +26,13 @@
 >NickPurifoy: BAG D1 BA.G +20 376
 >MikeThelen: OOUOPTS 14H TOPO +17 473
 >NickPurifoy: GENII L11 GENII +24 400
->MikeThelen: AEOROUS 15D AROUSE +44 517
+>MikeThelen: AEOROUS 15D AROUSE +41 514
 #note This was misscored as 44 instead of 41.
+>MikeThelen:  (challenge) +3 517
+#note +3 adjustment for scoring error on 15D AROUSE (scored as 44 instead of 41).
 >NickPurifoy: EVTI K9 VIE +20 420
->MikeThelen: O 1K O. +7 521
->MikeThelen: (T) +2 523
+>MikeThelen: O 1K O. +7 524
+>MikeThelen: (T) +2 526
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

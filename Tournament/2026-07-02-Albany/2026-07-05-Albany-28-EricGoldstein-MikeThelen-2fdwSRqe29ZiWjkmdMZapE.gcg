@@ -23,14 +23,16 @@
 >EricGoldstein: QURK 2B QU.RK +56 343
 >MikeThelen: AAHIXFS N5 FAX +32 258
 >EricGoldstein: SEZDEL? O6 SEZ +49 392
->MikeThelen: BEOAHIS C1 H.B +29 287
+>MikeThelen: BEOAHIS C1 H.B +31 289
 #note This was misscored as 29 instead of 31.
 >EricGoldstein: DYECLT? G1 DYE +30 422
->MikeThelen: DIAEIOS 1F O.A +18 305
+>MikeThelen: DIAEIOS 1F O.A +18 307
 >EricGoldstein: LE?CITE 14A LEuCITE +72 494
->MikeThelen: MRDEIIS 12C MIRIDS +28 333
+>MikeThelen: MRDEIIS 12C MIRIDS +28 335
 >EricGoldstein: O A14 .O +6 500
 >EricGoldstein: (E) +2 502
+>MikeThelen:  (time) -2 333
+#note -2 adjustment for scoring error on C1 H.B (scored as 29 instead of 31).
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

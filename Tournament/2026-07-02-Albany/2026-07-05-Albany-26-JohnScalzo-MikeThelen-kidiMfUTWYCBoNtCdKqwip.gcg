@@ -15,8 +15,10 @@
 >JohnScalzo: SIS I8 SIS +23 170
 >MikeThelen: UNANIOU -INOUU +0 132
 >JohnScalzo: RW 13G R.W +15 185
->MikeThelen: VALUNAN C12 AV.. +16 148
+>MikeThelen: VALUNAN C12 AV.. +14 146
 #note This was misscored as 16 instead of 14.
+>MikeThelen:  (challenge) +2 148
+#note +2 adjustment for scoring error on C12 AV.. (scored as 16 instead of 14).
 >JohnScalzo: STEALER B6 STEALER +64 249
 >MikeThelen: ?AALNNU H1 ANNULAt. +74 222
 >JohnScalzo: EF A7 EF +32 281
@@ -24,8 +26,10 @@
 >JohnScalzo: IIIIUU -IIIIUU +0 281
 >MikeThelen: GDMHGIN C7 HM +29 276
 >JohnScalzo: OO 7F OO. +18 299
->MikeThelen: SRDGGIN 1D NIGG.RDS +64 340
+>MikeThelen: SRDGGIN 1D NIGG.RDS +62 338
 #note This was misscored is 64 instead of 62.
+>MikeThelen:  (challenge) +2 340
+#note +2 adjustment for scoring error on 1D NIGG.RDS (scored as 64 instead of 62).
 >JohnScalzo: ITERREX 3G I.TERREX +84 383
 >MikeThelen: ACGOOWU 2M WOG +37 377
 >JohnScalzo: OF 1M OF +24 407
@@ -36,7 +40,7 @@
 >MikeThelen: AILU 13K .AIL +18 435
 >JohnScalzo: D 11G D. +6 503
 >JohnScalzo: (U) +2 505
->MikeThelen: (time) -10 425
+>MikeThelen:  (time) -10 425
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

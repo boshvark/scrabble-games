@@ -11,44 +11,46 @@
 >robert: EITU 10E ETUI +21 41
 >boshvark: DEIILNO 11C OIL +10 30
 #note H10 IODINE, but although OIL felt terrible, it's not as far behind as I thought.
->robert: EO E5 OE +8 49
+>robert: EO E5 OE +9 50
 #note We misscored this as 8 instead of 9.
 >boshvark: ?DEEIIN 12C INDIE +22 52
 #note Missed DEIONIZE or DEIONISE through the O.
->robert: AEHRT 4A HEART +27 76
+>robert: AEHRT 4A HEART +27 77
 >boshvark: ?BEMSTZ A1 BET. +27 79
->robert: AAAAAAA -AAAAAAA +0 76
+>robert: AAAAAAA -AAAAAAA +0 77
 >boshvark: ?EMNOSZ C1 MEn.ZONS +88 167
->robert: ABO B6 BOA +25 101
+>robert: ABO B6 BOA +25 102
 >boshvark: ACEINOR A7 CRIA +32 199
 #note A7 CANOER, whoops, I somehow missed several longer words.
->robert: AY B1 AY +29 130
+>robert: AY B1 AY +29 131
 >boshvark: EEGLNOT 13G TELOGEN +73 272
->robert: ?AELRTY 11H TEARiLY +70 200
+>robert: ?AELRTY 11H TEARiLY +70 201
 >boshvark: FILRSVX 14J XI +53 325
->robert: DIJN 9H DJIN +25 225
+>robert: DIJN 9H DJIN +25 226
 >boshvark: FLRRSSV L10 F.R.S +24 349
 #note I considered FIVES, but did not like the doubled Rs. RIVES (leaving FLRS) is a bit better.
->robert: GPU 8J PUG +14 239
+>robert: GPU 8J PUG +14 240
 >boshvark: EFLRRSV H13 .LF +18 367
->robert: KO 13B OK +26 265
+>robert: KO 13B OK +26 266
 >boshvark: DENRRSV N8 VER. +12 379
->robert: AAA -AAA +0 265
+>robert: AAA -AAA +0 266
 >boshvark: ADENORS K7 R.. +3 382
 #note Killing ING. The Q is unseen, and after opp exchanged, it must now be in the bag. If I draw it, I have no plausible way to get rid of it. So I start playing as few tiles as possible while keeping A and D.
->robert: AO D3 A.O +16 281
+>robert: AO D3 A.O +16 282
 >boshvark: AADENOS J13 ..O +10 392
->robert: TU B13 .UT +6 287
+>robert: TU B13 .UT +6 288
 >boshvark: AACDENS 15A A. +6 398
->robert: M 10A .M +10 297
+>robert: M 10A .M +10 298
 >boshvark: ACDDENS F1 DENS +16 414
 #note Drawing as few tiles as possible over the past couple turns, I successfully avoided the Q and spent almost all of my remaining time trying to find a successful Q-stick. Unfortunately I didn't even notice...
->robert: AGINQSU N13 SUQ +33 330
+>robert: AGINQSU N13 SUQ +33 331
 #note ... that he had multiple places to play the Q. QUAVERY was also possible, and I didn't see that either.
 >boshvark: ACD 1F .AD +15 429
 #note And so instead of sticking him with the Q, I stuck myself with the C. Not my best endgame.
->robert: AGIN 15N .I +33 363
+>robert: AGIN 15N .I +33 364
 >boshvark: C - +0 429
 #note Except I hadn't actually stuck myself with the C. I missed the spot for J8 PICA. Dang.
->robert: AGN H1 .ANG +8 371
->robert: (C) +6 377
+>robert: AGN H1 .ANG +8 372
+>robert: (C) +6 378
+>robert:  (time) -1 377
+#note -1 adjustment for scoring error on E5 OE (scored as 8 instead of 9).

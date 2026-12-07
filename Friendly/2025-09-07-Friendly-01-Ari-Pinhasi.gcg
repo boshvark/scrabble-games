@@ -21,18 +21,20 @@
 >boshvark: EEORTUU 10D ROUTE +13 207
 >ari: BEO E10 .BOE +12 72
 >boshvark: CENOTUY D12 YO +22 229
->ari: OOW C13 WOO +22 94
+>ari: OOW C13 WOO +24 96
 #note This was misscored as 22 instead of 24.
 >boshvark: BCEENTU 14B C.B +22 251
->ari: II -II +0 94
+>ari: II -II +0 96
 >boshvark: EENTUXZ H10 .XEUNT +42 293
->ari: MV 13G V.M +15 109
+>ari: MV 13G V.M +15 111
 >boshvark: ?DEEETZ 5J ZED +30 323
->ari: HS F2 SH. +14 123
+>ari: HS F2 SH. +14 125
 >boshvark: ?DEEETU 11G E.EcUTED +82 405
->ari: JKR M10 J.RK +30 153
+>ari: JKR M10 J.RK +30 155
 >boshvark: ?AFIINR B4 .A.NIFIeR +68 473
->ari: AAELP J7 PALA.E +9 162
+>ari: AAELP J7 PALA.E +9 164
 >boshvark: AAIIQRS A8 QIS +76 549
->ari: CIS 14M SIC +26 188
->ari: (AAIR) +8 196
+>ari: CIS 14M SIC +26 190
+>ari: (AAIR) +8 198
+>ari:  (time) -2 196
+#note -2 adjustment for scoring error on C13 WOO (scored as 22 instead of 24).

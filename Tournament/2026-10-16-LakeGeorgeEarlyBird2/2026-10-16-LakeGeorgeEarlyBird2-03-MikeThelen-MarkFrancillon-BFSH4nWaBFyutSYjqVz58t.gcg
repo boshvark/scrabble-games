@@ -21,20 +21,22 @@
 >MikeThelen: ENOUANS A1 UN +8 200
 >MarkFrancillon: WOO 12K WOO +24 310
 >MikeThelen: AENOSAY C1 ANY +25 225
->MarkFrancillon: REDDENS N7 REDDENS +76 386
+>MarkFrancillon: REDDENS N7 REDDENS +78 388
 #note This play was misscored as 76 instead of 78.
->MarkFrancillon: MEG (challenge) +10 396
+>MarkFrancillon: MEG (challenge) +10 398
 >MikeThelen: AEOS?AT M2 AErOSAT +69 294
->MarkFrancillon: MEG O6 MEG +33 429
+>MarkFrancillon: MEG O6 MEG +33 431
 >MikeThelen: ABCHIMP F6 PA.CH. +29 323
->MarkFrancillon: QDI 2L Q.DI +28 457
+>MarkFrancillon: QDI 2L Q.DI +28 459
 >MikeThelen: BIMVEET O1 B. +12 335
->MarkFrancillon: CU 10B CU. +11 468
+>MarkFrancillon: CU 10B CU. +11 470
 >MikeThelen: EEIMTVO 13B VO.IE +18 353
->MarkFrancillon: BHLSORA 2F BL.SH +24 492
+>MarkFrancillon: BHLSORA 2F BL.SH +24 494
 >MikeThelen: EMTT C9 M.T +25 378
->MarkFrancillon: AOR L5 OAR +11 503
->MarkFrancillon: (ET) +4 507
+>MarkFrancillon: AOR L5 OAR +11 505
+>MarkFrancillon: (ET) +4 509
+>MarkFrancillon:  (time) -2 507
+#note -2 adjustment for scoring error on N7 REDDENS (scored as 76 instead of 78).
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

@@ -17,30 +17,33 @@
 >natalie: ?CHIMST 7B CHeMIST +70 133
 >boshvark: ADEOTYY E4 ETY.A +20 110
 >natalie: FI D3 IF +20 153
->boshvark: DGOSSSY 2B DOGY +23 133
+>boshvark: DGOSSSY 2B DOGY +25 135
 #note This was misscored as 23 instead of 25.
 >natalie: EEEEEEE -EEEEEEE +0 153
->boshvark: AADKSSS 3A SAK. +31 164
+>boshvark: AADKSSS 3A SAK. +31 166
 #note I considered SAKI and ASKS. They're neck and neck in a sim.
 >natalie: DW 8D W.D +22 175
->boshvark: ADELNSS N4 SENDALS +71 235
+>boshvark: ADELNSS N4 SENDALS +71 237
 >natalie: AEINORT B7 .REATION +74 249
->boshvark: CDEPRUZ 8M Z.P +42 277
+>boshvark: CDEPRUZ 8M Z.P +42 279
 >natalie: BGILNU 1E BLUING +34 283
->boshvark: CDERRUW A13 WUD +28 305
+>boshvark: CDERRUW A13 WUD +28 307
 >natalie: AEHILOR 4G AIRHOLE. +74 357
->boshvark: ACEIRRU M1 CUR. +12 317
+>boshvark: ACEIRRU M1 CUR. +12 319
 >natalie: EENN C10 NENE +26 383
->boshvark: ?ABEEIR A8 AB +22 339
+>boshvark: ?ABEEIR A8 AB +22 341
 #note Gotta find INEBRIATE.
 >natalie: INQ 2L Q.IN +26 409
->boshvark: ?EEIPRR 12B ..tERPIER +72 411
->boshvark: ?EEIPRR -- -72 339
+>boshvark: ?EEIPRR 12B ..tERPIER +72 413
+>boshvark: ?EEIPRR -- -72 341
 #note Had to try something.
 >natalie: AEORU 9G ARO +12 421
->boshvark: ?EEIPRR 10F PE +12 351
+>boshvark: ?EEIPRR 10F PE +12 353
 #note Already over time by 2 minutes, I didn't see 5I EMPIRE or anything scoring anything, really.
->natalie: EU J4 .UE +7 428
+>natalie: EU J4 .UE +8 429
 #note This was scored as 7 instead of 8.
->natalie: (?EIRR) +8 436
->boshvark: (time) -20 331
+>natalie: (?EIRR) +8 437
+>boshvark:  (time) -22 331
+>natalie:  (time) -1 436
+#note -1 adjustment for scoring error on J4 .UE (scored as 7 instead of 8).
+#note Includes -20 time penalty and -2 adjustment for scoring error on 2B DOGY (scored as 23 instead of 25).

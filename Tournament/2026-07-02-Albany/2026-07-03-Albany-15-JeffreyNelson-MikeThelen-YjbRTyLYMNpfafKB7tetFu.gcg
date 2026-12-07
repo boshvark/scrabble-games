@@ -16,22 +16,24 @@
 >MikeThelen: TRM?HLZ 5J HM +27 162
 >JeffreyNelson: INCRUST 4D INCRUST +76 281
 >MikeThelen: AE?RTZL M3 LAT.RiZE +104 266
->JeffreyNelson: AWAKES N9 AWAKES +62 343
+>JeffreyNelson: AWAKES N9 AWAKES +66 347
 #note This was misscored as 62 instead of 66.
 >MikeThelen: ABDEIIS O7 BASED +45 311
->JeffreyNelson: FOP O13 FOP +31 374
+>JeffreyNelson: FOP O13 FOP +31 378
 >MikeThelen: BIORUII 3A ORIBI +20 331
->JeffreyNelson: GRVE A1 GR.VE +39 413
+>JeffreyNelson: GRVE A1 GR.VE +39 417
 >MikeThelen: AAIIFUI -AAFIIU +0 331
->JeffreyNelson: GUAC 2E GUAC +13 426
+>JeffreyNelson: GUAC 2E GUAC +13 430
 >MikeThelen: ?ELOTYI 2E ....O +8 339
->JeffreyNelson: FEM L2 FEM +26 452
+>JeffreyNelson: FEM L2 FEM +26 456
 >MikeThelen: ?EILLTY 2L .EY +35 374
 #note I guess I was thinking of ELATERITE.
->JeffreyNelson: NUTIA K5 ..NUTIA +18 470
+>JeffreyNelson: NUTIA K5 ..NUTIA +18 474
 >MikeThelen: ?EILLT 12J TEL +16 390
->JeffreyNelson: IA 1N AI +11 481
->JeffreyNelson: (?IL) +4 485
+>JeffreyNelson: IA 1N AI +11 485
+>JeffreyNelson: (?IL) +4 489
+>JeffreyNelson:  (time) -4 485
+#note -4 adjustment for scoring error on N9 AWAKES (scored as 62 instead of 66).
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

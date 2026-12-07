@@ -23,8 +23,10 @@
 >MikeThelen: AAILDPS A4 .ADIS +45 180
 >TheodoreDiamond: IIII -IIII +0 156
 >MikeThelen: EXITALP 6A .IPLEX +62 242
->TheodoreDiamond: CR C3 C.R. +18 174
+>TheodoreDiamond: CR C3 C.R. +16 172
 #note This play was misscored as 18 instead of 16.
+>TheodoreDiamond:  (challenge) +2 174
+#note +2 adjustment for scoring error on C3 C.R. (scored as 18 instead of 16).
 >MikeThelen: BEOIUAT G2 BEA. +18 260
 >TheodoreDiamond: FIT 13A FIT +18 192
 >MikeThelen: LOOOITU 10D TOO +19 279

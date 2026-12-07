@@ -37,11 +37,13 @@
 >OrrySwift: INSSTTO M3 ..IST +24 388
 >MikeThelen: AAEORST 6B A. +8 240
 >OrrySwift: LANOST? 3C .LAsNOST +60 448
->MikeThelen: PROATES N10 PO.TER +45 285
+>MikeThelen: PROATES N10 PO.TER +46 286
 #note This play was misscored as 45 instead of 46.
 >OrrySwift: GNKLAV 15L KA.N +39 487
->MikeThelen: AS A10 AS +15 300
->MikeThelen: (GLV) +14 314
+>MikeThelen: AS A10 AS +15 301
+>MikeThelen: (GLV) +14 315
+>MikeThelen:  (time) -1 314
+#note -1 adjustment for scoring error on N10 PO.TER (scored as 45 instead of 46).
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

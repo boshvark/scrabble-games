@@ -23,15 +23,17 @@
 >ken: AFISW 1F WAIFS +39 293
 >boshvark: EIMNPRT B8 .RPIMENT +86 324
 >ken: ?ADEEGL L8 rEGALED +69 362
->boshvark: ADEOORT A12 ODEA +33 357
+>boshvark: ADEOORT A12 ODEA +34 358
 #note Misscored this as 33 instead of 34.
 >ken: APZ K11 ZAP +56 418
->boshvark: GHIIORT M12 THO +34 391
+>boshvark: GHIIORT M12 THO +34 392
 >ken: ERX M7 REX +39 457
->boshvark: GIIORUW A1 RU.IGO +30 421
+>boshvark: GIIORUW A1 RU.IGO +30 422
 >ken: BCEGINY 4K .YE +35 492
->boshvark: DIOOW B5 OW +29 450
+>boshvark: DIOOW B5 OW +29 451
 >ken: BCGIN G1 .CING +9 501
->boshvark: DIO 13F .OID +8 458
->boshvark: (B) +6 464
+>boshvark: DIO 13F .OID +8 459
+>boshvark: (B) +6 465
+>boshvark:  (time) -1 464
+#note -1 adjustment for scoring error on A12 ODEA (scored as 33 instead of 34).
 #note We both played a great game. It wasn't enough for a win, but enough for a high loss.

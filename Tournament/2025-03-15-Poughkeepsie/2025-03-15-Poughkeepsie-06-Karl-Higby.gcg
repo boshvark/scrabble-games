@@ -33,8 +33,10 @@
 >boshvark: ADIOPQU M1 POD +21 320
 #note POD here is fine, but come on, APOD / ZA for 10 more.
 >karl: BIN 1B NIB +18 297
->boshvark: ACIPQRU 1M .AP +22 342
+>boshvark: ACIPQRU 1M .AP +21 341
 #note Scored this 21-point play correctly, but misadded to get 342 instead of 341.
+>boshvark:  (challenge) +1 342
+#note +1 adjustment for scoring error on 1M .AP (scored as 22 instead of 21).
 >karl: ADEINST K8 INSTEAD +86 383
 >boshvark: CIQRTUW 13I QU.RT +48 390
 >karl: ?EEISUV N7 ElUSIVE +76 459

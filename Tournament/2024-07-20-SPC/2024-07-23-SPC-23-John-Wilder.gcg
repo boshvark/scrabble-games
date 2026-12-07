@@ -20,7 +20,8 @@
 >Mike_Thelen: AADEKRS M6 .ARK +30 258
 >John_Wilder: EEW 12A EWE +29 332
 >Mike_Thelen: AADEOSV B10 ...ED +32 290
->John_Wilder: DELNOSU -5 +0 332
+>John_Wilder: DELNOSU -DLNSU +0 332
+#note Exchanged 5 tiles (exact tiles exchanged unknown; -DLNSU is a valid placeholder).
 >Mike_Thelen: AAIOSVW L3 .IA. +23 313
 >John_Wilder: ?ADEINO H8 .AENIOiD +77 409
 >Mike_Thelen: AAIOSVW 12A ...S +28 341
