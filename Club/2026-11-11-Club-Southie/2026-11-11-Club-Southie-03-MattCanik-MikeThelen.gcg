@@ -59,11 +59,12 @@
 >MikeThelen:  (time) -6 453
 
 #note Over-the-board scoring adjustment: N10 BO.GEY scores 36 rather than 38 recorded on the scoresheet, and unplayed DFINR is +18 rather than +10; -6 time adjustment applied to match the recorded final score of 453.
-#note [Macondo + Gemini]
+#note
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
 #note MikeThelen       13     7     3.2%        3/1/2    3.10     1775    2
+#note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
@@ -80,8 +81,13 @@
 #note 22    MikeThelen     CGILOST  F8 C(OHO)        6G G(AL)         9.5%       EarlyPE  Large    2:30
 #note 24    MikeThelen     GILOSTV  12A VLOGS        12A VLOGS        0.0%       Endgame  -        -
 #note 26    MikeThelen     IT       O1 IT            O1 IT            0.0%       Endgame  -        -
+#note
 #note Summary: MikeThelen navigated a sharp, high-level contest to secure a 453-408 victory with strong tactical execution and an estimated 1775 Elo performance. The player demonstrated exceptional mastery during the midgame and endgame phases, highlighted by a massive 81-point bingo with VENTERS on turn 20. Despite a few missteps in tile management and endgame valuation under ticking clocks, precision during the critical scoring sequences carried the match. Overall, the game showcased strong board awareness and effective power-tile integration.
+#note
 #note Takeaway 1: Prioritize flexible leave retention over immediate scoring when board control and bingo potential outweigh marginal point gains in the early-to-midgame.
+#note
 #note Takeaway 2: Maintain strict discipline in the pre-endgame and endgame phases regarding tile tracking and point denial to protect winning equity.
+#note
 #note Takeaway 3: Manage clock reserves efficiently to prevent unforced errors, ensuring critical valuation decisions in tight board states receive adequate calculation time.
+#note
 #note Clock: Clock management was generally steady through the early and middle phases, with the player maintaining a comfortable buffer above 15 minutes. However, time trouble emerged late in the game, culminating in a large 9.48% win probability loss on turn 22 when playing F8 C(OHO) with only 2:30 remaining.

@@ -56,11 +56,12 @@
 >MikeThelen:  (time) -2 386
 
 #note Over-the-board scoring adjustment: O4 DONEES scores 35 (27 + ID 5 + DO 3) rather than 33 recorded on the scoresheet; -2 time adjustment applied to match the recorded final score of 386.
-#note [Macondo + Gemini]
+#note
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
 #note MikeThelen       12     4     4.7%        3/2/3    4.60     1600    2
+#note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
@@ -76,8 +77,13 @@
 #note 20    MikeThelen     DINOOQU  11B Q(I)         (exch OOQU)      9.2%       Middle   Large    6:00
 #note 22    MikeThelen     DHINOOU  B1 OHI(A)        N1 (V)ODOU       18.7%      EarlyPE  Large    3:53
 #note 24    MikeThelen     DEENOSU  O4 DONEES        O4 DONEES        0.0%       Endgame  -        0:30
+#note
 #note Summary: MikeThelen played a competitive game decided by narrow margins, ultimately losing 393-386 in a closely contested match. Throughout the game, Mike executed 4 optimal plays but struggled with handling high-value power tiles and mid-game tempo, notably stumbling on unmanageable Q-racks and endgame transitions. Strategic oversights on turns 20 and 22 severely eroded win equity, offsetting solid tactical finds like the K1 PRI(G)GeRS bingo. Overall play reflected solid board vision tempered by occasional rack-management lapses under building pressure.
+#note
 #note Takeaway 1: Prioritize board geometry and optimal bingo development over conservative scoring, as missed opportunities like CEMENTA on turn 2 force heavy equity deficits early.
+#note
 #note Takeaway 2: Manage awkward Q or power-tile combinations by utilizing early exchanges rather than dumping them for low scores or retaining unplayable leaves like DINOOQU.
+#note
 #note Takeaway 3: Maintain composure and structural awareness in pre-endgame and endgame phases, avoiding desperate point grabs that sacrifice crucial leaves or positional control.
+#note
 #note Clock: Mike managed clock time reasonably well through the early and middle phases, but severe time trouble in the endgame (dropping below 3:00 and hitting 30 seconds on turn 24) contributed to compounding pressure. Heavy clock consumption on complex turns like turn 16 and turn 24 highlights the need for streamlined candidate evaluation before entering deep time trouble.
