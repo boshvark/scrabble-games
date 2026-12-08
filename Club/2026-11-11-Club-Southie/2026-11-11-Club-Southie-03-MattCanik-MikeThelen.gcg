@@ -1,0 +1,35 @@
+#character-encoding UTF-8
+#lexicon WOW24
+#game-type classic
+#player1 MattCanik Matt Canik
+#player2 MikeThelen Mike Thelen
+>MattCanik: ABORT H4 BOART +20 20
+>MikeThelen: DEEFLNT I5 FLEET +22 22
+>MattCanik: ACEINOT J9 ACONITE +69 89
+>MikeThelen: ADNORSX 15H AX.D +36 58
+>MattCanik: ORW G13 ROW +23 112
+>MikeThelen: ?ELNORS 11E bORNE.LS +78 136
+>MattCanik: DILO 12L IDOL +16 128
+>MikeThelen: AABEGOY N10 BO.GEY +36 172
+>MattCanik: EIN O12 .INE +32 160
+>MikeThelen: AAAEHSU 10E AHA +30 202
+>MattCanik: ?DEERSU O4 RESiDUE +78 238
+>MikeThelen: AEEPSUY F13 AY +28 230
+>MattCanik: JOW 9E JOW +42 280
+>MikeThelen: AEEIPSU N4 EAU +13 243
+>MattCanik: HIMU 8K HUMI. +12 292
+>MikeThelen: EIPRSTT M2 TIP +15 258
+>MattCanik: AGIN L3 GAIN +25 317
+>MikeThelen: AEEKRST G3 KA +15 273
+>MattCanik: MU I13 MU. +24 341
+>MikeThelen: EENRSTV 2A VENTERS +81 354
+>MattCanik: P 5K P. +8 349
+>MikeThelen: CGILOST F8 C... +9 363
+>MattCanik: EZ 6F ZE.. +33 382
+>MikeThelen: GILOSTV 12A VLOGS +36 399
+>MattCanik: IQ N1 QI +26 408
+>MikeThelen: IT O1 IT +42 441
+>MikeThelen: (DFINR) +18 459
+>MikeThelen:  (time) -6 453
+
+#note Over-the-board scoring adjustment: N10 BO.GEY scores 36 rather than 38 recorded on the scoresheet, and unplayed DFINR is +18 rather than +10; -6 time adjustment applied to match the recorded final score of 453.
