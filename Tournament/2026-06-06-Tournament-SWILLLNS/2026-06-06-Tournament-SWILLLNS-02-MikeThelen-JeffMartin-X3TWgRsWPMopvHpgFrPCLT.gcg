@@ -4,31 +4,31 @@
 #game-type classic
 #player1 MikeThelen Mike Thelen
 #player2 JeffMartin Jeff Martin
->MikeThelen: CARANGB 8D CARANG +24 24
+>MikeThelen: AABCGNR 8D CARANG +24 24
 #note Not sure why I thought this was a word. I mean, CARANGID, but... still.
 >JeffMartin: FU F6 FU. +14 14
->MikeThelen: HOQNTTB G7 H.NT +21 45
->JeffMartin: PIE E4 PIE +15 29
->MikeThelen: DLRBOTQ D3 BOLD +31 76
+>MikeThelen: BHNOQTT G7 H.NT +21 45
+>JeffMartin: EIP E4 PIE +15 29
+>MikeThelen: BDLOQRT D3 BOLD +31 76
 #note This was misscored as 29 instead 31.
->JeffMartin: NIDGETS J2 NIDGETS +73 102
->MikeThelen: ENOUQRT 3F REQU.NTO +88 164
+>JeffMartin: DEGINST J2 NIDGETS +73 102
+>MikeThelen: ENOQRTU 3F REQU.NTO +88 164
 >JeffMartin: BLO 3A BLO. +16 118
->MikeThelen: ?FJLEMR C1 FR.M +16 180
->JeffMartin: ZII L1 ZI.I +46 164
->MikeThelen: SWT?JEL 1C .JELdS +69 249
->JeffMartin: ONE 1L .ONE +39 203
->MikeThelen: WISERWT A1 WE. +24 273
->JeffMartin: OULAY 10E OU.LAY +19 222
+>MikeThelen: ?EFJLMR C1 FR.M +16 180
+>JeffMartin: IIZ L1 ZI.I +46 164
+>MikeThelen: ?EJLSTW 1C .JELdS +69 249
+>JeffMartin: ENO 1L .ONE +39 203
+>MikeThelen: EIRSTWW A1 WE. +24 273
+>JeffMartin: ALOUY 10E OU.LAY +19 222
 >MikeThelen: ?EIRSTW 11I WaRIEST +77 350
->JeffMartin: CAR O8 CAR. +18 240
->MikeThelen: AAEPKTX 11C PAX +42 392
->JeffMartin: GAROTES 12B GAROTES +86 326
->MikeThelen: AIMAEKT 13A MIKE +44 436
->JeffMartin: OI A13 .OI +15 341
->MikeThelen: VIEDAAT 14D AVIATED +71 507
->JeffMartin: AEONDUY 15G YOD +35 376
->MikeThelen: IVHE N11 .HIVE +22 529
+>JeffMartin: ACR O8 CAR. +18 240
+>MikeThelen: AAEKPTX 11C PAX +42 392
+>JeffMartin: AEGORST 12B GAROTES +86 326
+>MikeThelen: AAEIKMT 13A MIKE +44 436
+>JeffMartin: IO A13 .OI +15 341
+>MikeThelen: AADEITV 14D AVIATED +71 507
+>JeffMartin: ADENOUY 15G YOD +35 376
+>MikeThelen: EHIV N11 .HIVE +22 529
 >MikeThelen: (AENU) +8 537
 >MikeThelen:  (time) -2 535
 #note -2 adjustment for scoring error on D3 BOLD (scored as 29 instead of 31).

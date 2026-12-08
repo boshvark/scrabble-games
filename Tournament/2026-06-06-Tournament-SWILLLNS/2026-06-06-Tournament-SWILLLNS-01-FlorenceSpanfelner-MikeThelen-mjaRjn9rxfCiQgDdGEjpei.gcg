@@ -4,41 +4,41 @@
 #game-type classic
 #player1 FlorenceSpanfelner Florence Spanfelner
 #player2 MikeThelen Mike Thelen
->FlorenceSpanfelner: LIVIER 8C LIVIER +20 20
+>FlorenceSpanfelner: EIILRV 8C LIVIER +20 20
 >MikeThelen: CGIOORU C5 URO.OGIC +63 63
->FlorenceSpanfelner: HOLT 7G HOLT +23 43
+>FlorenceSpanfelner: HLOT 7G HOLT +23 43
 >MikeThelen: ADINSUW 9G WAD +29 92
->FlorenceSpanfelner: IMAGED 8J IMAGED +35 78
->MikeThelen: OKTSINU 13C STUNK +52 144
+>FlorenceSpanfelner: ADEGIM 8J IMAGED +35 78
+>MikeThelen: IKNOSTU 13C STUNK +52 144
 #note Thought it had a chance of staying, and in any case, I wanted to know about the validity of the S hook sooner rather than later.
->MikeThelen: OKTSINU -- -52 92
+>MikeThelen: IKNOSTU -- -52 92
 >FlorenceSpanfelner: MY 9K MY +18 96
->MikeThelen: OKTSINU D1 KNOUT +30 122
->FlorenceSpanfelner: ORAT 1D .ORAT +27 123
->MikeThelen: DDIIQIS 3C I.DID +18 140
->FlorenceSpanfelner: UB 12C .UB +14 137
->MikeThelen: FATEQIS F10 QIS +40 180
->FlorenceSpanfelner: OR?AINE O1 ORdAINE. +77 214
->MikeThelen: JRHAEFT 2J HAFTE. +40 220
+>MikeThelen: IKNOSTU D1 KNOUT +30 122
+>FlorenceSpanfelner: AORT 1D .ORAT +27 123
+>MikeThelen: DDIIIQS 3C I.DID +18 140
+>FlorenceSpanfelner: BU 12C .UB +14 137
+>MikeThelen: AEFIQST F10 QIS +40 180
+>FlorenceSpanfelner: ?AEINOR O1 ORdAINE. +77 214
+>MikeThelen: AEFHJRT 2J HAFTE. +40 220
 >FlorenceSpanfelner: AL C5 ........AL +26 240
->MikeThelen: FXPOSJR 3I FOX +31 251
->FlorenceSpanfelner: PO 1K PO +23 263
->MikeThelen: EUSPRJS 5B J..S +22 273
+>MikeThelen: FJOPRSX 3I FOX +31 251
+>FlorenceSpanfelner: OP 1K PO +23 263
+>MikeThelen: EJPRSSU 5B J..S +22 273
 #note 14A JULEPS.
 >FlorenceSpanfelner: EEEE -EEEE +0 263
 >MikeThelen: ?EEPRSU B13 PE +16 289
 #note Missed PLEASURE.
 >FlorenceSpanfelner: BY A14 BY +26 289
->MikeThelen: ZN?ERSU 4H ZEN +33 322
->FlorenceSpanfelner: SWEATER 15C SWEATER +106 395
->FlorenceSpanfelner: SWEATER -- -106 289
->MikeThelen: AGE?RSU 5H AREG +34 356
+>MikeThelen: ?ENRSUZ 4H ZEN +33 322
+>FlorenceSpanfelner: AEERSTW 15C SWEATER +106 395
+>FlorenceSpanfelner: AEERSTW -- -106 289
+>MikeThelen: ?AEGRSU 5H AREG +34 356
 #note Missed N7 REGAUGES, and multiple bingos on row 5.
->FlorenceSpanfelner: SWEATER 9B W. +5 294
->MikeThelen: ANNC?US 7L CAN. +21 377
->FlorenceSpanfelner: EATERSL A6 ELATERS +80 374
->MikeThelen: VIE?SUN 11F .NfUSIVE +70 447
->MikeThelen: (TENE) +8 455
+>FlorenceSpanfelner: AEERSTW 9B W. +5 294
+>MikeThelen: ?ACNNSU 7L CAN. +21 377
+>FlorenceSpanfelner: AEELRST A6 ELATERS +80 374
+>MikeThelen: ?EINSUV 11F .NfUSIVE +70 447
+>MikeThelen: (EENT) +8 455
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

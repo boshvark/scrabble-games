@@ -4,33 +4,33 @@
 #game-type classic
 #player1 CarlJohnson Carl Johnson
 #player2 MikeThelen Mike Thelen
->CarlJohnson: ADBOT 8H ADBOT +18 18
->MikeThelen: GLUEWOP L2 GLUEPO. +20 20
->CarlJohnson: KERATOI I1 KERATOI. +65 83
->MikeThelen: VISJONW 1F JIN. +45 65
->CarlJohnson: GIDAETN J4 GID +21 104
->MikeThelen: NRRVOWS M5 ROWS +35 100
->CarlJohnson: LAMENTE 3B LAMENTE. +72 176
->MikeThelen: DIIPNRV K7 P.IND +24 124
+>CarlJohnson: ABDOT 8H ADBOT +18 18
+>MikeThelen: EGLOPUW L2 GLUEPO. +20 20
+>CarlJohnson: AEIKORT I1 KERATOI. +65 83
+>MikeThelen: IJNOSVW 1F JIN. +45 65
+>CarlJohnson: ADEGINT J4 GID +21 104
+>MikeThelen: NORRSVW M5 ROWS +35 100
+>CarlJohnson: AEELMNT 3B LAMENTE. +72 176
+>MikeThelen: DIINPRV K7 P.IND +24 124
 #note 12A VIRID. I was even looking for a place for VIRID. Another "look at the whole board" error.
->CarlJohnson: TREFAH N1 TREFAH +59 235
->MikeThelen: TOURVIR E3 .RUV +14 138
->CarlJohnson: QAG 5D Q.AG +14 249
->MikeThelen: EEXIORT 10D EXERTIO. +69 207
->CarlJohnson: AZO 2B AZO +43 292
->MikeThelen: ?DEEMUH 11D HUM +43 250
+>CarlJohnson: AEFHRT N1 TREFAH +59 235
+>MikeThelen: IORRTUV E3 .RUV +14 138
+>CarlJohnson: AGQ 5D Q.AG +14 249
+>MikeThelen: EEIORTX 10D EXERTIO. +69 207
+>CarlJohnson: AOZ 2B AZO +43 292
+>MikeThelen: ?DEEHMU 11D HUM +43 250
 #note Saw the only 7, EXHUMED. I disliked blocking up the board like this but I could not pass up the points.
->CarlJohnson: WIICNS? 4H W.. +20 312
->MikeThelen: FNC?DEE 9B DEF +17 267
+>CarlJohnson: ?CIINSW 4H W.. +20 312
+>MikeThelen: ?CDEEFN 9B DEF +17 267
 #note 9F FEN.
->CarlJohnson: INCISO? 7A INCISOr +69 381
->MikeThelen: BLTCEN? A5 BL.N +18 285
+>CarlJohnson: ?CIINOS 7A INCISOr +69 381
+>MikeThelen: ?BCELNT A5 BL.N +18 285
 >CarlJohnson: OY M2 OY +26 407
->MikeThelen: EII?CET C11 CITE +23 308
+>MikeThelen: ?CEEIIT C11 CITE +23 308
 #note 11K DEICE apparently wins 1 in 8.
->CarlJohnson: LAVY 14B L.AVY +38 445
->MikeThelen: ARSINE? 15F ARsINES +76 384
->MikeThelen: (AUSEE) +10 394
+>CarlJohnson: ALVY 14B L.AVY +38 445
+>MikeThelen: ?AEINRS 15F ARsINES +76 384
+>MikeThelen: (AEESU) +10 394
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

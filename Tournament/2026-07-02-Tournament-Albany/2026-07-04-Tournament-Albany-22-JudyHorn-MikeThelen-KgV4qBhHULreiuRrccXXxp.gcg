@@ -4,40 +4,40 @@
 #game-type classic
 #player1 JudyHorn Judy Horn
 #player2 MikeThelen Mike Thelen
->JudyHorn: EKING 8H EKING +24 24
->MikeThelen: BOJCES? 9B OBJECtS +72 72
->JudyHorn: AVA D9 .AVA +28 52
->MikeThelen: POMAING F5 POMA.ING +69 141
+>JudyHorn: EGIKN 8H EKING +24 24
+>MikeThelen: ?BCEJOS 9B OBJECtS +72 72
+>JudyHorn: AAV D9 .AVA +28 52
+>MikeThelen: AGIMNOP F5 POMA.ING +69 141
 #note Oops, POMACE is a noun.
 #note This was misscored as 70 instead of 69.
 >MikeThelen:  (challenge) +1 142
 #note +1 adjustment for scoring error on F5 POMA.ING (scored as 70 instead of 69).
->JudyHorn: MOSIEUR K6 MO.SIEUR +70 122
+>JudyHorn: EIMORSU K6 MO.SIEUR +70 122
 >MikeThelen: DEGHLSZ 10J Z.G +33 175
->JudyHorn: VARY G4 VARY +31 153
->MikeThelen: NTDEHLS J4 EDH +30 205
->JudyHorn: PEA 10B PE. +25 178
->MikeThelen: ANULNST 4G .AL.NT +20 225
+>JudyHorn: ARVY G4 VARY +31 153
+>MikeThelen: DEHLNST J4 EDH +30 205
+>JudyHorn: AEP 10B PE. +25 178
+>MikeThelen: ALNNSTU 4G .AL.NT +20 225
 #note No VALENT*, just LEVANT. I know this. Why do I still forget it?
->JudyHorn: DOL E4 DOL +21 199
+>JudyHorn: DLO E4 DOL +21 199
 >MikeThelen: BFINOSU 13I BU.FI +26 251
 >JudyHorn: IT 9K .IT +9 208
->MikeThelen: QRTYNOS 13B NOSY +29 280
->JudyHorn: TRODEN? N4 TRODdEN +65 273
->MikeThelen: CEEWQRT O6 WEE +29 309
->JudyHorn: LEI 3C LEI +11 284
->MikeThelen: AUHCQRT H1 AQU. +39 348
->JudyHorn: UOINED 2H .UOINED +38 322
->MikeThelen: TTXCHRT M1 R.X +20 368
+>MikeThelen: NOQRSTY 13B NOSY +29 280
+>JudyHorn: ?DENORT N4 TRODdEN +65 273
+>MikeThelen: CEEQRTW O6 WEE +29 309
+>JudyHorn: EIL 3C LEI +11 284
+>MikeThelen: ACHQRTU H1 AQU. +39 348
+>JudyHorn: DEINOU 2H .UOINED +38 322
+>MikeThelen: CHRTTTX M1 R.X +20 368
 >JudyHorn: AR O10 AR +4 326
->MikeThelen: AOCHTTT D2 T.A +12 380
->JudyHorn: SAFER 14K SAFER +37 363
+>MikeThelen: ACHOTTT D2 T.A +12 380
+>JudyHorn: AEFRS 14K SAFER +37 363
 #note And MONSIEUR doesn't take an S. We are dropping phonies like they're hot.
->MikeThelen: EICHOTT 1J THO.IC +49 429
->JudyHorn: WIL - +0 363
+>MikeThelen: CEHIOTT 1J THO.IC +49 429
+>JudyHorn: ILW - +0 363
 #note #unsuccessful-challenge
 >MikeThelen: ET 11D .E.T +14 443
->MikeThelen: (WIL) +12 455
+>MikeThelen: (ILW) +12 455
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

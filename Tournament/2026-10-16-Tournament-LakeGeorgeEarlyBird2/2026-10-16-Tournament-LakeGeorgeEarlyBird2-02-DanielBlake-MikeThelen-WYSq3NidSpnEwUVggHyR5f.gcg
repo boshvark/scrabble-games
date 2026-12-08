@@ -4,33 +4,33 @@
 #game-type classic
 #player1 DanielBlake Daniel Blake
 #player2 MikeThelen Mike Thelen
->DanielBlake: ERRATAS -AR +0 0
->MikeThelen: EXPLAIN 8C EXPLAIN +98 98
->DanielBlake: AERSTDI E5 DRA.IEST +94 94
->DanielBlake: AAGNNN? (challenge) +5 99
+>DanielBlake: AAERRST -AR +0 0
+>MikeThelen: AEILNPX 8C EXPLAIN +98 98
+>DanielBlake: ADEIRST E5 DRA.IEST +94 94
+>DanielBlake: ?AAGNNN (challenge) +5 99
 >MikeThelen: EEIORTT 6C TO.TIERE +62 160
->DanielBlake: AAGNNN? 5I ANN +10 109
+>DanielBlake: ?AAGNNN 5I ANN +10 109
 >MikeThelen: ABCEFPY L4 PACEY +36 196
->DanielBlake: AGN?G 10E .GG +9 118
->MikeThelen: BF?ZORI K8 FRIZ +40 236
->DanielBlake: AN?GM H3 GAM. +15 133
->MikeThelen: BO?WUDT L10 DOW +28 264
->DanielBlake: N?AOOED 12C rA.OONED +68 201
->MikeThelen: BTU?LOI J9 OB +24 288
+>DanielBlake: ?AGGN 10E .GG +9 118
+>MikeThelen: ?BFIORZ K8 FRIZ +40 236
+>DanielBlake: ?AGMN H3 GAM. +15 133
+>MikeThelen: ?BDOTUW L10 DOW +28 264
+>DanielBlake: ?ADENOO 12C rA.OONED +68 201
+>MikeThelen: ?BILOTU J9 OB +24 288
 >DanielBlake: BUV C11 B.UV +16 217
->MikeThelen: ILTU?CM 3A MULCTIn. +74 362
->MikeThelen: JOHNKER (challenge) +5 367
->DanielBlake: VU A1 VU. +24 241
->MikeThelen: JOHNKER 8A RE....... +54 421
->MikeThelen: HJKNOED (challenge) +5 426
->DanielBlake: STERILE 15C STERILE +83 324
->MikeThelen: HJKNOED D1 JO.K +50 476
->DanielBlake: ELATION A8 .ELATION +77 401
->MikeThelen: DEHNWHI 13G HEW +37 513
->DanielBlake: QI 2F QI +63 464
->MikeThelen: DHINEOR 1G HORDEIN +91 604
+>MikeThelen: ?CILMTU 3A MULCTIn. +74 362
+>MikeThelen: EHJKNOR (challenge) +5 367
+>DanielBlake: UV A1 VU. +24 241
+>MikeThelen: EHJKNOR 8A RE....... +54 421
+>MikeThelen: DEHJKNO (challenge) +5 426
+>DanielBlake: EEILRST 15C STERILE +83 324
+>MikeThelen: DEHJKNO D1 JO.K +50 476
+>DanielBlake: AEILNOT A8 .ELATION +77 401
+>MikeThelen: DEHHINW 13G HEW +37 513
+>DanielBlake: IQ 2F QI +63 464
+>MikeThelen: DEHINOR 1G HORDEIN +91 604
 >MikeThelen:  (challenge) +5 609
->MikeThelen: (UAFASYS) +26 635
+>MikeThelen: (AAFSSUY) +26 635
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

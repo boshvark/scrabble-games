@@ -4,28 +4,28 @@
 #game-type classic
 #player1 EdLiebfried Ed Liebfried
 #player2 MikeThelen Mike Thelen
->EdLiebfried: TRIABLE 8H TRIABLE +74 74
+>EdLiebfried: ABEILRT 8H TRIABLE +74 74
 >MikeThelen: CLNNOTX K4 NONT.X +26 26
->EdLiebfried: YAUD L2 YAUD +23 97
->MikeThelen: EEIIICL 7D CEILI +10 36
->EdLiebfried: LACWOD? E4 LAC.WOoD +102 199
->MikeThelen: AEISZEI 6H ZEI. +27 63
+>EdLiebfried: ADUY L2 YAUD +23 97
+>MikeThelen: CEEIIIL 7D CEILI +10 36
+>EdLiebfried: ?ACDLOW E4 LAC.WOoD +102 199
+>MikeThelen: AEEIISZ 6H ZEI. +27 63
 >EdLiebfried: OOOV 4B OVO.O +16 215
->MikeThelen: EITAEIS 9G TIE +21 84
->EdLiebfried: STRIDOR 12E STRIDOR +73 288
->MikeThelen: FMNAEIS M7 F.AMINES +86 170
->EdLiebfried: UP L10 UP +12 300
->MikeThelen: AAKPRWE F10 KA. +35 205
->EdLiebfried: GORGE M1 GORGE +31 331
->MikeThelen: STPAWER N2 WE +31 236
->EdLiebfried: ELAN O1 ELAN +29 360
->MikeThelen: EFPARTS B3 F.REPAST +67 303
+>MikeThelen: AEEIIST 9G TIE +21 84
+>EdLiebfried: DIORRST 12E STRIDOR +73 288
+>MikeThelen: AEFIMNS M7 F.AMINES +86 170
+>EdLiebfried: PU L10 UP +12 300
+>MikeThelen: AAEKPRW F10 KA. +35 205
+>EdLiebfried: EGGOR M1 GORGE +31 331
+>MikeThelen: AEPRSTW N2 WE +31 236
+>EdLiebfried: AELN O1 ELAN +29 360
+>MikeThelen: AEFPRST B3 F.REPAST +67 303
 >EdLiebfried: OY A7 OY +34 394
->MikeThelen: ENJAMBS A10 ENJAMB +77 380
->EdLiebfried: I?QUIRE 14F InQUIRE. +70 464
->MikeThelen: ADGHVNS C9 HANGS +38 418
+>MikeThelen: ABEJMNS A10 ENJAMB +77 380
+>EdLiebfried: ?EIIQRU 14F InQUIRE. +70 464
+>MikeThelen: ADGHNSV C9 HANGS +38 418
 #note Should play 13L DEV first.
->EdLiebfried: ETHU 15K EH +20 484
+>EdLiebfried: EHTU 15K EH +20 484
 >MikeThelen: DV 13A .D. +4 422
 #note Felt pretty weird to play the D here instead of the V with REV, but I did the math and this is the optimal play. Blocking UT / JUG / ATS is more valuable than playing off the V.
 >EdLiebfried: TU N12 UT +6 490

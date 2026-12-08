@@ -4,39 +4,39 @@
 #game-type classic
 #player1 MikeThelen Mike Thelen
 #player2 EvanChester Evan Chester
->MikeThelen: OOEEEGU -EEEGOOU +0 0
->EvanChester: ENQRTSV -QV +0 0
+>MikeThelen: EEEGOOU -EEEGOOU +0 0
+>EvanChester: ENQRSTV -QV +0 0
 >MikeThelen: AEEIINY 8H AIYEE +18 18
->EvanChester: BTTERNS I7 B.TTERNS +65 65
->MikeThelen: VIOUKIN 12G VI.ION +20 38
+>EvanChester: BENRSTT I7 B.TTERNS +65 65
+>MikeThelen: IIKNOUV 12G VI.ION +20 38
 >EvanChester: AAEEQTV 14F QAT. +33 98
->MikeThelen: POUREKU 11K PUKE +30 68
+>MikeThelen: EKOPRUU 11K PUKE +30 68
 >EvanChester: AEEJTUV J3 VEEJA. +39 137
->MikeThelen: DDHZROU 10L DOH +38 106
->EvanChester: GNRRTUI 5E GRUNT.R +32 169
->MikeThelen: FIZSURD 10G FU.Z +36 142
->EvanChester: ANIMAIW 15D ANIMA +45 214
->MikeThelen: OWTRIDS O11 SWORD +50 192
+>MikeThelen: DDHORUZ 10L DOH +38 106
+>EvanChester: GINRRTU 5E GRUNT.R +32 169
+>MikeThelen: DFIRSUZ 10G FU.Z +36 142
+>EvanChester: AAIIMNW 15D ANIMA +45 214
+>MikeThelen: DIORSTW O11 SWORD +50 192
 #note Missing WIT(HE)RODS, which is very findable if I spend more than a second looking.
->EvanChester: RUEIGEW H1 RUEI.G +24 238
->MikeThelen: CSNO?IT 1H .uCTIONS +80 272
->EvanChester: WIMABLE O1 .WIMABLE +104 342
->EvanChester: WIMABLE -- -104 238
->MikeThelen: OOOONSY G3 YO. +21 293
->EvanChester: WIMABLE 13K MEW +28 266
->MikeThelen: CROOONS 2M NOO +14 307
+>EvanChester: EEGIRUW H1 RUEI.G +24 238
+>MikeThelen: ?CINOST 1H .uCTIONS +80 272
+>EvanChester: ABEILMW O1 .WIMABLE +104 342
+>EvanChester: ABEILMW -- -104 238
+>MikeThelen: NOOOOSY G3 YO. +21 293
+>EvanChester: ABEILMW 13K MEW +28 266
+>MikeThelen: CNOOORS 2M NOO +14 307
 #note O7 CROS(SWORD)!
->EvanChester: BAILDHI 6B HILI +18 284
->MikeThelen: LXTCORS A6 COX +46 353
->EvanChester: AGABEAD F1 AGA +14 298
->MikeThelen: FELLRST C5 L.FT +11 364
+>EvanChester: ABDHIIL 6B HILI +18 284
+>MikeThelen: CLORSTX A6 COX +46 353
+>EvanChester: AAABDEG F1 AGA +14 298
+>MikeThelen: EFLLRST C5 L.FT +11 364
 #note Trying to block bingos as much as possible, even at the expense of points.
 >EvanChester: ?AABDEL 11A DjELABA +77 375
 >EvanChester: ?AABDEL -- -77 298
->MikeThelen: EDILERS O1 ..LDIERS +33 397
+>MikeThelen: DEEILRS O1 ..LDIERS +33 397
 #note This is a huge spread mistake. I didn't even look for any valid bingos Evan might have. I just assumed he didn't have any. Best is to play D14 LA for just two points, stopping LEADABLE.
 >EvanChester: ?AABDEL D6 .EADABLe +80 378
->EvanChester: (PEE) +10 388
+>EvanChester: (EEP) +10 388
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

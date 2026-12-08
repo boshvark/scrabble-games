@@ -4,37 +4,37 @@
 #game-type classic
 #player1 EvanChester Evan Chester
 #player2 MikeThelen Mike Thelen
->EvanChester: FOHINTS H7 FOH +18 18
->MikeThelen: AADGIOL I7 ADAGIO +25 25
->EvanChester: MINCEST 11E MINC.EST +98 116
->MikeThelen: AEROSLW G9 WO. +23 48
->EvanChester: UNAKITE J2 UNAKITE +75 191
+>EvanChester: FHINOST H7 FOH +18 18
+>MikeThelen: AADGILO I7 ADAGIO +25 25
+>EvanChester: CEIMNST 11E MINC.EST +98 116
+>MikeThelen: AELORSW G9 WO. +23 48
+>EvanChester: AEIKNTU J2 UNAKITE +75 191
 >MikeThelen: AEILRST 5D STARLI.E +98 146
->EvanChester: EEEALNW 6E EWE +31 222
->MikeThelen: AGFLPOX 10E OX. +55 201
->EvanChester: LIANEAE 4C LIANE +26 248
->MikeThelen: ?YAFGPL L8 PLA.Y +26 227
+>EvanChester: AEEELNW 6E EWE +31 222
+>MikeThelen: AFGLOPX 10E OX. +55 201
+>EvanChester: AAEEILN 4C LIANE +26 248
+>MikeThelen: ?AFGLPY L8 PLA.Y +26 227
 #note 4I GAPY.
->EvanChester: VEEENAO 12A VEENA +29 277
->MikeThelen: CRED?FG B10 FR.ED +34 261
+>EvanChester: AEEENOV 12A VEENA +29 277
+>MikeThelen: ?CDEFGR B10 FR.ED +34 261
 #note This was misscored as 38 instead of 34.
 >MikeThelen:  (challenge) +4 265
 #note +4 adjustment for scoring error on B10 FR.ED (scored as 38 instead of 34).
->EvanChester: QDOOBIE A5 DOOBIE +32 309
->MikeThelen: ?ARG?CG 3B GAG +18 283
+>EvanChester: BDEIOOQ A5 DOOBIE +32 309
+>MikeThelen: ??ACGGR 3B GAG +18 283
 #note 3B RAGG.
->EvanChester: QDIMSTZ 4I Q.DI +42 351
->MikeThelen: EIO??CR 2H jO.nCIER +66 349
+>EvanChester: DIMQSTZ 4I Q.DI +42 351
+>MikeThelen: ??CEIOR 2H jO.nCIER +66 349
 #note M1 CROSIER. I was looking in that spot for a play shaped just like CROSIER, but did not find CROSIER.
->EvanChester: HERMSZT H11 .HERT +51 402
->MikeThelen: JAULTIN I1 J. +9 358
+>EvanChester: EHMRSTZ H11 .HERT +51 402
+>MikeThelen: AIJLNTU I1 J. +9 358
 #note M1 JIN.
->EvanChester: MSUZUNY 8L .UNY +27 429
->MikeThelen: RAILNTU 15F RU.ILANT +59 417
+>EvanChester: MNSUUYZ 8L .UNY +27 429
+>MikeThelen: AILNRTU 15F RU.ILANT +59 417
 #note Funny, I was hoping for RUTILANT, got RUTILANT, played RUTILANT, and Macondo thinks I should have dropped the R with 13B ER for 8 points.
->EvanChester: BRUMZST M1 Z.TS +41 470
->MikeThelen: POVS B1 VO. +14 431
->EvanChester: MURB 7M MU +16 486
+>EvanChester: BMRSTUZ M1 Z.TS +41 470
+>MikeThelen: OPSV B1 VO. +14 431
+>EvanChester: BMRU 7M MU +16 486
 >MikeThelen: PS 13G P.S +19 450
 >MikeThelen: (BR) +8 458
 

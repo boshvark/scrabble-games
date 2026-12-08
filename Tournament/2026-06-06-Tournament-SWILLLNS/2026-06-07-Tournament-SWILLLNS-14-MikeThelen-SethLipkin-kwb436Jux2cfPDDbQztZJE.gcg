@@ -4,34 +4,34 @@
 #game-type classic
 #player1 MikeThelen Mike Thelen
 #player2 SethLipkin Seth Lipkin
->MikeThelen: VEXEGOT 8G VEX +26 26
->SethLipkin: QUAR H4 QUAR. +24 24
->MikeThelen: DILEGOT J6 GOT +22 48
->SethLipkin: ?UTRIAS 3B nUTRIAS +79 103
->MikeThelen: WOWDELI B2 I.DOW +32 80
->SethLipkin: BONKED A5 BONKED +48 151
->MikeThelen: EOICELW 1A OWIE +36 116
->SethLipkin: VIM K5 VIM +23 174
->MikeThelen: AORTCEL B9 LOCATER +79 195
->SethLipkin: LAMA A12 LAMA +36 210
+>MikeThelen: EEGOTVX 8G VEX +26 26
+>SethLipkin: AQRU H4 QUAR. +24 24
+>MikeThelen: DEGILOT J6 GOT +22 48
+>SethLipkin: ?AIRSTU 3B nUTRIAS +79 103
+>MikeThelen: DEILOWW B2 I.DOW +32 80
+>SethLipkin: BDEKNO A5 BONKED +48 151
+>MikeThelen: CEEILOW 1A OWIE +36 116
+>SethLipkin: IMV K5 VIM +23 174
+>MikeThelen: ACELORT B9 LOCATER +79 195
+>SethLipkin: AALM A12 LAMA +36 210
 >MikeThelen: AEENRSY C12 YE +22 217
 #note C2 YEN.
->SethLipkin: TITLES D7 TITLES +28 238
->MikeThelen: CRAENRS H3 ......R +16 233
->SethLipkin: SPY 10H SPY +33 271
->MikeThelen: DANCERS L6 DANCERS +82 315
->SethLipkin: JFF F2 J.FF +33 304
+>SethLipkin: EILSTT D7 TITLES +28 238
+>MikeThelen: ACENRRS H3 ......R +16 233
+>SethLipkin: PSY 10H SPY +33 271
+>MikeThelen: ACDENRS L6 DANCERS +82 315
+>SethLipkin: FFJ F2 J.FF +33 304
 >MikeThelen: EEINNPR E3 .EIN +23 338
->SethLipkin: UGH I10 .UGH +14 318
->MikeThelen: AOUPERN H12 AEON +24 362
+>SethLipkin: GHU I10 .UGH +14 318
+>MikeThelen: AENOPRU H12 AEON +24 362
 #note G6 NOVAE.
->SethLipkin: GAB 11K G.AB +14 332
+>SethLipkin: ABG 11K G.AB +14 332
 >MikeThelen: DEENPRU C5 DEEP +27 389
 >SethLipkin: Z 12G Z.. +13 345
->MikeThelen: IIONNUR 15G I.URN +5 394
+>MikeThelen: IINNORU 15G I.URN +5 394
 #note This idea is correct, but INRUN is apparently 3 equity points better. I can't block both bingo lanes, and the N is more dangerous. From my perspective I think I win 4/8, losing if the tile in the bag is A, H, I, or O. Of course one of those is with the blank in the bag, which it almost certainly is not.
->SethLipkin: ?LOATHE O5 LOATHEs +84 429
->SethLipkin: (OIIN) +8 437
+>SethLipkin: ?AEHLOT O5 LOATHEs +84 429
+>SethLipkin: (IINO) +8 437
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

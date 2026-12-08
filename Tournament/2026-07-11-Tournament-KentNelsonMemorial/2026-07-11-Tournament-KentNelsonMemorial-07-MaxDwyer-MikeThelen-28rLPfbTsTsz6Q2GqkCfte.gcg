@@ -4,34 +4,34 @@
 #game-type classic
 #player1 MaxDwyer Max Dwyer
 #player2 MikeThelen Mike Thelen
->MaxDwyer: HAVEN 8D HAVEN +30 30
+>MaxDwyer: AEHNV 8D HAVEN +30 30
 >MikeThelen: ACDEEII E2 AECIDI. +20 20
->MaxDwyer: PROM?SS G2 PROMiS.S +64 94
->MikeThelen: CEQLXYE H3 EX +36 56
->MaxDwyer: ZORI I3 ZORI +55 149
->MikeThelen: AECLYEQ 9C CEL +24 80
+>MaxDwyer: ?MOPRSS G2 PROMiS.S +64 94
+>MikeThelen: CEELQXY H3 EX +36 56
+>MaxDwyer: IORZ I3 ZORI +55 149
+>MikeThelen: ACEELQY 9C CEL +24 80
 >MaxDwyer: DGY D8 ..DGY +26 175
->MikeThelen: ANUAEQY 6B QUA. +34 114
+>MikeThelen: AAENQUY 6B QUA. +34 114
 >MaxDwyer: FIT 7A FIT +21 196
->MikeThelen: ERRAENY A7 .ERNERY +42 156
->MaxDwyer: JUT 3B JUT. +22 218
->MikeThelen: ABBIWPA 5I .ABBI +18 174
+>MikeThelen: AEENRRY A7 .ERNERY +42 156
+>MaxDwyer: JTU 3B JUT. +22 218
+>MikeThelen: AABBIPW 5I .ABBI +18 174
 #note C11 ABBA.
->MaxDwyer: UERID?N 11D .UERIDoN +86 304
->MikeThelen: AEROPWA 10I AWA +31 205
->MaxDwyer: LOTI 4A LOTI. +31 335
->MikeThelen: GHLPORE F10 H.LP +17 222
->MaxDwyer: TONIEST 12H TONIEST +81 416
->MikeThelen: LOURGOE 7G .OL +21 243
+>MaxDwyer: ?DEINRU 11D .UERIDoN +86 304
+>MikeThelen: AAEOPRW 10I AWA +31 205
+>MaxDwyer: ILOT 4A LOTI. +31 335
+>MikeThelen: EGHLOPR F10 H.LP +17 222
+>MaxDwyer: EINOSTT 12H TONIEST +81 416
+>MikeThelen: EGLOORU 7G .OL +21 243
 >MaxDwyer: GOO L3 GO.O +14 430
->MikeThelen: ENROGUE E13 UN +6 249
+>MikeThelen: EEGNORU E13 UN +6 249
 >MaxDwyer: AE D14 AE +5 435
->MikeThelen: VIGEEOR 13E ..O +6 255
+>MikeThelen: EEGIORV 13E ..O +6 255
 >MaxDwyer: AW 13A .AW +18 453
->MikeThelen: KEEGIRV N10 KI.ER +38 293
+>MikeThelen: EEGIKRV N10 KI.ER +38 293
 #note Oops, I mistracked and gave him a high-scoring out bingo.
->MaxDwyer: DAMNEST 15I DAMNEST +93 546
->MaxDwyer: (EGFV) +22 568
+>MaxDwyer: ADEMNST 15I DAMNEST +93 546
+>MaxDwyer: (EFGV) +22 568
 
 #note ================================================================================
 #note Turn  Player        Rack      Played                  Optimal                 Diff    Phase     Mistake   Note

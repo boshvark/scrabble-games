@@ -4,39 +4,39 @@
 #game-type classic
 #player1 JohnScalzo John Scalzo
 #player2 MikeThelen Mike Thelen
->JohnScalzo: BYTE 8E BYTE +18 18
+>JohnScalzo: BETY 8E BYTE +18 18
 >MikeThelen: ADEIITY E8 .IDI +14 14
->JohnScalzo: QI D11 QI +33 51
->MikeThelen: ENOAETY 10E .YE +15 29
->JohnScalzo: REVOTE H10 REVOTE +47 98
->MikeThelen: ?CATONE 15A CArOTEN. +80 109
->JohnScalzo: ZEN 14B ZEN +49 147
+>JohnScalzo: IQ D11 QI +33 51
+>MikeThelen: AEENOTY 10E .YE +15 29
+>JohnScalzo: EEORTV H10 REVOTE +47 98
+>MikeThelen: ?ACENOT 15A CArOTEN. +80 109
+>JohnScalzo: ENZ 14B ZEN +49 147
 >MikeThelen: AINOPUU 14F PU. +23 132
->JohnScalzo: SIS I8 SIS +23 170
->MikeThelen: UNANIOU -INOUU +0 132
+>JohnScalzo: ISS I8 SIS +23 170
+>MikeThelen: AINNOUU -INOUU +0 132
 >JohnScalzo: RW 13G R.W +15 185
->MikeThelen: VALUNAN C12 AV.. +14 146
+>MikeThelen: AALNNUV C12 AV.. +14 146
 #note This was misscored as 16 instead of 14.
 >MikeThelen:  (challenge) +2 148
 #note +2 adjustment for scoring error on C12 AV.. (scored as 16 instead of 14).
->JohnScalzo: STEALER B6 STEALER +64 249
+>JohnScalzo: AEELRST B6 STEALER +64 249
 >MikeThelen: ?AALNNU H1 ANNULAt. +74 222
 >JohnScalzo: EF A7 EF +32 281
->MikeThelen: JIBINGH 6F BH.JI +25 247
+>MikeThelen: BGHIIJN 6F BH.JI +25 247
 >JohnScalzo: IIIIUU -IIIIUU +0 281
->MikeThelen: GDMHGIN C7 HM +29 276
+>MikeThelen: DGGHIMN C7 HM +29 276
 >JohnScalzo: OO 7F OO. +18 299
->MikeThelen: SRDGGIN 1D NIGG.RDS +62 338
+>MikeThelen: DGGINRS 1D NIGG.RDS +62 338
 #note This was misscored is 64 instead of 62.
 >MikeThelen:  (challenge) +2 340
 #note +2 adjustment for scoring error on 1D NIGG.RDS (scored as 64 instead of 62).
->JohnScalzo: ITERREX 3G I.TERREX +84 383
->MikeThelen: ACGOOWU 2M WOG +37 377
->JohnScalzo: OF 1M OF +24 407
->MikeThelen: OLAACOU 12H .OCAL +25 402
->JohnScalzo: UMINATE L3 .UMINATE +72 479
->MikeThelen: ADILAOU M5 ADO +15 417
->JohnScalzo: KPD K11 P.K +18 497
+>JohnScalzo: EEIRRTX 3G I.TERREX +84 383
+>MikeThelen: ACGOOUW 2M WOG +37 377
+>JohnScalzo: FO 1M OF +24 407
+>MikeThelen: AACLOOU 12H .OCAL +25 402
+>JohnScalzo: AEIMNTU L3 .UMINATE +72 479
+>MikeThelen: AADILOU M5 ADO +15 417
+>JohnScalzo: DKP K11 P.K +18 497
 >MikeThelen: AILU 13K .AIL +18 435
 >JohnScalzo: D 11G D. +6 503
 >JohnScalzo: (U) +2 505
