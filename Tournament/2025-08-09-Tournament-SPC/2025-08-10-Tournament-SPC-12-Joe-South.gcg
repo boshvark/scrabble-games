@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68994070afad59092b00000b
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JoeSouth Joe South
+#player2 MikeThelen Mike Thelen
+>JoeSouth: BEO 8F OBE +10 10
+>MikeThelen: EEGNRTT F5 REG.TTEN +63 63
+#note Apparently not good?
+>JoeSouth: ADEFLSX 11A FLAXS.ED +88 98
+>MikeThelen: AELOOTV A11 .OVEA +36 99
+>JoeSouth: AIRY H11 .AIRY +30 128
+>MikeThelen: DHLOTUW C9 WO.LD +26 125
+>JoeSouth: ITY 9C .IT.Y +26 154
+>MikeThelen: BHMQRTU 7H RHUMB +18 143
+#note B14 HM. But I was happy about creating this setup.
+>JoeSouth: EKPT K5 KE.PT +26 180
+>MikeThelen: AIIQSTV L4 QI +28 171
+#note This is okay, but Macondo suggests M3 VISTA, forming RHUMBA and setting up this QI for way more points!
+>JoeSouth: EZ 14H .EZ +32 212
+>MikeThelen: ?AIOSTV 5B VOTA.IeS +70 241
+>JoeSouth: EGNO 8K .ENGO +32 244
+>MikeThelen: CMNNRSU 4C MUN +20 261
+#note This was one of those turns that chewed up a few minutes while I figured out there was nothing good anywhere.
+>JoeSouth: AHLL 3D HALL +17 261
+>MikeThelen: ?CEENRS O8 .NSCREEn +80 341
+>JoeSouth: ARW 4H WAR +20 281
+>MikeThelen: CFIIINT M3 FIN +30 371
+>JoeSouth: IIUU -IIUU +0 281
+>MikeThelen: ACDIIJT 11K ICTI. +18 389
+>JoeSouth: AERS N2 RASE +33 314
+#note This was a nice setup for the last E.
+>MikeThelen: ADJNOOU E2 N... +4 393
+#note I was very happy with this setup. Instead, I should have just remembered that URASE is a word and played JUN.
+>JoeSouth: AEGU 2G AGUE +9 323
+>MikeThelen: ADIJOOU 1C DOJO +25 418
+>JoeSouth: DIOP G13 OP +23 346
+>MikeThelen: AIU 12C .I +22 440
+>JoeSouth: DI B13 ID +19 365
+>JoeSouth: (AU) +4 369

@@ -1,0 +1,38 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6865834eafad59bfd200000d
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JamieRyan Jamie Ryan
+#player2 MikeThelen Mike Thelen
+>JamieRyan: IIII -IIII +0 0
+>MikeThelen: ACDENOP 8D PONCE +24 24
+>JamieRyan: IJ F6 JI. +26 26
+>MikeThelen: ADDEEEO 6E A.EE +11 35
+#note 5E ODEA.
+>JamieRyan: IPZ 5C ZIP +36 62
+>MikeThelen: BDDEFOY C3 FO.Y +38 73
+>JamieRyan: II -II +0 62
+>MikeThelen: BDDEEOY 5H DEBYE +25 98
+#note D1 BEEDI.
+>JamieRyan: ?EKORTV L2 TaK.OVER +80 142
+>MikeThelen: ADEOQSV D2 QAD. +39 137
+>JamieRyan: EIILMU B6 MILIEU +29 171
+>MikeThelen: EGOSTUV 3H OUTG.VE +22 159
+>JamieRyan: ALT A7 LAT +19 190
+>MikeThelen: ?ACIRST 12B SATiRIC +81 240
+>JamieRyan: STU H12 .UTS +18 208
+>MikeThelen: ILNNORR 14F NI.RO +9 249
+>JamieRyan: GHO 11E HOG +27 235
+>MikeThelen: BILNRRS H1 BR. +15 264
+#note BLONDE in the same spot.
+>JamieRyan: ADIORS 15J RADIOS +29 264
+>MikeThelen: AGILNRS N2 R.ALIGNS +72 336
+>JamieRyan: EEU 2D .UEE. +16 280
+>MikeThelen: ADINNWX 13J DAWN +20 356
+#note Leaving multiple high-scoring spots for XI.
+>JamieRyan: AANO O5 ANOA +25 305
+>MikeThelen: FHIMNTX 13C XI +38 394
+>JamieRyan: EELW 14A WEEL +27 332
+>JamieRyan: (FHMNT) +26 358

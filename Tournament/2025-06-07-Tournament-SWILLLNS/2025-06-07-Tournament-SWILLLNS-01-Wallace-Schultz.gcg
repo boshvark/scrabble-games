@@ -1,0 +1,38 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6851e1e28136f3cb83000003
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 WallaceSchultz Wallace Schultz
+>MikeThelen: EEEHINO -EEHIO +0 0
+>WallaceSchultz: OPX 8G POX +24 24
+>MikeThelen: ADEMNST F6 DAMNEST +81 81
+>WallaceSchultz: AGJ 7H JAG +31 55
+>MikeThelen: DEIQSUY E4 QUEY +40 121
+#note Sadly no open A for QUAYSIDE.
+>WallaceSchultz: EORU 4C RO.UE +28 83
+>MikeThelen: ADEEIRS D7 READIES +74 195
+>WallaceSchultz: BGI C9 BIG +22 105
+>MikeThelen: AFGINTV E11 FAIN +35 230
+>WallaceSchultz: ADIIO B5 OIDIA +13 118
+>MikeThelen: ?FGRTUV 15E TURF +29 259
+>WallaceSchultz: KO A7 OK +39 157
+>MikeThelen: ?CGIPVZ K5 VIG +27 286
+>WallaceSchultz: EY 9H YE +30 187
+>MikeThelen: ?ACOPTZ A1 COAPT +38 324
+#note 8K AZOiC for 83.
+>WallaceSchultz: AEINRRV 3G RAVINER +83 270
+>WallaceSchultz: AEINRRV -- -83 187
+>MikeThelen: ?ILOSTZ J9 ZLOTIeS +82 406
+>WallaceSchultz: AEINRRV 15J .AVINE +39 226
+>MikeThelen: DHLNOSU H1 HOLD +48 454
+#note Whoops, need to get that one out of my brain. Wally said "hold" and I had to confirm whether he was making a joke about the play, or actually holding it. It was a real hold, but fortunately for me he released it after thinking about for a bit.
+>WallaceSchultz: RRT 11I T.RR +8 234
+>MikeThelen: AENNOSU 14N UN +10 464
+>WallaceSchultz: ?EINRTW 2G T.WERINg +74 308
+>MikeThelen: ABEENOS 1L BEAN +37 501
+>WallaceSchultz: ACEEHLM 8K ALMEH +41 349
+>MikeThelen: ELOSW O7 W.OLES +13 514
+>MikeThelen: (CE) +8 522

@@ -1,0 +1,46 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67dfa505d4abd09c2a00001a
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 ScottAppel Scott Appel
+#player2 MikeThelen Mike Thelen
+>ScottAppel: AHY 8H HAY +18 18
+#note So he has an X or a Z or an S or something. I'd like to shut things down and block easy scoring spots.
+>MikeThelen: ABCEHIM 7I HM +27 27
+>ScottAppel: EOR 9G ROE +17 35
+>MikeThelen: ABCEGIW 10F WEB +26 53
+>ScottAppel: AESTX 11C TAXES +32 67
+>MikeThelen: ACGIILO 12D GI +21 74
+>ScottAppel: AENPRST 13C PASTERN +86 153
+>MikeThelen: ACEILNO H12 C.IA +27 101
+>ScottAppel: EIIV 12H .IVIE +22 175
+>MikeThelen: ELNOOOT - +0 101
+#note #unsuccessful-challenge
+#note Oops, here I go challenging valid short words again.
+>ScottAppel: ?CDFRUW L8 CURF.WeD +71 246
+#note Good phony, and good timing for it, right after a bad challenge.
+>MikeThelen: ELNOOOT 8L .OOL +18 119
+>ScottAppel: ARV B10 VAR +27 273
+#note Uh whoops, ATAXES is also phony, which I would have realized if I had given it a moment's thought.
+>MikeThelen: ADENORT N5 RAT.ONED +63 182
+>ScottAppel: AEIKL O1 ALIKE +44 317
+>MikeThelen: AGILNPT 15L .ANG +18 200
+#note O11 LAPIN.
+>ScottAppel: BMOO M3 BOOM +23 340
+>MikeThelen: DFILNPT 14K D.FI +23 223
+>ScottAppel: GJ 15G J.G +11 351
+>MikeThelen: ILNPRST 6E PRINT +16 239
+>ScottAppel: ?DEIOQU F1 lIQUO.ED +69 420
+#note LIQUORED for 69, making 420. Nice.
+>MikeThelen: EEILOSU 1F .OUIE +12 251
+>ScottAppel: ANY L3 ANY +27 447
+>MikeThelen: EELLSTZ D4 ZEST +34 285
+#note 8A ZESTED. Just not looking at the board at all.
+>ScottAppel: ENSTU 8A NUTS +30 477
+>MikeThelen: ELL A12 ELL +7 292
+#note And for my final mistake, I misscored this as 5 instead of 7.
+>MikeThelen: (E) +2 294
+>MikeThelen:  (time) -2 292
+#note -2 adjustment for scoring error on A12 ELL (scored as 5 instead of 7).

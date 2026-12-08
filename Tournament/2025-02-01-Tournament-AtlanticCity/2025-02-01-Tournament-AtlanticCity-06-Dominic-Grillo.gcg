@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67a921e8d4abd00bc7000006
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 DominicGrillo Dominic Grillo
+>MikeThelen: AIIOOTT -AIIOOTT +0 0
+#note Macondo likes keeping AT.
+>DominicGrillo: HWY 8G WHY +24 24
+>MikeThelen: ADMOPRS H3 DRAMS.OP +67 67
+#note When I saw ADMOPRS, I willed the H onto the board.
+>DominicGrillo: AESXZ - +0 24
+#note #unsuccessful-challenge
+>MikeThelen: CFIKLNU 5G C.ULK +22 89
+>DominicGrillo: AESXZ L1 ZAXES +74 98
+>MikeThelen: ?FILNST 11B TINFuLS +85 174
+>DominicGrillo: AADEFIR 7H .AFARIED +70 168
+#note Whoa, lucky FARADIZE didn't come down.
+>MikeThelen: AEEIIOT 1L .OEA +39 213
+>DominicGrillo: BEEIORS O3 REBO.IES +86 254
+>MikeThelen: AEIIOTU N10 OUTIE +18 231
+>DominicGrillo: GINTY D7 TYNI.G +28 282
+>MikeThelen: AIINNQR F10 Q.IN +32 263
+>DominicGrillo: EGGLOV 3B VLOGGE. +28 310
+>MikeThelen: AAINNRR 8A NAR. +21 284
+>DominicGrillo: IMOTV 14B VOMIT +39 349
+>MikeThelen: AAAINPR 15E NAPA +34 318
+>DominicGrillo: DHOR 2J HO.RD +42 391
+>MikeThelen: AEEINRT 1D RETINAE +79 397
+>DominicGrillo: W 6N W. +26 417
+>MikeThelen: ?BEEJLU B1 BE.EL +20 417
+#note Macondo confirms this is the best sequence. Felt pretty good about finding this.
+>DominicGrillo: CDEIOTU L7 .OUTED +16 433
+>MikeThelen: ?JU I13 JUs +23 440
+>MikeThelen: (CI) +8 448

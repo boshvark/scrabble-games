@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69457d65432727498d000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 LaurenFitch Lauren Fitch
+>MikeThelen: AIOORRV 8F ARVO +14 14
+>LaurenFitch: AEGRZ 7C GRAZE +32 32
+>MikeThelen: EFIORTY 9I FOY +22 36
+>LaurenFitch: DEEIMNR D7 .EMINDER +74 106
+>MikeThelen: AEIRRTU 8K AUREI +23 59
+>LaurenFitch: EKX 10J KEX +46 152
+>MikeThelen: EINORST 15B OESTRIN +87 146
+>LaurenFitch: CNOV 13A COV.N +20 172
+>MikeThelen: ?AELNOR N7 R.LOANEd +68 214
+#note LAZZARONE is 1 point more, and infinitely harder to find.
+>LaurenFitch: AAQT 11B QA.AT +28 200
+>MikeThelen: BDINUUW 12J UNWI.D +24 238
+>LaurenFitch: BLLO 14G BOLL +14 214
+>MikeThelen: BEOOTUY 8A OBO. +21 259
+>LaurenFitch: JW A7 J.W +13 227
+>MikeThelen: EEINTUY M11 Y.N +21 280
+#note M11 TIYIN for 8 more.
+>LaurenFitch: ?ACEHTT M1 CATHeTE. +79 306
+>MikeThelen: EEGIMTU 1H EMETI. +33 313
+>LaurenFitch: FI 2I IF +30 336
+>MikeThelen: DEGHPSU N1 SH +31 344
+#note 9D MUG.
+>LaurenFitch: AGTU 4J AUG.T +18 354
+>MikeThelen: DEGILPU 3C PUGILED +86 430
+#note Valid plays like GUID, GUILD, and GULPED win about 5/8. I thought this one was good for some reason. A lot of handheld instruments are actually verbs. Fortunately I got away with this one.
+>LaurenFitch: AEIIPSS 4A PIES +26 380
+>MikeThelen: D 2L D.. +10 440
+>MikeThelen: (AIS) +6 446

@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f5946eafad59b01100000a
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 ZacharyAnsell Zachary Ansell
+#player2 MikeThelen Mike Thelen
+>ZacharyAnsell: CUZ 8G CUZ +28 28
+>MikeThelen: EHHIIST G7 I.H +13 13
+>ZacharyAnsell: ADLY 6G LADY +25 53
+>MikeThelen: EEEHIST I8 .EE +13 26
+>ZacharyAnsell: LVY 10H L.VY +18 71
+>MikeThelen: EHIINST 5H HI +13 39
+#note Felt not great to be making such small plays, but they all sim pretty well...
+>ZacharyAnsell: ?ANORST 4G cARTONS +75 146
+>MikeThelen: EGINSTV M2 VE.TINGS +78 117
+#note I was pretty sure of this, though I would have been even more sure of VENTINGS#, which is not actually good!
+>ZacharyAnsell: AABDOPQ - +0 146
+#note #unsuccessful-challenge
+>MikeThelen: EGMOOQW 5K WO. +24 141
+>ZacharyAnsell: EE K9 E.E +12 158
+>MikeThelen: EEGMOQU H10 .EGUME +33 174
+>ZacharyAnsell: EILMRSS F9 SMILERS +72 230
+>MikeThelen: AFGJOQU J2 QA. +32 206
+>ZacharyAnsell: DNOPU 15A POUND. +30 260
+>MikeThelen: FGIJOOU L11 FUJI +33 239
+>ZacharyAnsell: ABER E11 BARE. +30 290
+>MikeThelen: AGKOOOR F6 GO +23 262
+>ZacharyAnsell: AI 13K A.I +20 310
+>MikeThelen: AKOORTX D10 KOA +25 287
+>ZacharyAnsell: IP 8M .IP +18 328
+>MikeThelen: ENORTTX 6L T.X +29 316
+>ZacharyAnsell: ?ADEEIL O8 .EDALIEr +83 411
+>MikeThelen: CENORTT B8 CORNETT. +74 390
+>ZacharyAnsell: NTW 14J TW.N +16 427
+>MikeThelen: AFINOOR A10 OOF +23 413
+#note No play actually wins here, and I considered a lot of them. OAF is best, ACRO 1 point behind, and then OOF 3 more points behind.
+>ZacharyAnsell: ABDR 9A R.B +15 442
+>MikeThelen: AINR 2M .AR +12 425
+>ZacharyAnsell: AD 1N DA +18 460
+>ZacharyAnsell: (IN) +4 464

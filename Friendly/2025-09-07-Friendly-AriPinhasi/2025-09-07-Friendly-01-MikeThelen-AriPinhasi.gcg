@@ -1,0 +1,40 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68d827108136f383a4000001
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 AriPinhasi Ari Pinhasi
+>MikeThelen: ADGGLRW 8D DRAWL +22 22
+>AriPinhasi: A G7 A. +6 6
+>MikeThelen: AGGILNR 6B GLARING +71 93
+>AriPinhasi: EI D6 .I.E +5 11
+>MikeThelen: DFIINOO C3 FOI. +14 107
+>AriPinhasi: EMSU 4B M.USE +14 25
+>MikeThelen: DILNOOP H1 LOPIN. +30 137
+>AriPinhasi: III -III +0 25
+>MikeThelen: DEGNNOO 3H .ONGED +22 159
+>AriPinhasi: TT 2G T.T +5 30
+>MikeThelen: AENOTVY 4L NAVY +35 194
+>AriPinhasi: EHT O1 THE. +30 60
+>MikeThelen: EEORTUU 10D ROUTE +13 207
+>AriPinhasi: BEO E10 .BOE +12 72
+>MikeThelen: CENOTUY D12 YO +22 229
+>AriPinhasi: OOW C13 WOO +24 96
+#note This was misscored as 22 instead of 24.
+>MikeThelen: BCEENTU 14B C.B +22 251
+>AriPinhasi: II -II +0 96
+>MikeThelen: EENTUXZ H10 .XEUNT +42 293
+>AriPinhasi: MV 13G V.M +15 111
+>MikeThelen: ?DEEETZ 5J ZED +30 323
+>AriPinhasi: HS F2 SH. +14 125
+>MikeThelen: ?DEEETU 11G E.EcUTED +82 405
+>AriPinhasi: JKR M10 J.RK +30 155
+>MikeThelen: ?AFIINR B4 .A.NIFIeR +68 473
+>AriPinhasi: AAELP J7 PALA.E +9 164
+>MikeThelen: AAIIQRS A8 QIS +76 549
+>AriPinhasi: CIS 14M SIC +26 190
+>AriPinhasi: (AAIR) +8 198
+>AriPinhasi:  (time) -2 196
+#note -2 adjustment for scoring error on C13 WOO (scored as 22 instead of 24).

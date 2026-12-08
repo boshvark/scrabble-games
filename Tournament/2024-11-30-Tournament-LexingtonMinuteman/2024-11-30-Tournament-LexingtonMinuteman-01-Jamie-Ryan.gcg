@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 674caa93d4abd006ac000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JamieRyan Jamie Ryan
+#player2 MikeThelen Mike Thelen
+>JamieRyan: IIIIII -IIIIII +0 0
+>MikeThelen: AEGORTV 8G VOG +14 14
+>JamieRyan: ELOSX J4 LOXES +36 36
+>MikeThelen: AEINRRT 5D ANTERI.R +82 96
+>JamieRyan: BCHU 4A CHUB +36 72
+>MikeThelen: AEEILMN A1 MIN.E +27 123
+>JamieRyan: TTY D4 ..TTY +14 86
+>MikeThelen: AEKLOST L5 SKATOLE +71 194
+>MikeThelen: AEKLOST -- -71 123
+>JamieRyan: FO B2 FO. +30 116
+>MikeThelen: AEKLOST 8A LAK. +33 156
+>JamieRyan: FRT B6 FR.T +15 131
+#note This play was mis-scored for 14 instead of 15 and we didn't catch it.
+>MikeThelen: EIOSTUW H1 TWIE. +27 183
+>JamieRyan: AHLY F3 LA.HY +19 150
+>MikeThelen: ADIOOSU 1F OU.A +4 187
+>JamieRyan: UV A8 .UV +8 158
+>MikeThelen: ADIORSZ 2H .IZARDS +82 269
+>JamieRyan: AO C7 O.A +17 175
+>MikeThelen: ABGJLNO L1 B.AG +20 289
+>JamieRyan: DEINRRS I8 .RINDERS +62 237
+>MikeThelen: AJLNNOP 15D JALOP. +69 358
+>JamieRyan: EEIQTU 14I .EQUITE +36 273
+>MikeThelen: ?EINNNO N7 INNOcEN. +59 417
+>JamieRyan: ADEEM O6 ADEEM +39 312
+>MikeThelen: EEGOPSW O12 WE.P +50 467
+>JamieRyan: ?CDII 11E DICI.g +16 328
+>JamieRyan: (EGOS) +10 338

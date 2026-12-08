@@ -1,0 +1,44 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 692c72fb8136f30ac7000001
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 RodMacNeil Rod MacNeil
+#player2 MikeThelen Mike Thelen
+>RodMacNeil: BFFO 8G BOFF +24 24
+>MikeThelen: ADEGIIW 7H GIE +19 19
+>RodMacNeil: AGJU 6E JUGA +18 42
+>MikeThelen: ACDIPSW K5 WADS +35 54
+>RodMacNeil: III -III +0 42
+>MikeThelen: CEIMNPY L1 MINCEY +42 96
+#note Gotta get better at knowing which words go -Y, -EY, -ILY. Thankfully I got away with this one.
+>RodMacNeil: NNVY 2K V.NY +20 62
+>MikeThelen: CDEEOPX 1N OX +32 128
+>RodMacNeil: IRT J6 R..IT +20 82
+>MikeThelen: CDEEPRT E4 DE.ECT +32 160
+#note Considered REJECT, keeping the D for REJECTED, but PR is much better than PD.
+>RodMacNeil: HOP D3 POH +27 109
+>MikeThelen: LNOPRRR -PLRRRO +0 160
+#note Macondo likes C2 LOR, scoring 18. I couldn't stomach making a play and still keeping doubled Rs, particularly with more Rs in the bag. I looked for the unavailable GRRRL, and had I seen BRRR, I probably would have played it. Among exchanges, Macondo likes keeping the R.
+>RodMacNeil: ?BELRST C2 LoBSTER +86 195
+>MikeThelen: ?EHLNOQ F9 OH +15 175
+#note I hated this play. Nearly exchanged but scoring 15 felt like enough to be possible. 10F HELOT scores one more and gives the rack more room to improve.
+>RodMacNeil: AKNNUU I10 UNAU +7 202
+>MikeThelen: ?AELNOQ 13D nONEQ.AL +67 242
+>RodMacNeil: IKNRS L9 KIRNS +35 237
+>MikeThelen: DEEEMTU E4 ......ED +43 285
+>RodMacNeil: PW J12 W.P +19 256
+>MikeThelen: AEELMTU H13 .UA +36 321
+#note Very torn here between bingoing with EMULATE for 74, and dropping QUA for 36. Rod's last play suggests he's close to a bingo and has the last S. EMULATE puts me up by over 100 but it sets up another big S spot, even easier to hit for a million with a non-bingo if he has the Z. It also sets up a giant Z spot on A12, though Rod's last play may suggest he doesn't have the Z. QUA gunks up the existing S spot and keeps me ahead by about a bingo. Without inference, Macondo likes EMULATE by about 4pp, 90% vs 86% winning.
+>RodMacNeil: EGIRSTV 15J STRIVE +39 295
+>MikeThelen: AEELMOT D10 MEA. +21 342
+#note A variety of plays near the top: 14D EMO, M5 TAME, B2 EM, D10 MEAN, 8A TAROC. In hindsight, MEAN wasn't doing anything particularly to block either of the two bingo lanes. I didn't see a great way to block while scoring.
+>RodMacNeil: EGI F2 GIE +15 310
+>MikeThelen: AEILOOT 8A TO.I. +24 366
+#note TORIC sims best, 82% over other plays at 79% and below.
+>RodMacNeil: AEILRTZ O8 LATERIZ. +104 414
+#note Nice play, and I was very sure of it. My only way to win is to challenge and hope that miraculously it's invalid, but I knew that would just hurt my spread.
+>MikeThelen: ADELNOO N6 LOANED +22 388
+>RodMacNeil: AIR 11A AIR.. +6 420
+>RodMacNeil: (O) +2 422

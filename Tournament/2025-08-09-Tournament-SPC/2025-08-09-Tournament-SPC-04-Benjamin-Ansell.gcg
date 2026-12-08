@@ -1,0 +1,45 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68978e08afad590aab000004
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 BenjaminAnsell Benjamin Ansell
+#player2 MikeThelen Mike Thelen
+>BenjaminAnsell: INPRT 8D PRINT +20 20
+>MikeThelen: DELNOOT F5 LOT.ONED +63 63
+#note Thought I might get away with it, and there's always a chance I forgot it's actually good (it's not).
+>BenjaminAnsell: ?AEIINT C7 IsATINE +73 93
+>MikeThelen: ADILNSS I7 ISLANDS +69 132
+#note Macondo likes it for 8 points more at 14B, but I don't in this game. I don't want to give my opponent easy access to the triple.
+>BenjaminAnsell: FFI H13 IFF +29 122
+>MikeThelen: AABDERU E6 DU.BAR +33 165
+#note Very happy to find this best play.
+>BenjaminAnsell: EEJ 10I .JEE +27 149
+>MikeThelen: AAEEGIL J9 A.EE +18 183
+#note Totally missed G12 AGEE.
+>BenjaminAnsell: AMY 12A MA.Y +24 173
+>MikeThelen: AGIILOT A8 GLIO.A +27 210
+>BenjaminAnsell: EHO G13 HOE +30 203
+>MikeThelen: EEIPTUW K9 P.EWIT +40 250
+#note Didn't remember that PEWEE is good with just the one E (well, just the three).
+>BenjaminAnsell: AEUV D3 UVEA +18 221
+>MikeThelen: CEERSUU -UU +0 250
+#note Somehow talked myself out of SUCRE, like maybe it's just a Spanish word. But no, it's a valid play and the best one too.
+>BenjaminAnsell: NY B12 .NY +15 236
+>MikeThelen: CEEIRSZ 15K SIZER +57 307
+>BenjaminAnsell: DHNO 3B HO.ND +18 254
+>MikeThelen: CEIQRRW 14N WE +22 329
+#note I really kind of hated this play, and would have rather played B2 WHIRR or 4A QI, both of which Macondo also prefers. But I felt he was very close to a bingo and I thought I needed to block the R somehow. It's not even a very good block.
+>BenjaminAnsell: OO B2 O.O +12 266
+>MikeThelen: CIQRRRU G4 QI +13 342
+#note 1B CURR is best, but I was worried about a triple-triple SCURRIED or something like that. I was getting very low on time. Not much time to think, gotta just play. I kept the C and the U for the COHO hook or a Q play.
+>BenjaminAnsell: K 15F K.. +10 276
+>MikeThelen: CGRRRUU A4 GRR +11 353
+#note Exchange 7!
+>BenjaminAnsell: AEGLOST J1 GELATOS +64 340
+>MikeThelen: ?CCMRUU O8 CUCUMb.. +48 401
+#note Holy moly, CURCUMA played for 98 points. I do not know this word.
+>BenjaminAnsell: ABTVX K4 TAX +35 375
+>MikeThelen: R 4I R.. +3 404
+>MikeThelen: (BV) +14 418

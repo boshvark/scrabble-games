@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69801e0843272733e8000009
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 HowardPistol Howard Pistol
+>MikeThelen: ?DILOOU 8F DUO +8 8
+#note No reason to play DUO over UDO here, particularly since I have an L.
+>HowardPistol: IO 7E OI +5 5
+>MikeThelen: ?CILLOR 6C ROLLICk +68 76
+>HowardPistol: CEGILNR G8 .LCERING +63 68
+>MikeThelen: ?AAEFGG 15G .AG +15 91
+#note GRAFTAGE. But I was lucky not to see it, because Howard had a triple-triple BETTINGS.
+>HowardPistol: BEINSTT I9 BETTIN. +14 82
+>MikeThelen: ?AEFGQX J8 FAX +58 149
+>HowardPistol: OW 5C OW +12 94
+>MikeThelen: ?EEGKQU K7 KEG +19 168
+>HowardPistol: ATV 4D TAV +24 118
+>MikeThelen: ?AEFQTU F11 FETA +22 190
+>HowardPistol: AEIL L4 ILEA +14 132
+>MikeThelen: ?EEIQRU M7 EnQUIRE +110 300
+>HowardPistol: AOSVY B1 SAVOY +31 163
+>MikeThelen: DIJPPUZ 2A J.UP +13 313
+>HowardPistol: DUW L13 WUD +14 177
+>MikeThelen: DIINOPZ H1 PIONI. +33 346
+>HowardPistol: EIM 15L .IME +21 198
+>MikeThelen: DEEESTZ K11 ZEE +30 376
+>HowardPistol: HM 14N HM +32 230
+>MikeThelen: ADDESST 1E STE.DADS +63 439
+>HowardPistol: Y 12E Y.. +6 236
+>MikeThelen: AABNOOR D9 BARON +28 467
+>HowardPistol: EHNRRST C10 HET +21 257
+>MikeThelen: ANO J1 .NOA +6 473
+>MikeThelen: (NRRS) +8 481

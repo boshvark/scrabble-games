@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f63b558136f3f1fb000005
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 EdLiebfried Ed Liebfried
+>MikeThelen: ?FKLOOR 8H KLOOF +32 32
+>EdLiebfried: BDEW K7 B.WED +22 22
+>MikeThelen: ?ELRTUY 10E fLUTEY.R +70 102
+#note What a ridiculous word. This was misscored as 68 instead of 70.
+>EdLiebfried: INPR H4 PRIN. +14 36
+>MikeThelen: EHIORSU 5E HUR.IES +40 142
+#note Missing HOURLIES through the L.
+>EdLiebfried: CDORW D1 CROWD +40 76
+>MikeThelen: AEEEFNO 1A FEN.E +30 172
+>EdLiebfried: AEISX H10 .AXIES +63 139
+>MikeThelen: AEGIMOR 2C A.MIGERO +71 243
+>EdLiebfried: EO 4C O.E +11 150
+>MikeThelen: ?AEIJQT 1H TAJ +47 290
+>EdLiebfried: EO 11J O.E +11 161
+>MikeThelen: ?AEIQST F4 S.Q +39 329
+#note EQUISETA.
+>EdLiebfried: EGRY 3J GREY +27 188
+>MikeThelen: ?AEINNT A1 .AINEaNT +83 412
+>EdLiebfried: IIIIUU -IIIIUU +0 188
+>MikeThelen: AAGOTUV B6 GUAVA +25 437
+>EdLiebfried: EINTV 13H .NVITE +20 208
+>MikeThelen: ACDILOT N7 LACTOID +73 510
+#note Why do I always always always think this is a word? I know the word in there. I think my brain is conflating LACTOSE with LENTOID.
+>MikeThelen: ACDILOT -- -73 437
+>EdLiebfried: AABIZ C10 BAIZA +36 244
+>MikeThelen: ACDILOT N9 COTIDAL +85 522
+>EdLiebfried: HLU 15L HU.L +33 277
+>MikeThelen: DOST 15A DOST +35 557
+>MikeThelen: (IMNP) +16 573
+>MikeThelen:  (time) -2 571
+#note -2 adjustment for scoring error on 10E fLUTEY.R (scored as 68 instead of 70).

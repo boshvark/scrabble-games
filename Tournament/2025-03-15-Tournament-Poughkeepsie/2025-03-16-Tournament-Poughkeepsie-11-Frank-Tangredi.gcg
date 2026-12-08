@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67df73f1d4abd09c2a00000e
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 FrankTangredi Frank Tangredi
+>MikeThelen: CIMNPRU 8D MUCIN +24 24
+#note Couldn't determine whether I was making up CRUMP in my head.
+>FrankTangredi: IIII -IIII +0 0
+>MikeThelen: CFPRRSW G6 CR.P +12 36
+>FrankTangredi: AOX 6G .OAX +29 29
+>MikeThelen: BFORSTW 5I BOW +29 65
+>FrankTangredi: EGV 4J VEG +32 61
+>MikeThelen: DEFRSST E7 T.RFS +16 81
+#note Sad to say that I didn't consider SCRIP, even when playing CRIP, so I didn't make any of the higher-scoring plays there.
+>FrankTangredi: EFI 10B FIE. +18 79
+>MikeThelen: DEEIKST C9 K.TED +30 111
+>FrankTangredi: DE 6G ....ED +22 101
+>MikeThelen: AEIINOS H8 .AOI +8 119
+>FrankTangredi: BELRTTY 11G B.TTERLY +76 177
+#note "You're welcome."
+>MikeThelen: EEINOSW D12 WOE +25 144
+>FrankTangredi: ?EEGPRS J8 PRo.EGES +62 239
+>MikeThelen: EILNOST 5A ENTOILS +73 217
+#note I finally noticed SCRIP, as if it had just magically appeared.
+>FrankTangredi: JOY 15G JOY. +42 281
+>MikeThelen: ADHLLOR A4 H.LLO +36 253
+>FrankTangredi: AGQU M2 QUAG +36 317
+>MikeThelen: ADIMNRU N1 RIM +36 289
+>FrankTangredi: AINOS 8J .IANOS +27 344
+>MikeThelen: AADINNU C2 AUN. +8 297
+#note Desperation.
+>FrankTangredi: ?AHINV 1C HAVINg +44 388
+>MikeThelen: ADDEINZ 13I A.NIZE +34 331
+>FrankTangredi: AAEEITU 14M ATE +21 409
+>MikeThelen: DDR 3B R.DD +6 337
+>MikeThelen: (AEIU) +8 345

@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f382e8afad59b011000001
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 BenLam Ben Lam
+#player2 MikeThelen Mike Thelen
+>BenLam: ?ADEOTT 8E TOTAlED +64 64
+>MikeThelen: CGJNRWY F6 WR.NG +21 21
+>BenLam: AIQ K5 QAI. +28 92
+>MikeThelen: ACJORVY 6J J.Y +29 50
+>BenLam: ABMSY M3 ABYSM +44 136
+>MikeThelen: ACDLORV L1 COLA +28 78
+#note I liked keeping DR together more than LR, so I chose COLA over CODA, but 3 points is probably too much to sacrifice.
+>BenLam: EINX 1H XENI. +42 178
+>MikeThelen: ACDEIRV N1 DIVA +27 105
+#note G1 ADVICE. I was looking for words hooking AXENIC but I missed this nice one.
+>BenLam: EEO 10E O.EE +5 183
+>MikeThelen: CEEIMOR 2F CRIME +34 139
+>BenLam: ?EGNORR J8 .RiGERON +60 243
+>MikeThelen: AEGINOR 13C ORANGIE. +74 213
+>BenLam: ENZ H12 Z.NE +69 312
+>MikeThelen: HILPTUV 11J .UV +14 227
+>BenLam: AEU L10 U.EA +14 326
+>MikeThelen: BHILLPT 11B PITH +28 255
+>BenLam: ADS O1 ADS +31 357
+>MikeThelen: ABEILLW M12 LWEI +26 281
+>BenLam: ILOU 15D LOUI. +6 363
+>MikeThelen: ABEHILO 15L H.LI +33 314
+>BenLam: EF E5 FE +15 378
+>MikeThelen: ABDEOPT B9 BA. +9 323
+>BenLam: FNORSTU D3 FROST +27 405
+>MikeThelen: DEKOPST N9 SPOKE +30 353
+#note This was misscored as 29 instead of 30.
+>BenLam: NTU 14A TUN +8 413
+>BenLam: (DT) +6 419
+>MikeThelen:  (time) -1 352
+#note -1 adjustment for scoring error on N9 SPOKE (scored as 29 instead of 30).

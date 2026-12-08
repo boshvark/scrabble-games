@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69802e7e43272733e8000011
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 ScottAppel Scott Appel
+>MikeThelen: DFNRRST -DFNRT +0 0
+>ScottAppel: ADIOU 8H AUDIO +14 14
+>MikeThelen: EFLQRRS L7 R.LFER +18 18
+>ScottAppel: EEPW - +0 14
+#note #unsuccessful-challenge
+>MikeThelen: ?EINQRS 11F SQuIRE.N +82 100
+#note This gives S hooks, but gives back less by not putting E next to a triple letter, or Q above the triple word.
+>ScottAppel: EEPW 9F WEEP +22 36
+>MikeThelen: ?EMMTVX 7E VEXT +25 125
+>ScottAppel: BO 6F BO +29 65
+>MikeThelen: ?DEGHMM H11 .MMED +36 161
+>ScottAppel: AORT - +0 65
+#note #unsuccessful-challenge
+>MikeThelen: ?AACGHN 14B GANACH.s +88 249
+>ScottAppel: AORT 15A TORA +23 88
+>MikeThelen: AAHIOPZ 13C PAH +34 283
+>ScottAppel: OY 10L .OY +19 107
+>MikeThelen: AGIIOOZ 5G GAZOO +41 324
+>ScottAppel: ELNRSSU O4 RUNLESS +84 191
+>MikeThelen: BDIIIJT 4K JIB +33 357
+>ScottAppel: ILLV H1 VILL. +27 218
+>MikeThelen: CDEIITT I2 TI +8 365
+>ScottAppel: GNSU 13L SUNG +20 238
+>MikeThelen: CDEEINT O13 .ED +15 380
+#note Everything is now geared to stopping any possible bingo. I was looking at plays making JIBER, but missed DIENE which scores a huge 36 points. Had I seen it, I would have played it.
+>ScottAppel: EW 6J WE +36 274
+>MikeThelen: CEEINOT 13G O.IT +16 396
+#note Whoa, this actually sims best.
+>ScottAppel: AINT 10C ANTI +14 288
+>MikeThelen: AACEENY N2 EYEN +30 426
+>ScottAppel: DEFIKTU 9A KUFI +26 314
+>MikeThelen: AACIOR A5 CROA. +33 459
+>ScottAppel: DET 11A TED +11 325
+>ScottAppel: (AI) +4 329

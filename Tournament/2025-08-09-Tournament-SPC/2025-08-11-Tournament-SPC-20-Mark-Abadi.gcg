@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689a92d9afad59092b000015
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 MarkAbadi Mark Abadi
+>MikeThelen: CDHKNOX 8G HOCK +26 26
+>MarkAbadi: DUW 7F WUD +17 17
+>MikeThelen: DGINRTX H7 ..TING +10 36
+>MarkAbadi: ALYZ 12H .LAZY +36 53
+>MikeThelen: DDHJNRX 10G J.NX +34 70
+>MarkAbadi: ACR K11 C.AR +30 83
+>MikeThelen: DDHIRTU 14J D.UID +22 92
+>MarkAbadi: EEEEEEE -EEEEEEE +0 83
+>MikeThelen: AAEHIRT 15D HETAIRA +95 187
+>MarkAbadi: EFM 15M FEM +32 115
+>MikeThelen: EGLNNTU E8 UNGENTL. +68 255
+>MarkAbadi: MOO 14B MOO. +17 132
+>MikeThelen: EEIORWY 13A YEW +32 287
+>MarkAbadi: ??GOOST K2 sTOOGeS +76 208
+>MikeThelen: EEEILOR A8 EERIL. +30 317
+>MarkAbadi: BI D11 BI +16 224
+>MikeThelen: ADEORST 6A ROASTED +76 393
+>MarkAbadi: ABINR D1 BRAIN. +22 246
+>MikeThelen: EEEIOSV 1D .EVIES +33 426
+#note Ooooh, 1A SOEVER.
+>MarkAbadi: IQ L1 QI +22 268
+>MikeThelen: AAEEOOU 9H .AE +24 450
+>MarkAbadi: AEINPRT M2 PAINTER +74 342
+>MikeThelen: AEFLOOU A1 LOAFE. +39 489
+>MarkAbadi: PSV 15D .......S +27 369
+>MikeThelen: OU 3I OU. +4 493
+#note "Well, I guess I'll play OUT."
+>MikeThelen: (PV) +14 507

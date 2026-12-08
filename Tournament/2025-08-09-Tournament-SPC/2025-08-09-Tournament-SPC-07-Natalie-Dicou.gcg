@@ -1,0 +1,49 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6897f9fdafad59092b000004
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 NatalieDicou Natalie Dicou
+#player2 MikeThelen Mike Thelen
+>NatalieDicou: AGIO 8H AGIO +10 10
+>MikeThelen: LOOTTVV K7 V.LTO +16 16
+#note No VOLTO, what am I *doing*. VOLVA is the play.
+>NatalieDicou: AEX L10 AXE +31 41
+>MikeThelen: EIMOOTV M10 VOMIT +40 56
+>NatalieDicou: EEJ 14K JE.E +22 63
+>MikeThelen: DEFOOTY 15M OFT +34 90
+#note I thought for several minutes here and didn't play DOTY or TODY or FOOTY or YOOF. I honestly don't know what was wrong with my brain.
+>NatalieDicou: ?CHIMST 7B CHeMIST +70 133
+>MikeThelen: ADEOTYY E4 ETY.A +20 110
+>NatalieDicou: FI D3 IF +20 153
+>MikeThelen: DGOSSSY 2B DOGY +25 135
+#note This was misscored as 23 instead of 25.
+>NatalieDicou: EEEEEEE -EEEEEEE +0 153
+>MikeThelen: AADKSSS 3A SAK. +31 166
+#note I considered SAKI and ASKS. They're neck and neck in a sim.
+>NatalieDicou: DW 8D W.D +22 175
+>MikeThelen: ADELNSS N4 SENDALS +71 237
+>NatalieDicou: AEINORT B7 .REATION +74 249
+>MikeThelen: CDEPRUZ 8M Z.P +42 279
+>NatalieDicou: BGILNU 1E BLUING +34 283
+>MikeThelen: CDERRUW A13 WUD +28 307
+>NatalieDicou: AEHILOR 4G AIRHOLE. +74 357
+>MikeThelen: ACEIRRU M1 CUR. +12 319
+>NatalieDicou: EENN C10 NENE +26 383
+>MikeThelen: ?ABEEIR A8 AB +22 341
+#note Gotta find INEBRIATE.
+>NatalieDicou: INQ 2L Q.IN +26 409
+>MikeThelen: ?EEIPRR 12B ..tERPIER +72 413
+>MikeThelen: ?EEIPRR -- -72 341
+#note Had to try something.
+>NatalieDicou: AEORU 9G ARO +12 421
+>MikeThelen: ?EEIPRR 10F PE +12 353
+#note Already over time by 2 minutes, I didn't see 5I EMPIRE or anything scoring anything, really.
+>NatalieDicou: EU J4 .UE +8 429
+#note This was scored as 7 instead of 8.
+>NatalieDicou: (?EIRR) +8 437
+>MikeThelen:  (time) -22 331
+>NatalieDicou:  (time) -1 436
+#note -1 adjustment for scoring error on J4 .UE (scored as 7 instead of 8).
+#note Includes -20 time penalty and -2 adjustment for scoring error on 2B DOGY (scored as 23 instead of 25).

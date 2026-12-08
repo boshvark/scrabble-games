@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689b73b5afad59092b000017
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 RobertDesimoneJr Robert DeSimone
+>MikeThelen: AGIOOUX -AGIOOU +0 0
+>RobertDesimoneJr: FIZ 8G FIZ +30 30
+>MikeThelen: BEHLLVX 7F VEX +29 29
+>RobertDesimoneJr: BGNO H5 BO..NG +16 46
+>MikeThelen: BEEHLLW I3 BLEW +21 50
+>RobertDesimoneJr: AET 9F ET.A +25 71
+>MikeThelen: AHHILRU 10D HUH +30 80
+>RobertDesimoneJr: DE J5 DE +19 90
+>MikeThelen: AILOQRT J2 QI +35 115
+>RobertDesimoneJr: ?CEEILS D8 vE.ICLES +76 166
+>MikeThelen: ALOORTT 15D .ORTAL +18 133
+>RobertDesimoneJr: OOOOO -OOOOO +0 166
+>MikeThelen: CEEFOPT 13C C.EFT +22 155
+>RobertDesimoneJr: JN 11C J.N +24 190
+>MikeThelen: EILOOOP K1 OIL +19 174
+#note A total brain fart. I think I wasn't even looking at the 3-letter word being formed, BIL*. Super lucky that he didn't notice it either.
+>RobertDesimoneJr: DDER 1K .DDER +27 217
+>MikeThelen: EOOPRTY M1 .ROOPY +24 198
+>RobertDesimoneJr: DOOR L4 DOOR +25 242
+>MikeThelen: AAEGITU 8A GUA.A +15 213
+>RobertDesimoneJr: AAM 7A AMA +16 258
+>MikeThelen: EINOTVY K7 ENVOY +24 237
+>RobertDesimoneJr: EKN 14H KEN +17 275
+>MikeThelen: ?IIPTUW 3F TWI... +15 252
+#note This play was misadded as 242 instead of 252.
+>RobertDesimoneJr: AMR J10 MAR +26 301
+>MikeThelen: ?AIPSTU 2B UToPIAS +81 333
+>RobertDesimoneJr: EEIRSTU L11 ETUIS +18 319
+>MikeThelen: AGIINNS 1A SNAG +29 362
+>RobertDesimoneJr: ER 6A RE +15 334
+>RobertDesimoneJr: (IIN) +6 340
+>MikeThelen:  (time) -10 352
+#note -10 adjustment for addition error on 3F TWI... (misadded as 242 instead of 252).
+#note We thought I had won by 2, with a score of 352 to 350. On a recount, we discovered a 10-point addition error we had both made on his side. But we both missed a 10-point addition error we had both made on my side\! So we thought I won by 2, I actually won by 12, but I should have won by 22.

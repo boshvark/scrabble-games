@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6980210043272733e800000a
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 RickySirois Ricky Sirois
+>MikeThelen: EEEHLTU 8F HUE +12 12
+>RickySirois: ACEEIP 7H APIECE +16 16
+>MikeThelen: EEEILTU 9C ETUI +10 22
+>RickySirois: BGO 6H GOB +30 46
+>MikeThelen: EEELLTY 8A LEY +23 45
+>RickySirois: DEU 8M DUE +15 61
+>MikeThelen: CDDEELT 10F CELT +26 71
+>RickySirois: AEKT 11C TEAK +29 90
+>MikeThelen: ADDEFIO 12A DEAF +32 103
+>RickySirois: AIIO A10 OI.IA +6 96
+>MikeThelen: DILNORX 10A .X +25 128
+>RickySirois: MP 13A .MP +28 124
+>MikeThelen: DILNORS 5I LORD +20 148
+>RickySirois: ABW 7C WAB +25 149
+>MikeThelen: AGILNSS O1 GLASSIN. +80 228
+#note Saw that SIGNALS scores more, but wanted to take out the best bingo lane.
+>RickySirois: AJT 6D TAJ +32 181
+>MikeThelen: EFHIRRT 5B TREF +33 261
+>RickySirois: AGIMNOS 11I AGONISM +72 253
+>MikeThelen: AHIOORU N5 OH +28 289
+#note Saw ROUTH which scores more and sims best, but I didn't love setting up floaters and a D hook I didn't have.
+>RickySirois: NOV 3L NOV. +14 267
+>MikeThelen: AIIORSU O11 .OIRA +24 313
+#note Not only does this sim best, but I thought it was appropriate because RIP Catherine O'Hara.
+>RickySirois: DNWY M10 W.NDY +24 291
+>MikeThelen: INOSTUV 14J VIN. +18 331
+>RickySirois: ??ENRRR D9 .R.. +7 298
+>MikeThelen: EIOSTUZ 2F OUTSIZE +72 403
+>MikeThelen: (??ENQRR) +28 431

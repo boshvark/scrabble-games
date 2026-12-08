@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6980243043272733e800000b
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 RichardPopper Richard Popper
+>MikeThelen: BEHIOVW 8G VOW +18 18
+>RichardPopper: ADIYZ F7 ZAIDY +32 32
+>MikeThelen: BDEHILR E9 LIB +29 47
+>RichardPopper: ALY D10 LAY +24 56
+>MikeThelen: DDEFHIR H7 F.REDID +13 60
+>RichardPopper: ACEMP 13H .ECAMP +28 84
+>MikeThelen: EGHMNRU 12K HM +31 91
+#note HUNG.
+>RichardPopper: ILNO 10H .LOIN +7 91
+>MikeThelen: EEGNPRU I3 UPGRE. +20 111
+>RichardPopper: ENO H1 EON +11 102
+>MikeThelen: ABENTUW C11 BAWN +34 145
+>RichardPopper: ?AEINSU 15C SINUAtE +81 183
+>MikeThelen: DEEORTU L3 DEUTERO. +70 215
+>RichardPopper: AIILNRT 5B TRAILIN. +68 251
+>MikeThelen: AAOOTTV D2 OTT.VO +18 233
+#note I'm sure I've made this mistake before, thinking OTTAVO* is valid when it's actually OCTAVO or OTTAVA. I could have just played OTTAVA here.
+>RichardPopper: GGIS 8A GIGS +32 283
+#note On the bright side, this gives me the chance to challenge the phony S hook on the phony word! But I don't know it's phony, so I miss the opportunity.
+>MikeThelen: AAACEFR B1 CARA.E +20 253
+>RichardPopper: EKX M2 KEX +43 326
+>MikeThelen: AFHNOQS 12G Q. +11 264
+#note K2 FOHN wins the sim by a mile. Which is to say, 16% winning vs 8% for other plays, and 1% for mine.
+>RichardPopper: ?ERSTTU N7 cUTTERS +72 398
+>MikeThelen: AFHJNOS K2 JOHN +49 313
+>RichardPopper: EEIO 1A I.E +15 413
+>MikeThelen: AFS N1 FAS +29 342
+>MikeThelen: (EO) +4 346

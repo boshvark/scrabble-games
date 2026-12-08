@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67dfa9b0d4abd09c2a00001b
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JoeNeff Joe Neff
+>MikeThelen: ?AKRTTY 8H RATTY +24 24
+>JoeNeff: ?AEFINU I5 INF.UnAE +65 65
+>MikeThelen: ?GIJKOP H1 GOPIK +45 69
+>JoeNeff: AEINOSS K6 AS.ONIES +66 131
+>MikeThelen: ?DIJOPR H12 PROD +37 106
+#note PROD comes out on top in the sim, but PIROJ(KI) is way cool.
+>JoeNeff: ELTZ 2F ZL.TE +36 167
+>MikeThelen: ?EHIIJR 1J HEJIRa +74 180
+>JoeNeff: AFOS 3C SOFA +25 192
+>MikeThelen: AEHILOU L1 .IAO +22 202
+>JoeNeff: EEL E3 .EEL +14 206
+>MikeThelen: CEHLMUU 13B MULCHE. +30 232
+>JoeNeff: AEY M3 AYE +21 227
+>MikeThelen: AADGIOU E8 GUAIA. +18 250
+>JoeNeff: IX L12 XI +38 265
+>MikeThelen: DDDIMOR D3 .DD +19 269
+>JoeNeff: IQ 2B QI +24 289
+>MikeThelen: DIMORRR N5 MIRROR +16 285
+>JoeNeff: VV 10D V.V +17 306
+>MikeThelen: BDENNOT 5H ..D +8 293
+#note I saw that I had 4 chances to draw E or U for BONNETED or DUBONNET.
+>JoeNeff: EW O8 EW +26 332
+>MikeThelen: BENNOTU 15H .UBONNET +86 379
+>JoeNeff: ACLS B10 CLA.S +30 362
+>MikeThelen: BEGNTTW M9 WEB +27 406
+#note D12 BLEW.
+>JoeNeff: ENO F5 EON +13 375
+>JoeNeff: (GNTT) +10 385

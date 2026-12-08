@@ -1,0 +1,56 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67da3385d4abd09c2a00000d
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 RobertDesimoneJr Robert Desimone Jr.
+#player2 MikeThelen Mike Thelen
+>RobertDesimoneJr: EIVW 8E WIVE +20 20
+>MikeThelen: HILNOPW F6 WH.P +20 20
+>RobertDesimoneJr: EITU 10E ETUI +21 41
+>MikeThelen: DEIILNO 11C OIL +10 30
+#note H10 IODINE, but although OIL felt terrible, it's not as far behind as I thought.
+>RobertDesimoneJr: EO E5 OE +9 50
+#note We misscored this as 8 instead of 9.
+>MikeThelen: ?DEEIIN 12C INDIE +22 52
+#note Missed DEIONIZE or DEIONISE through the O.
+>RobertDesimoneJr: AEHRT 4A HEART +27 77
+>MikeThelen: ?BEMSTZ A1 BET. +27 79
+>RobertDesimoneJr: AAAAAAA -AAAAAAA +0 77
+>MikeThelen: ?EMNOSZ C1 MEn.ZONS +88 167
+>RobertDesimoneJr: ABO B6 BOA +25 102
+>MikeThelen: ACEINOR A7 CRIA +32 199
+#note A7 CANOER, whoops, I somehow missed several longer words.
+>RobertDesimoneJr: AY B1 AY +29 131
+>MikeThelen: EEGLNOT 13G TELOGEN +73 272
+>RobertDesimoneJr: ?AELRTY 11H TEARiLY +70 201
+>MikeThelen: FILRSVX 14J XI +53 325
+>RobertDesimoneJr: DIJN 9H DJIN +25 226
+>MikeThelen: FLRRSSV L10 F.R.S +24 349
+#note I considered FIVES, but did not like the doubled Rs. RIVES (leaving FLRS) is a bit better.
+>RobertDesimoneJr: GPU 8J PUG +14 240
+>MikeThelen: EFLRRSV H13 .LF +18 367
+>RobertDesimoneJr: KO 13B OK +26 266
+>MikeThelen: DENRRSV N8 VER. +12 379
+>RobertDesimoneJr: AAA -AAA +0 266
+>MikeThelen: ADENORS K7 R.. +3 382
+#note Killing ING. The Q is unseen, and after opp exchanged, it must now be in the bag. If I draw it, I have no plausible way to get rid of it. So I start playing as few tiles as possible while keeping A and D.
+>RobertDesimoneJr: AO D3 A.O +16 282
+>MikeThelen: AADENOS J13 ..O +10 392
+>RobertDesimoneJr: TU B13 .UT +6 288
+>MikeThelen: AACDENS 15A A. +6 398
+>RobertDesimoneJr: M 10A .M +10 298
+>MikeThelen: ACDDENS F1 DENS +16 414
+#note Drawing as few tiles as possible over the past couple turns, I successfully avoided the Q and spent almost all of my remaining time trying to find a successful Q-stick. Unfortunately I didn't even notice...
+>RobertDesimoneJr: AGINQSU N13 SUQ +33 331
+#note ... that he had multiple places to play the Q. QUAVERY was also possible, and I didn't see that either.
+>MikeThelen: ACD 1F .AD +15 429
+#note And so instead of sticking him with the Q, I stuck myself with the C. Not my best endgame.
+>RobertDesimoneJr: AGIN 15N .I +33 364
+>MikeThelen: C - +0 429
+#note Except I hadn't actually stuck myself with the C. I missed the spot for J8 PICA. Dang.
+>RobertDesimoneJr: AGN H1 .ANG +8 372
+>RobertDesimoneJr: (C) +6 378
+>RobertDesimoneJr:  (time) -1 377
+#note -1 adjustment for scoring error on E5 OE (scored as 8 instead of 9).

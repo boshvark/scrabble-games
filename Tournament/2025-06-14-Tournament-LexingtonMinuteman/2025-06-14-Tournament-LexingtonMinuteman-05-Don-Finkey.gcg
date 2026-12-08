@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 686594a1afad59bfd2000012
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 DonFinkey Don Finkey
+#player2 MikeThelen Mike Thelen
+>DonFinkey: ACERZ 8D CRAZE +38 38
+>MikeThelen: ADHIQST I6 QADI +34 34
+>DonFinkey: ?AEILOS 10C LOIAsES +73 111
+>MikeThelen: AGHIKST C10 .IGHT +18 52
+#note I noticed after hitting the clock that ALIGHT scores 4 more and opens the board more. J5 KIT is better than either play, though.
+>DonFinkey: BNS 11B B.NS +18 129
+>MikeThelen: AKNNSUV 9G AK.N +28 80
+#note This is not too bad, but 14B STUNK is better.
+>DonFinkey: EJST 15A JEST +46 175
+>MikeThelen: FNRSUVY 14C .URFY +21 101
+>DonFinkey: ADIMX 15G ADMIX +50 225
+>MikeThelen: GNNSTVV -GNNVV +0 101
+>DonFinkey: OOP 14J POO +30 255
+>MikeThelen: ABILOST J5 BI +19 120
+#note Scoring plays with the B at 9C are better, like BOA.
+>DonFinkey: AEW 12A WA.E +34 289
+>MikeThelen: ADLOSTU 9B DAL +24 144
+>DonFinkey: ?EHIOOR 4H HOOtIER +81 370
+>MikeThelen: AGOSTTU 3B TAUTOGS +75 219
+>DonFinkey: DEEY M11 EYED +23 393
+>MikeThelen: CILLRTV 12H TRILL. +20 239
+#note This play sims best if it's valid.
+>MikeThelen: CILLRTV -- -20 219
+#note Oops.
+>DonFinkey: EFIW 12I WIFE. +28 421
+>MikeThelen: CILLRTV 11J LIR. +22 241
+>DonFinkey: AEINTU 5C AUNTIE +18 439
+>MikeThelen: CELTUVV F2 V.L. +15 256
+>DonFinkey: OR 13F OR +15 454
+>MikeThelen: CEGNTUV M3 V.NGE +20 276
+>DonFinkey: EMNNOPR 6A MORN +12 466
+>MikeThelen: CETU K2 CU.E +18 294
+>DonFinkey: ENP 2A PEN +16 482
+>DonFinkey: (T) +2 484

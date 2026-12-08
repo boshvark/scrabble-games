@@ -1,0 +1,44 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68837aa9afad59931c00000f
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 ChrisKulig Chris Kulig
+#player2 MikeThelen Mike Thelen
+>ChrisKulig: IIIII -IIIII +0 0
+>MikeThelen: BCNNOPV 8G CONN +12 12
+#note Yeah, exchange 7 is better.
+>ChrisKulig: IIIII -IIIII +0 0
+>MikeThelen: BEGLOPV H7 V.G +7 19
+>ChrisKulig: ?AAERTU J4 AERo.AUT +61 61
+>MikeThelen: BEGLOOP K10 POGO +22 41
+>ChrisKulig: RUY 13J Y.UR +14 75
+>MikeThelen: ABDEFLU 5F FUEL.D +20 61
+#note I spent a lot of time looking for a double-double here. I saw FABLED through the E, why didn't I see it at K2? Macondo likes 3K DEF a bit better but it's close.
+>ChrisKulig: DEEIMNS 4A SIDEMEN +79 154
+>MikeThelen: ABDNOOT A1 BOD. +21 82
+>ChrisKulig: AAITW 6B AWAIT +20 174
+>MikeThelen: AILNOST D6 .LATIONS +68 150
+>ChrisKulig: EX B1 EX +40 214
+>MikeThelen: ABGHIOT C1 GOA. +28 178
+#note Thought a lot about E8 BOTH or GOTH. I liked scoring here with the G and keeping TH for next turn. But BOTH sims best.
+>ChrisKulig: FMR 11B FR.M +18 232
+>MikeThelen: ABHILST 8A ALB. +18 196
+#note C10 BRAIL, didn't even look there.
+>ChrisKulig: ?IJNOQT N10 JOINT +64 296
+>MikeThelen: EEHIIST K2 HIE. +10 206
+#note Desperation time.
+>ChrisKulig: ?IQW L1 QI +26 322
+>MikeThelen: EEIOSTV 15L VISE +46 252
+>ChrisKulig: ?AELRWY M2 tRAWLEY +81 403
+>MikeThelen: AEIOSTZ O8 AZO +45 297
+>ChrisKulig: EEKR 13C E.KER +20 423
+>MikeThelen: EEISTTU 14H TIES +21 318
+#note Super low on time.
+>ChrisKulig: CDHINPR 15F CHID +39 462
+>MikeThelen: ETU B10 E.T +8 326
+>ChrisKulig: NPR F12 P.R. +10 472
+>MikeThelen: U 12B .U. +6 332
+>MikeThelen: (N) +2 334
+>MikeThelen:  (time) -10 324

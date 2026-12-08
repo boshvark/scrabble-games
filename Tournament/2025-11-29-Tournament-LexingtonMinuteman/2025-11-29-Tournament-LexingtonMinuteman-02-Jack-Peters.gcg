@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 692b40bd43272700c6000003
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JackPeters Jack Peters
+#player2 MikeThelen Mike Thelen
+>JackPeters: ?DHIRSY 8D HYbRIDS +84 84
+>MikeThelen: ABEFMOR E4 FORB.E +28 28
+#note 7C FOB.
+>JackPeters: AGOT D3 TOGA +25 109
+>MikeThelen: AFMSTVX F4 FAM +38 66
+>JackPeters: DEINO D8 .ONIED +22 131
+>MikeThelen: LSTUVWX -WULVT +0 66
+#note C9 TUX is worth playing. If exchange, then keep ST. I just love the X too much.
+>JackPeters: AOP C11 OPA +22 153
+>MikeThelen: GILSTUX J8 .IX +26 92
+>JackPeters: AAELNPT H3 PALAT.NE +61 214
+>MikeThelen: DGLNSTU K9 DUNG +24 116
+>JackPeters: BEEILO 12G OBLI.EE +26 240
+>MikeThelen: ALOSSTZ C2 ZA +26 142
+#note N10 ZAS sims best, with AZOLES and AZOTES close behind.
+>JackPeters: DITW M9 WIT.D +26 266
+>MikeThelen: LOORSST H12 .ROS +18 160
+#note 13G ROOTS is a nice overlap but BROS is not far behind.
+>JackPeters: IOQRU 5H .IQUOR +30 296
+>MikeThelen: CILORST B3 CITROLS +66 226
+#note Okay a lot going on here. I saw COLORIST / CORTISOL through the O at L5, neither of which fit. And totally missed that COLORIST fits through the O at H14. Then, I found the spot for LICTORS but I somehow convinced myself that this was a triad with CITROLS* and and COSTRIL*? But I didn't want to play COSTRILS on the triple, because I wanted to save it for another bingo later. Everything about this is wrong. And, it turns out that the best play isn't even a bingo here. It's TRI(HYBRIDS)!
+>JackPeters: EEW A7 WEE +31 327
+>MikeThelen: AIJLRTU 4L JAIL +44 270
+>JackPeters: ?EGIKNT 15A KINGlET. +92 419
+>MikeThelen: AENRTUV G1 VAU +12 282
+#note Everything is 0% to win, except M3 V(AR)NA which is apparently 0.1%. This play was also misscored as 10 instead of 12.
+>JackPeters: ACSY O1 SCA.Y +30 449
+>MikeThelen: EEHNRTU 1E RE.UE +24 306
+#note VENTURE.
+>JackPeters: EEMNV N7 EVEN +18 467
+>MikeThelen: HNT O10 NTH +13 319
+>MikeThelen: (M) +6 325
+>MikeThelen:  (time) -2 323
+#note -2 adjustment for scoring error on G1 VAU (scored as 10 instead of 12).

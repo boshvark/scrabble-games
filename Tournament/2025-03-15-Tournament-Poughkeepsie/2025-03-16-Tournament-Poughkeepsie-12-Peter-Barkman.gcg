@@ -1,0 +1,48 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67df77ddd4abd09c2a00000f
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 PeterBarkman Peter Barkman
+#player2 MikeThelen Mike Thelen
+>PeterBarkman: DLMO 8G MOLD +14 14
+>MikeThelen: AFIIINP 9E PIANI +19 19
+>PeterBarkman: BGN I7 B..NG +11 25
+>MikeThelen: EEEFILT 10D LIFE +37 56
+#note Look ma, I set up one of my own letters.
+>PeterBarkman: INX 11C NIX +46 71
+>MikeThelen: DEEITTU 12B TED +18 74
+>PeterBarkman: ACE H11 ACE +11 82
+>MikeThelen: DEHIITU J6 HI. +19 93
+>PeterBarkman: EJSS K5 JESS +40 122
+>MikeThelen: DEEINTU 14H DETINUE +77 170
+>PeterBarkman: ALQU N10 QUAL. +34 156
+>MikeThelen: ABLOUWY L4 YOW +36 206
+>PeterBarkman: EEZ M3 ZEE +39 195
+>MikeThelen: ABLRSTU O12 BAST +45 251
+>PeterBarkman: AOR N1 ORA +17 212
+>MikeThelen: AEEFLRU O1 FE +32 283
+#note So yeah, we can see how this game is fated to go. Glad I'm ahead.
+>PeterBarkman: AHW 13A HAW +32 244
+>MikeThelen: AELRRSU A13 .ER +18 301
+>PeterBarkman: DV I13 D.V +14 258
+>MikeThelen: AELRSUU L12 LU.A +10 311
+>PeterBarkman: AV 12F VA. +8 266
+>MikeThelen: ?AERSTU 3M ..S +18 329
+#note Macondo likes SUQ, but that seems nuts to me. I read opp as having had a blank for a while now. I would rather kill all possible bingos on the O-file.
+>PeterBarkman: G 13G G.. +12 278
+>MikeThelen: ?AERRTU O1 ...TEReR +33 362
+>MikeThelen: ?AERRTU -- -33 329
+>PeterBarkman: ?EGIRT O1 ...TERInG +39 317
+>MikeThelen: ?AERRTU F12 .AR +14 343
+>PeterBarkman: CNO E13 CON +16 333
+#note I have the blank, but now I'm pretty worried about squeezing enough points out of the few squares that are playable.
+>MikeThelen: ?EORRTU B12 ..RE +14 357
+#note Macondo likes 15C RUN, which is interesting because it keeps the E, and even sets it up two ways with NEWER and RERUN.
+>PeterBarkman: IK D14 KI +17 350
+>MikeThelen: ?MORTUY H6 MO.. +12 369
+#note Low on time, I somehow found the best play that wasn't even on Macondo's static generated list.
+>PeterBarkman: INOOOPT J10 OOT +13 363
+>MikeThelen: ?RTUY G2 YURTa +11 380
+>MikeThelen: (INOP) +12 392

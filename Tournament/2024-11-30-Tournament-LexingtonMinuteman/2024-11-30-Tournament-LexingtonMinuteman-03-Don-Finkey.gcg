@@ -1,0 +1,43 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 674cbe23d4abd006ac000004
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 DonFinkey Don Finkey
+>MikeThelen: ACGLNTW 8H TWANG +22 22
+>DonFinkey: IQ 7G QI +23 23
+>MikeThelen: CDFILVY J7 C.VY +20 42
+>DonFinkey: EOPR L8 .ROPE +16 39
+>MikeThelen: DFILNOY 8H .....ILY +45 87
+#note I guess instead of playing a phony (btw how is TWANGILY phony?), FONDLY for 44 would have been fine. Thankfully TWANGILY stayed.
+>DonFinkey: AMU M11 AMU +18 57
+>MikeThelen: DEFINOT K11 OF +28 115
+>DonFinkey: ?AEHNST N2 ANETHo.S +86 143
+>MikeThelen: ?CDEINT 4H InCENT.D +76 191
+>DonFinkey: ITZ H1 ZIT. +39 182
+>MikeThelen: ADEFLMU O1 FEU. +28 219
+>DonFinkey: OOR 5K ROO. +16 198
+>MikeThelen: ADLMNTX 2G M.NX +29 248
+>DonFinkey: AEO 1H .OEA +24 222
+>MikeThelen: ADELNTW 10C WANTEDL. +67 315
+#note Thought this was good. Not the first phony I played this game, and it won't be the last.
+>DonFinkey: AELPRSU 14I PERUSAL +78 300
+>MikeThelen: BEJNORS O12 JO.E +57 372
+>DonFinkey: GHI 15G GHI +25 325
+>MikeThelen: BIKNORS D8 BO.RSKIN +86 458
+>MikeThelen: BIKNORS -- -86 372
+#note There are like two dozen of these words, how is BOARSKIN not one of them.
+>DonFinkey: BDGII E6 BIDI.G +20 345
+#note This is a great play, particularly since there are three As out and he knows I have none of them.
+>MikeThelen: BIKNORS 5F KOS +21 393
+#note Macondo likes KNOB best, about 86% win vs 77% for KOS.
+>DonFinkey: AEER 8A EARE. +21 366
+>MikeThelen: ABINRRT A3 BARNI.R +10 403
+#note BRAN is best. I got lucky that he didn't have an 8 ending in R like DESILVER or DELOUSER.
+>DonFinkey: ADEILSV 12A DEVISAL +87 453
+>DonFinkey: ADEILSV -- -87 366
+#note I wasn't sure about BIDINGS but emptying the bag made the challenge free. BODINGS is good, why not BIDINGS. Who knows.
+>MikeThelen: EOTU 3A .UTEO +14 417
+>MikeThelen: (ADEILSV) +22 439

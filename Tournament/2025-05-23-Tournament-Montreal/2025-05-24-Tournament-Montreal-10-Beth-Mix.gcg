@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 683beb05afad59edde00000a
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 BethMix Beth Mix
+#player2 MikeThelen Mike Thelen
+>BethMix: FIZ 8G FIZ +30 30
+>MikeThelen: DDEEGII 9E GIED +16 16
+>BethMix: DEO 10E ODE +24 54
+>MikeThelen: BBCDEIL 8A BIBLE +34 50
+>BethMix: ??AAEIM 11G lAMInAE +70 124
+>MikeThelen: ACDINRU H11 .CRID +33 83
+>BethMix: IQ 10J QI +63 187
+>MikeThelen: AANNOTU D3 NOUNA. +12 95
+>BethMix: EGORU C8 .ROGUE +20 207
+>MikeThelen: AEILNTV A8 .IVALENT +92 187
+>BethMix: AJR C2 RAJ +33 240
+>MikeThelen: HKLSTUY 6B HU.KY +31 218
+#note 12J SKY is a bit better.
+>BethMix: OY B13 YO +20 260
+>MikeThelen: CLMNPST D12 PST +25 243
+#note I had both CLEPT and CLIPT and somehow didn't see either one.
+>BethMix: FI I6 FI. +16 276
+>MikeThelen: CDELMNR 7H M.ND +13 256
+>BethMix: AW 8K AW +12 288
+>MikeThelen: CEELPRT M6 PREEL.CT +84 340
+#note Whew, lucky this still fit.
+>BethMix: T 3C ..T +3 291
+>MikeThelen: AAEELNT G13 ETA +12 352
+#note It's bingo blocking time. Scariest threat is the triple from the D.
+>BethMix: W 15F W.. +7 298
+>MikeThelen: AEHLNOS 2E ENHALOS +66 418
+#note Lucky again. This game really turned around.
+>BethMix: A 10M .A +4 302
+>MikeThelen: EOORUVX O8 VOX +49 467
+>BethMix: EINORST 3H NORITES +75 377
+>BethMix: (EGORSU) +14 391

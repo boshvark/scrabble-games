@@ -1,0 +1,43 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 686042b8afad59bfd200000a
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JaneGeary Jane Geary
+>MikeThelen: EEGINRU -EU +0 0
+>JaneGeary: AESTZ 8D ZETAS +48 48
+>MikeThelen: EEGIINR F2 REIGNI.E +63 63
+>JaneGeary: DKOU 10D KUDO +28 76
+>MikeThelen: EEINORX G2 EX +36 99
+>JaneGeary: HOW 1G HOW +40 116
+>MikeThelen: EIINOOR 5F .OOIER +14 113
+>JaneGeary: DIN 11C DIN +18 134
+>MikeThelen: ABEINNP 12B BAP +35 148
+>JaneGeary: Q I4 Q. +11 145
+>MikeThelen: AEEIINN K3 AE.IE +5 153
+#note 13A AIN. I was just so sick of drawing vowels.
+>JaneGeary: FN 6J F.N +27 172
+>MikeThelen: IINNNTV 13A VIN +24 177
+>JaneGeary: ?ACERTW M1 WATChER +81 253
+>MikeThelen: INNRSST 8M SIN +21 198
+>JaneGeary: ILMTY 11G MILTY +24 277
+>MikeThelen: ADNRSTU 1M .UD +21 219
+>JaneGeary: FOT O6 FO.T +7 284
+>MikeThelen: AAHNRST 3A NARTH.. +34 253
+>JaneGeary: ELOR A1 LO.ER +18 302
+>MikeThelen: ?AJLSST D3 .AJ +20 273
+>JaneGeary: ELPR B2 P.LER +30 332
+>MikeThelen: ?BLSSTV H10 S.B +18 291
+>JaneGeary: IO 12H .IO +9 341
+>MikeThelen: ?GLSTUV A13 .UG +21 312
+#note My play wins only 18%. 13J GUV, keeping ?LST and setting up an unblockable S spot as well as a bingo lane, has a 76% win rate. Big miss.
+>JaneGeary: UY 15A .UY +7 348
+>MikeThelen: ?AALSTV 2E A.. +8 320
+#note J1 LAT wins 1 in 8. Need to figure out how.
+>JaneGeary: CDEEGMO 2L D.ME +25 373
+>MikeThelen: ?AALSTV 13I STAVe +23 343
+>JaneGeary: CEGO L13 .OG +9 382
+>MikeThelen: AL J1 LA +14 357
+>MikeThelen: (CE) +8 365

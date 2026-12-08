@@ -1,0 +1,38 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 698262f843272733e8000017
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JeremyFrank Jeremy Frank
+#player2 MikeThelen Mike Thelen
+>JeremyFrank: IIIII -IIIII +0 0
+>MikeThelen: AEILOOR 8F OLIO +8 8
+>JeremyFrank: HOO 7H OHO +21 21
+>MikeThelen: AEEGIRW 6J WIG +28 36
+>JeremyFrank: AIOT 5H IOTA +18 39
+>MikeThelen: ADEERRY 4K READY +29 65
+>JeremyFrank: AIR O1 AIR. +21 60
+>MikeThelen: AEEKRRY 3K KAY +40 105
+>JeremyFrank: IIII -IIII +0 60
+>MikeThelen: EEERRSU F7 R.UE +6 111
+>JeremyFrank: IISW 11C IWIS +19 79
+>MikeThelen: EEFNRST C7 FERN.EST +82 193
+#note FENESTRA, even better.
+>JeremyFrank: EEHTT 4D TEETH +33 112
+>MikeThelen: ACDEJSV 8A JE.D +42 235
+>JeremyFrank: AGMP 3C GAMP +28 140
+>MikeThelen: ?ABCRSV 2B VAC +24 259
+>JeremyFrank: MOP 9I MOP +21 161
+>MikeThelen: ?ABNQRS E10 N.QAB +18 277
+>JeremyFrank: BINS 15E SNIB +35 196
+>MikeThelen: ?EFGRST L8 REGiFTS +80 357
+>JeremyFrank: DDEIL 5A IDLED +32 228
+>MikeThelen: ELNORTZ 14J ZO.TER +70 427
+>JeremyFrank: EX 10I EX +59 287
+>MikeThelen: AAELNNV O12 VA.A +33 460
+>JeremyFrank: CILOUUU A8 .UCO +13 300
+>MikeThelen: ?ELNNN 11K L.NN +6 466
+>JeremyFrank: ILUU H10 LI +12 312
+>MikeThelen: ?EN 10L .aEN +11 477
+>MikeThelen: (UU) +4 481

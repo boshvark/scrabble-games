@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68978467afad590aab000001
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 EdwardStewart Edward Stewart
+>MikeThelen: ABDFIII 8D BIFID +28 28
+>EdwardStewart: OOX 7F OXO +43 43
+>MikeThelen: ADIILTV 9C VID +18 46
+>EdwardStewart: NNOU 6H NOUN +10 53
+>MikeThelen: ?AEILNT K5 I.TErNAL +78 124
+#note NAILBITER through BI or INTERNODAL through NOD are both better. Also double-double INNATELY.
+>EdwardStewart: ABILRU B5 BURIAL +20 73
+>MikeThelen: ADMNPUW A6 MAP +39 163
+#note A7 AMP making PAVID. Gotta look for those hooks.
+>EdwardStewart: EEGT 12J G.EET +12 85
+>MikeThelen: DENNPUW C2 UNWED +28 191
+#note I looked at PWN but did not even consider PWNED.
+>EdwardStewart: LTZ 2B L.TZ +26 111
+>MikeThelen: NPRRRTW M10 TW.RP +20 211
+>EdwardStewart: CGHSU O8 CHUGS +44 155
+>MikeThelen: DLNORRS 4C .ORLD +18 229
+>EdwardStewart: EKO A1 OKE +39 194
+>MikeThelen: EEHINRS 15G HENRIES +94 323
+>EdwardStewart: JO 14F JO +30 224
+>MikeThelen: AEGIOSV E2 .O.I +26 349
+>EdwardStewart: F 8K .F +9 233
+>MikeThelen: AEGSTVY L3 VAT +14 363
+>EdwardStewart: ?AEIRST 11B SERIATe +71 304
+>MikeThelen: AEGNSYY 10F YAY +36 399
+>EdwardStewart: ACER 3I CAR.E +26 330
+>MikeThelen: AEEGINS 14K GA.E +19 418
+>EdwardStewart: AEMOQ 2J MO +22 352
+>MikeThelen: EINS D11 .ISEN +12 430
+>MikeThelen: (AEQ) +24 454

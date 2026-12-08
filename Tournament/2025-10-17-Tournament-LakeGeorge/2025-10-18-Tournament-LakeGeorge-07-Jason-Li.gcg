@@ -1,0 +1,40 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68f3dc84afad59b011000006
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 JasonLi Jason Li
+#player2 MikeThelen Mike Thelen
+>JasonLi: AEERZ 8D RAZEE +30 30
+>MikeThelen: ?EEOPPV D7 P.EPrOVE +78 78
+#note I was definitely thinking of *some* real word here, but apparently it was not this one. Jason thought for a long time and let it go.
+>JasonLi: ABOO F6 BA.OO +24 54
+>MikeThelen: ADDINQT 15A QAID +66 144
+#note If PREPROVE is good, then this has to be good, right?
+>MikeThelen: ADDINQT -- -66 78
+#note Well, this just got a bit more interesting.
+>JasonLi: AFGLRUU 13C U.ULA +18 72
+>MikeThelen: ADDINQT I6 QADI +32 110
+>JasonLi: FGIR H12 FRIG +45 117
+>MikeThelen: DEINOTY 14H .DONEITY +78 188
+>JasonLi: EILMU J3 MULIE +24 141
+>MikeThelen: ?EENSWX O11 oXE.E +66 254
+#note Some interesting possible plays here. NEWSiE scores 67, keeps the X, is best, and I didn't see it. G6 EXES keeps the blank and scores 44. 15K EX scores 36.
+>JasonLi: MW G7 M.W +31 172
+>MikeThelen: DINRSSW L11 SIN.W +24 278
+>JasonLi: BGLO K9 GLOB +22 194
+>MikeThelen: DEJRRST M10 JET +18 296
+>JasonLi: CKT 4I T.CK +20 214
+>MikeThelen: DDIRRRS H1 RIDS +30 326
+>JasonLi: AHNTU 15A HAUNT +43 257
+#note If PREPROVED is no good, then what about PREPROVEN? I had been pondering this question for the whole game. I let this go because I was so far ahead, but might not be for long if I lose a turn. It could be that PREPROVEN is an adjective or something. Turns out none of them are good. None of them.
+>MikeThelen: ADGHIRR 14A AH +25 351
+>JasonLi: AEELNST 1E ETE.NALS +59 316
+>MikeThelen: DGIRRRY E1 .YRIR +16 367
+>JasonLi: INV 2B VIN. +20 336
+>MikeThelen: CDEGNOR N6 CREDO +27 394
+>JasonLi: AFIOOST 8L FO.S +33 369
+>MikeThelen: AGN 4C GA.N +10 404
+#note Missing J9 GAN.
+>MikeThelen: (AIOT) +8 412

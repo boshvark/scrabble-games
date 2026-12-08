@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 685700f8afad59bfd2000004
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 PaminaDeutsch Pamina Deutsch
+#player2 MikeThelen Mike Thelen
+>PaminaDeutsch: BDEINOZ 8D BIZONED +94 94
+>PaminaDeutsch: BDEINOZ -- -94 0
+>MikeThelen: AGIINRS 8F ARISING +70 70
+>PaminaDeutsch: BDEINOZ L3 DOZIN. +34 34
+>MikeThelen: DGIIOTY 5I DIT.Y +36 106
+>PaminaDeutsch: BCEU 9D CUBE +16 50
+>MikeThelen: AGIIOTV D4 VIATI. +24 130
+>PaminaDeutsch: EKU K8 .UKE +16 66
+>MikeThelen: EFGLMOO 6G LOOF +31 161
+>PaminaDeutsch: ABIO J10 OBIA +20 86
+>MikeThelen: ?AEGLMW 4H WAG +22 183
+#note Thought about cashing the AVIATIC hook here, but kinda wanted to leave it open, and avoid opening a SWAG hook.
+>PaminaDeutsch: NTTU 13I T.UNT +12 98
+>MikeThelen: ?EFLMPV H1 FLE. +30 213
+>PaminaDeutsch: ?AEELRT N7 RELATEs +63 161
+>MikeThelen: ?EMPRSV O6 REM +29 242
+>PaminaDeutsch: CDU 8A DUC. +21 182
+>MikeThelen: ?ALOPSV B7 L.V +6 248
+>PaminaDeutsch: EGINOOS 14D GOONIES +73 255
+>MikeThelen: ?AEHOPS 2A ASPHOdE. +74 322
+>PaminaDeutsch: ENRW 15E WREN +36 291
+>MikeThelen: AADEHRT A1 R.TH +33 355
+>PaminaDeutsch: QS 5C Q.S +24 315
+>MikeThelen: AADEJOP 10D APO +30 385
+#note Finally time to cash a VIATIC hook. JOEY is better, though.
+>PaminaDeutsch: AEEMNRY 13C MAY +28 343
+>MikeThelen: ADEIJX M2 DEX. +45 430
+#note I missed her outplay of M11 ENTER, which makes O10 DEX the better play.
+>PaminaDeutsch: EENR 12C ER +16 359
+>MikeThelen: AIJ 1D AJI +27 457
+>MikeThelen: (EN) +4 461

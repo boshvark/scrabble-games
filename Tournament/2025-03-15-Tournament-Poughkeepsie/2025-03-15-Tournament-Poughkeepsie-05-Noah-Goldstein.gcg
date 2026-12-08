@@ -1,0 +1,48 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67d8be25d4abd09c2a000008
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 NoahGoldstein Noah Goldstein
+#player2 MikeThelen Mike Thelen
+>NoahGoldstein: GOOTU 8D OUTGO +14 14
+>MikeThelen: AAEINNX F8 .AX +26 26
+>NoahGoldstein: DEEY E10 EYED +25 39
+>MikeThelen: AEIINNN D11 ANI +18 44
+>NoahGoldstein: CLO C11 COL +29 68
+>MikeThelen: EINNPTW 9H WENT +13 57
+#note 7C PWN is the obvious play here, if you happen to see it.
+>NoahGoldstein: PRU 7H PUR +14 82
+>MikeThelen: ABBIINP 7B BIB +12 69
+>NoahGoldstein: AEU 10J EAU +11 93
+>MikeThelen: AIKNNPR K9 ..NK +16 85
+>NoahGoldstein: ?AEILLS K1 tALLIES +68 161
+>MikeThelen: AEINPRY 1G PAIN.Y +42 127
+>NoahGoldstein: AIMM L12 IMAM +34 195
+>MikeThelen: EEGNORW 15L .OWN +27 154
+#note M11 GREW or M12 ROW.
+>NoahGoldstein: EEEEE -EEEEE +0 195
+>MikeThelen: EEEGLRT 5F GLEET.ER +59 213
+#note RELEGATE or REGELATE are worth 25 points more.
+>NoahGoldstein: EGS M12 SEG. +28 223
+>MikeThelen: AEEIQSZ N10 QIS +40 253
+#note Completely missing 8A QI, keeping the S.
+>NoahGoldstein: CFIO O8 COIF +43 266
+>MikeThelen: AEEEIOZ 2F ZEE +38 291
+>NoahGoldstein: RRRR -RRRR +0 266
+>MikeThelen: AEIIORU 3F AR +20 311
+#note I saw that the pool had 4 vowels and 18 consonants, and opp had just exchanged, so I decided to hold onto as many vowels as possible.
+>NoahGoldstein: RT 12B T...R +5 271
+>MikeThelen: DEIIJOU 3I JO.ED +42 353
+#note I kinda didn't like JOLED* when I played it, but it didn't seem too dangerous even if it did get challenged off.
+>NoahGoldstein: V 3E V.. +6 277
+>MikeThelen: ADHIIOU 8A HO +19 372
+>NoahGoldstein: FR 14J FR.. +16 293
+>MikeThelen: ADHIIUV 15G DIVA +29 401
+>NoahGoldstein: ?ADNOST A8 .OThANDS +93 386
+>NoahGoldstein: ?ADNOST -- -93 293
+>MikeThelen: HIRTU A8 .URT +7 408
+>NoahGoldstein: ?ADNOST 14A TODS +21 314
+>MikeThelen: HI 14F HI +16 424
+>MikeThelen: (?AN) +4 428

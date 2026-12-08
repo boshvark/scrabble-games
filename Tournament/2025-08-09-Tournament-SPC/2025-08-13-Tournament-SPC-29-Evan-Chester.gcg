@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689cc96cafad59092b00001f
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 EvanChester Evan Chester
+#player2 MikeThelen Mike Thelen
+>EvanChester: EGIPSTY H7 GYP +18 18
+>MikeThelen: BDLRRSW -BDLRRW +0 0
+>EvanChester: EIIISTT I4 TITI +9 27
+>MikeThelen: CDILRSS 10F CIS +21 21
+>EvanChester: DEEEINS H1 DENE +21 48
+>MikeThelen: DILORSZ 2D DOZI.R +36 57
+>EvanChester: EIIORSU D2 .UI +8 56
+>MikeThelen: AKLMOPS J7 POLKA +27 84
+>EvanChester: EHIOORS K11 HOO +22 78
+>MikeThelen: AEMOSTT 13F TOMAT.ES +74 158
+>EvanChester: ABEGIRS H13 .IB +21 99
+>MikeThelen: ?EFIOTV M6 OVErFIT. +67 225
+>MikeThelen: ?EFIOTV -- -67 158
+#note I was completely shocked when this was challenged off. I knew OVERFIT, and I know it as a verb from machine learning. One danger of training an ML model is that you will overfit the training data.
+>EvanChester: AEEGRSU F12 U. +2 101
+>MikeThelen: ?EFIOTV C4 OVErFIT +65 223
+>EvanChester: AEEGLRS B9 GALERES +77 178
+>MikeThelen: AINNORY A12 YONI +52 275
+>EvanChester: ILMNRUV L10 VIM.N +34 212
+>MikeThelen: AAEGNRW C12 WAG +33 308
+>EvanChester: JLQRUUX 6B J.U +26 238
+>MikeThelen: ABDEENR F2 .ANDER +18 326
+#note Always enjoy it when the best play doesn't show up in the top 15 and I find it.
+>EvanChester: AELQRUX 10L .EX +29 267
+>MikeThelen: ABEFNRS 9M FAB +30 356
+>EvanChester: ADLNQRU O6 DRA. +21 288
+>MikeThelen: ?CENRRS K1 CoRNERS +73 429
+>EvanChester: HLLNQTU I12 Q.T +14 302
+>MikeThelen: AAEEEOW L2 EEEW +26 455
+>EvanChester: HLLNU G12 H.N +14 316
+>MikeThelen: AAO 9G O.A. +11 466
+>EvanChester: LLU 8N L. +12 328
+>MikeThelen: A 12K ..A +7 473
+>MikeThelen: (LU) +4 477

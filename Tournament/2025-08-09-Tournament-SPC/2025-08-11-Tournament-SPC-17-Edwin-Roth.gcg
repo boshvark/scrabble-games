@@ -1,0 +1,46 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689a354bafad59092b000010
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 EdwinRoth Edwin Roth
+#player2 MikeThelen Mike Thelen
+>EdwinRoth: QSU 8G SUQ +24 24
+>MikeThelen: AEGLOUW I8 .UAG +15 15
+>EdwinRoth: EJKR 10H J.KER +26 50
+>MikeThelen: ELOSTVW K5 TWELV.S +52 67
+>EdwinRoth: IIW J10 .IWI +15 65
+>MikeThelen: BEHNOSZ 13I Z.NEB +52 119
+>EdwinRoth: ANRU 8K .UNAR +18 83
+>MikeThelen: DHOOOST 7M OHO +17 136
+>EdwinRoth: ADEGNRS 5E DRAGNE.S +70 153
+>MikeThelen: DOOPSTT 4D POOD +22 158
+#note Saw 4A POTTO, talked myself out of it, thought I was thinking of PETTO. Nah, I was thinking of POTTO.
+>EdwinRoth: COY 3C COY +27 180
+>MikeThelen: EEFISTT 14L FET +21 179
+#note Also saw FEIST and didn't remember it was good. I don't know how this happens.
+>EdwinRoth: ITX 15M TIX +37 217
+>MikeThelen: AAEILST L4 A. +4 183
+#note Macondo likes fishing the A, but with FETA or ZA. Yum.
+>EdwinRoth: MNOTTU 3I MUTTON +25 242
+>MikeThelen: AEIILST K2 I. +2 185
+#note I need to get away from this rack, I know it, but I can't do it. It is sucking me in.
+>EdwinRoth: AFILN 1K FINAL +33 275
+>MikeThelen: AEIILST N1 .I. +6 191
+#note Win percentage keeps going down and down the longer I do this. Need to play 6J LWEIS for 31.
+>EdwinRoth: ADY 12L DAY +34 309
+>MikeThelen: AEILPST J2 P.L. +22 213
+>EdwinRoth: ??ACELO 7B CELAdOn +63 372
+#note This was misscored as 61 instead of 63.
+>MikeThelen: AEIMNST E7 .NIMATES +70 283
+>EdwinRoth: BEGIR 10B GRI.E +14 386
+>MikeThelen: DEEEHIV C10 .EIVE +16 299
+>EdwinRoth: ABEORR 15A BARE +30 416
+>MikeThelen: DEH - +0 299
+#note #unsuccessful-challenge
+#note I outsmarted myself. I played REIVE leaving EDH for F12, hoping he might play REIVER and I would challenge it off. I was shocked when it was good. I remembered something was weird about REIVE, but it turns out RIEVE* is the weird one. And even with that, both REIVER and RIEVER are good! It's just RIEVES# and RIEVED# that are not.
+>EdwinRoth: OR B5 RO. +7 423
+>EdwinRoth: (DEH) +14 437
+>EdwinRoth:  (time) -12 425
+#note Includes -10 time penalty and -2 adjustment for scoring error on 7B CELAdOn (scored as 61 instead of 63).

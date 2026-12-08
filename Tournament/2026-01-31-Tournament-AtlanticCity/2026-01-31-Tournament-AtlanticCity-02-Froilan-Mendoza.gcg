@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 697ed3e743272733e8000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 FroilanMendoza Froilan Mendoza
+>MikeThelen: AEIRSVX 8H VARIXES +100 100
+#note Um apparently not valid.
+>FroilanMendoza: AEKM 7I MAKE +37 37
+>MikeThelen: EIORRSV N4 REVI.ORS +71 171
+>FroilanMendoza: AADDU M10 AUDAD +18 55
+>MikeThelen: AACEGIY 6H GAY +34 205
+>FroilanMendoza: AHNNU H1 UNHAN. +33 88
+>MikeThelen: ?ACEEII 4H .ECIA +14 219
+#note Missed 14H EPICEDIA.
+>FroilanMendoza: EHLOR 14J HOL.ER +36 124
+>MikeThelen: ?EIILLN H8 .ItELLIN +83 302
+>FroilanMendoza: ?JY O12 Ju.Y +63 187
+>MikeThelen: FIORTTW 5K FRO. +26 328
+>FroilanMendoza: AQT G9 QAT +46 233
+>MikeThelen: DIOOTTW J10 WIDT. +20 348
+>FroilanMendoza: AEGZ O1 GAZE +48 281
+>MikeThelen: BEEOOTW G14 BO +10 358
+#note L10 OBE. I was, of course, trying to block a high-scoring bingo.
+>FroilanMendoza: BEILMNR 1G L.MBERIN. +65 346
+>MikeThelen: CEEOTUW F13 COW +23 381
+>FroilanMendoza: IP L11 PI +19 365
+>MikeThelen: EEEFOTU G1 .EE +12 393
+>FroilanMendoza: S 5K ....S +23 388
+>MikeThelen: DEFNOTU F3 FONDUE +23 416
+>FroilanMendoza: EINPSTT 12A PETITS +31 419
+#note Oops, apparently PETIT doesn't take the S like this.
+>MikeThelen: GOOTTU 3K GOT +18 434
+>FroilanMendoza: N K7 ..N +7 426
+>FroilanMendoza: (OTU) +6 432

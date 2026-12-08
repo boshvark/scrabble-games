@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67da29d1d4abd09c2a00000a
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JeffCook Jeff Cook
+>MikeThelen: CDEENUW 8H UNWED +22 22
+>JeffCook: AEOR 9I AERO +18 18
+>MikeThelen: ABCDENS 10H DEB +29 51
+>JeffCook: EIOSX H10 .OXIES +66 84
+>MikeThelen: ACENSTT 15H .CANTEST +83 134
+>JeffCook: ADEW 12D DEWA. +32 116
+>MikeThelen: AEFIOOQ N13 QI. +24 158
+>JeffCook: EGIRRV E7 GRIEV.R +22 138
+>MikeThelen: AAEFOOY 8A FOYE. +36 194
+>JeffCook: FOU 14J FOU +31 169
+>MikeThelen: AAGLNOO C2 ANALOG. +26 220
+>JeffCook: ?CEEIPS 5A EC.IPSEs +72 241
+>MikeThelen: AEEHIMO B5 .HA. +33 253
+>JeffCook: BGLU A1 BULG. +30 271
+>MikeThelen: EEILMOT H1 ITEM. +27 280
+>JeffCook: ANY D3 AY.N +32 303
+>MikeThelen: EILORRV A8 .RIVOLER +95 375
+#note I knew for sure this was valid, and it looks like absolute garbage so I hoped it would also draw a challenge.
+>JeffCook: INP - +0 303
+#note #unsuccessful-challenge
+>MikeThelen: ?HIJLUZ 2F JU. +26 401
+>JeffCook: INP O12 PIN. +22 325
+>MikeThelen: ?HIILTZ 10L TIZ +36 437
+>JeffCook: KR 9E .RK +12 337
+>MikeThelen: ?ADHILO 3F OH.D +32 469
+#note Oooooh, HOLIDAYER.
+>JeffCook: AMNOSTT K3 SMATT.. +18 355
+>MikeThelen: ?AIL 4K .iLIA +14 483
+>MikeThelen: (NO) +4 487

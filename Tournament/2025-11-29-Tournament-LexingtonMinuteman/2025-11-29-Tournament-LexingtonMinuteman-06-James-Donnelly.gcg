@@ -1,0 +1,55 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 692c7b4f8136f30ac7000003
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JamesDonnelly James Donnelly
+>MikeThelen: AEEIORU -AEIOU +0 0
+#note [Mike] Thought about playing a 5-letter vowel dump, but didn't love keeping two vowels. But 12 points is probably enough to play.
+>JamesDonnelly: ADDGIRW 8D GADDI +20 20
+>MikeThelen: EEFHORV E7 F.VER +22 22
+>JamesDonnelly: EFIILRW 10B WIF.LIER +74 94
+>MikeThelen: ADEHOTU 9B OH +23 45
+>JamesDonnelly: AIILNOU A7 ION +15 109
+#note [James] A5 ALOIN is just a better version of this
+>MikeThelen: ADEKSTU C9 ..KED +26 71
+>JamesDonnelly: AEILPSU 9E .AU +16 125
+>MikeThelen: AEISTUX D10 .IX +51 122
+>JamesDonnelly: EGILPST B1 PIGLETS +76 201
+>MikeThelen: ?AESTUW 1A S.EW +39 161
+#note [Mike] Really thought about UPWATERS* but thankfully convinced myself that I was thinking of UPRIVERS.
+>JamesDonnelly: CEEIOUV 3A O.IVE +18 219
+#note [James] I didn't like the B12 options since it's more likely that Michael has an S after SPEW
+>MikeThelen: ?AAABTU E2 B.AU +12 173
+#note [Mike] 5A BEAUT is Macondo's choice by a little bit. Interestingly, it looks like it shuts down the underside of the E, but it holds two As that can fit at 4E or 4D.
+>JamesDonnelly: CENNTUU -CNUU +0 219
+#note [James] H5 UNC(I) barely edges out the exchanges
+>MikeThelen: ?AAGSTT 7H GAT +8 181
+#note [Mike] F1 GAST scores a lot more and wins 44% vs 41%.
+>JamesDonnelly: DEEENOT B12 DEE +22 241
+>MikeThelen: ?ANORST K5 TReASON +78 259
+>JamesDonnelly: CEJNNOT L4 JO +20 261
+#note [James] Weird turn, but keeping the J looks better. L10 NOCENT or K8 (A)NCON look good
+>MikeThelen: EELOOOT A13 LOO +15 274
+#note [Mike] His last two plays look fishy, and I'd like to block the most lucrative lane.
+>JamesDonnelly: CEENNNT M5 TENNE +10 271
+#note [James] Missed 8K (A)NENT
+#note [Mike] TENNE for ten.
+>MikeThelen: AEEMOTY L4 ..Y +19 293
+#note [Mike] N6 MEATY and D1 WAVY are both so much better than this. I had been looking at WAVE or WOVE at D1 all game, but missed that WAVY still goes there after BEAU.
+>JamesDonnelly: BCHNRSU 12H CRUSH +33 304
+#note [James] Probably BRUSH instead. I didn't want duplicate C's, but that's a minor consideration
+>MikeThelen: AEEMMOT H12 .OME +24 317
+#note [Mike] I considered COMM but disliked the imbalance. The pool is mostly consonants and As, so maybe AEET is more balanced than it seems, and COMM scores more. I wasn't particularly worried about a bingo here, even with the blank out. But with the consonant heavy pool, I guess giving a floating E may not be best.
+#note [Mike] (Side note: I had been hoping that he would miraculously play one of the Cs in space for AMMOCETE. That would have been cool.)
+>JamesDonnelly: ?ABLNRZ 15D BRAZ.NLy +71 375
+>MikeThelen: AAEIMTU 5K ...E +4 321
+#note [Mike] The top winning play at 12% is 14E AM, but TOTE and J7 TAU are very close. I have the M and there is only one other hook letter out, the R. I may also get UMIAQ down if I draw the Q. I haven't analyzed the conditions where these plays actually win, but I was low on time and felt instinctively like this was giving me a nonzero chance.
+>JamesDonnelly: CNPQRTY O4 CRYPT +50 425
+#note [James] 41 point equity difference between this and the next best play lol
+#note [Mike] Okay okay, universe, I get it.
+>MikeThelen: AAAIMTU 14J AMAUTI +27 348
+>JamesDonnelly: INQ 5D Q.IN +13 438
+>JamesDonnelly: (A) +2 440

@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 69457fd8432727498d000003
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JakeBergmann Jake Bergmann
+#player2 MikeThelen Mike Thelen
+>JakeBergmann: EJKOS 8D JOKES +48 48
+>MikeThelen: AFPRTUW H2 UPWAFT. +19 19
+>JakeBergmann: EEHP 4H .HEEP +26 74
+>MikeThelen: AILNNRT K1 INT.RNAL +66 85
+>JakeBergmann: AEINRTW L7 TAWNIER +77 151
+>MikeThelen: AEHILRX K10 AX +38 123
+>JakeBergmann: MUV E8 .VUM +18 169
+>MikeThelen: AEHIILR F10 HAIL +32 155
+>JakeBergmann: GV 10J V..G +16 185
+>MikeThelen: EEIIRSY 8K ..IRY +24 179
+#note 3F YIPE keeping EIRS.
+>JakeBergmann: ADZ D11 ADZ +31 216
+>MikeThelen: EEEGIRS 14B GREES +40 219
+#note 13A GEEZ is ~1pp better.
+>JakeBergmann: FO 13K F.O +12 228
+>MikeThelen: CEINOOT 1I CO.TION +30 249
+>JakeBergmann: OY 2N YO +22 250
+>MikeThelen: BDEEIIS 15A DIES +39 288
+>JakeBergmann: CEINTU 5C TUNIC.E +23 273
+>MikeThelen: BDEIIQT 6B QI +33 321
+>JakeBergmann: ??AEGLR O5 GRE.LAgs +60 333
+>MikeThelen: ABDEIOT 13C O.A.ID +42 363
+>JakeBergmann: ADEMN H10 MAD.EN +36 369
+>MikeThelen: BEEORTU 3D TROU. +8 371
+#note I thought for about 10 minutes about how best to block BOLUS and BUS and somehow score enough to win. There isn't a way to win here, but TROUP is the best play.
+>JakeBergmann: BLOS I11 BOS +31 400
+>MikeThelen: BEE 2B BEE +12 383
+>MikeThelen: (L) +2 385

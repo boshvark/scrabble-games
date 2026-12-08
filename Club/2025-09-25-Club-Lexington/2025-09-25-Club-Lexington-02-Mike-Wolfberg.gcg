@@ -1,0 +1,52 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68d973598136f383a4000003
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeWolfberg Mike Wolfberg
+#player2 MikeThelen Mike Thelen
+>MikeWolfberg: EGNTW 8G WENT +14 14
+>MikeThelen: AEINNOP 7H POIN +16 16
+>MikeWolfberg: DEZ 6J ZED +67 81
+>MikeThelen: ABEEGNX 5K BEG +25 41
+>MikeWolfberg: AF 4L FA +27 108
+>MikeThelen: AENNUXY H7 ..NNY +10 51
+#note I saw EAUX, knew Macondo would love it, knew that I hated it. I'm not that desperate yet. Macondo does love EAUX, but likes M3 NAGA best.
+>MikeWolfberg: EGV N2 VEG +21 129
+>MikeThelen: ACEJTUX 3M J.U +42 93
+>MikeWolfberg: S 6J ...S +26 155
+>MikeThelen: ACDENTX 11E DEX. +30 123
+>MikeWolfberg: HO 10F HO. +36 191
+>MikeThelen: AACNOTU 12A TOUCAN +27 150
+>MikeWolfberg: ERTW B10 WR.TE +32 223
+>MikeThelen: AEELMOT A12 .AME +24 174
+>MikeWolfberg: AIIL A7 ILIA +17 240
+>MikeThelen: ?ELOOST 13F tOOTLES +64 238
+#note Missing STOOLiE or STOOLEd for 5 more.
+>MikeWolfberg: IQ L11 QI. +24 264
+>MikeThelen: CHMNRST H13 .CH +24 262
+>MikeWolfberg: AIKY 10F ...KY +23 287
+>MikeWolfberg: AIKY -- -23 264
+>MikeThelen: BGMNRST 12K B.NG +11 273
+>MikeWolfberg: AIKY M9 KAI. +24 288
+#note This was misscored as 25 instead of 24.
+>MikeWolfberg:  (challenge) +1 289
+#note +1 adjustment for scoring error on M9 KAI. (scored as 25 instead of 24).
+>MikeThelen: IMORSTT N7 TRIM +28 301
+#note This was misscored as 27 instead of 28.
+>MikeWolfberg: DRSY B4 DRYS +18 307
+>MikeThelen: EIOPRST 4B .IOPTRES +74 375
+#note Missing O9 RIPOSTE for 101.
+>MikeWolfberg: AER O8 ERA +27 334
+>MikeThelen: AAIILUU E4 .AUA +12 387
+>MikeWolfberg: ?AEELOR 15E EAR.OLEs +60 394
+#note Despite the bingo, I got lucky the V was the last tile in the bag.
+>MikeThelen: DFIILOU H1 FIL.D +27 414
+>MikeWolfberg: V - +0 394
+>MikeThelen: IOU O12 OI +12 426
+>MikeWolfberg: V - +0 394
+>MikeThelen: U F3 U. +2 428
+>MikeThelen: (V) +8 436
+>MikeThelen:  (time) -1 435
+#note -1 adjustment for scoring error on N7 TRIM (scored as 27 instead of 28).

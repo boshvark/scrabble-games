@@ -1,0 +1,32 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 683be2f5afad59edde000008
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JeffreyNelson Jeffrey Nelson
+>MikeThelen: ABFSWXY 8G WAXY +34 34
+>JeffreyNelson: DEEIN 7E DIENE +26 26
+>MikeThelen: AABFOST 6E OAF +24 58
+>JeffreyNelson: EGIPR 8A GRIPE +37 63
+>MikeThelen: ABEOSTU B1 SABOTEU. +74 132
+>JeffreyNelson: GJS 4A J.GS +40 103
+>MikeThelen: HIILLNY 1B .HINILY +42 174
+>JeffreyNelson: EZ J8 .EZ +35 138
+>MikeThelen: AKLLRSS K9 LARK +29 203
+>JeffreyNelson: AMPR L7 RAMP +28 166
+>MikeThelen: EHILSSU D8 .LUSHIES +78 281
+#note I couldn't remember for sure whether SLUSHIE was good. I kinda thought it was a new one (it is). But I was very sure PLUSHIES was a new one, and might even get a challenge.
+>JeffreyNelson: NQRU 14B QU.RN +32 198
+>MikeThelen: ACEIINO 15F AEONIC +26 307
+>JeffreyNelson: ?ABEMOV M1 MOVABlE +81 279
+>MikeThelen: ?EIORTT K1 TORTIlE +65 372
+>JeffreyNelson: NU 1M .UN +15 294
+>MikeThelen: AADIORT 12G TROI.A +22 394
+>JeffreyNelson: INV 15A VIN. +34 328
+>MikeThelen: ACDDEFW 4I FA.W. +22 416
+>JeffreyNelson: DEELOOT 2F DOE +22 350
+>MikeThelen: CDDEGT 10A DED.CT +14 430
+>JeffreyNelson: ELOT 13L TOLE +10 360
+>JeffreyNelson: (G) +4 364

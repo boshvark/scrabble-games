@@ -1,0 +1,41 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6898d4f4afad59092b000006
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MarkGarrod Mark Garrod
+#player2 MikeThelen Mike Thelen
+>MarkGarrod: ARV 8G VAR +12 12
+>MikeThelen: AEGOOTY J6 GOATY +28 28
+>MarkGarrod: ?ADNORS K1 SADiRON +69 81
+>MikeThelen: EILNORS 1E IRONLE.S +77 105
+>MarkGarrod: DKR 4J D.RK +16 97
+>MikeThelen: AACELNW 2I AW. +29 134
+>MarkGarrod: LUU H6 LU.U +4 101
+>MikeThelen: AACELMN M2 AC. +18 152
+>MarkGarrod: HIP 3G HIP +23 124
+>MikeThelen: AEILMNQ 4F QI +16 168
+>MarkGarrod: AIN 5E AIN +23 147
+>MikeThelen: AEELMNT L6 TELEMAN +77 245
+>MarkGarrod: BW 11K W.B +16 163
+>MikeThelen: AEFIJPY 6B JAPE +31 276
+>MarkGarrod: EI 8L .EI +3 166
+#note Uh oh. One blank and two esses unseen, maybe I'm not getting any of them.
+>MikeThelen: EFHIRTY N6 FR.TH +27 303
+#note Hoping this gunks it up enough.
+>MarkGarrod: ?EILRST D5 S.LITtER +74 240
+>MikeThelen: EEGIOXY E10 OXEYE +51 354
+>MarkGarrod: GNU M11 .UNG +16 256
+>MikeThelen: BGIOTUZ 8A ZIT. +39 393
+>MarkGarrod: ADEINOS 15H ANODISE +85 341
+#note OMG with a D still out, I think I lose if I allow a big play there.
+>MikeThelen: BCEGMOU 14M .OB +16 409
+#note I was also looking at F12 GEM, but didn't like the expected return on the hope that he doesn't have the D.
+>MarkGarrod: EFIOOTV C11 VETO +30 371
+>MikeThelen: CDEEGMU 14H MUG +23 432
+#note Interesting, this play didn't show up in Macondo's top 15 but it sims best. I didn't see a good way to block the out-play of FOIN while also stopping the 31-point OF at F13.
+>MarkGarrod: FIO F13 OF +31 402
+>MikeThelen: CDEE O3 CEDE +13 445
+#note Okay well, maybe MUG sims best if I actually see my best CEDE out at B12.
+>MikeThelen: (I) +2 447

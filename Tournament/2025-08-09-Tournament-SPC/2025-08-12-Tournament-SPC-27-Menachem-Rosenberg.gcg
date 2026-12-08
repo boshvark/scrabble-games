@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689be3b0afad59092b00001c
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MenachemRosenberg Menachem Rosenberg
+#player2 MikeThelen Mike Thelen
+>MenachemRosenberg: ?AHORTU 8D AUTHORs +70 70
+>MikeThelen: ?IINRUX D8 .UXIN +24 24
+>MenachemRosenberg: DELLN 11C N.LLED +14 84
+>MikeThelen: ?AIIRTU J2 TIRAmI.U +58 82
+>MenachemRosenberg: AENNO C9 NO.ANE +28 112
+>MikeThelen: AMPSTVW 15A WASP +43 125
+>MenachemRosenberg: ADEFLOT 3G FOL.ATED +84 196
+>MikeThelen: EGIMTVY 4D MITEY +42 167
+#note I was pretty sure it's MITY and MOTEY, but 19 extra points was hard to pass up for a word that might be good or at least stay on the board. Sadly it did neither.
+>MikeThelen: EGIMTVY -- -42 125
+>MenachemRosenberg: FIOST 4H FO.TIS +45 241
+#note Really nice find.
+>MikeThelen: EGIMTVY 2D GYVE +24 149
+>MenachemRosenberg: DIK 1G KID +34 275
+>MikeThelen: EIMNSST 10G MISSENT +77 226
+>MenachemRosenberg: DOPR K9 P.DRO +20 295
+>MikeThelen: BEHIOOR M7 BOO.HIER +84 310
+#note One of the worst plays of the tournament for me. I truly could not decide whether I had previously seen and noted this word because it is so stupid, or whether I was making it up. I have decided to trust my instincts, but they failed me this time. I suspect that I may have been thinking of times when I previously thought of BOOTHER* when solving for THEORBO.
+>MikeThelen: BEHIOOR -- -84 226
+>MenachemRosenberg: GIJ 13J G.JI +24 319
+>MikeThelen: BEHIOOR K2 O..H +26 252
+>MenachemRosenberg: BCER E1 C.BER +24 343
+>MikeThelen: ABEIORY 4A BARY. +26 278
+>MenachemRosenberg: EEILNUZ A2 NE.ULIZE +107 450
+>MikeThelen: ACEEIOO 9F OE +15 293
+>MenachemRosenberg: AGM B12 GAM. +28 478
+>MikeThelen: ACEEIOR M10 .OR.I +5 298
+>MenachemRosenberg: AEQTVW 2M TAV +21 499
+>MikeThelen: ACEE C3 A.C +10 308
+>MenachemRosenberg: EQW B1 WE +14 513
+>MikeThelen: EE J13 .EE +6 314
+#note We were both super low on time for this endgame.
+>MikeThelen: (Q) +20 334
+>MenachemRosenberg:  (time) -10 503

@@ -1,0 +1,46 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689b7650afad59092b000018
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MarkMilan Mark Milan
+#player2 MikeThelen Mike Thelen
+>MarkMilan: DEIKNPR 8H PRINKED +88 88
+>MikeThelen: GIILLOS - +0 0
+#note #unsuccessful-challenge
+#note I thought it was just a noun. I'm pretty sure I was thinking of BRANK. I may have made this exact mistake before.
+>MarkMilan: EY 7M YE +21 109
+>MikeThelen: GIILLOS K4 OILI.G +14 14
+>MarkMilan: ?ADEISS O1 DAiSIES +80 189
+>MikeThelen: AEELNST 3E LEANEST +67 81
+>MarkMilan: CEITV D3 CIVET +30 219
+>MikeThelen: ?GINOVW C7 aVOWING +79 160
+>MarkMilan: AEIMQU B11 QUAI +42 261
+>MikeThelen: ABNNORU A12 BRAN +41 201
+#note Sadly NONURBAN was blocked.
+>MarkMilan: EEMZ B4 MEZE +37 298
+>MikeThelen: CFNOORU A7 FOUR +27 228
+>MarkMilan: AEFT A1 FATE +29 327
+>MikeThelen: CEMNOTT 4I MO.T +18 246
+>MarkMilan: OUY N2 YOU +25 352
+>MikeThelen: ACDEHNT I7 T.ANCHED +67 313
+#note I didn't really like it, but I thought it had a chance of staying, and boy did I have to make something happen. Also this was misscored as 66 instead of 67.
+>MarkMilan: AX 6M AX. +59 411
+#note Yep, I had been leaving this open all game, hoping I could hit a bingo and then AXE. Nope, too slow.
+>MikeThelen: BEGIJOU H1 JU. +30 343
+>MarkMilan: ALP H13 PAL +22 433
+>MikeThelen: BEEGIOR D12 GIBE +35 378
+>MarkMilan: H F2 H. +13 446
+>MikeThelen: ADELORW 6D .W +5 383
+#note Apparently every play is 0% to win at this point, but I didn't know that.
+>MarkMilan: INORRST 11E TORI. +14 460
+#note This was misscored as 18 instead of 14.
+>MarkMilan:  (challenge) +4 464
+#note +4 adjustment for scoring error on 11E TORI. (scored as 18 instead of 14).
+>MikeThelen: ADELOOR 5D .ALOR +26 409
+#note 5A DELVER, that's cool.
+>MarkMilan: NRS F10 S.RN +6 470
+>MarkMilan: (DEO) +8 478
+>MikeThelen:  (time) -1 408
+#note -1 adjustment for scoring error on I7 T.ANCHED (scored as 66 instead of 67).

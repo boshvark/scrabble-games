@@ -1,0 +1,38 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689b7912afad59092b000019
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 EvanChester Evan Chester
+#player2 MikeThelen Mike Thelen
+>EvanChester: ADGLLOP H7 GALLOP +24 24
+>MikeThelen: AFRRTUW 11H .UTWAR +18 18
+#note FURROW.
+>EvanChester: ADEIOUW 12K OWE +29 53
+>MikeThelen: CCFNPRR 8F FR.NC +10 28
+>EvanChester: ADILNOT J1 DALTONI. +65 118
+>MikeThelen: ACHMPRX 5H CH.MP +28 56
+#note CAMPHOR 64. Oops.
+>EvanChester: DEENNSZ 13J ZENS +44 162
+>MikeThelen: AABERUX 1F AUBA.E +27 83
+#note REDUX 63. OMG.
+>EvanChester: ??DEENS M3 rESiNED +83 245
+#note RESINED is fine, but .... ENFRANCHISED for 101! Wow.
+>MikeThelen: EFKRRUX 8L K.RF +48 131
+>EvanChester: MOOOQTU F6 MO.O +15 260
+>MikeThelen: AEGIRUX 2E AX +50 181
+>EvanChester: EEOQTUY D2 TOQUE +38 298
+>MikeThelen: EGIILRU O4 UGLI.IER +63 244
+>EvanChester: DDEETVY 3C T.YED +37 335
+>MikeThelen: BEINOOR E2 ..IN +29 273
+>EvanChester: DEEJTVY E9 JETE +31 366
+>MikeThelen: BEIOORS D12 BIO +18 291
+>EvanChester: ADGIIVY 15B VIGIA +20 386
+>MikeThelen: AEIORSV J13 .A +13 304
+#note L4 OP apparently has a 4% winning chance, with ZA at <1%. I basically had to draw ... maybe VISORED and hope he has exactly the wrong tiles to not be able to block.
+>EvanChester: DHIRSTY 15J SHIRTY +51 437
+>MikeThelen: AEIORSV C8 VIREOS +29 333
+#note I didn't calculate VIREOS vs GALLOPERS, but GALLOPERS is better by a few points. I should have done the math.
+>EvanChester: DEN B10 END +19 456
+>EvanChester: (A) +2 458

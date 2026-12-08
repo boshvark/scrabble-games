@@ -1,0 +1,36 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 68994582afad59092b00000c
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 MenachemRosenberg Menachem Rosenberg
+>MikeThelen: GLLNOSU 8G GULL +10 10
+>MenachemRosenberg: IIIII -IIIII +0 0
+>MikeThelen: BFLNOSV H6 FL.B +9 19
+>MenachemRosenberg: CIOW J6 WI.CO +20 20
+>MikeThelen: DNNOSSV K5 NODS +24 43
+>MenachemRosenberg: AEGY K10 YAGE +21 41
+>MikeThelen: ?INORSV 12D ViSORIN. +74 117
+>MenachemRosenberg: AINOV - +0 41
+#note #unsuccessful-challenge
+>MikeThelen: AGKNNPS E7 SPANK.NG +78 195
+>MenachemRosenberg: AINOV L2 AVION +24 65
+>MikeThelen: ?EIMOTT M4 TOTEMIc +72 267
+>MenachemRosenberg: IITY 10A TIYI. +10 75
+>MikeThelen: AEEEQRW A7 WEE. +21 288
+#note QAT totally plays there. Why
+>MenachemRosenberg: UX 8M .UX +36 111
+>MikeThelen: AAEMQRU 2J QU.RE +68 356
+>MenachemRosenberg: AEP H12 .EAP +18 129
+>MikeThelen: AAAEJMU 14B AJU.A +30 386
+>MenachemRosenberg: EHORRST B2 SHORTER +81 210
+>MikeThelen: AEFMOTT A1 FOAM +50 436
+>MenachemRosenberg: CEI C3 ICE +31 241
+>MikeThelen: ADENOTT I11 T.DE +14 450
+>MenachemRosenberg: DEIR 14K RIDE +19 260
+>MikeThelen: AADNORT 15L NADA +27 477
+>MenachemRosenberg: BEEHILZ G3 BIZE +23 283
+>MikeThelen: ORT 15B ROT +18 495
+>MikeThelen: (EHL) +12 507

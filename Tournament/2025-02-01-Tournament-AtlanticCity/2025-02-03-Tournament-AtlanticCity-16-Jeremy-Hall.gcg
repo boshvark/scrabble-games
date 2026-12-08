@@ -1,0 +1,41 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67df9de4d4abd09c2a000018
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 JeremyHall Jeremy Hall
+#player2 MikeThelen Mike Thelen
+>JeremyHall: AILOV 8D VOILA +24 24
+>MikeThelen: EEFKNUY 7H FUNKY +21 21
+>JeremyHall: AEGU 8L AGUE +24 48
+>MikeThelen: ?CEEETT K5 EE. +14 35
+>JeremyHall: EGNNORT 5E ROENTG.N +68 116
+>MikeThelen: ?CEIRTT E7 C.TTIERs +68 103
+>JeremyHall: ALNSW 4K LAWNS +30 146
+>MikeThelen: ADDLNOR O1 ODD. +18 121
+#note G8 LANDLORD.
+>JeremyHall: ABIT D12 BAIT +25 171
+>MikeThelen: AAHLNOR 15A HAL. +21 142
+>JeremyHall: FO 14A OF +25 196
+>MikeThelen: AEMNNOR 10E .ENORMAN +68 210
+>JeremyHall: AX 11J AX +40 236
+>MikeThelen: CEHIIPU 2K CUPI. +20 230
+>JeremyHall: EIRS 12J REIS +23 259
+>MikeThelen: DEHIPRW N6 WH.P +20 250
+#note 13C H(AR)DWIRE.
+>JeremyHall: GISV 13H VIGS +27 286
+>MikeThelen: DDEIRUZ H1 DIZE. +48 298
+#note I misscored this as 45 instead of 48.
+>JeremyHall: BOY C11 BOY +33 319
+>MikeThelen: DEIQRTU 2F QU.T +33 331
+#note 4A QUIRED. I'm not even looking at the board.
+>JeremyHall: AJR B10 JAR +36 355
+>MikeThelen: DEEIIOR F2 .I +11 342
+#note VIE was a nonstarter for me because it empties the bag and he obviously has great tiles for an out-bingo.
+>JeremyHall: ?AELMST O7 M.ALiEST +71 426
+>MikeThelen: DEEEIOR H12 O.ER +24 366
+>JeremyHall: O M2 .O. +16 442
+>JeremyHall: (DEEI) +10 452
+>MikeThelen:  (time) -3 363
+#note -3 adjustment for scoring error on H1 DIZE. (scored as 45 instead of 48).

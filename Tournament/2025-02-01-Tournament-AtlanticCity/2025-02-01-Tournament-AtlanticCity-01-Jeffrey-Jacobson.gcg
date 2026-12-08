@@ -1,0 +1,50 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67a79e35d4abd00bc7000001
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JeffreyJacobson Jeffrey Jacobson
+>MikeThelen: ?DFIMNR 8G FIND +16 16
+>JeffreyJacobson: ELOVW 7D VOWEL +20 20
+>MikeThelen: ?AHMRRZ E3 MAHZ.R +40 56
+>JeffreyJacobson: BMO D2 MOB +26 46
+>MikeThelen: ?ADLLRU J2 DULLAR.s +65 121
+>JeffreyJacobson: ARW C3 RAW +27 73
+>MikeThelen: GHIKRUY 4H HU.KY +38 159
+>JeffreyJacobson: AANTV B5 AVANT +21 94
+>MikeThelen: ?EGIRRS 2G GIR.lERS +68 227
+#note Somehow I misscored this as 72 instead of 68, so I had recorded a score of 231 instead of 227.
+>MikeThelen:  (challenge) +4 231
+#note +4 adjustment for scoring error on 2G GIR.lERS (scored as 72 instead of 68).
+>JeffreyJacobson: AANQT A1 QANAT +51 145
+>MikeThelen: EIOOOPR 1L POOR +38 269
+>JeffreyJacobson: PTY H1 P.T.Y +39 184
+>MikeThelen: EEIIIOS A8 OI +14 283
+>JeffreyJacobson: BO K4 .OB +26 210
+>MikeThelen: EEIIINS B1 IN +19 302
+>JeffreyJacobson: DE 6E .ED +29 239
+>MikeThelen: AEEIILS 9E SEI +34 336
+>JeffreyJacobson: J 6I J.. +12 251
+>MikeThelen: ADEILNO 3M AE +13 349
+#note I did not see NONIDEAL, but even if I had, I don't know if I would have played it. Macondo gives AE 97% winning chances with 98% for NONIDEAL.
+>JeffreyJacobson: S 1A ..S +12 263
+>MikeThelen: DEILNOT 6I ...OT +14 363
+>JeffreyJacobson: X F9 .X +25 288
+>MikeThelen: DEEIILN 7L DE +10 373
+#note Saw TIDELINE but wasn't sure of it. Which is kinda bad, top 1000 or so.
+>JeffreyJacobson: AO 1G A.O +10 298
+>MikeThelen: CEGIILN G1 ..E +8 381
+#note CIG for 23 is best.
+>JeffreyJacobson: EEINSTU N7 ENSUITE +63 361
+>MikeThelen: CEGIILN 13J CLIN. +14 395
+>JeffreyJacobson: EEFGITU O5 GITE +26 387
+>MikeThelen: CEGI 12L GI.E +20 415
+#note Oops, missed GENIC to go out. I was super low on time.
+>JeffreyJacobson: EFU H7 ..FE +14 401
+>MikeThelen: C - +0 415
+#note Missed my spot for CAPO. Again, super low on time.
+>JeffreyJacobson: U 9M U. +3 404
+>JeffreyJacobson: (C) +6 410
+#note Final score 415-410, but if we had recounted, I actually won by 1 point, 411-410.

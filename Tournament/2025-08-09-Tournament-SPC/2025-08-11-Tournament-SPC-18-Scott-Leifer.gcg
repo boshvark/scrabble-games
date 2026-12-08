@@ -1,0 +1,47 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689a8bb9afad59092b000011
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 ScottLeifer Scott Leifer
+>MikeThelen: ACDNNSZ 8F ADZ +26 26
+>ScottLeifer: AAEQUX 9B AQUAE +26 26
+>MikeThelen: CIINNST 10B TIN +22 48
+>ScottLeifer: ETTX I7 TEXT +34 60
+>MikeThelen: CFGINRS D8 F..GIC +32 80
+>ScottLeifer: DIU J8 DUI +35 95
+>MikeThelen: AHNORRS 13B AR.H +18 98
+#note Thought about ARCHON and I guess I should have played it, the X is gone.
+>ScottLeifer: HOO 7E OHO +17 112
+>MikeThelen: BELNORS A13 LOB +25 123
+#note BELON. Also this was misscored as 24 instead of 25.
+>ScottLeifer: AAAAA -AAAAA +0 112
+>MikeThelen: EINORRS 14E IRONERS +66 189
+>ScottLeifer: EETV H11 EVE.T +36 148
+>MikeThelen: AENOPSU 8A UP +17 206
+>ScottLeifer: MW 13G M.W +31 179
+>MikeThelen: ?AENOSY B13 .YE +26 232
+>ScottLeifer: ?AENPTT 6A PATENTs +76 255
+>MikeThelen: ?AENORS 12H .ERONAlS +78 310
+>ScottLeifer: GGIR O8 GRIG. +21 276
+>MikeThelen: DEEILNO 15K OLDIE +23 333
+>ScottLeifer: KOW 11K WOK +38 314
+>MikeThelen: BEIIMNN 13M BI +27 360
+>ScottLeifer: CELY D2 LYCE. +20 334
+>MikeThelen: AEILMNN C1 NAM +26 386
+>ScottLeifer: OV 2A OV.. +14 348
+>MikeThelen: EFIILNS A1 F.IL +24 410
+#note I had been worried about CAROUSED, but when the O came down, I didn't see any other available bingos for him.
+>ScottLeifer: AADEJSU 11D .ADJ. +28 376
+>ScottLeifer: AADEJSU -- -28 348
+#note I had just had a conversation about this exact word at the previous tournament, or else I may not have thought to challenge it.
+>MikeThelen: EINRS 15E NER.S +25 435
+#note This was misscored as 24 instead of 25.
+#note Lost a bit of spread here because I *thought* INERTS was good, but I didn't try it. I should have. What was there to lose?
+>ScottLeifer: AADEJSU 9L AJA. +19 367
+>MikeThelen: I 11D .I +6 441
+>MikeThelen: (DESU) +10 451
+>MikeThelen:  (time) -2 449
+#note -2 adjustment for scoring error on A13 LOB (scored as 24 instead of 25); 15E NER.S (scored as 24 instead of 25).

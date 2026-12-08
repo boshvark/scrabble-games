@@ -1,0 +1,39 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 697eddd743272733e8000007
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 SethLipkin Seth Lipkin
+>MikeThelen: DEIIKNQ 8G QI +22 22
+>SethLipkin: AT G8 .AT +13 13
+>MikeThelen: DEIKNRU 10G .URK +18 40
+>SethLipkin: ADEEMNR 11H MEANDER +82 95
+>MikeThelen: DEIIINR L9 IN.RI +12 52
+>SethLipkin: OT 12J TO. +12 107
+>MikeThelen: DEEINSU -EU +0 52
+>SethLipkin: AEIRSTY 9F Y. +5 112
+>MikeThelen: ADDEINS O5 DANDIES +88 140
+>SethLipkin: AEGIRST M3 TRIAGES +75 187
+>MikeThelen: AIOOTUV 4H VIATO. +26 166
+>SethLipkin: LLLOOPX 12C LOLLOP +32 219
+>MikeThelen: HNORUUW N6 HUN +36 202
+>SethLipkin: AACINOX 13C AXION +46 265
+>MikeThelen: EORUVWW 14F WOVE +35 237
+>SethLipkin: AACGJNS K2 CA.JANGS +89 354
+>MikeThelen: BCERTUW H1 CUR.E +30 267
+>SethLipkin: ?EEFLUZ N10 F.EEZe +63 417
+>MikeThelen: BBISTTW 15M W.B +21 288
+>SethLipkin: AEEFLMU 15A FEMALE +43 460
+>MikeThelen: BDGISTT 13K B.T. +17 305
+#note I saw two Es, an I, and a blank out. If I get two of them (except two Es), I'll hit DIGESTIF.
+>SethLipkin: EHIOOPU 5G O. +2 462
+>MikeThelen: ?DEGIST A8 DiGESTI. +89 394
+#note Well, I hit it :)
+>SethLipkin: EHIOPUY F2 OUPHE +20 482
+>MikeThelen: R H1 .....R +11 405
+>MikeThelen: R -- -11 394
+#note Oopsie
+>SethLipkin: IY 4D YI. +16 498
+>SethLipkin: (R) +2 500

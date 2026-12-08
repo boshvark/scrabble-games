@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6897f26cafad5906e2000002
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 SteveAnstandig Steve Anstandig
+#player2 MikeThelen Mike Thelen
+>SteveAnstandig: II -II +0 0
+#note I don't recall exactly how many tiles were exchanged, but I think it was 2.
+>MikeThelen: GIJLLNT 8G JILL +22 22
+>SteveAnstandig: AENRSTV K2 TAVERNS +82 82
+>MikeThelen: AGINNOT 3H AGN.TION +72 94
+>SteveAnstandig: ETV O1 VE.T +24 106
+>MikeThelen: CEMOOUX H1 CO.X +63 157
+>SteveAnstandig: BTU N2 B.UT +22 128
+>MikeThelen: EEEMOUU 6I EU.O +6 163
+#note Almost any exchange sims better, particularly keeping EM.
+>SteveAnstandig: PR H7 R.P +5 133
+>MikeThelen: EEEEIMU 10F EMEU +14 177
+>SteveAnstandig: DEELR 11D ELDER +26 159
+>MikeThelen: AEEEGIW 4J E.E +18 195
+#note I always forget about EEW and EEEW.
+>SteveAnstandig: KLRRU D7 LURK.R +22 181
+>MikeThelen: ACEGGIW E4 GIGA +14 209
+#note WAG and WELDER. Gotta see those hooks.
+>SteveAnstandig: ?AABEIN D3 BAA +18 199
+>MikeThelen: CEEOSTW F5 TOW +22 231
+>SteveAnstandig: FI C6 IF +23 222
+#note This feels like it could be a Q setup and I'm a little wary of TRANQ.
+>MikeThelen: CEENNSS 13D SEC +16 247
+>SteveAnstandig: ?INQ B3 cINQ +63 285
+>MikeThelen: AEIINNS M5 ASININE +66 313
+>SteveAnstandig: ADHR L9 HARD +25 310
+>MikeThelen: AFHOTYY 13J HOYA +32 345
+>SteveAnstandig: IM 8M .IM +15 325
+>MikeThelen: ?FOPSTY N10 YePS +43 388
+>SteveAnstandig: ADDEIOZ 2F ZO. +32 357
+>MikeThelen: FOOTW K11 FO. +27 415
+>SteveAnstandig: ADDEI 14H DEAD +23 380
+>MikeThelen: OTW 15H OWT +38 453
+>MikeThelen: (I) +2 455

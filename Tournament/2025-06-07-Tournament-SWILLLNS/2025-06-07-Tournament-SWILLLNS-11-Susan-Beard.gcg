@@ -1,0 +1,42 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6859f82eafad59bfd2000005
+#lexicon WOW24
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 SusanBeard Susan Beard
+>MikeThelen: ?EINOQR 8G QI +22 22
+>SusanBeard: FOO 9H FOO +12 12
+>MikeThelen: ?EGMNOR K3 MONGERs +74 96
+>SusanBeard: AD L3 AD +16 28
+>MikeThelen: GILNORT J7 RO.TLING +69 165
+>SusanBeard: ARY M3 YAR +32 60
+>MikeThelen: EIKNTUU 11G NUT.IKE +22 187
+>SusanBeard: AELSSST 15D TASSLES +84 144
+>SusanBeard: AELSSST -- -84 60
+#note I challenged both TASSLES and ROOTLINGS.
+>MikeThelen: ADEHIUW 13I U.HID +20 207
+#note For some reason, I was sure this was good.
+>SusanBeard: AELSSST 12B TASSLES +71 131
+>SusanBeard: AELSSST -- -71 60
+#note The policy of challenging every word paid off.
+>MikeThelen: AEEIRUW -AEIUW +0 207
+>SusanBeard: AELSSST N1 TASSELS +84 144
+#note Whoops, I missed the spot for this correct spelling.
+>MikeThelen: AEEIPRV 1I PRIVA.E +48 255
+>SusanBeard: ENOX O7 OXEN +35 179
+>MikeThelen: AAEEIOW 2G AWEE +17 272
+>SusanBeard: DFILU 3C FLUID +27 206
+>MikeThelen: AADIMOO 2B MOA +17 289
+>SusanBeard: ABLT E2 T.BAL +20 226
+>MikeThelen: ABDIORS 1A BA +16 305
+#note 4D ABSORB is nice.
+>SusanBeard: ACEHINT 14C TEACHIN. +72 298
+>MikeThelen: DIIORRS 15A ROID +28 333
+>SusanBeard: EJTU 12D JUTE +24 322
+>MikeThelen: ?EIRSYZ N12 YEZ +40 373
+#note Other than the missed bingo StYLIZER (oops), this would be a good play if UNHIDE were a valid word.
+>SusanBeard: CEGNOVW 6D C.OVEN +13 335
+>MikeThelen: ?EIPRS A9 RaSPIE. +11 384
+>MikeThelen: (GW) +12 396

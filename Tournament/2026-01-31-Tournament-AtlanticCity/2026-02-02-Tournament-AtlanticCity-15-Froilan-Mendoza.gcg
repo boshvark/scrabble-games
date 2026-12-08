@@ -1,0 +1,49 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 6982479743272733e8000013
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 FroilanMendoza Froilan Mendoza
+>MikeThelen: EFORUUW -FOUUW +0 0
+>FroilanMendoza: DIV 8G VID +14 14
+>MikeThelen: ADEKRRS F7 DARK +27 27
+>FroilanMendoza: AHMT 7H MATH +18 32
+>MikeThelen: ERRSSUY L7 SURREYS +82 109
+>FroilanMendoza: AIN 8L .NAI +12 44
+>MikeThelen: AEEEIOU 10J OU.IE +9 118
+>FroilanMendoza: BEJOT E10 OBJET +34 78
+>MikeThelen: AEEFGIY 14A GAIE.Y +36 154
+>FroilanMendoza: NOZ 13B ZON. +43 121
+>MikeThelen: EFLNOQT 15F OFTEN +29 183
+>FroilanMendoza: DVW N7 W.V.D +12 133
+>MikeThelen: DELNQST H7 ..LDEN +10 193
+>FroilanMendoza: EGIN K3 NEIG. +18 151
+>MikeThelen: EIOPQST 15A OP +35 228
+#note QI for 33 immediately is better.
+>FroilanMendoza: ABELR O11 ABLER +33 184
+>MikeThelen: AEIOQST L2 QAT +30 258
+#note Just straight up missing the higher scoring Q spot for the second turn in a row.
+>FroilanMendoza: APX M3 PAX +37 221
+>MikeThelen: AEIILOS 12D A.I +26 284
+>FroilanMendoza: EHOU 13I HOU.E +24 245
+>MikeThelen: EILORST 14M LI. +8 292
+#note A12 LOGO. Totally missed the OZONE hook.
+>FroilanMendoza: ANW 14I AWN +36 281
+>MikeThelen: EEIORST 11G R.SIT. +18 310
+#note This play was so counterintuitive, burning the S and keeping 3 vowels. But it scores relatively well for this board, gets 4 shots at one of the two blanks, and the pool is extremely consonant heavy. Unfortunately, leaving 4 tiles in the bag makes it easy for Froilan to put me into a bad 'nim' position at the end, forcing me to choose between a bad bingo and avoiding emptying the bag... I strongly suspected he had at least one blank at this point, and I was hoping for him to bingo and then for me to bingo out. Macondo prefers N1 TIE or TOE by a couple of win % points (54 vs 51).
+>FroilanMendoza: FI 6I FI. +20 301
+>MikeThelen: ?CEELOR 12L .E +8 318
+#note This was by far the most interesting decision of the game. I saw three candidates.
+#note 1) Bingo with ELECTRo. I thought this was likely to lose to an out bingo, but Macondo says I win 75% of the time. It is the worst of the options I saw. I haven't yet done the analysis to determine which 2 in the bag lead to losses.
+#note 2) Block all bingos forever with E6 CEp. This puts me up by 24, but burns my blank. I'm not sure whether I will outrun since there are some 3- and 4-pointers unseen. But I do have RELOOK to ditch 4 from my final rack of 6.
+#note 3) Play off one tile. Hope for him to bingo (or miss a bingo), and plan to bingo out.
+#note I chose plan #3. Plan #2 sims near the top winning 7 of 8, along with E4 CERO. Plan #3 also wins 7 of 8, but only if I play off 9H LO/FADO, not 12L YE/EEL. But 12L YE wins 80%.
+>FroilanMendoza: ?CEMOST E1 COSTuME +73 374
+#note Apparently this wins 50%, and Macondo likes 11B TOMB better (5 of 8). The end of this game came down very nearly to a coin flip.
+>MikeThelen: ?CEGLOR 2A ECOL.GeR +78 396
+#note I hated this play but it was the only plausible word I could find. I don't have any bingos and there is no path to a win here.
+>MikeThelen: ?CEGLOR -- -78 318
+>FroilanMendoza: U 5M .U +9 383
+>FroilanMendoza: (?CEGLOR) +18 401

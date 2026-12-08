@@ -1,0 +1,41 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 67df9663d4abd09c2a000016
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MitchellBrook Mitchell Brook
+#player2 MikeThelen Mike Thelen
+>MitchellBrook: BOP 8G BOP +14 14
+>MikeThelen: EEFINOR 9F RIFE +24 24
+>MitchellBrook: EEGNRSV J2 VENGERS +79 93
+#note Oops, VENGERS#. I did not challenge.
+>MikeThelen: AEINOUW 1H UNAI +24 48
+>MitchellBrook: ?EIPSUZ 2B UPsIZES +126 219
+>MikeThelen: AEIIOUW 4I U.AI +8 56
+#note It's one of those double-UNAI games already.
+>MitchellBrook: AHO 3B HAO +26 245
+>MikeThelen: DEIMOTW 4D MOW +24 80
+>MitchellBrook: HMO 5E HOM +31 276
+>MikeThelen: DDEEIRT 6H RE.DITED +62 142
+>MitchellBrook: ADENRTT N2 RATT.NED +68 344
+>MikeThelen: ?AGKOOT 6C GOOK +45 187
+>MitchellBrook: AOT O6 .ATO +26 370
+>MikeThelen: ?ALRRTY M8 TARRiLY +78 265
+#note Plausible but I wasn't sure of it, and it's no good. I had to do something and I thought it was unlikely to be challenged in any case.
+>MitchellBrook: FUY 11K FU.Y +20 390
+>MikeThelen: AEEEJLV O1 JEE +34 299
+>MitchellBrook: OW M2 OW +25 415
+>MikeThelen: AEGILVX 10J XI +30 329
+>MitchellBrook: IQ 7B QI +16 431
+>MikeThelen: ABEGLNV 10E VEG +19 348
+>MitchellBrook: ACEINSS 13H SANIC.ES +61 492
+>MikeThelen: ABCLLNT I11 CL.N +6 354
+#note Blocking the outplay. I figured he would play using QI and I would get QIBLA. This isn't the best sequence but I was still happy to see it.
+>MitchellBrook: ADEILN 8A LINED +36 528
+#note We misscored this for 37 instead of 36.
+>MitchellBrook:  (challenge) +1 529
+#note +1 adjustment for scoring error on 8A LINED (scored as 37 instead of 36).
+>MikeThelen: ABLT B7 ..BLA +18 372
+>MitchellBrook: A 14I .A +8 537
+>MitchellBrook: (T) +2 539

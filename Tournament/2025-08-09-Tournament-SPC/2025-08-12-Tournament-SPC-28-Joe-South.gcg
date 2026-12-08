@@ -1,0 +1,37 @@
+#character-encoding UTF-8
+#description Created with Macondo
+#id org.macondo 689be69fafad59092b00001e
+#lexicon NWL23
+#game-type classic
+#tile-distribution English
+#player1 MikeThelen Mike Thelen
+#player2 JoeSouth Joe South
+>MikeThelen: EEGHJRU 8G JUG +22 22
+>JoeSouth: IIII -IIII +0 0
+>MikeThelen: EEHILRS H7 H.E +6 28
+#note SLEIGHER. Just a straight up miss.
+>JoeSouth: ?AESSTU J3 cUESTAS +70 70
+>MikeThelen: EILRRSU 3J .URL +6 34
+>JoeSouth: ABINR F6 BRAIN +28 98
+>MikeThelen: AEINRST 11F STAINER +72 106
+>JoeSouth: OVW L2 V.OW +20 118
+>MikeThelen: AEHKPTX L9 PH.EAK +30 136
+#note H11 APEAK or L10 PRETAX.
+>JoeSouth: AGIM H11 .MIGA +33 151
+>MikeThelen: EEILNTX 14A TELEXIN. +86 222
+>JoeSouth: BDEI 14J BI.ED +36 187
+>MikeThelen: AFNOORV 15A OF +26 248
+>JoeSouth: EGM 13K G.ME +28 215
+>MikeThelen: ANOPRTV N10 VAP.. +19 267
+>JoeSouth: DEE 10D DE.E +7 222
+>MikeThelen: LNORTTU D5 UNTOL. +8 275
+>JoeSouth: AAW C7 AWA +19 241
+>MikeThelen: ?DINORT E3 DINO +19 294
+#note DINITRO.
+>JoeSouth: AEFLORS B1 SAFROLE +77 318
+>MikeThelen: ?EIRTTZ A7 TIZ +40 334
+>JoeSouth: OY A1 OY +26 344
+>MikeThelen: ?CEINRT N1 CIsTERN +73 407
+>JoeSouth: CDIOOQR 7L CI.Q +16 360
+>MikeThelen: Y 13K ....Y +11 418
+>MikeThelen: (DOOR) +10 428
