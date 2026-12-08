@@ -31,29 +31,29 @@
 
 ## High-Level Summary
 
-MikeThelen played a competitive game decided by narrow margins, ultimately losing 393-386 in a closely contested match. Throughout the game, Mike executed 4 optimal plays but struggled with handling high-value power tiles and mid-game tempo, notably stumbling on unmanageable Q-racks and endgame transitions. Strategic oversights on turns 20 and 22 severely eroded win equity, offsetting solid tactical finds like the K1 PRI(G)GeRS bingo. Overall play reflected solid board vision tempered by occasional rack-management lapses under building pressure.
+Mike Thelen lost a close match 393-386 to John Hopkins, hampered by a high mistake index of 4.6 and eight total inaccuracies including three large errors. Engine metrics indicate an estimated performance level of 1600, reflecting persistent tactical lapses in rack management and tile balancing. Costly point losses on turns 2, 20, and 22 ultimately erased equity advantages and decided the outcome.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize board geometry and optimal bingo development over conservative scoring, as missed opportunities like CEMENTA on turn 2 force heavy equity deficits early.
-2. Manage awkward Q or power-tile combinations by utilizing early exchanges rather than dumping them for low scores or retaining unplayable leaves like DINOOQU.
-3. Maintain composure and structural awareness in pre-endgame and endgame phases, avoiding desperate point grabs that sacrifice crucial leaves or positional control.
+1. Prioritize high-scoring developmental lines over defensive underplays when opening the board; missing CEMENTA on turn 2 cost 33 points and a large equity swing.
+2. Manage awkward unplayable consonant-vowel clumps like DINOOQU by exercising the exchange option rather than dumping power tiles for minimal score.
+3. Track bag density and opponent holdings carefully in the pre-endgame phase to avoid leaving terminal defensive liabilities.
 
 ## Clock & Time-Trouble Review
 
-Mike managed clock time reasonably well through the early and middle phases, but severe time trouble in the endgame (dropping below 3:00 and hitting 30 seconds on turn 24) contributed to compounding pressure. Heavy clock consumption on complex turns like turn 16 and turn 24 highlights the need for streamlined candidate evaluation before entering deep time trouble.
+Clock management deteriorated severely in the final stretch, culminating in time trouble on turn 24 with only 30 seconds remaining. Heavy time expenditure across middle-game turns (such as 240 seconds on turn 16 and 203 seconds on turn 24) created severe time pressure.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 2 (`ACEEMNT` — Large (11.2%, -23.7 eq) | Clock: 23:00):** Played `E5 CEM(E)NTA` (44) vs. Optimal `7A CEMENTA` (77). Playing E5 CEM(E)NTA for 44 missed the massive 7A CEMENTA for 77, sacrificing 11.25% in win probability by failing to secure the full bingo and leaving an isolated E.
-- **Turn 4 (`EIIJOPT` — Medium (4.5%, -9.6 eq) | Clock: 20:00):** Played `D6 (D)O(W)IE` (17) vs. Optimal `I7 JOE` (29). D6 (D)O(W)IE for 17 scored poorly and degraded the rack, whereas I7 JOE for 29 was superior for tempo and scoring.
-- **Turn 6 (`BIJNPST` — Small (1.9%, -3.8 eq) | Clock: 20:00):** Played `C10 BINT` (21) vs. Optimal `I3 JIBS` (30). C10 BINT for 21 left an awkward JPS, whereas I3 JIBS for 30 offered better scoring and a tighter NPT leave.
-- **Turn 8 (`AIJPRSV` — Optimal | Clock: 18:00):** Played `1G JA(W)` (39) vs. Optimal `1G JA(W)` (39). Found the optimal 1G JA(W) for 39, perfectly utilizing the W hook while retaining an active IPRSV leave.
-- **Turn 10 (`AIIPRSV` — Optimal | Clock: 16:00):** Played `12A VI(N)A` (22) vs. Optimal `12A VI(N)A` (22). Executed the optimal 12A VI(N)A for 22, maintaining the IPRS leave safely in the middle phase.
-- **Turn 12 (`?GIPRRS` — Optimal | Clock: 15:00):** Played `K1 PRI(G)GeRS` (72) vs. Optimal `K1 PRI(G)GeRS` (72). Drove home a brilliant K1 PRI(G)GeRS bingo for 72 points, clearing the rack completely and swinging win equity back up.
-- **Turn 14 (`DEEEFIQ` — Small (0.4%, -0.4 eq)):** Played `3D FEE` (12) vs. Optimal `2K (R)EFED` (18). 3D FEE for 12 was a minor slip compared to the 2K (R)EFED optimal line for 18, keeping a slightly heavier EIQ configuration.
-- **Turn 16 (`ADEIOQX` — Medium (4.9%, -8.0 eq) | Clock: 11:00):** Played `K10 AX` (47) vs. Optimal `K10 AXED` (53). K10 AX for 47 left an unwieldy DEIOQ mixture, whereas K10 AXED for 53 would have capitalized on bag tiles and left a clean IOQ.
-- **Turn 18 (`DEIMOQT` — Small (0.8%, -1.2 eq) | Clock: 9:00):** Played `A1 TEM(P)O` (27) vs. Optimal `A4 (P)ODITE` (27). A1 TEM(P)O for 27 was a slight sub-optimal play compared to A4 (P)ODITE, leaving a trickier DIQ combination.
-- **Turn 20 (`DINOOQU` — Large (9.2%, -13.5 eq) | Clock: 6:00):** Played `11B Q(I)` (22) vs. Optimal `(exch OOQU)` (0). Dumping the Q for 22 points via 11B Q(I) was a massive error costing 9.16% win equity; exchanging OOQU was mandatory to fix the dead DINOOQU rack.
-- **Turn 22 (`DHINOOU` — Large (18.7%, -11.6 eq) | Clock: 3:53):** Played `B1 OHI(A)` (30) vs. Optimal `N1 (V)ODOU` (18). B1 OHI(A) for 30 ignored the superior positional play N1 (V)ODOU, severely tanking win equity in the late pre-endgame.
-- **Turn 24 (`DEENOSU` — Optimal | Clock: 0:30 (Time Trouble)):** Played `O4 DONEES` (35) vs. Optimal `O4 DONEES` (35). Executed the forced endgame play O4 DONEES for 35 efficiently under severe time pressure with only 30 seconds remaining on the clock.
+- **Turn 2 (`ACEEMNT` — Large (11.2%, -23.7 eq) | Clock: 23:00):** Played `E5 CEM(E)NTA` (44) vs. Optimal `7A CEMENTA` (77). Playing CEMENTA at 7A was the clear engine preference for 77 points, whereas CEMENTA at E5 sacrificed significant scoring and left a weak single-tile leave.
+- **Turn 4 (`EIIJOPT` — Medium (4.5%, -9.6 eq) | Clock: 20:00):** Played `D6 (D)O(W)IE` (17) vs. Optimal `I7 JOE` (29). DOWIE scored only 17 points; playing JOE at I7 was superior for both score and board connectivity.
+- **Turn 6 (`BIJNPST` — Small (1.9%, -3.8 eq) | Clock: 20:00):** Played `C10 BINT` (21) vs. Optimal `I3 JIBS` (30). BINT at C10 was a slight sub-optimal choice compared to JIBS at I3, giving up board access and scoring potential.
+- **Turn 8 (`AIJPRSV` — Optimal | Clock: 18:00):** Played `1G JA(W)` (39) vs. Optimal `1G JA(W)` (39). JAW at 1G was played correctly, securing optimal score and shape given the awkward IPRSV leave.
+- **Turn 10 (`AIIPRSV` — Optimal | Clock: 16:00):** Played `12A VI(N)A` (22) vs. Optimal `12A VI(N)A` (22). VINA at 12A correctly matched the engine top line, maintaining the IPRS leave without loss.
+- **Turn 12 (`?GIPRRS` — Optimal | Clock: 15:00):** Played `K1 PRI(G)GeRS` (72) vs. Optimal `K1 PRI(G)GeRS` (72). PRIGERS at K1 was played accurately to clear the rack completely for 72 points.
+- **Turn 14 (`DEEEFIQ` — Small (0.4%, -0.4 eq)):** Played `3D FEE` (12) vs. Optimal `2K (R)EFED` (18). FEE at 3D yielded a minor equity loss compared to the higher-scoring REFED option at 2K.
+- **Turn 16 (`ADEIOQX` — Medium (4.9%, -8.0 eq) | Clock: 11:00):** Played `K10 AX` (47) vs. Optimal `K10 AXED` (53). AX at K10 left an awkward heavy vowel-consonant mix; AXED was superior for both points and leave.
+- **Turn 18 (`DEIMOQT` — Small (0.8%, -1.2 eq) | Clock: 9:00):** Played `A1 TEM(P)O` (27) vs. Optimal `A4 (P)ODITE` (27). TEMPO at A1 was a minor inaccuracy compared to PODITE at A4, though evaluation differences were small.
+- **Turn 20 (`DINOOQU` — Large (9.2%, -13.5 eq) | Clock: 6:00):** Played `11B Q(I)` (22) vs. Optimal `(exch OOQU)` (0). Dumping Q with QI at 11B was a large error; exchanging OOQU to keep DIN was mandatory.
+- **Turn 22 (`DHINOOU` — Large (18.7%, -11.6 eq) | Clock: 3:53):** Played `B1 OHI(A)` (30) vs. Optimal `N1 (V)ODOU` (18). OHIA at B1 was a severe large mistake, whereas VODOU at N1 preserved better endgame equity.
+- **Turn 24 (`DEENOSU` — Optimal | Clock: 0:30 (Time Trouble)):** Played `O4 DONEES` (35) vs. Optimal `O4 DONEES` (35). DONEES at O4 was played correctly as the mandatory optimal move to close out the game under time pressure.
