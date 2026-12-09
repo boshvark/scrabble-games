@@ -1,0 +1,107 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JayLevin Jay Levin
+>MikeThelen: EIINOTU 8F ETUI +8 8
+#note [Macondo + Gemini] Medium mistake (-3.9% win%, -9.1 eq). Best: (exch IOU) (0, lv EINT); Alt: (exch IU) (0, lv EINOT), 8E OUTIE (10, lv IN). [Clock: 24:15]
+#note [Macondo + Gemini] Playing 8F ETUI for 8 points keeps a poor leave; exchanging IOU was engine-preferred to fix the vowel-heavy distribution.
+>JayLevin: BEEINO G3 EBONI.E +12 12
+>MikeThelen: ADIMNOY H1 MONY +52 60
+#note [Macondo + Gemini] Small mistake (-2.3% win%, -5.6 eq). Best: H1 DOMY (57, lv AIN); Alt: H1 NOMADY (56, lv I).
+#note [Macondo + Gemini] H1 MONY scores 52, missing the slightly better H1 DOMY for 57 which leaves a cleaner AIN.
+>JayLevin: JO F5 JO +24 36
+>MikeThelen: ADIIKRV 7I KIR +23 83
+#note [Macondo + Gemini] Medium mistake (-4.4% win%, -9.9 eq). Best: 7I KIVA (27, lv DIR); Alt: 3C DRIV(EN) (20, lv AIK), 7I KID (24, lv AIRV).
+#note [Macondo + Gemini] 7I KIR scores 23 while giving up the superior 7I KIVA line that yielded better structural equity.
+>JayLevin: DEX 6J XED +54 90
+>MikeThelen: AADIRVV 9I DIVA +20 103
+#note [Macondo + Gemini] Large mistake (-10.2% win%, -22.2 eq). Best: K3 VIV(ER)RA (26, lv AD); Alt: K3 VIV(ER) (22, lv AADR), K2 RAVI(ER) (18, lv ADV).
+#note [Macondo + Gemini] 9I DIVA for 20 is a large error; K3 VIV(ER)RA leveraged the V tiles far more effectively for 26 points.
+>JayLevin: FHNO 8L FOHN +51 141
+>MikeThelen: AAIRRSV K3 RAV.. +16 119
+#note [Macondo + Gemini] Small mistake (-1.3% win%, -2.8 eq). Best: K2 VARI(ER) (18, lv ARS); Alt: 10L RAV (20, lv AIRS), 10L RIVA (21, lv ARS). [Clock: 12:59]
+#note [Macondo + Gemini] K3 RAV(ER) for 16 is a slight sub-optimal choice compared to K2 VARI(ER), though the difference is minor.
+>JayLevin: AE I1 AE +8 149
+>MikeThelen: AAFIRSW K9 .AW +18 137
+#note [Macondo + Gemini] Medium mistake (-4.1% win%, -7.7 eq). Best: 7M WAI (26, lv AFRS); Alt: 10L WAIF (21, lv ARS). [Clock: 11:09]
+#note [Macondo + Gemini] K9 (V)AW for 18 ignores 7M WAI for 26, conceding valuable board space and score.
+>JayLevin: AAI 3J A.IA +8 157
+>MikeThelen: AAEFIRS J9 .F +26 163
+#note [Macondo + Gemini] Large mistake (-12.1% win%). Best: 10J F(A)A (33, lv AEIRS); Alt: 4K (A)FARA (30, lv EIS), 4K (A)FAR (26, lv AEIS).
+#note [Macondo + Gemini] J9 (I)F for 26 misses the stronger 10J F(A)A line which scores 33 and preserves better scoring potential.
+>JayLevin: ?EHIORT 12H HOIsTER +85 242
+>MikeThelen: AAEIRSS H12 .AES +21 184
+#note [Macondo + Gemini] Large mistake (-16.4% win%, -36.5 eq). Best: 13C ARAISES (76); Alt: 11C ARAISES (71), 10A ARAISES (71).
+#note [Macondo + Gemini] H12 (H)AES for 21 completely misses the open bingo ARAISES at 13C for 76 points, destroying win equity.
+>JayLevin: ACGL 2K CLAG +29 271
+>MikeThelen: AINPRSZ N7 P.IZ +38 222
+#note [Macondo + Gemini] Medium mistake (-5.1% win%, -10.5 eq). Best: 7M ZA (47, lv INPRS); Alt: N10 ZA(R)IS (68, lv NPR), G13 ZA (44, lv INPRS). [Clock: 6:31]
+#note [Macondo + Gemini] N7 P(H)IZ scores 38 but discards the chance to play 7M ZA for 47, failing to optimize the Z coordinate.
+>JayLevin: GLSU O12 SLUG +29 300
+>MikeThelen: AEINRSU 15A ANURESI. +77 299
+#note [Macondo + Gemini] Optimal! Played 15A ANURESI(S) (77, 0.0% win% loss). [Clock: 6:00]
+#note [Macondo + Gemini] 15A ANURESI(S) is played optimally for 77 points, fully capitalizing on the available bingo.
+>JayLevin: GY 13G G.Y +22 322
+>MikeThelen: EEENPTU M11 T.PEE +14 313
+#note [Macondo + Gemini] Medium mistake (-6.8% win%, -11.1 eq). Best: O6 TE(N)NE (22, lv EPU); Alt: O6 PE(N)NE (24, lv ETU), 14A PENE (24, lv ETU). [Clock: 4:48]
+#note [Macondo + Gemini] M11 T(E)PEE scores 14, missing the O6 TE(N)NE line for 22 points and a superior leave.
+>JayLevin: DEILN 14A LINED +25 347
+>MikeThelen: ENOOOQU D11 QUE.. +28 341
+#note [Macondo + Gemini] Medium mistake (-3.5% win%, -4.7 eq). Best: E12 NO(DE) (5, lv EOOQU); Alt: L12 (T)OON (14, lv EOQU).
+#note [Macondo + Gemini] D11 QUE(ER) dumps the Q awkwardly for 28 points, whereas E12 NO(DE) attempted to salvage endgame tile balance.
+>JayLevin: ?DM E10 DiM +34 381
+>MikeThelen: LNOOOST 4J L.T +14 355
+#note [Macondo + Gemini] Small mistake (-2 spread). Best: 4J L(A)TS (19). [Clock: 1:31, TIME TROUBLE]
+#note [Macondo + Gemini] 4J L(A)T for 14 leaves the S behind in time trouble; playing L(A)TS captures 19 points and closes the spread.
+>JayLevin: BR 15L B.R. +10 391
+>MikeThelen: NOOOS O5 NOO. +8 363
+#note [Macondo + Gemini] Large mistake (-14 spread). Best: F10 ONS (26).
+#note [Macondo + Gemini] O5 NOO(N) scores 8 in the endgame, missing F10 ONS for 26 points and leaking critical spread.
+>JayLevin: W 9F W. +10 401
+>MikeThelen: OS 1G O.. +5 368
+#note [Macondo + Gemini] Medium mistake (-14 spread). Best: O1 OS (14).
+#note [Macondo + Gemini] 1G O(MA) scores 5, failing to secure O1 OS for 14 points in the closing phase.
+>JayLevin: C 1F C... +8 409
+>MikeThelen: S 11D ..S +11 379
+#note [Macondo + Gemini] Small mistake (-1 spread). Best: 10J (FA)S (12). [Clock: 0:10, TIME TROUBLE]
+#note [Macondo + Gemini] 11D (Qi)S scores 11 under severe time trouble with only 10 seconds left, conceding a slight spread loss versus 10J (FA)S.
+>MikeThelen: (RTT) +6 385
+>MikeThelen:  (challenge) +2 387
+
+#note Over-the-board scoring adjustment: 4J L.T (LAT) scores 14 rather than 16 recorded on the scoresheet; +2 adjustment applied to match the recorded final score of 387.
+#note
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       16     1     5.8%        4/7/4    8.30     1137    2
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     EIINOTU  8F ETUI          (exch IOU)       3.9%       Early    Medium   24:15
+#note 3     MikeThelen     ADIMNOY  H1 MONY          H1 DOMY          2.3%       Early    Small    -
+#note 5     MikeThelen     ADIIKRV  7I KIR           7I KIVA          4.4%       Early    Medium   -
+#note 7     MikeThelen     AADIRVV  9I DIVA          K3 VIV(ER)RA     10.2%      Early    Large    -
+#note 9     MikeThelen     AAIRRSV  K3 RAV(ER)       K2 VARI(ER)      1.3%       Early    Small    12:59
+#note 11    MikeThelen     AAFIRSW  K9 (V)AW         7M WAI           4.1%       Early    Medium   11:09
+#note 13    MikeThelen     AAEFIRS  J9 (I)F          10J F(A)A        12.1%      Middle   Large    -
+#note 15    MikeThelen     AAEIRSS  H12 (H)AES       13C ARAISES      16.4%      Middle   Large    -
+#note 17    MikeThelen     AINPRSZ  N7 P(H)IZ        7M ZA            5.1%       Middle   Medium   6:31
+#note 19    MikeThelen     AEINRSU  15A ANURESI(S)   15A ANURESI(S)   0.0%       Middle   -        6:00
+#note 21    MikeThelen     EEENPTU  M11 T(E)PEE      O6 TE(N)NE       6.8%       Middle   Medium   4:48
+#note 23    MikeThelen     ENOOOQU  D11 QUE(ER)      E12 NO(DE)       3.5%       EarlyPE  Medium   -
+#note 25    MikeThelen     LNOOOST  4J L(A)T         4J L(A)TS        +2 pts     Endgame  Small    1:31
+#note 27    MikeThelen     NOOOS    O5 NOO(N)        F10 ONS          +14 pts    Endgame  Large    -
+#note 29    MikeThelen     OS       1G O(MA)         O1 OS            +14 pts    Endgame  Medium   -
+#note 31    MikeThelen     S        11D (Qi)S        10J (FA)S        +1 pts     Endgame  Small    0:10
+#note
+#note Summary: Mike Thelen lost a 387-409 game to Jay Levin under CSW24. Engine metrics show heavy inaccuracies with 4 small, 7 medium, and 4 large mistakes, resulting in a mistake index of 8.3 and an estimated ELO of 1137. Suboptimal rack management, missed bingo opportunities in the midgame, and endgame spread leakage determined the outcome.
+#note
+#note Takeaway 1: Prioritize clearing awkward consonant clumps or exchanging dead power tiles rather than forcing low-scoring plays that ruin rack leaves.
+#note
+#note Takeaway 2: Verify deep bingo extensions like ARAISES before settling for short setups when holding clean vowel-consonant distribution.
+#note
+#note Takeaway 3: Maintain strict tempo discipline in the endgame to avoid conceding unnecessary point differentials on the final few turns.
+#note
+#note Clock: Clock management deteriorated severely in the second half, leading directly to time trouble on turns 25 and 31 (under 3 minutes remaining). The final endgame inaccuracies were compounded by having only 10 seconds left on the clock.

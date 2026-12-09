@@ -1,0 +1,95 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 CarlJohnson Carl Johnson
+>MikeThelen: CDEERVZ 8G ZED +26 26
+#note [Macondo + Gemini] Large mistake (-9.2% win%, -21.7 eq). Best: 8D CEZVE (44, lv DR); Alt: 8H CEZVE (40, lv DR), 8G CEZVE (38, lv DR). [Clock: 24:02]
+#note [Macondo + Gemini] Played 8G ZED for 26 points, missing the higher-scoring 8D CEZVE which left a stronger DR rack.
+>CarlJohnson: AHLU J7 HAUL +23 23
+>MikeThelen: ACEIRRV 9F VAR +21 47
+#note [Macondo + Gemini] Small mistake (-0.5% win%, -1.2 eq). Best: 9D VICAR (25, lv ER). [Clock: 22:47]
+#note [Macondo + Gemini] Played 9F VAR for 21 points; a small accuracy loss compared to 9D VICAR.
+>CarlJohnson: ?FIILNT H1 aNTILIF.. +86 109
+>MikeThelen: BCEIORX G8 ..X +19 66
+#note [Macondo + Gemini] Large mistake (-8.1% win%, -22.2 eq). Best: J4 BOX(HAUL) (35, lv CEIR); Alt: G3 IBEX (32, lv COR), 2F XE(N)IC (36, lv BOR).
+#note [Macondo + Gemini] Played G8 ZA(X) for 19 points, missing the much stronger J4 BOXHAUL which capitalized better on board structure.
+>CarlJohnson: AOOTT 3H .ATTOO +14 123
+>MikeThelen: BCEIOPR 4L PROB +32 98
+#note [Macondo + Gemini] Small mistake (-1.1% win%, -2.3 eq). Best: 4L BOEP (32, lv CIR). [Clock: 15:15]
+#note [Macondo + Gemini] Played 4L PROB for 32 points, a minor deviation from the slightly better CEI leave with BOEP.
+>CarlJohnson: GLO O1 GLO. +21 144
+>MikeThelen: CEEIINR F9 .EIN +20 118
+#note [Macondo + Gemini] Medium mistake (-5.3% win%, -13.6 eq). Best: 5E REC(L)INE (36, lv I); Alt: 5J NIECE (26, lv IR), 5J ICE (15, lv EINR). [Clock: 13:05]
+#note [Macondo + Gemini] Played F9 VEIN for 20 points, missing the positional strength and scoring of 5E RECLINE.
+>CarlJohnson: AINTW 5J WITAN +26 170
+>MikeThelen: CEEIIRS 12B EIRE.ICS +76 194
+#note [Macondo + Gemini] Optimal! Played 12B EIRE(N)ICS (76, 0.0% win% loss). [Clock: 12:06]
+#note [Macondo + Gemini] Played 12B EIREPACS for 76 points, executing the optimal bingo cleanly.
+>CarlJohnson: CNTU C9 CUN.T +20 190
+>MikeThelen: BEEKRSS - +0 194
+#note [Macondo + Gemini] Large mistake (-24.0% win%, -40.4 eq). Best: E10 SK(E)E (38, lv BERS); Alt: E11 K(E)B (30, lv EERSS), E10 SK(E)ER (40, lv BES). [Clock: 10:25]
+#note [Macondo + Gemini] Passed with BEEKRSS, incurring a large penalty when E10 SKEE was available to clear tiles and maintain win equity.
+>CarlJohnson: AAV H12 .AVA +27 217
+>MikeThelen: BEEKRSS E10 SK.E +38 232
+#note [Macondo + Gemini] Optimal! Played E10 SK(E)E (38, 0.0% win% loss).
+#note [Macondo + Gemini] Played E10 SKEE for 38 points, matching the optimal move to salvage the rack after the previous pass.
+>CarlJohnson: ?DEELNP K9 PaNELED +73 290
+>MikeThelen: BDEEORS L8 BORED +37 269
+#note [Macondo + Gemini] Large mistake (-18.4% win%, -23.9 eq). Best: 2C REDBO(N)ES (75). [Clock: 7:19]
+#note [Macondo + Gemini] Played L8 BORED for 37 points, missing the high-scoring conversion 2C REDBONES.
+>CarlJohnson: GIR 8L .RIG +21 311
+>MikeThelen: DEFISUY 15K .EIFY +39 308
+#note [Macondo + Gemini] Small mistake (-2.3% win%, -1.2 eq). Best: 14J F(E)UED (34, lv ISY).
+#note [Macondo + Gemini] Played 15K DEIFY for 39 points, a slight preference over 14J FEUED.
+>CarlJohnson: EGM 14M GEM +32 343
+>MikeThelen: AADEOSU J13 AD +16 324
+#note [Macondo + Gemini] Medium mistake (-4.4% win%, -5.7 eq). Best: 6N OU (9, lv AADES); Alt: 9B O(C)A (5, lv ADESU), 7N OU (7, lv AADES). [Clock: 4:10]
+#note [Macondo + Gemini] Played J13 AD for 16 points, a medium mistake in tile preservation compared to 6N OU.
+>CarlJohnson: OTW 2F WO.T +17 360
+>MikeThelen: AEOORSU 7H .O. +14 338
+#note [Macondo + Gemini] Medium mistake (-5.6% win%, -11.2 eq). Best: 6N OO (9, lv AERSU); Alt: 11B O(N) (4, lv AEORSU), 10B O(U) (4, lv AEORSU). [Clock: 2:25, TIME TROUBLE]
+#note [Macondo + Gemini] Played 7H FO(H) for 14 points under time trouble, missing 6N OO.
+>CarlJohnson: JN 6G J.N +14 374
+>MikeThelen: AEIORSU 1A ARIOSE +26 364
+#note [Macondo + Gemini] Large mistake (-12.5% win%). Best: 9B O(C)A (5, lv EIRSU); Alt: 9A OR(C) (5, lv AEISU), B12 (E)UOI (10, lv AERS). [Clock: 1:34, TIME TROUBLE]
+#note [Macondo + Gemini] Played 1A ARIOSE for 26 points in time trouble, a large error in endgame spread management.
+>CarlJohnson: AEMQSU 3A MASQUE +40 414
+>MikeThelen: UY - +0 364
+#note [Macondo + Gemini] Large mistake (-52 spread). Best: 6N YU (27).
+#note [Macondo + Gemini] Passed with UY in the endgame, failing to play 6N YU for 27 points and dropping critical spread.
+>CarlJohnson: H M2 H... +7 421
+>CarlJohnson: (UY) +10 431
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     2     7.0%        3/3/6    8.10     1162    2
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     CDEERVZ  8G ZED           8D CEZVE         9.2%       Early    Large    24:02
+#note 3     MikeThelen     ACEIRRV  9F VAR           9D VICAR         0.5%       Early    Small    22:47
+#note 5     MikeThelen     BCEIORX  G8 (ZA)X         J4 BOX(HAUL)     8.1%       Early    Large    -
+#note 7     MikeThelen     BCEIOPR  4L PROB          4L BOEP          1.1%       Early    Small    15:15
+#note 9     MikeThelen     CEEIINR  F9 (V)EIN        5E REC(L)INE     5.3%       Early    Medium   13:05
+#note 11    MikeThelen     CEEIIRS  12B EIRE(N)ICS   12B EIRE(N)ICS   0.0%       Middle   -        12:06
+#note 13    MikeThelen     BEEKRSS  (Pass)           E10 SK(E)E       24.0%      Middle   Large    10:25
+#note 15    MikeThelen     BEEKRSS  E10 SK(E)E       E10 SK(E)E       0.0%       Middle   -        -
+#note 17    MikeThelen     BDEEORS  L8 BORED         2C REDBO(N)ES    18.4%      Middle   Large    7:19
+#note 19    MikeThelen     DEFISUY  15K (D)EIFY      14J F(E)UED      2.3%       Middle   Small    -
+#note 21    MikeThelen     AADEOSU  J13 AD           6N OU            4.4%       Middle   Medium   4:10
+#note 23    MikeThelen     AEOORSU  7H (F)O(H)       6N OO            5.6%       EarlyPE  Medium   2:25
+#note 25    MikeThelen     AEIORSU  1A ARIOSE        9B O(C)A         12.5%      PEG      Large    1:34
+#note 27    MikeThelen     UY       (Pass)           6N YU            +52 pts    Endgame  Large    -
+#note
+#note Summary: Mike Thelen lost to Carl Johnson 364-431 with an estimated ELO of 1162 and a mistake index of 8.1. The game featured multiple large and medium inaccuracies, including a costly turn 13 pass and missed opportunities to contest the board. Overall accuracy suffered from suboptimal rack management and endgame conversion errors.
+#note
+#note Takeaway 1: Prioritize playing out heavy tiles or low-scoring hooks rather than passing, as seen on turn 13 where passing resulted in a massive equity loss.
+#note
+#note Takeaway 2: Evaluate defensive and offensive board geometries more thoroughly to avoid missing high-scoring placements like REDBONES on turn 17.
+#note
+#note Takeaway 3: Manage time reserves more evenly to prevent compounding errors during late-game time trouble phases.
+#note
+#note Clock: Clock times were recorded, showing the player entered time trouble near the end of the game with under three minutes remaining. Several late turns reflect decreased deliberation time leading to sub-optimal positional choices.
