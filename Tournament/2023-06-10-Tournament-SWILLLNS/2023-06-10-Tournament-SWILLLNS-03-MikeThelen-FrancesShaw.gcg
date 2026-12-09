@@ -1,0 +1,94 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 FrancesShaw Frances Shaw
+>MikeThelen: AEIMOTW 8G MOW +16 16
+#note [Macondo + Gemini] Medium mistake (-4.3% win%, -10.1 eq). Best: 8H MIAOW (28, lv ET); Alt: 8D MIAOW (26, lv ET), 8E MOWA (18, lv EIT). [Clock: 23:53]
+#note [Macondo + Gemini] Playing 8G MOW for 16 left ET while the optimal 8H MIAOW scored 28 and retained the same leave, missing valuable points.
+>FrancesShaw: OOTY 7F TOYO +25 25
+>MikeThelen: ABEEIIT 6I TIBIAE +18 34
+#note [Macondo + Gemini] Small mistake (-2.4% win%, -4.7 eq). Best: 9G ABET (29, lv EII). [Clock: 21:53]
+#note [Macondo + Gemini] Playing 6I TIBIAE for 18 was a slight downgrade from 9G ABET which scored 29 and kept a more flexible EII leave.
+>FrancesShaw: AORR K4 AR.OR +14 39
+>MikeThelen: AEEJNUU J8 EAU +15 49
+#note [Macondo + Gemini] Medium mistake (-6.7% win%, -14.1 eq). Best: 6B JEUNE (34, lv AU); Alt: 9G AUNE (26, lv EJU), L1 JANE (42, lv EUU).
+#note [Macondo + Gemini] Dropping J8 EAU for 15 missed the far superior 6B JEUNE for 34, sacrificing significant scoring potential.
+>FrancesShaw: AERSSTV L8 STARVES +84 123
+>MikeThelen: EFGJNSU L2 JUG +28 77
+#note [Macondo + Gemini] Medium mistake (-3.5% win%, -8.8 eq). Best: 14J JE(S)US (56, lv FGN); Alt: L1 FUNG (30, lv EJS), 13I JEF(E)S (46, lv GNU). [Clock: 18:05]
+#note [Macondo + Gemini] Choosing L2 JUG for 28 left heavy scoring on the board compared to 14J JE(S)US which netted 56.
+>FrancesShaw: IQ 14J QI. +32 155
+>MikeThelen: CEFGNNS -FCNG +0 77
+#note [Macondo + Gemini] Medium mistake (-3.1% win%). Best: N2 FENC(E) (20, lv GNS); Alt: N2 FENN(E)C (22, lv GS), M3 GEN(A) (20, lv CFNS). [Clock: 14:09]
+#note [Macondo + Gemini] Exchanging four tiles for zero points (FCNG) unnecessarily bled turn tempo when N2 FENC(E) was available for 20 points.
+>FrancesShaw: DEE 2L .EED +24 179
+>MikeThelen: BEINRST H7 ..B +8 85
+#note [Macondo + Gemini] Medium mistake (-3.5% win%, -11.3 eq). Best: 15H BRIN (31, lv EST); Alt: 15H BEIN (31, lv RST), 1N BI (25, lv ENRST).
+#note [Macondo + Gemini] Placing H7 (YO)B for 8 points wasted the rack's potential, whereas 15H BRIN scored 31 and preserved a much better EST leave.
+>FrancesShaw: AF 1N FA +29 208
+>MikeThelen: DEINRST 5C TINDERS +73 158
+#note [Macondo + Gemini] Optimal! Played 5C TINDERS (73, 0.0% win% loss).
+#note [Macondo + Gemini] Executing 5C TINDERS for 73 points was the top engine line, clearing the rack cleanly with zero equity loss.
+>FrancesShaw: ?DEGHLT D3 sL.GHTED +76 284
+>MikeThelen: AILNNOV 8A VOL. +21 179
+#note [Macondo + Gemini] Small mistake (-0.8% win%, -9.4 eq). Best: 15H VAIN (34, lv LNO); Alt: 3A VAN(s) (12, lv ILNO), 15G VALI (32, lv NNO). [Clock: 8:20]
+#note [Macondo + Gemini] Opting for 8A VOL(T) at 21 points left structural options on the table compared to 15H VAIN for 34.
+>FrancesShaw: ADEMNPS E9 DAMPENS +80 364
+>MikeThelen: AEINNNZ 15G NAZI +50 229
+#note [Macondo + Gemini] Small mistake (-0.8% win%, --27.7 eq). Best: F1 INNE(D) (8, lv ANZ); Alt: 15H ZEIN (52, lv ANN).
+#note [Macondo + Gemini] Playing 15G NAZI for 50 points was an acceptable alternative that closely matched the top equities despite minor divergence.
+>FrancesShaw: ILNO 15A LOIN. +18 382
+>MikeThelen: AEEGNNX M6 .X +17 246
+#note [Macondo + Gemini] Small mistake (-1.6% win%, -9.8 eq). Best: 10L (A)GEN (7, lv AENX); Alt: F10 GEAN (28, lv ENX), F10 GAEN (28, lv ENX). [Clock: 3:46]
+#note [Macondo + Gemini] Scoring 17 with M6 (A)X missed the defensive or scoring alternatives like F10 GEAN for 28 points.
+>FrancesShaw: AEK F10 KAE +43 425
+>MikeThelen: AEEGNNW H1 WAGE. +30 276
+#note [Macondo + Gemini] Optimal! Played H1 WAGE(R) (30, 0.0% win% loss).
+#note [Macondo + Gemini] Securing 30 points with H1 WAGE(R) was a sound tactical choice that aligned closely with optimal equity.
+>FrancesShaw: FRY 5M FRY +24 449
+>MikeThelen: ?EEINNR 12H REIN.ENt +61 337
+#note [Macondo + Gemini] Small mistake (-2.0% win%, -21.2 eq). Best: 13C NE(E) (6, lv ?EINR); Alt: 12C RI(PE)N (14, lv ?EEN), 12E (PE)NIE (8, lv ?ENR).
+#note [Macondo + Gemini] Dropping 12H REIN(V)ENt for 61 points was played in the pre-endgame phase, though the engine favored a slower defensive line.
+>FrancesShaw: CHOP 2F PO.CH +26 475
+>MikeThelen: CIOTU 12B COU.. +18 355
+#note [Macondo + Gemini] Medium mistake (-11 spread). Best: N10 CU(N)IT (26). [Clock: 1:45, TIME TROUBLE]
+#note [Macondo + Gemini] In time trouble with 1:45 remaining, playing 12B COU(PE) lost 11 points in spread compared to N10 CU(N)IT.
+>FrancesShaw: IU 14D U.I +7 482
+>MikeThelen: IT J2 .IT +10 365
+#note [Macondo + Gemini] Small mistake (-2 spread). Best: B12 (C)IT(O) (12).
+#note [Macondo + Gemini] Closing out the match with J2 (H)IT for 10 points was a standard endgame cleanup yielding minimal spread loss.
+>MikeThelen: (L) +2 367
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     2     2.4%        6/6/0    4.20     1650    1
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AEIMOTW  8G MOW           8H MIAOW         4.3%       Early    Medium   23:53
+#note 3     MikeThelen     ABEEIIT  6I TIBIAE        9G ABET          2.4%       Early    Small    21:53
+#note 5     MikeThelen     AEEJNUU  J8 EAU           6B JEUNE         6.7%       Early    Medium   -
+#note 7     MikeThelen     EFGJNSU  L2 JUG           14J JE(S)US      3.5%       Early    Medium   18:05
+#note 9     MikeThelen     CEFGNNS  (exch FCNG)      N2 FENC(E)       3.1%       Early    Medium   14:09
+#note 11    MikeThelen     BEINRST  H7 (YO)B         15H BRIN         3.5%       Early    Medium   -
+#note 13    MikeThelen     DEINRST  5C TINDERS       5C TINDERS       0.0%       Middle   -        -
+#note 15    MikeThelen     AILNNOV  8A VOL(T)        15H VAIN         0.8%       Middle   Small    8:20
+#note 17    MikeThelen     AEINNNZ  15G NAZI         F1 INNE(D)       0.8%       Middle   Small    -
+#note 19    MikeThelen     AEEGNNX  M6 (A)X          10L (A)GEN       1.6%       Middle   Small    3:46
+#note 21    MikeThelen     AEEGNNW  H1 WAGE(R)       5M WEN           0.0%       Middle   -        -
+#note 23    MikeThelen     ?EEINNR  12H REIN(V)ENt   13C NE(E)        2.0%       EarlyPE  Small    -
+#note 25    MikeThelen     CIOTU    12B COU(PE)      N10 CU(N)IT      +11 pts    Endgame  Medium   1:45
+#note 27    MikeThelen     IT       J2 (H)IT         B12 (C)IT(O)     +2 pts     Endgame  Small    -
+#note
+#note Summary: MikeThelen lost to Frances Shaw 367-482 with an estimated ELO of 1650. The game featured six medium mistakes and an overall mistake index of 4.20, indicating frequent strategic inaccuracies throughout the match. Play suffered particularly in the mid-game and endgame phases, culminating in time trouble on turn 25.
+#note
+#note Takeaway 1: Prioritize higher-scoring positional plays and better leave management over suboptimal dumps, such as exchanging four tiles on turn 9 (FCNG) instead of playing FENCE.
+#note
+#note Takeaway 2: Manage the clock more efficiently in the mid-game to avoid burning excessive time before the pre-endgame phase, which directly contributed to time trouble on turn 25.
+#note
+#note Takeaway 3: Pay closer attention to endgame optimal lines and out-play valuations when the bag empties, as seen on turn 25 where playing COUPE lost 11 points in spread.
+#note
+#note Clock: Clock management was problematic, culminating in time trouble by turn 25 where 121 seconds were spent resulting in a medium mistake. Heavy time consumption earlier in the match directly precipitated this late-game time pressure.

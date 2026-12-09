@@ -1,0 +1,96 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 CarlaCree Carla Cree
+#player2 MikeThelen Mike Thelen
+>CarlaCree: ACDEGNO 8D CONGAED +78 78
+>MikeThelen: AEIIIOT J6 OI.IA +10 10
+#note [Macondo + Gemini] Optimal! Played J6 OI(D)IA (10, 0.0% win% loss).
+#note [Macondo + Gemini] Played J6 OIDIA for 10 points with an EIT leave, maintaining standard vowel-consonant balance without penalty.
+>CarlaCree: I -I +0 78
+>MikeThelen: AEIIIOT F7 I.IA +6 16
+#note [Macondo + Gemini] Small mistake (-0.4% win%, --0.9 eq). Best: (exch AIIO) (0, lv EIT); Alt: (exch IIIO) (0, lv AET), (exch AIIIO) (0, lv ET). [Clock: 23:24]
+#note [Macondo + Gemini] Played F7 INIA for 6 points, registering a small mistake when exchanging AIIO was mathematically superior to improve the heavy vowel rack.
+>CarlaCree: GLNO K10 LONG +12 90
+>MikeThelen: ?EIOPTU L4 PITEOUs +70 86
+#note [Macondo + Gemini] Large mistake (-7.6% win%, -15.9 eq). Best: L8 PITEOUs (84); Alt: 14H wIPEOUT (84), L8 wIPEOUT (80). [Clock: 21:38]
+#note [Macondo + Gemini] Played L4 PITEOUs for 70 points, a large mistake yielding 7.64% win probability loss by missing the superior L8 placement yielding 84 points.
+>CarlaCree: ?EEIOTT 12F TEOsI.TE +66 156
+>MikeThelen: AACFNRY M3 CANARY +40 126
+#note [Macondo + Gemini] Medium mistake (-6.8% win%, -15.4 eq). Best: 14J FANCY (48, lv AR); Alt: 14J FARCY (48, lv AN), 14J YARFA (44, lv CN). [Clock: 19:13]
+#note [Macondo + Gemini] Played M3 CANARY for 40 points, a medium mistake that missed the 14J FANCY alternative for 48 points and a better leave.
+>CarlaCree: ANRRU D8 .URRAN +16 172
+>MikeThelen: FJLNPQS - +0 126
+#note [Macondo + Gemini] Large mistake (-14.1% win%, -50.0 eq). Best: (exch FLNPQ) (0, lv JS); Alt: 7I F(I)N(ER) (21, lv JLPQS), M11 P(E)LF (18, lv JNQS).
+#note [Macondo + Gemini] Passed on a dead FJLNPQS rack, a large mistake resulting in a 14.09% win probability drop compared to exchanging five consonants.
+>CarlaCree: AA C12 AA +10 182
+>MikeThelen: FJLNPQS 6L ..J +26 152
+#note [Macondo + Gemini] Medium mistake (-3.9% win%, -9.6 eq). Best: (exch FLNPQ) (0, lv JS); Alt: M11 P(E)LF (18, lv JNQS), (exch FJLNPQ) (0, lv S). [Clock: 18:25]
+#note [Macondo + Gemini] Played 6L TAJ for 26 points with FJLNPQS, a medium mistake that failed to clear the stagnant consonants via exchange.
+>CarlaCree: ENRZ H11 Z.NER +42 224
+>MikeThelen: EFLNPQS M11 P.LF +18 170
+#note [Macondo + Gemini] Medium mistake (-3.9% win%, -12.0 eq). Best: 14J PELFS (38, lv NQ); Alt: 5K Q(IN) (24, lv EFLNPS), 7I F(I)L(ER) (21, lv ENPQS). [Clock: 16:19]
+#note [Macondo + Gemini] Played M11 PELF for 18 points from EFLNPQS, a medium mistake missing the 14J PELFS extension scoring 38 points.
+>CarlaCree: X 9I X. +34 258
+>MikeThelen: ENQSSTY 15M STY +28 198
+#note [Macondo + Gemini] Medium mistake (-4.5% win%, -10.7 eq). Best: 5K Q(IN) (24, lv ENSSTY); Alt: 15K YEST (18, lv NQS), 14D TENS(E) (16, lv QSY). [Clock: 14:35]
+#note [Macondo + Gemini] Played 15M STY for 28 points with ENQSSTY, a medium mistake that bypassed the 5K QIN play to manage the Q more effectively.
+>CarlaCree: DIIV 15F VI.ID +9 267
+>MikeThelen: EENOQSU I2 QUEEN +17 215
+#note [Macondo + Gemini] Medium mistake (-4.7% win%, -9.3 eq). Best: H4 QUEN(A) (24, lv EOS); Alt: O12 QUE(Y) (26, lv ENOS), N6 (J)EE (19, lv NOQSU). [Clock: 10:30]
+#note [Macondo + Gemini] Played I2 QUEEN for 17 points from EENOQSU, a medium mistake failing to maximize the H4 QUENA option.
+>CarlaCree: FO K4 OF +27 294
+>MikeThelen: DDLLMOS 13B L..D +5 220
+#note [Macondo + Gemini] Medium mistake (-4.0% win%, -14.6 eq). Best: 4H D(E) (5, lv DLLMOS); Alt: K3 D(OF) (7, lv DLLMOS), 14G D(E) (6, lv DLLMOS).
+#note [Macondo + Gemini] Played 13B LAND for 5 points from DDLLMOS, a medium mistake that dropped equity compared to subtle positional adjustments.
+>CarlaCree: EERSTV A8 VERSTE +36 330
+>MikeThelen: DELMOSW 10F .W +5 225
+#note [Macondo + Gemini] Small mistake (-0.5% win%, -10.5 eq). Best: H3 MOW (21, lv DELS); Alt: 3G WO(U)LD (20, lv EMS), H4 MO (16, lv DELSW).
+#note [Macondo + Gemini] Played 10F AW for 5 points with DELMOSW, a small mistake missing the H3 MOW scoring line for 21 points.
+>CarlaCree: HMO H3 MHO +27 357
+>MikeThelen: DEHLMOS 14A SOL +23 248
+#note [Macondo + Gemini] Small mistake (-1.3% win%, -1.5 eq). Best: N8 EDH (21, lv LMOS); Alt: N9 MHOS (29, lv DEL), 14M (F)EM (27, lv DHLOS).
+#note [Macondo + Gemini] Played 14A SOL for 23 points from DEHLMOS, a small mistake missing the N8 EDH defensive setup.
+>CarlaCree: ABEK O11 BEAK. +15 372
+>MikeThelen: DEHIMRW J1 HID +28 276
+#note [Macondo + Gemini] Large mistake (-29 spread). Best: E3 WEIRD(O) (23).
+#note [Macondo + Gemini] Played J1 HID for 28 points in the endgame with DEHIMRW, registering a large mistake that lost 29 spread points against the optimal E3 WEIRDO play.
+>CarlaCree: EGSTU 1J .UGEST +36 408
+>MikeThelen: EMRW O1 .ERM +9 285
+#note [Macondo + Gemini] Medium mistake (-8 spread). Best: N8 ERM (17).
+#note [Macondo + Gemini] Played O1 TERM for 9 points with EMRW, a medium mistake that surrendered 8 spread points by failing to execute the N8 ERM endgame line.
+>CarlaCree: B 7E B. +8 416
+>CarlaCree: (W) +8 424
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     1     4.3%        3/7/3    7.10     1287    1
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 2     MikeThelen     AEIIIOT  J6 OI(D)IA       J6 OI(D)IA       0.0%       Early    -        -
+#note 4     MikeThelen     AEIIIOT  F7 I(N)IA        (exch AIIO)      0.4%       Early    Small    23:24
+#note 6     MikeThelen     ?EIOPTU  L4 PITEOUs       L8 PITEOUs       7.6%       Early    Large    21:38
+#note 8     MikeThelen     AACFNRY  M3 CANARY        14J FANCY        6.8%       Early    Medium   19:13
+#note 10    MikeThelen     FJLNPQS  (Pass)           (exch FLNPQ)     14.1%      Middle   Large    -
+#note 12    MikeThelen     FJLNPQS  6L (TA)J         (exch FLNPQ)     3.9%       Middle   Medium   18:25
+#note 14    MikeThelen     EFLNPQS  M11 P(E)LF       14J PELFS        3.9%       Middle   Medium   16:19
+#note 16    MikeThelen     ENQSSTY  15M STY          5K Q(IN)         4.5%       Middle   Medium   14:35
+#note 18    MikeThelen     EENOQSU  I2 QUEEN         H4 QUEN(A)       4.7%       Middle   Medium   10:30
+#note 20    MikeThelen     DDLLMOS  13B L(AN)D       4H D(E)          4.0%       Middle   Medium   -
+#note 22    MikeThelen     DELMOSW  10F (A)W         H3 MOW           0.5%       Middle   Small    -
+#note 24    MikeThelen     DEHLMOS  14A SOL          N8 EDH           1.3%       EarlyPE  Small    -
+#note 26    MikeThelen     DEHIMRW  J1 HID           E3 WEIRD(O)      +29 pts    Endgame  Large    -
+#note 28    MikeThelen     EMRW     O1 (T)ERM        N8 ERM           +8 pts     Endgame  Medium   -
+#note
+#note Summary: MikeThelen lost to Carla Cree 424 to 285 in a game marked by heavy inaccuracies, yielding an estimated ELO of 1287 and a mistake index of 7.1. The analysis engine recorded three small mistakes, seven medium mistakes, and three large mistakes across 14 turns. Costly errors included failing to capitalize on power tiles and dropping substantial equity in the midgame and endgame phases.
+#note
+#note Takeaway 1: Manage power tiles and low-probability letter combinations by evaluating exchanges earlier when stuck with unplayable distributions like FJLNPQS.
+#note
+#note Takeaway 2: Prioritize optimal board placement for high-scoring hook opportunities, such as playing PITEOUs on L8 instead of L4 to maximize point differential.
+#note
+#note Takeaway 3: Maintain strict tile tracking and endgame arithmetic to prevent leaving high-value counters unplayed or mismanaged in the final phases.
+#note
+#note Clock: Clock tracking shows steady usage dropping from 23:24 down to 10:30 by turn 18, with no recorded instances of time trouble (<= 3:00 remaining). Errors stemmed from strategic miscalculations during normal pacing rather than time pressure.

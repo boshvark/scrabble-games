@@ -1,0 +1,90 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 WallaceSchultz Wallace Schultz
+>MikeThelen: EIJRTYY -JYY +0 0
+#note [Macondo + Gemini] Optimal! Played (exch JYY) (0, 0.0% win% loss).
+#note [Macondo + Gemini] Exchanging the dead JYY duplicate combination immediately is correct to fix the vowel/consonant imbalance.
+>WallaceSchultz: EILMPW H4 WIMPLE +34 34
+>MikeThelen: EGIIRST 6E GRI.IEST +65 65
+#note [Macondo + Gemini] Optimal! Played 6E GRI(M)IEST (65, 0.0% win% loss). [Clock: 21:22]
+#note [Macondo + Gemini] Playing GRI(M)IEST utilizes the blank-containing rack for a high-scoring bingo that clears the entire rack.
+>WallaceSchultz: ?EEMOTY E6 .EOMETrY +76 110
+>MikeThelen: ?DKNOOO 4D KNOt.OOD +80 145
+#note [Macondo + Gemini] Large mistake (-23.9% win%, -49.1 eq). Best: 8H (L)OOKDOwN (92); Alt: 4B lOOKDO(W)N (80), 12B DOO(r)KNOb (74). [Clock: 20:04]
+#note [Macondo + Gemini] Passing with ?DKNOOO is a massive error (-49.13 equity) when LOOKDOWN was available for 92 points.
+>MikeThelen: ?DKNOOO -- -80 65
+>WallaceSchultz: CEOQU L1 COQUE. +40 150
+>MikeThelen: ?DKNOOO 1L .OOK +30 95
+#note [Macondo + Gemini] Large mistake (-14.5% win%, -30.7 eq). Best: 1F bOONDO(C)K (92); Alt: 8H (L)OOKDOwN (92), 8A KOOD(O)O (39, lv ?N).
+#note [Macondo + Gemini] Failing to play BOONDOCK for 92 points compounds the earlier missed bingo conversion error.
+>WallaceSchultz: BILOORT K6 .ORBITOL +70 220
+>MikeThelen: ?DDNORT 2F DOwNTR.D +68 163
+#note [Macondo + Gemini] Optimal! Played 2F DOwNTR(O)D (68, 0.0% win% loss). [Clock: 15:00]
+#note [Macondo + Gemini] DOWNTR(O)D scores well and stabilizes the rack without leaving awkward residues.
+>WallaceSchultz: CHIN 8A CHIN. +33 253
+>MikeThelen: AAAESSW F9 AWA +33 196
+#note [Macondo + Gemini] Optimal! Played F9 AWA (33, 0.0% win% loss). [Clock: 13:59]
+#note [Macondo + Gemini] AWA is a standard light dump to manage AAAESSW while retaining scoring flexibility.
+>WallaceSchultz: AT 3L .AT +32 285
+>MikeThelen: ADEIOSS 1A ADIOSES +82 278
+#note [Macondo + Gemini] Optimal! Played 1A ADIOSES (82, 0.0% win% loss).
+#note [Macondo + Gemini] ADIOSES plays out cleanly for 82 points to clear a heavy scoring rack.
+>WallaceSchultz: UX J10 XU +52 337
+>MikeThelen: AEEJNSU G11 JEU +21 299
+#note [Macondo + Gemini] Large mistake (-10.8% win%, -15.7 eq). Best: B6 JE(H)U (30, lv AENS); Alt: B8 (H)AJ (29, lv EENSU), A4 JAUN(C)E (23, lv ES).
+#note [Macondo + Gemini] JEU is a sub-optimal placement compared to JE(H)U, dropping equity in a tight board state.
+>WallaceSchultz: ADNR L12 NARD +20 357
+>MikeThelen: AAEILNS A8 .ANALISE +83 382
+#note [Macondo + Gemini] Optimal! Played A8 (C)ANALISE (83, 0.0% win% loss). [Clock: 7:32]
+#note [Macondo + Gemini] (C)ANALISE hooks cleanly for 83 points, executing the optimal scoring line.
+>WallaceSchultz: FZ C7 F.Z +29 386
+>MikeThelen: ABEIINY M11 BEY +31 413
+#note [Macondo + Gemini] Large mistake (-12.7% win%, -9.9 eq). Best: 8J B(R)AINY (36, lv EI); Alt: 2A BANI (26, lv EIY), 15H ABYE(D) (33, lv IIN). [Clock: 4:55]
+#note [Macondo + Gemini] BEY misses the higher-equity B(R)AINY line, leaking win equity in the late phase.
+>WallaceSchultz: AELP 15H PALE. +24 410
+>MikeThelen: AFGHIIN I6 .F +20 433
+#note [Macondo + Gemini] Optimal! Played I6 (I)F (20, 0.0% win% loss). [Clock: 1:16, TIME TROUBLE]
+#note [Macondo + Gemini] (I)F makes a defensive hook under time pressure with 1:16 left on the clock.
+>WallaceSchultz: ERTV D1 .VERT +16 426
+>MikeThelen: AEGHINV 3A HAV.N +22 455
+#note [Macondo + Gemini] Optimal! Played 3A HAV(E)N (22, 0.0% win% loss). [Clock: 0:14, TIME TROUBLE]
+#note [Macondo + Gemini] HAV(E)N plays out correctly in the endgame with 14 seconds remaining on the clock.
+>WallaceSchultz: GU 13C GU. +14 440
+>MikeThelen: EG 8G G.E +10 465
+#note [Macondo + Gemini] Optimal! Played 8G G(L)E (10, 0.0% win% loss).
+#note [Macondo + Gemini] G(L)E empties the final rack efficiently to close out the win.
+>MikeThelen: (IR) +4 469
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     9     5.6%        0/0/4    4.00     1675    6
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     EIJRTYY  (exch JYY)       (exch JYY)       0.0%       Early    -        -
+#note 3     MikeThelen     EGIIRST  6E GRI(M)IEST    6E GRI(M)IEST    0.0%       Early    -        21:22
+#note 5     MikeThelen     ?DKNOOO  (Pass)           8H (L)OOKDOwN    23.9%      Early    Large    20:04
+#note 8     MikeThelen     ?DKNOOO  1L (C)OOK        1F bOONDO(C)K    14.5%      Early    Large    -
+#note 10    MikeThelen     ?DDNORT  2F DOwNTR(O)D    2F DOwNTR(O)D    0.0%       Early    -        15:00
+#note 12    MikeThelen     AAAESSW  F9 AWA           F9 AWA           0.0%       Middle   -        13:59
+#note 14    MikeThelen     ADEIOSS  1A ADIOSES       1A ADIOSES       0.0%       Middle   -        -
+#note 16    MikeThelen     AEEJNSU  G11 JEU          B6 JE(H)U        10.8%      Middle   Large    -
+#note 18    MikeThelen     AAEILNS  A8 (C)ANALISE    A8 (C)ANALISE    0.0%       Middle   -        7:32
+#note 20    MikeThelen     ABEIINY  M11 BEY          8J B(R)AINY      12.7%      Middle   Large    4:55
+#note 22    MikeThelen     AFGHIIN  I6 (I)F          I6 (I)F          0.0%       EarlyPE  -        1:16
+#note 24    MikeThelen     AEGHINV  3A HAV(E)N       3A HAV(E)N       0.0%       Endgame  -        0:14
+#note 26    MikeThelen     EG       8G G(L)E         9K (B)EG         0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen defeated Wallace Schultz 469-440 across 13 recorded turns. The engine evaluation reflects an estimated 1675 ELO performance characterized by four large mistakes and a mistake index of 4.0. Despite multiple severe conversion errors in the midgame, correct high-equity plays in the opening and endgame preserved the winning margin.
+#note
+#note Takeaway 1: Verify all bingo options thoroughly before resorting to passing or dumping power tiles, as demonstrated by the costly pass on turn 5 with ?DKNOOO.
+#note
+#note Takeaway 2: Prioritize board control and defensive blocking over minimal scoring plays when holding matching high-value letters late in the game.
+#note
+#note Takeaway 3: Manage the clock effectively to avoid entering severe time trouble, which contributed to calculation errors down the stretch.
+#note
+#note Clock: The player burned significant clock time on complex midgame turns, leaving only 1:16 on turn 22 and 14 seconds on turn 24. These time-trouble situations (<= 3:00 remaining) degraded decision-making accuracy in the pre-endgame phase.

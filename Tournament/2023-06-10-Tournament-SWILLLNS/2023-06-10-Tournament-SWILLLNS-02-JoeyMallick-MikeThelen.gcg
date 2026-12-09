@@ -1,0 +1,90 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 JoeyMallick Joey Mallick
+#player2 MikeThelen Mike Thelen
+>JoeyMallick: BKOR 8E BORK +20 20
+>MikeThelen: NOOSTUU E8 .OUT +12 12
+#note [Macondo + Gemini] Small mistake (-1.1% win%, -2.5 eq). Best: E8 (B)OUN (12, lv OSTU); Alt: 7H OU (9, lv NOSTU), 9E OU (8, lv NOSTU). [Clock: 23:28]
+#note [Macondo + Gemini] Played (B)OUT for 12 points, a minor inaccuracy compared to BOUN which preserved slightly better structural flexibility.
+>JoeyMallick: ?ADIMOT I2 DIATOMs +73 93
+>MikeThelen: ?HNNOSU H1 NOSH +47 59
+#note [Macondo + Gemini] Small mistake (-0.3% win%, -0.3 eq). Best: 12B NONSUcH (83). [Clock: 21:10]
+#note [Macondo + Gemini] Played NOSH for 47, leaving ?NU; missing the bingo NONSUCH for 83 points cost critical equity early.
+>JoeyMallick: GNPU 4H ..NGUP +24 117
+>MikeThelen: ?EFNQSU 2F QU.. +34 93
+#note [Macondo + Gemini] Small mistake (-2.7% win%, -5.4 eq). Best: J4 (N)EF (29, lv ?NQSU); Alt: N4 SUQ (45, lv ?EFN), J6 FE (30, lv ?NQSU). [Clock: 20:41]
+#note [Macondo + Gemini] Played QU(OD) for 34, retaining a heavy leave of ?EFNS instead of positional alternatives like (N)EF.
+>JoeyMallick: AW J4 .AW +29 146
+>MikeThelen: ?AEFNSS N1 SuNSAFE +97 190
+#note [Macondo + Gemini] Optimal! Played N1 SuNSAFE (97, 0.0% win% loss). [Clock: 19:44]
+#note [Macondo + Gemini] Executed the optimal board clear with SuNSAFE for 97 points, reclaiming significant equity.
+>JoeyMallick: ETZ 1L ZE.T +69 215
+>MikeThelen: CEIILOS O7 LEI +11 201
+#note [Macondo + Gemini] Medium mistake (-6.5% win%, -11.4 eq). Best: K2 CO(G)IE (28, lv ILS); Alt: K4 (G)IO (20, lv CEILS), O7 LOCIE (23, lv IS).
+#note [Macondo + Gemini] Dropped LEI for 11 points, committing a medium mistake by failing to contest central board control with CO(G)IE.
+>JoeyMallick: DEINRRU 11C IN.RUDER +59 274
+>MikeThelen: CDEIOOS H11 .IODE +24 225
+#note [Macondo + Gemini] Medium mistake (-4.6% win%, -10.4 eq). Best: 5I (TA)O (12, lv CDEIOS); Alt: 3M O(N) (12, lv CDEIOS), K4 (G)OO (20, lv CDEIS).
+#note [Macondo + Gemini] Played (D)IODE for 24 points, registering a medium error that missed more stable defensive placements.
+>JoeyMallick: AIIO 14F OI.IA +10 284
+>MikeThelen: CFORRST I13 F.R +21 246
+#note [Macondo + Gemini] Optimal! Played I13 F(I)R (21, 0.0% win% loss). [Clock: 10:29]
+#note [Macondo + Gemini] Played F(I)R for 21 points, matching the optimal line while maintaining a workable CORST leave.
+>JoeyMallick: AWXY 13C WAXY +39 323
+>MikeThelen: CHJORST 14B JOT +27 273
+#note [Macondo + Gemini] Small mistake (-2.7% win%, -7.1 eq). Best: K8 JOTS (42, lv CHR); Alt: K8 JORS (42, lv CHT), 14B JOR (27, lv CHST). [Clock: 8:45]
+#note [Macondo + Gemini] Played JOT for 27 points, leaving CHST when higher-scoring lines like JOTS were available.
+>JoeyMallick: IIMP M6 IMPI +25 348
+>MikeThelen: CHILRST K6 LICHTS +48 321
+#note [Macondo + Gemini] Small mistake (-0.9% win%, --5.9 eq). Best: K4 (G)ITCH (34, lv LRS). [Clock: 8:11]
+#note [Macondo + Gemini] Played LICHTS for 48 points, securing a high-scoring conversion while shedding the bulk of the rack.
+>JoeyMallick: GOT 15A GOT +27 375
+>MikeThelen: AEEELRY 7E AYE +22 343
+#note [Macondo + Gemini] Small mistake (-1.5% win%, -0.2 eq). Best: 2K EE (13, lv AELRY); Alt: J9 EE(R)Y (18, lv AELR), 10E (U)EY (17, lv AEELR). [Clock: 5:32]
+#note [Macondo + Gemini] Played AYE for 22 points in the late phase, a minor divergence from tighter endgame setups like EE.
+>JoeyMallick: AELV 2K VAL.E +22 397
+>MikeThelen: BEEGLNR 9D B.NG +21 364
+#note [Macondo + Gemini] Large mistake (-16.8% win%, --23.4 eq). Best: C10 L(I) (2, lv BEEGNR); Alt: 9C BR(O) (8, lv EEGLN), 9D R(O)B (13, lv EEGLN).
+#note [Macondo + Gemini] Played B(O)NG for 21 points, committing a large pre-endgame mistake that severely damaged win probability compared to L(I).
+>JoeyMallick: ADNR 15H ..RAND +10 407
+>MikeThelen: CEEEELR M11 CREE. +16 380
+#note [Macondo + Gemini] Optimal! Played M11 CREE(D) (16, 0.0% win% loss).
+#note [Macondo + Gemini] Played CREE(D) for 16 points accurately in the closed endgame.
+>JoeyMallick: EV 14M .VE +12 419
+>MikeThelen: EEL 10A EEL +7 387
+#note [Macondo + Gemini] Optimal! Played 10A EEL (7, 0.0% win% loss).
+#note [Macondo + Gemini] Played EEL for 7 points to cleanly close out the match.
+>MikeThelen: (A) +2 389
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     4     3.4%        6/2/1    3.20     1762    2
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 2     MikeThelen     NOOSTUU  E8 (B)OUT        E8 (B)OUN        1.1%       Early    Small    23:28
+#note 4     MikeThelen     ?HNNOSU  H1 NOSH          12B NONSUcH      0.3%       Early    Small    21:10
+#note 6     MikeThelen     ?EFNQSU  2F QU(OD)        J4 (N)EF         2.7%       Early    Small    20:41
+#note 8     MikeThelen     ?AEFNSS  N1 SuNSAFE       N1 SuNSAFE       0.0%       Early    -        19:44
+#note 10    MikeThelen     CEIILOS  O7 LEI           K2 CO(G)IE       6.5%       Early    Medium   -
+#note 12    MikeThelen     CDEIOOS  H11 (D)IODE      5I (TA)O         4.6%       Middle   Medium   -
+#note 14    MikeThelen     CFORRST  I13 F(I)R        I13 F(I)R        0.0%       Middle   -        10:29
+#note 16    MikeThelen     CHJORST  14B JOT          K8 JOTS          2.7%       Middle   Small    8:45
+#note 18    MikeThelen     CHILRST  K6 LICHTS        K4 (G)ITCH       0.9%       Middle   Small    8:11
+#note 20    MikeThelen     AEEELRY  7E AYE           2K EE            1.5%       Middle   Small    5:32
+#note 22    MikeThelen     BEEGLNR  9D B(O)NG        C10 L(I)         16.8%      EarlyPE  Large    -
+#note 24    MikeThelen     CEEEELR  M11 CREE(D)      M11 CREE(D)      0.0%       Endgame  -        -
+#note 26    MikeThelen     EEL      10A EEL          10A EEL          0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen lost to Joey Mallick 419-389 in a game characterized by an estimated ELO of 1762 and a mistake index of 3.2. Despite finding 4 optimal plays and executing strong high-scoring words like SUNSAFE, the player accumulated six small, two medium, and one large mistake. The turning point occurred in the pre-endgame on turn 22, where a large tactical error dropped win equity significantly and sealed the deficit.
+#note
+#note Takeaway 1: Prioritize full rack utilization and high-scoring extensions over conservative short plays when board openings permit, such as missing NONSUCH on turn 4.
+#note
+#note Takeaway 2: Evaluate leave retention rigorously during the transition into the pre-endgame, avoiding awkward consonant/vowel dumps that sacrifice win percentage.
+#note
+#note Takeaway 3: Maintain disciplined clock allocation in the mid-game phase to prevent compounding inaccuracies under pressure.
+#note
+#note Clock: Clock usage was generally adequate with ample time remaining through the middle phase, and no moves were recorded in direct time trouble under three minutes.
