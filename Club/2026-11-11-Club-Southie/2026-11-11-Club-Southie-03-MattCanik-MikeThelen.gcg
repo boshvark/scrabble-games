@@ -13,19 +13,19 @@
 #note [Macondo + Gemini] Turn 4: Playing 15H AX(E)D for 36 points sacrificed equity compared to the optimal I11 DOX, resulting in a small mistake.
 >MattCanik: ORW G13 ROW +23 112
 >MikeThelen: ?ELNORS 11E bORNE.LS +78 136
-#note [Macondo + Gemini] Optimal! Played 11E bORNE(O)LS (78, 0.0% win% loss). [Clock: 18:00]
+#note [Macondo + Gemini] Optimal. Played 11E bORNE(O)LS (78, 0.0% win% loss). [Clock: 18:00]
 #note [Macondo + Gemini] Turn 6: Executing the bingo 11E bORNE(O)LS for 78 points was optimal, maintaining full equity with 18:00 on the clock.
 >MattCanik: DILO 12L IDOL +16 128
 >MikeThelen: AABEGOY N10 BO.GEY +36 172
-#note [Macondo + Gemini] Optimal! Played N10 BO(O)GEY (36, 0.0% win% loss). [Clock: 16:00]
+#note [Macondo + Gemini] Optimal. Played N10 BO(O)GEY (36, 0.0% win% loss). [Clock: 16:00]
 #note [Macondo + Gemini] Turn 8: N10 BO(O)GEY for 36 points correctly matched the engine top line while retaining a double-A leave.
 >MattCanik: EIN O12 .INE +32 160
 >MikeThelen: AAAEHSU 10E AHA +30 202
-#note [Macondo + Gemini] Optimal! Played 10E AHA (30, 0.0% win% loss). [Clock: 15:00]
+#note [Macondo + Gemini] Optimal. Played 10E AHA (30, 0.0% win% loss). [Clock: 15:00]
 #note [Macondo + Gemini] Turn 10: 10E AHA for 30 points tied for the top equity play and preserved the AESU rack balance cleanly.
 >MattCanik: ?DEERSU O4 RESiDUE +78 238
 >MikeThelen: AEEPSUY F13 AY +28 230
-#note [Macondo + Gemini] Optimal! Played F13 AY (28, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played F13 AY (28, 0.0% win% loss).
 #note [Macondo + Gemini] Turn 12: F13 AY for 28 points safely converted the scoring opportunity without dropping win equity.
 >MattCanik: JOW 9E JOW +42 280
 >MikeThelen: AEEIPSU N4 EAU +13 243
@@ -41,7 +41,7 @@
 #note [Macondo + Gemini] Turn 18: G3 KA for 15 points was a large mistake, missing the optimal I13 KE(X) play worth 32 points and a major equity swing.
 >MattCanik: MU I13 MU. +24 341
 >MikeThelen: EENRSTV 2A VENTERS +81 354
-#note [Macondo + Gemini] Optimal! Played 2A VENTERS (81, 0.0% win% loss). [Clock: 3:52]
+#note [Macondo + Gemini] Optimal. Played 2A VENTERS (81, 0.0% win% loss). [Clock: 3:52]
 #note [Macondo + Gemini] Turn 20: 2A VENTERS for 81 points correctly seized the high-scoring bingo conversion to stabilize the board.
 >MattCanik: P 5K P. +8 349
 >MikeThelen: CGILOST F8 C... +9 363
@@ -49,11 +49,11 @@
 #note [Macondo + Gemini] Turn 22: F8 C(OHO) for 9 points under time trouble (2:30 left) was a large mistake, dropping 9.48% win equity compared to 6G G(AL).
 >MattCanik: EZ 6F ZE.. +33 382
 >MikeThelen: GILOSTV 12A VLOGS +36 399
-#note [Macondo + Gemini] Optimal! Played 12A VLOGS (36, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played 12A VLOGS (36, 0.0% win% loss).
 #note [Macondo + Gemini] Turn 24: 12A VLOGS for 36 points cleanly executed the pre-endgame phase with an empty bag.
 >MattCanik: IQ N1 QI +26 408
 >MikeThelen: IT O1 IT +42 441
-#note [Macondo + Gemini] Optimal! Played O1 IT (42, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played O1 IT (42, 0.0% win% loss).
 #note [Macondo + Gemini] Turn 26: O1 IT for 42 points closed out the endgame efficiently to secure the final spread.
 >MikeThelen: (DFINR) +18 459
 >MikeThelen:  (time) -6 453

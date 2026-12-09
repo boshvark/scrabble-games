@@ -8,7 +8,7 @@
 #note [Macondo + Gemini] Exchanging IOU leaves a balanced EINT leave, making the played light score minor ETUI play a small inaccuracy.
 >JayLevin: BEEINO G3 EBONI.E +12 12
 >MikeThelen: ADIMNOY H1 MONY +52 60
-#note [Macondo + Gemini] Optimal! Played H1 MONY (52, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played H1 MONY (52, 0.0% win% loss).
 #note [Macondo + Gemini] MONY correctly balances scoring with a flexible ADI leave.
 >JayLevin: JO F5 JO +24 36
 >MikeThelen: ADIIKRV 7I KIR +23 83
@@ -24,7 +24,7 @@
 #note [Macondo + Gemini] RAVER repeats similar board positioning choices with a minor equity loss compared to opening a wider line with VAR.
 >JayLevin: AE I1 AE +8 149
 >MikeThelen: AAFIRSW K9 .AW +18 137
-#note [Macondo + Gemini] Optimal! Played K9 (V)AW (18, 0.0% win% loss). [Clock: 11:09]
+#note [Macondo + Gemini] Optimal. Played K9 (V)AW (18, 0.0% win% loss). [Clock: 11:09]
 #note [Macondo + Gemini] VAW efficiently uses the floating consonant while holding a functional AFIRS leave.
 >JayLevin: AAI 3J A.IA +8 157
 >MikeThelen: AAEFIRS J9 .F +26 163
@@ -32,7 +32,7 @@
 #note [Macondo + Gemini] Playing IF drops win probability compared to AFAR by failing to optimize the vowel-heavy AEIS leave.
 >JayLevin: ?EHIORT 12H HOIsTER +85 242
 >MikeThelen: AAEIRSS H12 .AES +21 184
-#note [Macondo + Gemini] Optimal! Played H12 (H)AES (21, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played H12 (H)AES (21, 0.0% win% loss).
 #note [Macondo + Gemini] HAES cleanly routes through the available hook with a standard tracking leave.
 >JayLevin: ACGL 2K CLAG +29 271
 >MikeThelen: AINPRSZ N7 P.IZ +38 222
@@ -40,7 +40,7 @@
 #note [Macondo + Gemini] PHIZ scores moderately, but SPAZ extracts significantly more equity and board pressure.
 >JayLevin: GLSU O12 SLUG +29 300
 >MikeThelen: AEINRSU 15A ANURESI. +77 299
-#note [Macondo + Gemini] Optimal! Played 15A ANURESI(S) (77, 0.0% win% loss). [Clock: 6:00]
+#note [Macondo + Gemini] Optimal. Played 15A ANURESI(S) (77, 0.0% win% loss). [Clock: 6:00]
 #note [Macondo + Gemini] ANURESIS executes the top-engine bingo cleanly, emptying the rack for maximum scoring output.
 >JayLevin: GY 13G G.Y +22 322
 >MikeThelen: EEENPTU M11 T.PEE +14 313
@@ -52,7 +52,7 @@
 #note [Macondo + Gemini] Dumping QUEER into a closing bag constitutes a large mistake, mishandling the power tile and bleeding win equity.
 >JayLevin: ?DM E10 DiM +34 381
 >MikeThelen: LNOOOST 4J L.T +14 355
-#note [Macondo + Gemini] Optimal! Played 4J L(A)T (14, 0.0% win% loss). [Clock: 1:31, TIME TROUBLE]
+#note [Macondo + Gemini] Optimal. Played 4J L(A)T (14, 0.0% win% loss). [Clock: 1:31, TIME TROUBLE]
 #note [Macondo + Gemini] LAT forms a baseline endgame shuffle under severe time pressure with 91 seconds remaining.
 >JayLevin: BR 15L B.R. +10 391
 >MikeThelen: NOOOS O5 NOO. +8 363

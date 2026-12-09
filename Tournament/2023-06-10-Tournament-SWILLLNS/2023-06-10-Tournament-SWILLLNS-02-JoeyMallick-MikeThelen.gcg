@@ -5,7 +5,7 @@
 #player2 MikeThelen Mike Thelen
 >JoeyMallick: BKOR 8E BORK +20 20
 >MikeThelen: NOOSTUU E8 .OUT +12 12
-#note [Macondo + Gemini] Optimal! Played E8 (B)OUT (12, 0.0% win% loss). [Clock: 23:28]
+#note [Macondo + Gemini] Optimal. Played E8 (B)OUT (12, 0.0% win% loss). [Clock: 23:28]
 #note [Macondo + Gemini] Played E8 (B)OUT for 12 points leaving NOSU, matching the optimal choice and retaining a flexible four-tile vowel-consonant balance.
 >JoeyMallick: ?ADIMOT I2 DIATOMs +73 93
 >MikeThelen: ?HNNOSU H1 NOSH +47 59
@@ -17,7 +17,7 @@
 #note [Macondo + Gemini] Played 2F QU(OD) for 34 points leaving ?EFNS, registering a medium mistake by mishandling the Q-tile instead of playing J6 FE.
 >JoeyMallick: AW J4 .AW +29 146
 >MikeThelen: ?AEFNSS N1 SuNSAFE +97 190
-#note [Macondo + Gemini] Optimal! Played N1 SuNSAFE (97, 0.0% win% loss). [Clock: 19:44]
+#note [Macondo + Gemini] Optimal. Played N1 SuNSAFE (97, 0.0% win% loss). [Clock: 19:44]
 #note [Macondo + Gemini] Played N1 SuNSAFE for 97 points with an empty leave, executing the optimal scoring and board-control play.
 >JoeyMallick: ETZ 1L ZE.T +69 215
 >MikeThelen: CEIILOS O7 LEI +11 201
@@ -37,11 +37,11 @@
 #note [Macondo + Gemini] Played 14B JOT for 27 points leaving CHRS, a small inaccuracy relative to the optimal K8 JOTS.
 >JoeyMallick: IIMP M6 IMPI +25 348
 >MikeThelen: CHILRST K6 LICHTS +48 321
-#note [Macondo + Gemini] Optimal! Played K6 LICHTS (48, 0.0% win% loss). [Clock: 8:11]
+#note [Macondo + Gemini] Optimal. Played K6 LICHTS (48, 0.0% win% loss). [Clock: 8:11]
 #note [Macondo + Gemini] Played K6 LICHTS for 48 points leaving R, executing the optimal high-scoring extension.
 >JoeyMallick: GOT 15A GOT +27 375
 >MikeThelen: AEEELRY 7E AYE +22 343
-#note [Macondo + Gemini] Optimal! Played 7E AYE (22, 0.0% win% loss). [Clock: 5:32]
+#note [Macondo + Gemini] Optimal. Played 7E AYE (22, 0.0% win% loss). [Clock: 5:32]
 #note [Macondo + Gemini] Played 7E AYE for 22 points leaving EELR, cleanly matching the optimal move.
 >JoeyMallick: AELV 2K VAL.E +22 397
 >MikeThelen: BEEGLNR 9D B.NG +21 364
@@ -49,11 +49,11 @@
 #note [Macondo + Gemini] Played 9D B(O)NG for 21 points leaving EEGLN, a medium mistake in the pre-endgame phase where G10 R(U)B preserved better equity.
 >JoeyMallick: ADNR 15H ..RAND +10 407
 >MikeThelen: CEEEELR M11 CREE. +16 380
-#note [Macondo + Gemini] Optimal! Played M11 CREE(D) (16, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played M11 CREE(D) (16, 0.0% win% loss).
 #note [Macondo + Gemini] Played M11 CREE(D) for 16 points into an empty bag, executing the forced endgame play accurately.
 >JoeyMallick: EV 14M .VE +12 419
 >MikeThelen: EEL 10A EEL +7 387
-#note [Macondo + Gemini] Optimal! Played 10A EEL (7, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played 10A EEL (7, 0.0% win% loss).
 #note [Macondo + Gemini] Played 10A EEL for 7 points to close out the remaining tiles in the final endgame position.
 >MikeThelen: (A) +2 389
 

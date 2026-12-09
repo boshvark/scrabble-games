@@ -4,7 +4,7 @@
 #player1 MikeThelen Mike Thelen
 #player2 CarlJohnson Carl Johnson
 >MikeThelen: CDEERVZ 8G ZED +26 26
-#note [Macondo + Gemini] Optimal! Played 8G ZED (26, 0.0% win% loss). [Clock: 24:02]
+#note [Macondo + Gemini] Optimal. Played 8G ZED (26, 0.0% win% loss). [Clock: 24:02]
 #note [Macondo + Gemini] Played ZED at 8G for 26 points, leaving CERV, matching the optimal line and establishing a balanced vowel-consonant structure.
 >CarlJohnson: AHLU J7 HAUL +23 23
 >MikeThelen: ACEIRRV 9F VAR +21 47
@@ -16,7 +16,7 @@
 #note [Macondo + Gemini] Played ZA[X] at G8 for 19 points, representing a medium error that misses the higher-scoring BOXHAUL at J4 and sacrifices significant equity.
 >CarlJohnson: AOOTT 3H .ATTOO +14 123
 >MikeThelen: BCEIOPR 4L PROB +32 98
-#note [Macondo + Gemini] Optimal! Played 4L PROB (32, 0.0% win% loss). [Clock: 15:15]
+#note [Macondo + Gemini] Optimal. Played 4L PROB (32, 0.0% win% loss). [Clock: 15:15]
 #note [Macondo + Gemini] Played PROB at 4L for 32 points, leaving CEI, correctly matching the optimal line for score and leave.
 >CarlJohnson: GLO O1 GLO. +21 144
 >MikeThelen: CEEIINR F9 .EIN +20 118
@@ -24,7 +24,7 @@
 #note [Macondo + Gemini] Played [V]EIN at F9 for 20 points, a medium mistake that fails to find the superior RECLINE at 5E.
 >CarlJohnson: AINTW 5J WITAN +26 170
 >MikeThelen: CEEIIRS 12B EIRE.ICS +76 194
-#note [Macondo + Gemini] Optimal! Played 12B EIRE(N)ICS (76, 0.0% win% loss). [Clock: 12:06]
+#note [Macondo + Gemini] Optimal. Played 12B EIRE(N)ICS (76, 0.0% win% loss). [Clock: 12:06]
 #note [Macondo + Gemini] Played EIRE[N]ICS at 12B for 76 points with an empty leave, perfectly executing the game's only available bingo.
 >CarlJohnson: CNTU C9 CUN.T +20 190
 >MikeThelen: BEEKRSS - +0 194
@@ -32,15 +32,15 @@
 #note [Macondo + Gemini] Passed on a rack of BEEKRSS, a large error that forfeits 38 potential points from SKEE at E10 and destroys win equity.
 >CarlJohnson: AAV H12 .AVA +27 217
 >MikeThelen: BEEKRSS E10 SK.E +38 232
-#note [Macondo + Gemini] Optimal! Played E10 SK(E)E (38, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played E10 SK(E)E (38, 0.0% win% loss).
 #note [Macondo + Gemini] Played SKEE at E10 for 38 points, leaving BERS, recovering the optimal move previously missed on turn 13.
 >CarlJohnson: ?DEELNP K9 PaNELED +73 290
 >MikeThelen: BDEEORS L8 BORED +37 269
-#note [Macondo + Gemini] Optimal! Played L8 BORED (37, 0.0% win% loss). [Clock: 7:19]
+#note [Macondo + Gemini] Optimal. Played L8 BORED (37, 0.0% win% loss). [Clock: 7:19]
 #note [Macondo + Gemini] Played BORED at L8 for 37 points, leaving ES, matching the optimal board continuation.
 >CarlJohnson: GIR 8L .RIG +21 311
 >MikeThelen: DEFISUY 15K .EIFY +39 308
-#note [Macondo + Gemini] Optimal! Played 15K (D)EIFY (39, 0.0% win% loss).
+#note [Macondo + Gemini] Optimal. Played 15K (D)EIFY (39, 0.0% win% loss).
 #note [Macondo + Gemini] [D]EIFY at 15K for 39 points with a DSU leave matches the engine top choice and makes efficient use of the board edge.
 >CarlJohnson: EGM 14M GEM +32 343
 >MikeThelen: AADEOSU J13 AD +16 324

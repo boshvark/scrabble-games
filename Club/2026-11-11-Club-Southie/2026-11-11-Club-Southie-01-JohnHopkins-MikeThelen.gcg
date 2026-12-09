@@ -17,15 +17,15 @@
 #note [Macondo + Gemini] BINT at C10 was a slight sub-optimal choice compared to JIBS at I3, giving up board access and scoring potential.
 >JohnHopkins: EIILSTW I1 WILIEST +71 141
 >MikeThelen: AIJPRSV 1G JA. +39 121
-#note [Macondo + Gemini] Optimal! Played 1G JA(W) (39, 0.0% win% loss). [Clock: 18:00]
+#note [Macondo + Gemini] Optimal. Played 1G JA(W) (39, 0.0% win% loss). [Clock: 18:00]
 #note [Macondo + Gemini] JAW at 1G was played correctly, securing optimal score and shape given the awkward IPRSV leave.
 >JohnHopkins: AGKNST 4F TAK.NGS +34 175
 >MikeThelen: AIIPRSV 12A VI.A +22 143
-#note [Macondo + Gemini] Optimal! Played 12A VI(N)A (22, 0.0% win% loss). [Clock: 16:00]
+#note [Macondo + Gemini] Optimal. Played 12A VI(N)A (22, 0.0% win% loss). [Clock: 16:00]
 #note [Macondo + Gemini] VINA at 12A correctly matched the engine top line, maintaining the IPRS leave without loss.
 >JohnHopkins: NOY 2F YON. +26 201
 >MikeThelen: ?GIPRRS K1 PRI.GeRS +72 215
-#note [Macondo + Gemini] Optimal! Played K1 PRI(G)GeRS (72, 0.0% win% loss). [Clock: 15:00]
+#note [Macondo + Gemini] Optimal. Played K1 PRI(G)GeRS (72, 0.0% win% loss). [Clock: 15:00]
 #note [Macondo + Gemini] PRIGERS at K1 was played accurately to clear the rack completely for 72 points.
 >JohnHopkins: LNU A12 .ULN +21 222
 >MikeThelen: DEEEFIQ 3D FEE +12 227
@@ -49,7 +49,7 @@
 #note [Macondo + Gemini] OHIA at B1 was a severe large mistake, whereas VODOU at N1 preserved better endgame equity.
 >JohnHopkins: ADIL N1 .ALID +18 371
 >MikeThelen: DEENOSU O4 DONEES +35 388
-#note [Macondo + Gemini] Optimal! Played O4 DONEES (35, 0.0% win% loss). [Clock: 0:30, TIME TROUBLE]
+#note [Macondo + Gemini] Optimal. Played O4 DONEES (35, 0.0% win% loss). [Clock: 0:30, TIME TROUBLE]
 #note [Macondo + Gemini] DONEES at O4 was played correctly as the mandatory optimal move to close out the game under time pressure.
 >JohnHopkins: ?ERTU 12K ERUpT +20 391
 >JohnHopkins: (U) +2 393

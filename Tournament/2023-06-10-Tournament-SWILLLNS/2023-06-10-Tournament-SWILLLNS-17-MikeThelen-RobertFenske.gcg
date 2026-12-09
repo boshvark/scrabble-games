@@ -8,7 +8,7 @@
 #note [Macondo + Gemini] ROSETTE ties the top score of 8D TETROSE, but TETROSE leaves a cleaner board structure and zero tiles.
 >RobertFenske: IIIII -IIIII +0 0
 >MikeThelen: ?ILOOTW M3 WOOLI.sT +72 138
-#note [Macondo + Gemini] Optimal! Played M3 WOOLI(E)sT (72, 0.0% win% loss). [Clock: 22:50]
+#note [Macondo + Gemini] Optimal. Played M3 WOOLI(E)sT (72, 0.0% win% loss). [Clock: 22:50]
 #note [Macondo + Gemini] WOOLIEST correctly capitalizes on the blank tile for a high-scoring middle-board placement with zero equity loss.
 >RobertFenske: IILR 7H LIRI +14 14
 >MikeThelen: BILMNRR 5I LIMB. +18 156
@@ -28,7 +28,7 @@
 #note [Macondo + Gemini] QI correctly deploys the power tile, though HONE offered slightly better positional equity.
 >RobertFenske: EJLU 12A JULE. +44 174
 >MikeThelen: ?AAEHNO A12 .ANE +33 266
-#note [Macondo + Gemini] Optimal! Played A12 (J)ANE (33, 0.0% win% loss). [Clock: 13:04]
+#note [Macondo + Gemini] Optimal. Played A12 (J)ANE (33, 0.0% win% loss). [Clock: 13:04]
 #note [Macondo + Gemini] (J)ANE plays solidly around the hook, though CHOANAE was available for a massive scoring gain.
 >RobertFenske: AEET C10 .E.ATE +12 186
 >MikeThelen: ?AHHNOO 4J OH +14 280
@@ -36,7 +36,7 @@
 #note [Macondo + Gemini] OH at 4J is slightly sub-optimal compared to D14 for score maximization.
 >RobertFenske: AEU L10 EAU +8 194
 >MikeThelen: ?AEHNOY N10 HONEY +52 332
-#note [Macondo + Gemini] Optimal! Played N10 HONEY (52, 0.0% win% loss). [Clock: 8:53]
+#note [Macondo + Gemini] Optimal. Played N10 HONEY (52, 0.0% win% loss). [Clock: 8:53]
 #note [Macondo + Gemini] HONEY is fully optimal, cleanly cashing in the blank and leave for maximum value.
 >RobertFenske: ADEINOS 15I ANODISE +92 286
 >MikeThelen: ?ABEFGN D14 EF +20 352
@@ -52,7 +52,7 @@
 #note [Macondo + Gemini] WIZ underperforms significantly under time pressure, leaking 26 points of spread compared to FAZING.
 >RobertFenske: DEMN 14F MEND +16 352
 >MikeThelen: AGGIN 4B .ANG +27 448
-#note [Macondo + Gemini] Optimal! Played 4B (V)ANG (27, 0.0% win% loss). [Clock: 0:23, TIME TROUBLE]
+#note [Macondo + Gemini] Optimal. Played 4B (V)ANG (27, 0.0% win% loss). [Clock: 0:23, TIME TROUBLE]
 #note [Macondo + Gemini] (V)ANG matches the engine optimal play to cleanly close out the game in severe time trouble.
 >RobertFenske: DTU G12 DU.T +6 358
 >RobertFenske: (GI) +6 364
