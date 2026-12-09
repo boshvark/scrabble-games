@@ -1,112 +1,110 @@
 #character-encoding UTF-8
-#lexicon CSW24
+#lexicon NWL23
 #game-type classic
 #player1 PaminaDeutsch Pamina Deutsch
 #player2 MikeThelen Mike Thelen
 >PaminaDeutsch: AEMRRW 8D WARMER +30 30
 >MikeThelen: ?BCCDEJ -BCCJ +0 0
-#note [Macondo + Gemini] Large mistake (-13.6% win%, -31.0 eq). Best: 8A BED(WARMER) (51, lv ?CCJ); Alt: E7 C(A)B (7, lv ?CDEJ), E7 J(A) (9, lv ?BCCDE).
-#note [Macondo + Gemini] Exchanging BCCJ is correct given the awkward duplicate Cs and low-scoring alternative leaves, though the engine preferred WARMER.
+#note [Macondo + Gemini] Large mistake (-10.6% win%, -23.8 eq). Best: 8A BED(WARMER) (51, lv ?CCJ); Alt: E7 J(A)B (12, lv ?CCDE), (exch CCJ) (0, lv ?BDE).
+#note [Macondo + Gemini] Exchanging BCCJ sacrificed a high-equity opening opportunity with WARMER to retain a minimal leave, resulting in a large 23.85 equity loss.
 >PaminaDeutsch: EFN 9C FEN +17 47
 >MikeThelen: ?DEEEEE 10B DEE +19 19
-#note [Macondo + Gemini] Small mistake (-1.9% win%, -4.5 eq). Best: 9G EE (10, lv ?DEEE); Alt: 7G EE (10, lv ?DEEE), 10D EE (11, lv ?DEEE).
-#note [Macondo + Gemini] Playing DEE for 19 points sheds minor weight from a heavily duplicated E rack, keeping the blank.
+#note [Macondo + Gemini] Optimal! Played 10B DEE (19, 0.0% win% loss).
+#note [Macondo + Gemini] Playing DEE for 19 points correctly maintained the blank while keeping triple-E control without altering win probability.
 >PaminaDeutsch: GNOP 11D PONG +23 70
 >MikeThelen: ?CEEEIY 12C EYE +40 59
-#note [Macondo + Gemini] Small mistake (-2.5% win%, -5.7 eq). Best: H1 EYEpIEC(E) (86). [Clock: 20:56]
-#note [Macondo + Gemini] EYE scores 40 points, but missing the higher-scoring hook EYEpIEC(E) costs equity in the early phase.
+#note [Macondo + Gemini] Medium mistake (-5.7% win%, -11.4 eq). Best: H1 EYEpIEC(E) (86). [Clock: 20:56]
+#note [Macondo + Gemini] Opting for EYE over the higher-scoring extension EYEpIEC(E) missed a major offensive opportunity and dropped equity by 11.38.
 >PaminaDeutsch: ARSTT H11 START +26 96
 >MikeThelen: ?CDEIIQ 13G Q.ID +25 84
 #note [Macondo + Gemini] Optimal! Played 13G Q(A)ID (25, 0.0% win% loss).
-#note [Macondo + Gemini] Playing QID using the blank manages the Q effectively without wasting power tiles.
+#note [Macondo + Gemini] Executing Q(A)ID safely anchored the Q on the board with the blank while retaining a clean CEI leave.
 >PaminaDeutsch: IOOV J9 OVOI. +17 113
 >MikeThelen: ?ACEEIO 15E COA.I +7 91
-#note [Macondo + Gemini] Large mistake (-14.7% win%, -28.5 eq). Best: 15B ACOEmE(T)I (60); Alt: 9G OE (10, lv ?ACEI), 7G OE (10, lv ?ACEI).
-#note [Macondo + Gemini] Dropping COATI for 7 points misses a much larger scoring and board-control opportunity at 15B.
+#note [Macondo + Gemini] Medium mistake (-6.3% win%, -11.3 eq). Best: 14E COI(R) (19, lv ?AEE); Alt: 7F OE (10, lv ?ACEI), 7H OE (8, lv ?ACEI).
+#note [Macondo + Gemini] Dropping COA(T)I for 7 points yielded a medium mistake, missing the superior COI(R) placement which preserved a stronger AEE leave.
 >PaminaDeutsch: EINSZ K5 ZEINS +30 143
 >MikeThelen: ?AAAEET L4 EAT +19 110
-#note [Macondo + Gemini] Optimal! Played L4 EAT (19, 0.0% win% loss).
-#note [Macondo + Gemini] EAT is a standard low-impact scoring move that preserves the blank and balanced vowel distribution.
+#note [Macondo + Gemini] Small mistake (-0.8% win%, -1.5 eq). Best: L4 AA (15, lv ?AEET).
+#note [Macondo + Gemini] EAT scored slightly better than AA on the flank, though both options yielded comparable equity in a quiet middle game phase.
 >PaminaDeutsch: CK 12J .CK +18 161
 >MikeThelen: ?AAEILO 3F AEOLIAn +61 171
-#note [Macondo + Gemini] Large mistake (-8.2% win%, -14.5 eq). Best: A5 OLEArIA (73); Alt: A6 AEOLIAn (73), 3I AEOLIAn (68). [Clock: 11:58]
-#note [Macondo + Gemini] Playing AEOLIAn for 61 points scores reasonably, but misses the optimal 73-point OLEArIA bingo.
->PaminaDeutsch:  - +0 161
-#note Opponent exchanged 7 unknown tiles (recorded as pass for engine compatibility).
+#note [Macondo + Gemini] Optimal! Played 3F AEOLIAn (61, 0.0% win% loss). [Clock: 11:58]
+#note [Macondo + Gemini] AEOLIAn executed the optimal bingo for 61 points, clearing a congested rack and equalizing board dynamics.
+>PaminaDeutsch: IIIIUUU -IIIIUUU +0 161
 >MikeThelen: AABENOU H1 AE.N +15 186
-#note [Macondo + Gemini] Large mistake (-12.5% win%, -20.2 eq). Best: 2F BONA (28, lv AEU); Alt: 2F BANE (28, lv AOU), 2B ABUNA (22, lv EO).
-#note [Macondo + Gemini] AEN on H1 scores only 15 points, failing to capitalize on better anagram and scoring options like BONA.
+#note [Macondo + Gemini] Large mistake (-8.4% win%, -13.4 eq). Best: 2F BANE (28, lv AOU); Alt: 2F BAN (25, lv AEOU), H1 AB(O)ON (24, lv AEU).
+#note [Macondo + Gemini] H1 AE(O)N failed to challenge the board effectively, missing BANE for 28 points and incurring a large 13.43 equity loss.
 >PaminaDeutsch: BU 14F BU. +33 194
 >MikeThelen: ?ABEJOU J6 JO +53 239
-#note [Macondo + Gemini] Medium mistake (-4.1% win%, -9.6 eq). Best: 2C BOUJE(E) (58, lv ?A); Alt: 2F JO(E) (53, lv ?ABEU). [Clock: 8:25]
-#note [Macondo + Gemini] JO scores 53 points efficiently, though BOUJEE offered superior board development and point equity.
+#note [Macondo + Gemini] Optimal! Played J6 JO (53, 0.0% win% loss). [Clock: 8:25]
+#note [Macondo + Gemini] JO played the optimal high-scoring placement for 53 points, capitalizing on a loose board structure.
 >PaminaDeutsch: FO 2F FO. +29 223
 >MikeThelen: ?ABEHUW 2J HA +28 267
-#note [Macondo + Gemini] Medium mistake (-6.8% win%, -14.5 eq). Best: 13A HAW (28, lv ?BEU); Alt: 13A BAW (26, lv ?EHU), 4D HUB (24, lv ?AEW).
-#note [Macondo + Gemini] HA scores 28 points, matching the top score while holding onto useful scoring flexibility.
->PaminaDeutsch:  - +0 223
-#note Opponent exchanged 5 unknown tiles (recorded as pass for engine compatibility).
+#note [Macondo + Gemini] Medium mistake (-3.7% win%, -11.2 eq). Best: 4D HUB (24, lv ?AEW); Alt: 13A HAW (28, lv ?BEU), 13A HEW (28, lv ?ABU).
+#note [Macondo + Gemini] Placing HA for 28 points was a medium inaccuracy compared to HUB, which utilized the H tile more efficiently on the board.
+>PaminaDeutsch: IIIIU -IIIIU +0 223
 >MikeThelen: ?BEEUWX 13B EX +36 303
-#note [Macondo + Gemini] Medium mistake (-3.2% win%, -28.4 eq). Best: 13A WEX (44, lv ?BEU); Alt: 4D WEX (39, lv ?BEU), 4D WEB (24, lv ?EUX).
-#note [Macondo + Gemini] EX scores 36 points, but WEX at 13A provides a stronger score and board utilization.
+#note [Macondo + Gemini] Small mistake (-1.4% win%, -17.6 eq). Best: 4D WEB (24, lv ?EUX); Alt: M6 EW (20, lv ?BEUX), 9G EW (16, lv ?BEUX).
+#note [Macondo + Gemini] EX captured 36 points off a tight scoring lane, though WEB offered cleaner structural geometry for subsequent turns.
 >PaminaDeutsch: AHPT A12 PHAT +49 272
 >MikeThelen: ?BENSUW B13 .W +20 323
 #note [Macondo + Gemini] Optimal! Played B13 (E)W (20, 0.0% win% loss). [Clock: 3:56]
-#note [Macondo + Gemini] EW plays accurately for 20 points, matching the optimal line while retaining the blank.
+#note [Macondo + Gemini] (E)W secured 20 points as an optimal minor play, preserving vital board access.
 >PaminaDeutsch: INRU 4C RUIN +14 286
 >MikeThelen: ?BENSUY M12 YE +23 346
-#note [Macondo + Gemini] Medium mistake (-0.3% win%, -25.4 eq, -25 spread). Best: M7 BUNgEYS (93); Alt: M5 SEBUNdY (88), M6 SEBUNdY (87). [Clock: 2:43, TIME TROUBLE]
-#note [Macondo + Gemini] YE scores 23 points under time trouble, missing a massive 93-point bingo with BUNgEYS that would have secured the spread.
+#note [Macondo + Gemini] Small mistake (-0.2% win%, -10.5 eq, -11 spread). Best: F2 (FAN)NY (19, lv ?BESU); Alt: F6 BU(R) (11, lv ?ENSY), B4 BUY (23, lv ?ENS). [Clock: 2:43, TIME TROUBLE]
+#note [Macondo + Gemini] YE scored 23 points under time pressure, missing the more accurate (FAN)NY setup which better protected spread.
 >PaminaDeutsch: ILLT C3 T.ILL +12 298
 >MikeThelen: ?BGNRSU 1K BURGS +32 378
 #note [Macondo + Gemini] Optimal! Played 1K BURGS (32, 0.0% win% loss).
-#note [Macondo + Gemini] BURGS is the optimal 32-point play, tightly locking down the board in the pre-endgame.
+#note [Macondo + Gemini] BURGS played accurately for 32 points in the pre-endgame, maintaining strong tile tracking and equity.
 >PaminaDeutsch: DMS 5B D.MS +22 320
 >MikeThelen: ?DGNOTV 14K DONG +18 396
 #note [Macondo + Gemini] Optimal! Played 14K DONG (18, 0.0% win% loss).
-#note [Macondo + Gemini] DONG plays out 18 points accurately as the board enters the strict endgame phase.
+#note [Macondo + Gemini] DONG executed the exact optimal endgame play for 18 points as the bag emptied.
 >PaminaDeutsch: ILR N1 .IRL +10 330
 >MikeThelen: ?TV H7 V.T +6 402
-#note [Macondo + Gemini] Medium mistake (-10 spread). Best: F6 Ve(R)T (21).
-#note [Macondo + Gemini] VT scores 6 points, missing a slightly higher-yielding defensive placement.
+#note [Macondo + Gemini] Medium mistake (-14 spread). Best: O13 TaV (21).
+#note [Macondo + Gemini] V(E)T dropped 6 points in the endgame, missing TaV at O13 for 21 points and leaking 14 points of spread.
 >PaminaDeutsch: I G8 .I +8 338
 >MikeThelen: ? 6J ...e +10 412
-#note [Macondo + Gemini] Small mistake (-5 spread). Best: 12H (T)h(ICKY) (15).
-#note [Macondo + Gemini] Closing out with (JET)e for 10 points secures the win, though minor point maximization was left on the table.
+#note [Macondo + Gemini] Small mistake (-1 spread). Best: 5K (ZA)g (11).
+#note [Macondo + Gemini] (JET)e closed out the match with a minor scoring conversion under strict endgame constraints.
 >MikeThelen: (U) +2 414
 
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       17     5     4.8%        3/5/4    7.10     1287    4
+#note MikeThelen       17     7     2.7%        4/4/2    4.80     1575    2
 #note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 2     MikeThelen     ?BCCDEJ  (exch BCCJ)      8A BED(WARMER)   13.6%      Early    Large    -
-#note 4     MikeThelen     ?DEEEEE  10B DEE          9G EE            1.9%       Early    Small    -
-#note 6     MikeThelen     ?CEEEIY  12C EYE          H1 EYEpIEC(E)    2.5%       Early    Small    20:56
+#note 2     MikeThelen     ?BCCDEJ  (exch BCCJ)      8A BED(WARMER)   10.6%      Early    Large    -
+#note 4     MikeThelen     ?DEEEEE  10B DEE          10B DEE          0.0%       Early    -        -
+#note 6     MikeThelen     ?CEEEIY  12C EYE          H1 EYEpIEC(E)    5.7%       Early    Medium   20:56
 #note 8     MikeThelen     ?CDEIIQ  13G Q(A)ID       13G Q(A)ID       0.0%       Early    -        -
-#note 10    MikeThelen     ?ACEEIO  15E COA(T)I      15B ACOEmE(T)I   14.7%      Early    Large    -
-#note 12    MikeThelen     ?AAAEET  L4 EAT           L4 EAT           0.0%       Middle   -        -
-#note 14    MikeThelen     ?AAEILO  3F AEOLIAn       A5 OLEArIA       8.2%       Middle   Large    11:58
-#note 16    MikeThelen     AABENOU  H1 AE(O)N        2F BONA          12.5%      Middle   Large    -
-#note 18    MikeThelen     ?ABEJOU  J6 JO            2C BOUJE(E)      4.1%       Middle   Medium   8:25
-#note 20    MikeThelen     ?ABEHUW  2J HA            13A HAW          6.8%       Middle   Medium   -
-#note 22    MikeThelen     ?BEEUWX  13B EX           13A WEX          3.2%       Middle   Medium   -
+#note 10    MikeThelen     ?ACEEIO  15E COA(T)I      14E COI(R)       6.3%       Early    Medium   -
+#note 12    MikeThelen     ?AAAEET  L4 EAT           L4 AA            0.8%       Middle   Small    -
+#note 14    MikeThelen     ?AAEILO  3F AEOLIAn       3F AEOLIAn       0.0%       Middle   -        11:58
+#note 16    MikeThelen     AABENOU  H1 AE(O)N        2F BANE          8.4%       Middle   Large    -
+#note 18    MikeThelen     ?ABEJOU  J6 JO            J6 JO            0.0%       Middle   -        8:25
+#note 20    MikeThelen     ?ABEHUW  2J HA            4D HUB           3.7%       Middle   Medium   -
+#note 22    MikeThelen     ?BEEUWX  13B EX           4D WEB           1.4%       Middle   Small    -
 #note 24    MikeThelen     ?BENSUW  B13 (E)W         14A (A)W         0.0%       Middle   -        3:56
-#note 26    MikeThelen     ?BENSUY  M12 YE           M7 BUNgEYS       0.3%       Middle   Medium   2:43
-#note 28    MikeThelen     ?BGNRSU  1K BURGS         1K BURGS         0.0%       EarlyPE  -        -
-#note 30    MikeThelen     ?DGNOTV  14K DONG         F6 Ve(R)T        0.0%       Endgame  -        -
-#note 32    MikeThelen     ?TV      H7 V(E)T         F6 Ve(R)T        +10 pts    Endgame  Medium   -
-#note 34    MikeThelen     ?        6J (JET)e        12H (T)h(ICKY)   +5 pts     Endgame  Small    -
+#note 26    MikeThelen     ?BENSUY  M12 YE           F2 (FAN)NY       0.2%       Middle   Small    2:43
+#note 28    MikeThelen     ?BGNRSU  1K BURGS         1K BRUNG         0.0%       EarlyPE  -        -
+#note 30    MikeThelen     ?DGNOTV  14K DONG         14K DONG         0.0%       Endgame  -        -
+#note 32    MikeThelen     ?TV      H7 V(E)T         O13 TaV          +14 pts    Endgame  Medium   -
+#note 34    MikeThelen     ?        6J (JET)e        5K (ZA)g         +1 pts     Endgame  Small    -
 #note
-#note Summary: MikeThelen secured a 414-338 victory over Pamina Deutsch in CSW24. Engine metrics indicate an estimated ELO of 1287 with a mistake index of 7.10, featuring 3 small, 5 medium, and 4 large mistakes across 17 turns. Despite the win, multiple heavy equity losses highlight significant inaccuracies in tile management and board execution.
+#note Summary: MikeThelen secured a 414-338 victory over Pamina Deutsch in NWL23 with an estimated ELO of 1575. The game featured a mistake index of 4.80, driven by two large errors and four medium inaccuracies across 17 plays. The player converted 7 optimal moves and managed the endgame effectively despite multiple tactical lapses.
 #note
-#note Takeaway 1: Prioritize exchanging stagnant power tiles or awkward high-consonant duplicates early rather than dumping them for low scores, as seen on turn 2.
+#note Takeaway 1: Avoid dumping heavy power tiles or awkward high-value combinations like BCCJ via exchange early in the game when flexible setups or bingos exist.
 #note
-#note Takeaway 2: Calculate bingo extensions thoroughly in the midgame to avoid dumping flexible racks for minimal points, such as missing the 73-point play on turn 14.
+#note Takeaway 2: Prioritize board control and scoring hooks over defensive dumps, particularly when holding letters that can access triple-word lanes or long scoring extensions.
 #note
-#note Takeaway 3: Monitor the clock actively to prevent panic-driven low-scoring plays in the pre-endgame, maintaining focus on spread preservation and maximum out-plays.
+#note Takeaway 3: Monitor remaining clock time during the pre-endgame phase to prevent rushed evaluations on low-scoring plays during time trouble.
 #note
-#note Clock: Clock tracking shows typical time allocation through the midgame, but time trouble emerged by turn 26 with 2:43 remaining. The resulting pressure contributed to an inaccurate low-scoring out-play rather than maximizing available spread.
+#note Clock: Clock management deteriorated entering the late middle game, leading to time trouble on turn 26 where 163 seconds remained. The subsequent small mistake on turn 26 directly coincided with entering this low-time threshold.

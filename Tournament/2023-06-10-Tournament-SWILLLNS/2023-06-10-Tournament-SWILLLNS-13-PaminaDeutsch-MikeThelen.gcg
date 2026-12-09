@@ -1,56 +1,56 @@
 #character-encoding UTF-8
-#lexicon CSW24
+#lexicon NWL23
 #game-type classic
 #player1 PaminaDeutsch Pamina Deutsch
 #player2 MikeThelen Mike Thelen
 >PaminaDeutsch: DEINU 8H NUDIE +14 14
 >MikeThelen: AABEIOR 7B AEROBIA +63 63
-#note [Macondo + Gemini] Small mistake (-0.9% win%, -1.9 eq). Best: 9B AEROBIA (63). [Clock: 23:52]
-#note [Macondo + Gemini] Played 7B AEROBIA for 63 points, missing the optimal 9B placement which offered identical scoring but superior board positioning.
+#note [Macondo + Gemini] Small mistake (-0.4% win%, -0.9 eq). Best: 9B AEROBIA (63). [Clock: 23:52]
+#note [Macondo + Gemini] Played 7B AEROBIA for 63 points, yielding a small equity loss compared to the 9B placement while maintaining an empty leave.
 >PaminaDeutsch: DEETW 8A TEWED +43 57
 >MikeThelen: AEILOOS L4 LOOI. +10 73
-#note [Macondo + Gemini] Medium mistake (-5.4% win%, -11.7 eq). Best: 6D ALOO (21, lv EIS); Alt: 6F OO (12, lv AEILS), 6E LOOSIE (25, lv A). [Clock: 21:53]
-#note [Macondo + Gemini] Played L4 LOOIE for 10 points, a medium mistake that failed to contest the better 6D ALOO scoring 21 points and keeping a superior leave.
+#note [Macondo + Gemini] Optimal! Played L4 LOOI(E) (10, 0.0% win% loss). [Clock: 21:53]
+#note [Macondo + Gemini] Played L4 LOOIE for 10 points cleanly, retaining a balanced AES leave in an early defensive setup.
 >PaminaDeutsch: EKY 6B KYE +49 106
 >MikeThelen: AAEEOOS J7 O.EA +7 80
-#note [Macondo + Gemini] Optimal! Played J7 O(D)EA (7, 0.0% win% loss). [Clock: 21:06]
-#note [Macondo + Gemini] Played J7 ODEA for 7 points, matching the engine's top evaluation in a low-equity position with a heavy AAEEOOS rack.
+#note [Macondo + Gemini] Small mistake (-0.3% win%, -0.0 eq). Best: (exch AEOO) (0, lv AES); Alt: (exch AAEOO) (0, lv ES). [Clock: 21:06]
+#note [Macondo + Gemini] Played J7 ODEA for 7 points, making a small error by failing to exchange redundant vowels from an AAEEOOS rack.
 >PaminaDeutsch: OPT M3 TOP +16 122
 >MikeThelen: ACEHORS 5D CHOREAS +80 160
-#note [Macondo + Gemini] Medium mistake (-6.2% win%, -12.8 eq). Best: A8 (T)HORACES (92); Alt: 2H CHOREAS (84), N1 CHOREAS (88). [Clock: 20:28]
-#note [Macondo + Gemini] Played 5D CHOREAS for 80 points, missing the optimal A8 THORACES for 92 points which capitalized on a better scoring lane.
+#note [Macondo + Gemini] Medium mistake (-5.5% win%, -12.3 eq). Best: A8 (T)HORACES (92); Alt: 2H CHOREAS (84), N1 CHOREAS (88). [Clock: 20:28]
+#note [Macondo + Gemini] Played 5D CHOREAS for 80 points, registering a medium mistake by missing the superior A8 THORACES slot worth 92.
 >PaminaDeutsch:  - +0 122
 >MikeThelen: ACIRRUY J2 CUR. +12 172
-#note [Macondo + Gemini] Large mistake (-9.9% win%, -21.2 eq). Best: H1 CURI(E) (24, lv ARY); Alt: 2J CURARI (34, lv Y), 4H RYU (17, lv ACIR). [Clock: 14:13]
-#note [Macondo + Gemini] Played J2 CURS for 12 points, a large mistake after burning over six minutes of clock that missed H1 CURIE for 24 points.
+#note [Macondo + Gemini] Large mistake (-7.3% win%, -16.3 eq). Best: H1 CURI(E) (24, lv ARY); Alt: 2J CURARI (34, lv Y), 2I CURIA (15, lv RY). [Clock: 14:13]
+#note [Macondo + Gemini] Played J2 CURS for 12 points after heavy time consumption, representing a large mistake that missed the H1 CURI(E) line.
 >PaminaDeutsch: ?AINSWX N4 WAXINgS +95 217
 >MikeThelen: AGILRUY 2L YAG +20 192
-#note [Macondo + Gemini] Large mistake (-10.9% win%, -22.5 eq). Best: H1 GUYL(E) (30, lv AIR); Alt: H1 AYGR(E) (30, lv ILU), H1 ULYI(E) (27, lv AGR). [Clock: 11:26]
-#note [Macondo + Gemini] Played 2L YAG for 20 points, a large error that discarded structural equity compared to H1 GUYLE for 30 points.
+#note [Macondo + Gemini] Medium mistake (-4.1% win%, -8.4 eq). Best: H1 GUIL(E) (21, lv ARY); Alt: M10 UGLY (18, lv AIR), 4F GAY (25, lv ILRU). [Clock: 11:26]
+#note [Macondo + Gemini] Played 2L YAG for 20 points, committing a medium mistake by bypassing the H1 GUILE alternative for better board control.
 >PaminaDeutsch: EIP O1 PIE +23 240
 >MikeThelen: GILRRUU K10 GURU +13 205
-#note [Macondo + Gemini] Small mistake (-2.7% win%, -6.9 eq). Best: I3 GU(A)R (14, lv ILRU); Alt: H1 GUIL(E) (21, lv RRU), 4F GUR (13, lv ILRU). [Clock: 11:04]
-#note [Macondo + Gemini] Played K10 GURU for 13 points, a small inaccuracy yielding slightly less equity than I3 GUAR.
+#note [Macondo + Gemini] Small mistake (-1.4% win%, -3.6 eq). Best: H1 GUIL(E) (21, lv RRU); Alt: K10 RUG (10, lv ILRU), H2 GRU(E) (6, lv ILRU). [Clock: 11:04]
+#note [Macondo + Gemini] Played K10 GURU for 13 points, incurring a small error while holding a heavy GILRRUU tile distribution.
 >PaminaDeutsch:  - +0 240
 >MikeThelen: EFILORV 12D FRIVOLE. +80 285
 #note [Macondo + Gemini] Optimal! Played 12D FRIVOLE(R) (80, 0.0% win% loss). [Clock: 10:50]
-#note [Macondo + Gemini] Played 12D FRIVOLER for 80 points, converting the bingo cleanly as the optimal engine choice.
+#note [Macondo + Gemini] Played 12D FRIVOLER for 80 points to clear the EFILORV rack with optimal precision.
 >PaminaDeutsch: AIIN M10 INIA +10 250
 >MikeThelen: EGMNNRT H1 TENG. +24 309
-#note [Macondo + Gemini] Medium mistake (-3.1% win%, -5.9 eq). Best: H1 MENG(E) (30, lv NRT).
-#note [Macondo + Gemini] Played H1 TENGE for 24 points, a medium mistake that left slightly worse tracking equity than MENGE.
+#note [Macondo + Gemini] Optimal! Played H1 TENG(E) (24, 0.0% win% loss).
+#note [Macondo + Gemini] Played H1 TENGE for 24 points, executing the optimal line for the EGMNNRT rack.
 >PaminaDeutsch: ADEMTT O10 MATTED +35 285
 >MikeThelen: AEIMNNR A8 .RAINMEN +83 392
 #note [Macondo + Gemini] Optimal! Played A8 (T)RAINMEN (83, 0.0% win% loss).
-#note [Macondo + Gemini] Played A8 RAINMEN for 83 points, executing the optimal bingo to lock down the win probability.
+#note [Macondo + Gemini] Played A8 TRAINMEN for 83 points, securing the optimal bingo conversion from the AEIMNNR rack.
 >PaminaDeutsch: BF F11 F.B +8 293
 >MikeThelen: DHOQSTZ 10A .ZOTH +37 429
-#note [Macondo + Gemini] Large mistake (-40 spread). Best: 14F ST (15). [Clock: 3:38]
-#note [Macondo + Gemini] Played 10A AZOTH for 37 points, a large endgame mistake that sacrificed 40 spread points compared to defensive out-play alternatives.
+#note [Macondo + Gemini] Medium mistake (-15 spread). Best: 10A (A)ZO (32). [Clock: 3:38]
+#note [Macondo + Gemini] Played 10A AZOTH for 37 points in the endgame, resulting in a medium spread loss of 15 points by overvaluing the raw score over defensive tile placement.
 >PaminaDeutsch: ?JV 2E JiV. +13 306
 >MikeThelen: DQS F1 Q.S +11 440
 #note [Macondo + Gemini] Optimal! Played F1 Q(i)S (11, 0.0% win% loss). [Clock: 3:25]
-#note [Macondo + Gemini] Played F1 QS for 11 points, correctly executing the optimal closing move of the match.
+#note [Macondo + Gemini] Played F1 QS for 11 points cleanly to close out the endgame with the remaining DQS rack.
 >PaminaDeutsch: LLS 14A .LLS +8 314
 >PaminaDeutsch: (D) +4 318
 >PaminaDeutsch:  (time) -2 316
@@ -60,30 +60,30 @@
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       12     4     3.9%        2/3/3    4.90     1562    4
+#note MikeThelen       12     5     1.9%        3/3/1    3.10     1775    4
 #note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 2     MikeThelen     AABEIOR  7B AEROBIA       9B AEROBIA       0.9%       Early    Small    23:52
-#note 4     MikeThelen     AEILOOS  L4 LOOI(E)       6D ALOO          5.4%       Early    Medium   21:53
-#note 6     MikeThelen     AAEEOOS  J7 O(D)EA        J7 O(D)EA        0.0%       Early    -        21:06
-#note 8     MikeThelen     ACEHORS  5D CHOREAS       A8 (T)HORACES    6.2%       Early    Medium   20:28
-#note 10    MikeThelen     ACIRRUY  J2 CUR(S)        H1 CURI(E)       9.9%       Middle   Large    14:13
-#note 12    MikeThelen     AGILRUY  2L YAG           H1 GUYL(E)       10.9%      Middle   Large    11:26
-#note 14    MikeThelen     GILRRUU  K10 GURU         I3 GU(A)R        2.7%       Middle   Small    11:04
+#note 2     MikeThelen     AABEIOR  7B AEROBIA       9B AEROBIA       0.4%       Early    Small    23:52
+#note 4     MikeThelen     AEILOOS  L4 LOOI(E)       L4 LOOI(E)       0.0%       Early    -        21:53
+#note 6     MikeThelen     AAEEOOS  J7 O(D)EA        (exch AEOO)      0.3%       Early    Small    21:06
+#note 8     MikeThelen     ACEHORS  5D CHOREAS       A8 (T)HORACES    5.5%       Early    Medium   20:28
+#note 10    MikeThelen     ACIRRUY  J2 CUR(S)        H1 CURI(E)       7.3%       Middle   Large    14:13
+#note 12    MikeThelen     AGILRUY  2L YAG           H1 GUIL(E)       4.1%       Middle   Medium   11:26
+#note 14    MikeThelen     GILRRUU  K10 GURU         H1 GUIL(E)       1.4%       Middle   Small    11:04
 #note 16    MikeThelen     EFILORV  12D FRIVOLE(R)   12D FRIVOLE(R)   0.0%       Middle   -        10:50
-#note 18    MikeThelen     EGMNNRT  H1 TENG(E)       H1 MENG(E)       3.1%       Middle   Medium   -
+#note 18    MikeThelen     EGMNNRT  H1 TENG(E)       H1 TENG(E)       0.0%       Middle   -        -
 #note 20    MikeThelen     AEIMNNR  A8 (T)RAINMEN    A8 (T)RAINMEN    0.0%       Middle   -        -
-#note 22    MikeThelen     DHOQSTZ  10A (A)ZOTH      14F ST           +40 pts    Endgame  Large    3:38
+#note 22    MikeThelen     DHOQSTZ  10A (A)ZOTH      10A (A)ZO        +15 pts    Endgame  Medium   3:38
 #note 24    MikeThelen     DQS      F1 Q(i)S         F1 Q(i)S         0.0%       Endgame  -        3:25
 #note
-#note Summary: MikeThelen defeated Pamina Deutsch 440-316 in a CSW24 match featuring an estimated ELO performance of 1562 and a mistake index of 4.9. Despite securing four bingos, the player committed three large and three medium errors that degraded overall tactical accuracy. Inaccuracies in rack management and endgame tile-dumping eroded win equity throughout the middle and late phases.
+#note Summary: Mike Thelen defeated Pamina Deutsch 440-316 in a game characterized by an estimated ELO of 1775 and a mistake index of 3.1. Despite securing the win, the player accumulated three small, three medium, and one large mistake over the course of 12 turns. Costly inaccuracies occurred primarily in the middle phase, offsetting high-scoring plays like FRIVOLER and TRAINMEN.
 #note
-#note Takeaway 1: Prioritize high-scoring developmental plays and leave retention over dumping heavy vowels or low-scoring fragments in the early game.
+#note Takeaway 1: Prioritize optimal board placement for high-scoring bingos; failing to play HORACES at A8 on turn 8 left 12 points and valuable equity on the board.
 #note
-#note Takeaway 2: Evaluate board geography carefully when holding power tiles like Q or Z to avoid dead ends or giving up massive spread in the endgame.
+#note Takeaway 2: Manage the clock effectively to avoid heavy time expenditure before critical middle-game turns, as seen on turn 10 where 375 seconds were burned prior to a large mistake.
 #note
-#note Takeaway 3: Monitor clock usage to prevent heavy time expenditure on complex middle-game transitions that lead to cascading inaccuracies.
+#note Takeaway 3: Pay close attention to endgame permutations and leave construction, ensuring defensive tile retention over aggressive scoring when holding high-value power tiles like the Z.
 #note
-#note Clock: Clock management showed significant variance, with a massive 375-second tank on turn 10 and 432 seconds spent on turn 22. Although the player avoided entering true time trouble below three minutes, the heavy time consumption on turn 22 directly preceded a large endgame evaluation error.
+#note Clock: Clock management featured a major bottleneck on turn 10, where 375 seconds were consumed before playing a large mistake. While overall time trouble (<= 3:00) was avoided until the late endgame, the heavy clock drain in the middle phase contributed directly to subsequent inaccuracies.

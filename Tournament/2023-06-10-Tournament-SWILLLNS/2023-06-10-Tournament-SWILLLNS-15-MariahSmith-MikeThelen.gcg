@@ -1,91 +1,91 @@
 #character-encoding UTF-8
-#lexicon CSW24
+#lexicon NWL23
 #game-type classic
 #player1 MariahSmith Mariah Smith
 #player2 MikeThelen Mike Thelen
 >MariahSmith: BDOY H7 BODY +20 20
 >MikeThelen: IKORSTU 10H .UK +20 20
-#note [Macondo + Gemini] Large mistake (-19.6% win%, -45.1 eq). Best: I2 TURKOIS (70); Alt: G9 OK (20, lv IRSTU), G8 TIK (23, lv ORSU). [Clock: 23:26]
-#note [Macondo + Gemini] Playing (Y)UK for 20 points missed the optimal bingo TURKOIS for 70, resulting in a large equity and win probability loss.
+#note [Macondo + Gemini] Large mistake (-19.2% win%, -43.7 eq). Best: I2 TURKOIS (70); Alt: 9F KU(D)O (11, lv IRST), 8G K(O)I (7, lv ORSTU). [Clock: 23:26]
+#note [Macondo + Gemini] Playing 10H YUK for 20 points missed the optimal TURKOIS for 70 points, sacrificing immense board presence and score.
 >MariahSmith: GIILNO 7H .OILING +12 32
 >MikeThelen: AIIORST 8M AIR +14 34
-#note [Macondo + Gemini] Large mistake (-11.5% win%, -26.2 eq). Best: 9A TARSIOI(D) (61); Alt: K7 (L)IROT (21, lv AIS), K9 IO (13, lv AIRST).
-#note [Macondo + Gemini] Dropping AIR for 14 points squandered the AAIORST rack, missing TARSIOI(D) for 61 points.
+#note [Macondo + Gemini] Medium mistake (-3.9% win%, -8.5 eq). Best: 9J OI (8, lv AIRST); Alt: 6L OI (6, lv AIRST), 8N OI (9, lv AIRST).
+#note [Macondo + Gemini] Dropping 8M AIR for 14 points was a medium inaccuracy when better balancing options existed on the board.
 >MariahSmith: EUY K5 YU.E +14 46
 >MikeThelen: EILOSTU I10 .LU +3 37
-#note [Macondo + Gemini] Large mistake (-10.0% win%, -21.5 eq). Best: K10 OU (15, lv EILST); Alt: K10 OI (15, lv ELSTU), 9G U(D)O (9, lv EILST).
-#note [Macondo + Gemini] Playing (U)LU for 3 points was an inefficient dump that sacrificed board position compared to playing OU.
+#note [Macondo + Gemini] Large mistake (-7.8% win%, -17.1 eq). Best: 5K (Y)OU (6, lv EILST); Alt: 6I LO(U)T (14, lv EISU), 9F OU(D) (5, lv EILST).
+#note [Macondo + Gemini] Playing I10 ULU for 3 points was a large mistake, failing to utilize the EILOSTU rack effectively for scoring or leaves.
 >MariahSmith: EINOP L1 OPINE +21 67
 >MikeThelen: EEIORST 13D EROTISE +64 101
 #note [Macondo + Gemini] Optimal! Played 13D EROTISE (64, 0.0% win% loss).
-#note [Macondo + Gemini] Executing EROTISE for 64 points correctly capitalized on the EEIORST rack for optimal output.
+#note [Macondo + Gemini] Executing 13D EROTISE for 64 points correctly capitalized on the EEIORST rack for a clean bingo.
 >MariahSmith: DOQS 12H Q.ODS +73 140
 >MikeThelen: AAAEEOR 12A AREAE +18 119
 #note [Macondo + Gemini] Optimal! Played 12A AREAE (18, 0.0% win% loss).
-#note [Macondo + Gemini] Retaining the AAAEEOR rack with AREAE for 18 points matched the engine evaluation under difficult rack constraints.
+#note [Macondo + Gemini] The play 12A AREAE for 18 points correctly matched the top engine line given the redundant AAAEEOR rack.
 >MariahSmith: GIJLN A8 JING.L +42 182
 >MikeThelen: AAEENOT B6 AEON +17 136
-#note [Macondo + Gemini] Medium mistake (-4.2% win%, -16.1 eq). Best: M1 OATEN (28, lv AE); Alt: M1 EATEN (28, lv AO), 14E AEON (27, lv AET).
-#note [Macondo + Gemini] Playing AEON for 17 points was a medium mistake that missed the higher-scoring OATEN.
+#note [Macondo + Gemini] Medium mistake (-3.4% win%, -15.3 eq). Best: M1 EATEN (28, lv AO); Alt: M2 ANOA (24, lv EET), B6 ATONE (24, lv AE).
+#note [Macondo + Gemini] Playing B6 AEON for 17 points missed the higher scoring M1 EATEN for 28 points.
 >MariahSmith: AVV 3K V.VA +20 202
 >MikeThelen: AAEEIST 11K AE +12 148
-#note [Macondo + Gemini] Small mistake (-1.8% win%, --4.2 eq). Best: B11 I(R)ATE (15, lv AES); Alt: C7 AE (16, lv AEIST), 11K EA (12, lv AEIST).
-#note [Macondo + Gemini] Playing AE for 12 points was a small inaccuracy compared to setting up I(R)ATE.
+#note [Macondo + Gemini] Small mistake (-1.7% win%, --4.4 eq). Best: B11 I(R)ATE (15, lv AES).
+#note [Macondo + Gemini] The low-scoring 11K AE play was a small inaccuracy compared to B11 IRATE.
 >MariahSmith: AZ 2N ZA +44 246
 >MikeThelen: AEISTTW 14E AW +29 177
-#note [Macondo + Gemini] Large mistake (-21.1% win%, -55.7 eq). Best: C3 TWAITES (93); Alt: C2 TAWIEST (87), C1 TAWIEST (77). [Clock: 9:24]
-#note [Macondo + Gemini] Playing AW for 29 points after heavy clock consumption missed the massive TWAITES bingo for 93 points.
+#note [Macondo + Gemini] Small mistake (-2.8% win%, -7.0 eq). Best: O1 W(A)T (29, lv AEIST); Alt: O1 W(A)TT (35, lv AEIS), F13 (O)WT (14, lv AEIST). [Clock: 9:24]
+#note [Macondo + Gemini] Playing 14E AW for 29 points closely matched the optimal WAT alternative, incurring only a minor penalty.
 >MariahSmith: ?DEORTU C2 OUTRiDE +84 330
 >MikeThelen: BEILSTT A8 ......LS +48 225
-#note [Macondo + Gemini] Small mistake (-1.1% win%, -26.5 eq). Best: 3B S(U)BTITLE (62); Alt: 3A BL(U)ETITS (61), O1 B(A)TTS (35, lv EIL). [Clock: 8:09]
-#note [Macondo + Gemini] Extending (JINGAL)LS for 48 points was a reasonable alternative, though S(U)BTITLE offered higher equity.
+#note [Macondo + Gemini] Small mistake (-1.0% win%, -30.9 eq). Best: 3B S(U)BTITLE (62); Alt: O1 B(A)T (26, lv EILST), O1 B(A)TT (32, lv EILS). [Clock: 8:09]
+#note [Macondo + Gemini] Dropping A8 JINGALLS for 48 points missed the superior 3B SUBTITLE bingo for 62 points.
 >MariahSmith: DEFT O1 F.TED +41 371
 >MikeThelen: BEGIRTT - +0 225
-#note [Macondo + Gemini] Small mistake (-1.0% win%, -58.7 eq). Best: J6 G(I)B (21, lv EIRTT); Alt: 2B G(O)B (12, lv EIRTT), A1 BEGIRT (32, lv T).
-#note [Macondo + Gemini] Passing on this turn was a minor inaccuracy given that G(I)B remained available for positive score and tempo.
+#note [Macondo + Gemini] Large mistake (-0.3% win%, -57.3 eq, -57 spread). Best: A1 BITTER (29, lv G); Alt: 5J B(YE) (8, lv EGIRTT), 1I BIG(O)T (8, lv ERT).
+#note [Macondo + Gemini] Passing on turn 20 with BEGIRTT was a catastrophic large error, losing over 57 equity points compared to playing A1 BITTER.
 >MariahSmith: IMPR 1H PRIM. +27 398
 >MikeThelen: BEGIRTT A1 BITTER +29 254
-#note [Macondo + Gemini] Small mistake (-0.0% win%, -12.7 eq, -13 spread). Best: J6 G(I)B (21, lv EIRTT); Alt: A1 BEGIRT (32, lv T), 2B G(O)B (12, lv EIRTT). [Clock: 7:16]
-#note [Macondo + Gemini] Playing BITTER for 29 points recovered from the previous pass while maintaining a workable endgame structure.
+#note [Macondo + Gemini] Small mistake (-0.0% win%, -0.8 eq, -1 spread). Best: 2B B(O)G (12, lv EIRTT); Alt: 2B G(O)B (12, lv EIRTT), 3B B(U)G (6, lv EIRTT). [Clock: 7:16]
+#note [Macondo + Gemini] Playing A1 BITTER for 29 points recovered from the previous pass, incurring only a negligible equity loss.
 >MariahSmith: NOW 15F OWN +24 422
 >MikeThelen: CEGMNTX 6J X. +50 304
 #note [Macondo + Gemini] Small mistake (-4 spread). Best: J5 EX(I)T (60, lv CGMN). [Clock: 5:34]
-#note [Macondo + Gemini] Dropping X(U) for 50 points in the pre-endgame traded a small amount of spread compared to EX(I)T.
+#note [Macondo + Gemini] Playing 6J XU for 50 points sacrificed slight equity compared to the optimal J5 EXIT line.
 >MariahSmith: ?AFHS 14J SHAFt +29 451
 >MikeThelen: CCEGMNT 2A .C.NE +14 318
-#note [Macondo + Gemini] Small mistake (-2 spread). Best: N7 (GI)GMEN (16). [Clock: 3:01]
-#note [Macondo + Gemini] Closing out the endgame with (I)C(O)NE for 14 points was a minor deviation from (GI)GMEN in the final phase.
+#note [Macondo + Gemini] Small mistake (-2 spread). Best: D1 GEM (14). [Clock: 3:01]
+#note [Macondo + Gemini] The endgame play 2A ICONE for 14 points was a minor deviation from D1 GEM.
 >MariahSmith: HI 10L HI +11 462
 >MariahSmith: (CGMT) +18 480
 
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     2     5.9%        6/1/4    5.70     1462    5
+#note MikeThelen       13     2     3.3%        6/2/3    5.20     1525    3
 #note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 2     MikeThelen     IKORSTU  10H (Y)UK        I2 TURKOIS       19.6%      Early    Large    23:26
-#note 4     MikeThelen     AIIORST  8M AIR           9A TARSIOI(D)    11.5%      Early    Large    -
-#note 6     MikeThelen     EILOSTU  I10 (U)LU        K10 OU           10.0%      Early    Large    -
+#note 2     MikeThelen     IKORSTU  10H (Y)UK        I2 TURKOIS       19.2%      Early    Large    23:26
+#note 4     MikeThelen     AIIORST  8M AIR           9J OI            3.9%       Early    Medium   -
+#note 6     MikeThelen     EILOSTU  I10 (U)LU        5K (Y)OU         7.8%       Early    Large    -
 #note 8     MikeThelen     EEIORST  13D EROTISE      13D EROTISE      0.0%       Early    -        -
 #note 10    MikeThelen     AAAEEOR  12A AREAE        12A AREAE        0.0%       Early    -        -
-#note 12    MikeThelen     AAEENOT  B6 AEON          M1 OATEN         4.2%       Middle   Medium   -
-#note 14    MikeThelen     AAEEIST  11K AE           B11 I(R)ATE      1.8%       Middle   Small    -
-#note 16    MikeThelen     AEISTTW  14E AW           C3 TWAITES       21.1%      Middle   Large    9:24
-#note 18    MikeThelen     BEILSTT  A8 (JINGAL)LS    3B S(U)BTITLE    1.1%       Middle   Small    8:09
-#note 20    MikeThelen     BEGIRTT  (Pass)           J6 G(I)B         1.0%       Middle   Small    -
-#note 22    MikeThelen     BEGIRTT  A1 BITTER        J6 G(I)B         0.0%       Middle   Small    7:16
+#note 12    MikeThelen     AAEENOT  B6 AEON          M1 EATEN         3.4%       Middle   Medium   -
+#note 14    MikeThelen     AAEEIST  11K AE           B11 I(R)ATE      1.7%       Middle   Small    -
+#note 16    MikeThelen     AEISTTW  14E AW           O1 W(A)T         2.8%       Middle   Small    9:24
+#note 18    MikeThelen     BEILSTT  A8 (JINGAL)LS    3B S(U)BTITLE    1.0%       Middle   Small    8:09
+#note 20    MikeThelen     BEGIRTT  (Pass)           A1 BITTER        0.3%       Middle   Large    -
+#note 22    MikeThelen     BEGIRTT  A1 BITTER        2B B(O)G         0.0%       Middle   Small    7:16
 #note 24    MikeThelen     CEGMNTX  6J X(U)          J5 EX(I)T        0.0% (+4)  PEG      Small    5:34
-#note 26    MikeThelen     CCEGMNT  2A (I)C(O)NE     N7 (GI)GMEN      +2 pts     Endgame  Small    3:01
+#note 26    MikeThelen     CCEGMNT  2A (I)C(O)NE     D1 GEM           +2 pts     Endgame  Small    3:01
 #note
-#note Summary: MikeThelen lost to Mariah Smith 480-318 with an estimated ELO of 1462 and a mistake index of 5.70. The performance featured multiple large execution errors, including missing key high-scoring plays and bingos early in the game. Sub-optimal board management and defensive plays compounded the deficit, resulting in a severe spread loss.
+#note Summary: MikeThelen lost to Mariah Smith 480 to 318 with a high mistake index of 5.2 and an estimated ELO of 1525. The analysis reveals three large and two medium errors, severely compounding equity loss throughout the match. Suboptimal tile management and missed high-scoring continuations resulted in a lopsided final spread.
 #note
-#note Takeaway 1: Prioritize candidate moves that leverage power tiles and open scoring lanes; missing high-value plays like TURKOIS on turn 2 immediately cedes equity.
+#note Takeaway 1: Prioritize high-scoring power-tile placements like TURKOIS on turn two instead of dumping letters for low-scoring plays.
 #note
-#note Takeaway 2: Avoid dumping heavy vowels or low-scoring consonant blocks into empty lanes when superior multi-tile developments or bingos are available.
+#note Takeaway 2: Avoid passing in the late-middle game phase as it forfeits crucial tempo and dumps massive equity.
 #note
-#note Takeaway 3: Manage the pre-endgame and endgame phases by tracking remaining tiles closely rather than making soft dumps that surrender board tempo.
+#note Takeaway 3: Track tile distributions rigorously to identify optimal bingo slots rather than settling for low-value dump plays.
 #note
-#note Clock: Clock management remained stable with no moves executed in time trouble (<= 3:00 remaining), though significant time was consumed on turn 16 prior to a large mistake.
+#note Clock: Clock management was generally steady, with remaining time staying safely above the time-trouble threshold until deep into the endgame. The player spent significant chunks of time on complex middle-game spots without crossing into critical time trouble.

@@ -1,61 +1,60 @@
 #character-encoding UTF-8
-#lexicon CSW24
+#lexicon NWL23
 #game-type classic
 #player1 JohnKarris John Karris
 #player2 MikeThelen Mike Thelen
 >JohnKarris: IKLLR 8D KRILL +28 28
 >MikeThelen: ?ABDRRX F6 DR.B +11 11
 #note [Macondo + Gemini] Small mistake (-0.3% win%, -0.7 eq). Best: F7 B(I)RD (11, lv ?ARX). [Clock: 23:31]
-#note [Macondo + Gemini] Played F6 DR(I)B for 11 points, a small inaccuracy compared to F7 B(I)RD which preserves a better leave for the upcoming board state.
+#note [Macondo + Gemini] Played F6 DR(I)B for 11 points, missing F7 B(I)RD which preserved a cleaner ?ARX leave for a minor equity loss.
 >JohnKarris: DEIMOO E2 DOOMIE. +25 53
 >MikeThelen: ?AHIRSX D4 HA +24 35
-#note [Macondo + Gemini] Medium mistake (-4.9% win%, -10.3 eq). Best: 4D H(O)X (26, lv ?AIRS); Alt: 4D H(O)AX (28, lv ?IRS), 3C IX(O)RA (26, lv ?HS). [Clock: 20:32]
-#note [Macondo + Gemini] Played D4 HA for 24 points after spending nearly three minutes, missing the higher-scoring and structurally superior 4D H(O)X.
+#note [Macondo + Gemini] Medium mistake (-4.7% win%, -9.7 eq). Best: 4D H(O)AX (28, lv ?IRS); Alt: 3C IX(O)RA (26, lv ?HS), F1 RAX (26, lv ?HIS). [Clock: 20:32]
+#note [Macondo + Gemini] Played D4 HA for 24 points, a medium mistake that missed 4D H(O)AX for 28 points while retaining a superior ?IRS leave.
 >JohnKarris: EEFOTU H2 OUTFEE. +11 64
 >MikeThelen: ?AIRSXY G3 XI +36 71
 #note [Macondo + Gemini] Optimal! Played G3 XI (36, 0.0% win% loss). [Clock: 19:28]
-#note [Macondo + Gemini] Executed the optimal play G3 XI for 36 points, maintaining strong board control and an active scoring trajectory.
+#note [Macondo + Gemini] Played G3 XI for 36 points, executing the optimal move to capitalize on the board geometry while keeping a flexible ?ARSY leave.
 >JohnKarris: AEJP 2A JAPE. +30 94
 >MikeThelen: ?AARSVY A1 A.AR +36 107
 #note [Macondo + Gemini] Optimal! Played A1 A(J)AR (36, 0.0% win% loss).
-#note [Macondo + Gemini] Played A1 A(J)AR for 36 points, matching the engine's top evaluation while keeping a balanced leave.
+#note [Macondo + Gemini] Played A1 A(J)AR for 36 points, matching the optimal line and retaining the ?SVY leave.
 >JohnKarris: ANW C2 .AWN +32 126
 >MikeThelen: ?GHRSVY 1C SH +28 135
-#note [Macondo + Gemini] Small mistake (-1.2% win%, -2.1 eq). Best: B1 R(A)V (14, lv ?GHSY). [Clock: 14:31]
-#note [Macondo + Gemini] Played 1C SH for 28 points after spending nearly five minutes, a minor inaccuracy that yielded slight equity compared to B1 R(A)V.
+#note [Macondo + Gemini] Optimal! Played 1C SH (28, 0.0% win% loss). [Clock: 14:31]
+#note [Macondo + Gemini] Played 1C SH for 28 points, making the optimal choice to secure points while holding the ?GRVY leave.
 >JohnKarris: AENV D8 .NAVE +24 150
 >MikeThelen: ?CGNRVY 12D .NVY +10 145
-#note [Macondo + Gemini] Large mistake (-16.9% win%, -31.0 eq). Best: 12C V(E)RGeNCY (67); Alt: 10B GR(A)V (12, lv ?CNY), 10C V(A)C (8, lv ?GNRY).
-#note [Macondo + Gemini] Played 12D (E)NVY for 10 points, a large mistake that missed the much more productive V(E)RGeNCY bingo for 67 points.
->JohnKarris:  - +0 150
-#note Opponent exchanged 6 unknown tiles (recorded as pass for engine compatibility).
+#note [Macondo + Gemini] Medium mistake (-4.0% win%, -7.7 eq). Best: 10C V(A)C (8, lv ?GNRY); Alt: 12C V(E)G (7, lv ?CNRY), 6H (E)NVY (18, lv ?CGR).
+#note [Macondo + Gemini] Played 12D (E)NVY for 10 points, a medium mistake that sacrificed equity compared to 10C V(A)C.
+>JohnKarris: IIIIII -IIIIII +0 150
 >MikeThelen: ?CCGORZ 10B CZ.R +21 166
-#note [Macondo + Gemini] Small mistake (-1.5% win%, -3.4 eq). Best: 6H (E)CCO (14, lv ?GRZ); Alt: 10B CR(A)G (13, lv ?COZ).
-#note [Macondo + Gemini] Played 10B CZ(A)R for 21 points, representing a minor drop in equity compared to quieter positional alternatives like (E)CCO.
+#note [Macondo + Gemini] Optimal! Played 10B CZ(A)R (21, 0.0% win% loss).
+#note [Macondo + Gemini] Played 10B CZ(A)R for 21 points, executing the optimal play to make efficient use of the Z tile.
 >JohnKarris: EFI 5H .IEF +20 170
 >MikeThelen: ?CGIMOQ B10 .OMIC +22 188
-#note [Macondo + Gemini] Large mistake (-15.2% win%, -25.5 eq). Best: 11G OGMIC (25, lv ?Q); Alt: 4K OGMIC (31, lv ?Q), 13G OGMIC (20, lv ?Q). [Clock: 9:43]
-#note [Macondo + Gemini] Played B10 (C)OMIC for 22 points, a large error that missed 11G OGMIC while burning significant clock time.
+#note [Macondo + Gemini] Medium mistake (-5.7% win%, -10.0 eq). Best: 4J MOG (21, lv ?CIQ); Alt: 4J MOC (23, lv ?GIQ), 11G MOG (13, lv ?CIQ). [Clock: 9:43]
+#note [Macondo + Gemini] Played B10 (C)OMIC for 22 points, a medium mistake that overlooked 4J MOG for better positioning.
 >JohnKarris: EET 4J TEE +13 183
 >MikeThelen: ?EGLOQS 13A Q. +11 199
-#note [Macondo + Gemini] Medium mistake (-4.4% win%, -6.0 eq). Best: 15A SEGOL (33, lv ?Q); Alt: 13A Q(I)S (24, lv ?EGLO), 15A GEOS (30, lv ?LQ). [Clock: 8:34]
-#note [Macondo + Gemini] Played 13A Q(I) for 11 points, a medium mistake that failed to capitalize on the higher equity and scoring of 15A SEGOL.
+#note [Macondo + Gemini] Small mistake (-1.7% win%, -2.8 eq). Best: 13A Q(I)S (24, lv ?EGLO). [Clock: 8:34]
+#note [Macondo + Gemini] Played 13A Q(I) for 11 points, a small mistake that left the S on the rack instead of playing 13A Q(I)S for 24 points.
 >JohnKarris: EIIST 14A I.IEST +21 204
 >MikeThelen: ?EGGLOS 11G bOGGLES +70 269
-#note [Macondo + Gemini] Large mistake (-7.5% win%, -12.8 eq). Best: 15D ShOGGLE (83); Alt: M3 SLOGGEd (74), 15E tOGGLES (77).
-#note [Macondo + Gemini] Played 11G bOGGLES for 70 points, a large error that missed the top-scoring 15D ShOGGLE for 83 points.
+#note [Macondo + Gemini] Small mistake (-3.0% win%, -0.3 eq). Best: I8 SLOGGEd (70); Alt: M3 SLOGGEd (74), M3 SLOGGEr (74).
+#note [Macondo + Gemini] Played 11G bOGGLES for 70 points, a small mistake that missed slightly higher equity variations like I8 SLOGGEd.
 >JohnKarris: AILORT 15D RIALTO +28 232
 >MikeThelen: ADEOPRU 14I POURED +26 295
-#note [Macondo + Gemini] Large mistake (-28.4% win%, -43.6 eq). Best: K8 POU(L)ARDE (61); Alt: 12L DOUP (28, lv AER), L11 (E)UPAD (20, lv EOR). [Clock: 4:02]
-#note [Macondo + Gemini] Played 14I POURED for 26 points, a severe large mistake in the pre-endgame that completely overlooked POU(L)ARDE for 61 points.
+#note [Macondo + Gemini] Large mistake (-33.6% win%, -50.9 eq). Best: K8 POU(L)ARDE (61); Alt: M8 PAU(S)ED (20, lv OR), M7 AROU(S)ED (20, lv P). [Clock: 4:02]
+#note [Macondo + Gemini] Played 14I POURED for 26 points, a large mistake that badly missed K8 POU(L)ARDE for 61 points and severely dropped win equity.
 >JohnKarris: ?ENOTUY M5 YOUNgE.T +61 293
 >MikeThelen: ADGISUW N4 DAW +33 328
-#note [Macondo + Gemini] Medium mistake (-15 spread). Best: A13 (QI)S (36).
-#note [Macondo + Gemini] Played N4 DAW for 33 points in the endgame, resulting in a medium spread loss by failing to prioritize tighter defensive or scoring sequences.
+#note [Macondo + Gemini] Small mistake (-7 spread). Best: 15M WAG (29).
+#note [Macondo + Gemini] Played N4 DAW for 33 points during the endgame phase, marking a small adjustment in spread preservation.
 >JohnKarris: ABN O6 NAB +21 314
 >MikeThelen: GISU A13 ..S +36 364
 #note [Macondo + Gemini] Optimal! Played A13 (QI)S (36, 0.0% win% loss). [Clock: 1:56, TIME TROUBLE]
-#note [Macondo + Gemini] Executed the optimal endgame play A13 (QI)S for 36 points while operating under time trouble with under two minutes remaining.
+#note [Macondo + Gemini] Played A13 (QI)S for 36 points, executing the optimal endgame play under time trouble.
 >JohnKarris: NT 10L N.T +7 321
 >JohnKarris: (GIU) +8 329
 >JohnKarris:  (challenge) +4 333
@@ -65,31 +64,31 @@
 #note === Game Summary ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     3     7.3%        3/3/4    6.10     1412    3
+#note MikeThelen       13     5     4.8%        4/3/1    3.30     1750    2
 #note
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 2     MikeThelen     ?ABDRRX  F6 DR(I)B        F7 B(I)RD        0.3%       Early    Small    23:31
-#note 4     MikeThelen     ?AHIRSX  D4 HA            4D H(O)X         4.9%       Early    Medium   20:32
+#note 4     MikeThelen     ?AHIRSX  D4 HA            4D H(O)AX        4.7%       Early    Medium   20:32
 #note 6     MikeThelen     ?AIRSXY  G3 XI            G3 XI            0.0%       Early    -        19:28
 #note 8     MikeThelen     ?AARSVY  A1 A(J)AR        A1 A(J)AR        0.0%       Early    -        -
-#note 10    MikeThelen     ?GHRSVY  1C SH            B1 R(A)V         1.2%       Early    Small    14:31
-#note 12    MikeThelen     ?CGNRVY  12D (E)NVY       12C V(E)RGeNCY   16.9%      Middle   Large    -
-#note 14    MikeThelen     ?CCGORZ  10B CZ(A)R       6H (E)CCO        1.5%       Middle   Small    -
-#note 16    MikeThelen     ?CGIMOQ  B10 (C)OMIC      11G OGMIC        15.2%      Middle   Large    9:43
-#note 18    MikeThelen     ?EGLOQS  13A Q(I)         15A SEGOL        4.4%       Middle   Medium   8:34
-#note 20    MikeThelen     ?EGGLOS  11G bOGGLES      15D ShOGGLE      7.5%       Middle   Large    -
-#note 22    MikeThelen     ADEOPRU  14I POURED       K8 POU(L)ARDE    28.4%      Middle   Large    4:02
-#note 24    MikeThelen     ADGISUW  N4 DAW           A13 (QI)S        +15 pts    Endgame  Medium   -
+#note 10    MikeThelen     ?GHRSVY  1C SH            1C SH            0.0%       Early    -        14:31
+#note 12    MikeThelen     ?CGNRVY  12D (E)NVY       10C V(A)C        4.0%       Middle   Medium   -
+#note 14    MikeThelen     ?CCGORZ  10B CZ(A)R       10B CZ(A)R       0.0%       Middle   -        -
+#note 16    MikeThelen     ?CGIMOQ  B10 (C)OMIC      4J MOG           5.7%       Middle   Medium   9:43
+#note 18    MikeThelen     ?EGLOQS  13A Q(I)         13A Q(I)S        1.7%       Middle   Small    8:34
+#note 20    MikeThelen     ?EGGLOS  11G bOGGLES      I8 SLOGGEd       3.0%       Middle   Small    -
+#note 22    MikeThelen     ADEOPRU  14I POURED       K8 POU(L)ARDE    33.6%      Middle   Large    4:02
+#note 24    MikeThelen     ADGISUW  N4 DAW           15M WAG          +7 pts     Endgame  Small    -
 #note 26    MikeThelen     GISU     A13 (QI)S        A13 (QI)S        0.0%       Endgame  -        1:56
 #note
-#note Summary: MikeThelen defeated John Karris 364 to 333, but the engine analysis reveals a heavy concentration of inaccuracies with four large mistakes, three medium mistakes, and an estimated ELO of 1412. Despite holding a winning final margin, the player routinely missed high-scoring optimal lines and capitalization opportunities throughout the middle game and pre-endgame. Precision in board geometry and endgame tile tracking requires immediate attention to avoid severe equity losses in future matches.
+#note Summary: MikeThelen defeated JohnKarris 364 to 333 in 13 turns using the NWL23 lexicon. The engine analysis recorded an estimated ELO of 1750, driven by 4 small mistakes, 3 medium mistakes, and 1 large mistake. Despite securing the win, multiple tactical inaccuracies throughout the middle game and pre-endgame negatively impacted equity and win probability.
 #note
-#note Takeaway 1: Prioritize deep board visualization for high-scoring extensions; missing plays like VERGENCY and POU(L)ARDE surrendered massive equity swings.
+#note Takeaway 1: Avoid dumping heavy power tiles or failing to capitalize on higher-scoring board spots, such as missing POULARDE on turn 22, which sacrificed 35 points and significant win equity.
 #note
-#note Takeaway 2: Manage pre-endgame transition phases carefully by evaluating full-rack dumps and bingo potential rather than settling for low-scoring defensive drops.
+#note Takeaway 2: Manage clock reserves more efficiently in complex middle-game spots to prevent late-stage unforced errors when transitioning into the endgame.
 #note
-#note Takeaway 3: Monitor clock usage more efficiently during complex middle-game positions to prevent late-game rush decisions and maintain move accuracy.
+#note Takeaway 3: Balance rack leaves carefully when holding blank tiles, ensuring optimal vowel and consonant distributions remain rather than settling for sub-optimal scoring plays.
 #note
-#note Clock: Clock management showed steady depletion over the course of the match, culminating in time trouble (under 3 minutes remaining) by turn 26. While the earlier turns avoided strict time trouble thresholds, heavy time expenditure on complex turns like turn 10 and 22 contributed to subsequent conversion errors.
+#note Clock: The player maintained adequate time through most of the early and middle phases but burned significant chunks on turns 4, 10, 16, and 22. Entering time trouble on turn 26 (1:56 remaining) coincided with endgame execution under pressure, though no major time-trouble blunders were flagged on the final turn.
