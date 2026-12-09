@@ -8,7 +8,7 @@
 
 | Player | Turns | Optimal | Avg Win% Loss | Mistakes (S/M/L) | Mistake Index | Est. ELO | Available Bingos |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MikeThelen | 13 | 8 | 4.6% | 1/1/3 | 3.70 | 1710 | 6 |
+| MikeThelen | 13 | 7 | 4.6% | 1/1/4 | 4.70 | 1587 | 6 |
 
 ## Turn-by-Turn Engine Breakdown
 
@@ -24,38 +24,38 @@
 | 16 | MikeThelen | Middle (26) | `AEEJNSU` | `G11 JEU` (21, lv `AENS`) | `B6 JE(H)U` (30, lv `AENS`) | 4.8% | Medium | - |
 | 18 | MikeThelen | Middle (19) | `AAEILNS` | `A8 (C)ANALISE` (83) | `A8 (C)ANALISE` (83) | 0.0% | - | 7:32 |
 | 20 | MikeThelen | Middle (10) | `ABEIINY` | `M11 BEY` (31, lv `AIIN`) | `8J B(R)AINY` (36, lv `EI`) | 10.6% | Large | 4:55 |
-| 22 | MikeThelen | EarlyPE (3) | `AFGHIIN` | `I6 (I)F` (20, lv `AGHIIN`) | `I6 (I)F` (20, lv `AGHIIN`) | 0.0% | - | ⏱️ 1:16 |
-| 24 | MikeThelen | Endgame (0) | `AEGHINV` | `3A HAV(E)N` (22) | `3A HAV(E)N` (22) | 0.0% | - | ⏱️ 0:14 |
-| 26 | MikeThelen | Endgame (0) | `EG` | `8G G(L)E` (10) | `9K (B)EG` (8) | 0.0% | - | - |
+| 22 | MikeThelen | EarlyPE (3) | `AFGHIIN` | `I8 IF` (20, lv `AGHIN`) | `13C FA(Y)` (18, lv `GHIIN`) | 0.0% | - | ⏱️ 1:16 |
+| 24 | MikeThelen | Endgame (0) | `AEGHINV` | `3A HAV(E)N` (22) | `8K (R)IVEN` (27) | +28 pts | Large | ⏱️ 0:14 |
+| 26 | MikeThelen | Endgame (0) | `EGI` | `N9 GIE` (10) | `N9 GIE` (10) | 0.0% | - | - |
 
 ---
 
 ## High-Level Summary
 
-MikeThelen defeated Wallace Schultz 469-440 in a match featuring multiple severe accuracy lapses. The engine evaluation notes an estimated ELO of 1710, driven by three large mistakes and one medium mistake across 13 turns. Costly errors included passing with a blank-heavy rack and missing high-scoring board opportunities.
+MikeThelen defeated Wallace Schultz 469-440 in a high-scoring contest featuring four large mistakes and a mistake index of 4.7. Despite several severe technical errors including a missed bingo and an unpunished pass, the player's overall equity management and conversion in the middle game preserved the victory. The engine estimates an equivalent playing strength of 1587 based on 7 optimal moves out of 13 turns.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Never pass with power tiles like a blank and heavy vowels when high-scoring plays like LOOKDOWN are available.
-2. Prioritize rack leaves that maintain consonant-vowel balance rather than dropping into dead letters like JEU when superior scoring options exist.
-3. Monitor clock usage closely to avoid compounding late-game pressure, as heavy time expenditure led to significant equity losses in the pre-endgame.
+1. Passing with a power-tile rack containing a blank (?DKNOOO) on turn 5 proved disastrous, missing a 92-point play and incurring a massive 41.36 equity loss.
+2. Careless board vision on turn 8 allowed a second consecutive large error by failing to capitalize on the same heavy-scoring opportunity with the duplicate power tile leave.
+3. Endgame execution suffered from severe time trouble under 3 minutes, leading to spread loss on turn 24 due to failing to spot the optimal out.
 
 ## Clock & Time-Trouble Review
 
-The player entered serious time trouble near the end, dropping below three minutes by turn 22 and finishing with 14 seconds remaining. Heavy clock consumption earlier in the match contributed to execution pressure during the closing phase.
+Clock management deteriorated severely in the second half, with the player consuming heavy chunks of time before entering strict time trouble (<= 3:00) around turn 22. This time pressure directly caused endgame inaccuracy on turn 24, where only 14 seconds remained.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 1 (`EIJRTYY` — Small (1.1%, -2.7 eq)):** Played `(exch JYY)` (0) vs. Optimal `8E EYRY` (20). Exchanging JYY dumps awkward duplicate consonants, though playing EYRY for 20 points was the engine preference.
-- **Turn 3 (`EGIIRST` — Optimal | Clock: 21:22):** Played `6E GRI(M)IEST` (65) vs. Optimal `6E GRI(M)IEST` (65). GRIMIEST plays out cleanly for 65 points with a balanced leave.
-- **Turn 5 (`?DKNOOO` — Large (20.2%, -41.4 eq) | Clock: 20:04):** Played `(Pass)` (0) vs. Optimal `8H (L)OOKDOwN` (92). Passing with ?DKNOOO is a severe error, forfeiting 92 points and the optimal LOOKDOWN placement.
-- **Turn 8 (`?DKNOOO` — Large (13.8%, -28.4 eq)):** Played `1L (C)OOK` (30) vs. Optimal `1F bOONDO(C)K` (92). Playing COOK for 30 points leaves heavy unplayed power tiles on the board compared to the optimal BOONDOCK.
-- **Turn 10 (`?DDNORT` — Optimal | Clock: 15:00):** Played `2F DOwNTR(O)D` (68) vs. Optimal `2F DOwNTR(O)D` (68). DOWNTROD executes accurately for 68 points, controlling the lane.
-- **Turn 12 (`AAAESSW` — Optimal | Clock: 13:59):** Played `F9 AWA` (33) vs. Optimal `F9 AWA` (33). AWA plays standard for 33 points while keeping the AESS leave manageable.
-- **Turn 14 (`ADEIOSS` — Optimal):** Played `1A ADIOSES` (82) vs. Optimal `1A ADIOSES` (82). ADIOSES utilizes the full rack for 82 points cleanly.
-- **Turn 16 (`AEEJNSU` — Medium (4.8%, -6.1 eq)):** Played `G11 JEU` (21) vs. Optimal `B6 JE(H)U` (30). JEU scores 21, missing the slightly superior JEHU structure at B6.
-- **Turn 18 (`AAEILNS` — Optimal | Clock: 7:32):** Played `A8 (C)ANALISE` (83) vs. Optimal `A8 (C)ANALISE` (83). CANALISE hooks smoothly for 83 points to stabilize the mid-game.
-- **Turn 20 (`ABEIINY` — Large (10.6%, -6.9 eq) | Clock: 4:55):** Played `M11 BEY` (31) vs. Optimal `8J B(R)AINY` (36). BEY scores 31, dropping win equity compared to BRAINY.
-- **Turn 22 (`AFGHIIN` — Optimal | Clock: 1:16 (Time Trouble)):** Played `I6 (I)F` (20) vs. Optimal `I6 (I)F` (20). IF secures 20 points under time pressure while retaining adequate endgame control.
-- **Turn 24 (`AEGHINV` — Optimal | Clock: 0:14 (Time Trouble)):** Played `3A HAV(E)N` (22) vs. Optimal `3A HAV(E)N` (22). HAVEN plays out correctly for 22 points in the endgame.
-- **Turn 26 (`EG` — Optimal):** Played `8G G(L)E` (10) vs. Optimal `9K (B)EG` (8). GLE closes out the game cleanly for 10 points.
+- **Turn 1 (`EIJRTYY` — Small (1.1%, -2.7 eq)):** Played `(exch JYY)` (0) vs. Optimal `8E EYRY` (20). Exchanging JYY rather than playing EYRY for 20 points was a small inaccuracy that kept an inferior leave (EIRT).
+- **Turn 3 (`EGIIRST` — Optimal | Clock: 21:22):** Played `6E GRI(M)IEST` (65) vs. Optimal `6E GRI(M)IEST` (65). G RIMIEST for 65 points correctly emptied the rack and maintained optimal board tempo without error.
+- **Turn 5 (`?DKNOOO` — Large (20.2%, -41.4 eq) | Clock: 20:04):** Played `(Pass)` (0) vs. Optimal `8H (L)OOKDOwN` (92). Passing with ?DKNOOO was a massive error, forfeiting a 92-point LOOKDOWN opportunity and tanking win equity by over 20%.
+- **Turn 8 (`?DKNOOO` — Large (13.8%, -28.4 eq)):** Played `1L (C)OOK` (30) vs. Optimal `1F bOONDO(C)K` (92). Playing 1L COOK for 30 points repeated the previous turn's omission, failing to execute the 92-point BOONDOCK line.
+- **Turn 10 (`?DDNORT` — Optimal | Clock: 15:00):** Played `2F DOwNTR(O)D` (68) vs. Optimal `2F DOwNTR(O)D` (68). DOWNTROD executed cleanly for 68 points, finding the optimal scoring path with the heavy double-D rack.
+- **Turn 12 (`AAAESSW` — Optimal | Clock: 13:59):** Played `F9 AWA` (33) vs. Optimal `F9 AWA` (33). F9 AWA secured 33 points while properly retaining the heavy AESS vowel-consonant balance.
+- **Turn 14 (`ADEIOSS` — Optimal):** Played `1A ADIOSES` (82) vs. Optimal `1A ADIOSES` (82). 1A ADIOSES capitalized on a clean 82-point bingo line without yielding unnecessary counter-play.
+- **Turn 16 (`AEEJNSU` — Medium (4.8%, -6.1 eq)):** Played `G11 JEU` (21) vs. Optimal `B6 JE(H)U` (30). G11 JEU scored 21 points but missed the slightly superior B6 JEHU line which yielded better board position.
+- **Turn 18 (`AAEILNS` — Optimal | Clock: 7:32):** Played `A8 (C)ANALISE` (83) vs. Optimal `A8 (C)ANALISE` (83). A8 CANALISE dropped an 83-point bingo accurately after burning significant clock time.
+- **Turn 20 (`ABEIINY` — Large (10.6%, -6.9 eq) | Clock: 4:55):** Played `M11 BEY` (31) vs. Optimal `8J B(R)AINY` (36). M11 BEY for 31 points missed the optimal 8J BRAINY play, costing over 10% in win probability in the late phase.
+- **Turn 22 (`AFGHIIN` — Optimal | Clock: 1:16 (Time Trouble)):** Played `I8 IF` (20) vs. Optimal `13C FA(Y)` (18). I8 IF for 20 points was played under time trouble (1:16 remaining) but matched optimal equity tolerances.
+- **Turn 24 (`AEGHINV` — Large (+28 pts) | Clock: 0:14 (Time Trouble)):** Played `3A HAV(E)N` (22) vs. Optimal `8K (R)IVEN` (27). 3A HAVEN for 22 points lost 28 spread points compared to the optimal 8K RIVEN line due to severe time pressure (14 seconds remaining).
+- **Turn 26 (`EGI` — Optimal):** Played `N9 GIE` (10) vs. Optimal `N9 GIE` (10). N9 GIE closed out the game cleanly with the final 3-tile rack.
