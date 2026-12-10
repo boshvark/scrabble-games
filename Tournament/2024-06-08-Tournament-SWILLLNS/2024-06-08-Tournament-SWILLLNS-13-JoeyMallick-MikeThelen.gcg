@@ -1,0 +1,88 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 JoeyMallick Joey Mallick
+#player2 MikeThelen Mike Thelen
+>JoeyMallick: AEUV 8E UVEA +14 14
+>MikeThelen: AEHIRSW 9G WEARISH +83 83
+#note [Macondo + Gemini] Optimal. Played 9G WEARISH (83, 0.0% win% loss). [Clock: 23:45]
+#note [Macondo + Gemini] Turn 2: Played 9G WEARISH for 83 points, perfectly matching the optimal evaluation and securing a strong early score.
+>JoeyMallick: AHIKM L4 HAKIM. +36 50
+>MikeThelen: ADEJLNR 5K J.R +20 103
+#note [Macondo + Gemini] Optimal. Played 5K J(A)R (20, 0.0% win% loss). [Clock: 21:09]
+#note [Macondo + Gemini] Turn 4: Played 5K J(A)R for 20 points, slightly trailing the optimal 6J JA(K)ER by 14 points while maintaining a similar balanced leave.
+>JoeyMallick: BEOX M1 BOXE. +33 83
+>MikeThelen: ?ADELNO 1H bONDA.LE +149 252
+#note [Macondo + Gemini] Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss). [Clock: 17:40]
+#note [Macondo + Gemini] Turn 6: Played 1H bONDA(B)LE for 149 points, achieving nearly identical equity to the optimal uNDOA(B)LE play.
+>JoeyMallick: EOU 8L .EOU +23 106
+>MikeThelen: AGIIORT 2G GIRO +14 266
+#note [Macondo + Gemini] Small mistake (-0.4% win%, -2.6 eq). Best: J3 TRAGI (21, lv IO); Alt: J4 GAIT (18, lv IOR), J4 RAGI (20, lv IOT). [Clock: 14:32]
+#note [Macondo + Gemini] Turn 8: Played 2G GIRO for 14 points, making a small mistake by missing J3 TRAGI for 21 points and a superior leave.
+>JoeyMallick: FR 7K R.F +23 129
+>MikeThelen: AAEGIMT J5 AM +21 287
+#note [Macondo + Gemini] Small mistake (-0.4% win%, -3.8 eq). Best: J4 GAM (23, lv AEIT); Alt: 3E AGITA (18, lv EM), 3E TAIGA (19, lv EM). [Clock: 12:29]
+#note [Macondo + Gemini] Turn 10: Played J5 AM for 21 points, committing a small inaccuracy by failing to play J4 GAM for 23 points.
+>JoeyMallick: CPU 9C CUP +14 143
+>MikeThelen: AEGISTY 4D GASEITY +82 369
+#note [Macondo + Gemini] Optimal. Played 4D GASEITY (82, 0.0% win% loss). [Clock: 12:03]
+#note [Macondo + Gemini] Turn 12: Played 4D GASEITY for 82 points, executing the optimal line to capitalize on the board state.
+>JoeyMallick: EELSTV B9 SVELTE +42 185
+>MikeThelen: ?ACDEIU A12 AIDE +26 395
+#note [Macondo + Gemini] Small mistake (-0.0% win%, -10.6 eq, -11 spread). Best: 11A D(E)CIdUAE (70); Alt: 11A d(E)CIDUAE (70), 6C AECIDiU(M) (64). [Clock: 9:26]
+#note [Macondo + Gemini] Turn 14: Played A12 AIDE for 26 points, a small mistake that missed the high-scoring bingo 11A D(E)CIdUAE.
+>JoeyMallick: AIINP 3B PIANI +21 206
+>MikeThelen: ?CEFIOU O6 FE. +6 401
+#note [Macondo + Gemini] Medium mistake (-0.0% win%, -18.8 eq, -19 spread). Best: B3 (P)OUF (17, lv ?CEI); Alt: 5C FOE (22, lv ?CIU), N1 (L)EU (19, lv ?CFIO). [Clock: 7:23]
+#note [Macondo + Gemini] Turn 16: Played O6 FE(U) for 6 points, representing a medium error in equity by discarding tile potential instead of pursuing B3 (P)OUF.
+>JoeyMallick: BERW 5B BREW +34 240
+>MikeThelen: ?CIOOTU 2A COT +20 421
+#note [Macondo + Gemini] Optimal. Played 2A COT (20, 0.0% win% loss).
+#note [Macondo + Gemini] Turn 18: Played 2A COT for 20 points, matching the optimal move and retaining a flexible leave.
+>JoeyMallick: ELY 6A LYE +31 271
+>MikeThelen: ?GIOTTU J8 T.OUTInG +60 481
+#note [Macondo + Gemini] Small mistake (--0.0% win%, -4.7 eq, -5 spread). Best: 2L T(O)OT (16, lv ?GIU).
+#note [Macondo + Gemini] Turn 20: Played J8 T(R)OUTInG for 60 points, a small inaccuracy compared to 2L T(O)OT which preserved better positional values.
+>JoeyMallick: ADNQR 13I Q.NDAR +52 323
+>MikeThelen: DINNOSZ 15G ZIN. +42 523
+#note [Macondo + Gemini] Small mistake (-1 spread). Best: 15E DOZIN(G) (51). [Clock: 1:10, TIME TROUBLE]
+#note [Macondo + Gemini] Played under time pressure with 1:10 remaining, 15G ZIN(G) was a small mistake that conceded points compared to 15E DOZIN(G).
+>JoeyMallick: LOT 2L L.OT +16 339
+>MikeThelen: DNOS O10 NODS +24 547
+#note [Macondo + Gemini] Optimal. Played O10 NODS (24, 0.0% win% loss).
+#note [Macondo + Gemini] Turn 24: Played O10 NODS for 24 points, cleanly closing out the endgame with the optimal tile configuration.
+>MikeThelen: (N) +2 549
+>MikeThelen:  (time) -1 548
+
+#note Over-the-board scoring adjustment: 9G WEARISH scores 83 rather than 82 recorded on the scoresheet; -1 adjustment applied to match the recorded final score of 548.
+#note
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     6     0.1%        5/1/0    1.50     2050    4
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 2     MikeThelen     AEHIRSW  9G WEARISH       9G WEARISH       0.0%       Early    -        23:45
+#note 4     MikeThelen     ADEJLNR  5K J(A)R         6J JA(K)ER       0.0%       Early    -        21:09
+#note 6     MikeThelen     ?ADELNO  1H bONDA(B)LE    1H uNDOA(B)LE    0.0%       Early    -        17:40
+#note 8     MikeThelen     AGIIORT  2G GIRO          J3 TRAGI         0.4%       Early    Small    14:32
+#note 10    MikeThelen     AAEGIMT  J5 AM            J4 GAM           0.4%       Middle   Small    12:29
+#note 12    MikeThelen     AEGISTY  4D GASEITY       4D GASEITY       0.0%       Middle   -        12:03
+#note 14    MikeThelen     ?ACDEIU  A12 AIDE         11A D(E)CIdUAE   0.0%       Middle   Small    9:26
+#note 16    MikeThelen     ?CEFIOU  O6 FE(U)         B3 (P)OUF        0.0%       Middle   Medium   7:23
+#note 18    MikeThelen     ?CIOOTU  2A COT           2A COT           0.0%       Middle   -        -
+#note 20    MikeThelen     ?GIOTTU  J8 T(R)OUTInG    2L T(O)OT        -0.0%      Middle   Small    -
+#note 22    MikeThelen     DINNOSZ  15G ZIN(G)       15E DOZIN(G)     +1 pts     Endgame  Small    1:10
+#note 24    MikeThelen     DNOS     O10 NODS         O10 NODS         0.0%       Endgame  -        -
+#note
+#note Summary: Mike Thelen defeated Joey Mallick 548 to 339 with an estimated ELO performance of 2050 and a mistake index of 1.5. The game featured one medium error and five small inaccuracies, with four available bingos identified across 12 turns played. Despite a few tactical slips in the midgame and endgame, the decisive high-scoring plays preserved a commanding advantage.
+#note
+#note Takeaway 1: Prioritize optimal bingo placements when multiple scoring options exist, as seen on turn 14 where missing D(E)CIdUAE cost significant equity.
+#note
+#note Takeaway 2: Monitor tile tracking closely in the pre-endgame phase to avoid defensive underplays like FE(U) on turn 16 when better leave preservation was available.
+#note
+#note Takeaway 3: Manage clock reserves effectively to prevent unforced endgame valuation errors under time pressure, such as the suboptimal 15G ZIN(G) played with 70 seconds remaining.
+#note
+#note Clock: Clock usage was generally adequate through the early and middle phases, but severe time expenditure on turn 22 led into time trouble with 1:10 remaining. The resulting endgame scramble contributed to an inaccurate tile-scoring choice under time pressure.

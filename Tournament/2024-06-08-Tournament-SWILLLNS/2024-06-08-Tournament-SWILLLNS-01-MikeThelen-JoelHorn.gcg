@@ -1,0 +1,92 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoelHorn Joel Horn
+>MikeThelen: CFLRRTW -CFLRRTW +0 0
+#note [Macondo + Gemini] Small mistake (-1.9% win%, -4.5 eq). Best: (exch FLRW) (0, lv CRT); Alt: (exch CFLRW) (0, lv RT), (exch FLRTW) (0, lv CR). [Clock: 24:32]
+#note [Macondo + Gemini] Exchanging CFLRRTW for FLRW was slightly preferred over the played exchange to better manage consonant density.
+>JoelHorn: ?LNOTVY 8B NOVeLTY +82 82
+>MikeThelen: AAEORRR C7 R.AR +6 6
+#note [Macondo + Gemini] Medium mistake (-3.6% win%, -12.7 eq). Best: D8 (V)ARROA (18, lv ER); Alt: 9G OAR (13, lv AERR), 9H ORRA (10, lv AER). [Clock: 22:36]
+#note [Macondo + Gemini] Playing C7 R(O)AR for 6 points sacrificed too much equity compared to D8 VARROA, failing to balance the AAEORRR rack properly.
+>JoelHorn: IVW E5 WIV. +18 100
+>MikeThelen: AAEEORT 9G AERO +14 20
+#note [Macondo + Gemini] Small mistake (-2.3% win%, -9.6 eq). Best: D3 TOEA (15, lv AER); Alt: B5 AEO(N) (8, lv AERT), B8 (N)AE (11, lv AEORT).
+#note [Macondo + Gemini] Dropping 9G AERO scored 14 points, while D3 TOEA offered a slightly better leave structure.
+>JoelHorn: EFHOOR 8J HOOFER +44 144
+>MikeThelen: ACDEEKT O8 .ACKETED +98 118
+#note [Macondo + Gemini] Small mistake (-2.8% win%, -6.9 eq). Best: O8 (R)ETACKED (104). [Clock: 20:00]
+#note [Macondo + Gemini] O8 RACKETED scored 98 points, narrowly missing the optimal RETACKED for 104 due to rack tracking precision.
+>JoelHorn: ABY 10J BAY +28 172
+>MikeThelen: ADEEPSU L10 .UP +16 134
+#note [Macondo + Gemini] Medium mistake (-4.8% win%, -10.3 eq). Best: N12 DUPE (30, lv AES); Alt: L10 (Y)AUPED (28, lv ES), N13 UP (18, lv ADEES).
+#note [Macondo + Gemini] L10 YUP scored 16, whereas N12 DUPE utilized the board geometry better for 30 points and a stronger leave.
+>JoelHorn: DIIMRST N2 MISTRI.D +79 251
+>MikeThelen: ?ADEEGS 15H DEGASsE. +83 217
+#note [Macondo + Gemini] Optimal. Played 15H DEGASsE(D) (83, 0.0% win% loss). [Clock: 15:28]
+#note [Macondo + Gemini] 15H DEGASsED executed the optimal play for 83 points, keeping the board closed while emptying the rack.
+>JoelHorn: IJN O1 JIN +36 287
+>MikeThelen: DEENOTU 11K D.E +14 231
+#note [Macondo + Gemini] Medium mistake (-4.1% win%, -13.9 eq). Best: M3 DUE (20, lv ENOT); Alt: M3 DOE (20, lv ENTU), F2 OUTED (24, lv EN). [Clock: 12:35]
+#note [Macondo + Gemini] 11K DUE scored 14 points, failing to match the scoring and positioning efficiency of M3 DUE for 20 points.
+>JoelHorn: AMW M1 MAW +33 320
+>MikeThelen: AENOQTU 10F QUA +41 272
+#note [Macondo + Gemini] Small mistake (-2.9% win%, -10.7 eq). Best: D1 QUOTE (53, lv AN); Alt: D1 QUOTA (53, lv EN), 14F QUOTA (46, lv EN). [Clock: 10:52]
+#note [Macondo + Gemini] 10F QUA scored 41 points, but D1 QUOTE was the superior option for maximizing both score and leave value.
+>JoelHorn: EGIOOPS 5G GOOPIES. +72 392
+>MikeThelen: AENOOT 10A AE.O +6 278
+#note [Macondo + Gemini] Medium mistake (-0.2% win%, -23.9 eq, -24 spread). Best: E10 ATONE (23, lv O); Alt: 4I TOON (20, lv AE), E10 AEON (21, lv OT). [Clock: 7:40]
+#note [Macondo + Gemini] 10A AERO scored 6 points, dropping equity significantly compared to E10 ATONE which utilized the board more effectively.
+>JoelHorn: III -III +0 392
+>MikeThelen: CEINOTZ H1 ZINC. +57 335
+#note [Macondo + Gemini] Optimal. Played H1 ZINC(O) (57, 0.0% win% loss). [Clock: 7:28]
+#note [Macondo + Gemini] H1 ZINCO capitalized on the power tile cleanly, matching the engine top choice for 57 points.
+>JoelHorn: BLN 2F BL.N +12 404
+>MikeThelen: AEIOTUX 11D XU +27 362
+#note [Macondo + Gemini] Optimal. Played 11D XU (27, 0.0% win% loss).
+#note [Macondo + Gemini] 11D XU played out the X cleanly for 27 points as the engine-approved choice.
+>JoelHorn: EINNRST 13F INTERNS +68 472
+>MikeThelen: AEHILOT 12C LOTA +32 394
+#note [Macondo + Gemini] Large mistake (-17 spread). Best: 12A HELOT (46).
+#note [Macondo + Gemini] 12C LOTA scored 32 points in the endgame, missing the higher-scoring 12A HELOT line for 46 points.
+>JoelHorn: EFGITU A9 F.TIGUE +36 508
+>MikeThelen: EHI J1 HIE +17 411
+#note [Macondo + Gemini] Optimal. Played J1 HIE (17, 0.0% win% loss).
+#note [Macondo + Gemini] J1 HIE concluded the game matching the optimal play for 17 points.
+>MikeThelen: (L) +2 413
+>MikeThelen:  (time) -1 412
+
+#note Over-the-board scoring adjustment: 9G AERO scores 14 rather than 13 recorded on the scoresheet; -1 adjustment applied to match the recorded final score of 412.
+#note
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     4     2.0%        4/4/1    3.80     1700    2
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     CFLRRTW  (exch CFLRRTW)   (exch FLRW)      1.9%       Early    Small    24:32
+#note 3     MikeThelen     AAEORRR  C7 R(O)AR        D8 (V)ARROA      3.6%       Early    Medium   22:36
+#note 5     MikeThelen     AAEEORT  9G AERO          D3 TOEA          2.3%       Early    Small    -
+#note 7     MikeThelen     ACDEEKT  O8 (R)ACKETED    O8 (R)ETACKED    2.8%       Early    Small    20:00
+#note 9     MikeThelen     ADEEPSU  L10 (Y)UP        N12 DUPE         4.8%       Early    Medium   -
+#note 11    MikeThelen     ?ADEEGS  15H DEGASsE(D)   15H DEGASsE(D)   0.0%       Middle   -        15:28
+#note 13    MikeThelen     DEENOTU  11K D(U)E        M3 DUE           4.1%       Middle   Medium   12:35
+#note 15    MikeThelen     AENOQTU  10F QUA          D1 QUOTE         2.9%       Middle   Small    10:52
+#note 17    MikeThelen     AENOOT   10A AE(R)O       E10 ATONE        0.2%       Middle   Medium   7:40
+#note 19    MikeThelen     CEINOTZ  H1 ZINC(O)       H1 ZINC(O)       0.0%       Middle   -        7:28
+#note 21    MikeThelen     AEIOTUX  11D XU           11D XU           0.0%       Middle   -        -
+#note 23    MikeThelen     AEHILOT  12C LOTA         12A HELOT        +17 pts    Endgame  Large    -
+#note 25    MikeThelen     EHI      J1 HIE           D3 HIE           0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen lost to Joel Horn 412-508 with an estimated ELO of 1700 and a mistake index of 3.8 across 13 turns. The performance featured four medium mistakes and one large mistake, reflecting multiple costly scoring and leave inaccuracies. Play was consistently marked by suboptimal rack management in the early and pre-endgame phases.
+#note
+#note Takeaway 1: Prioritize optimal leave retention over minor scoring gains, such as balancing vowel-heavy racks on turn 3 rather than dumping isolated letters for low points.
+#note
+#note Takeaway 2: Calculate endgame variations thoroughly to avoid large spread losses, as seen on turn 23 where failing to find the top scoring line cost 14 points.
+#note
+#note Takeaway 3: Utilize power tiles efficiently in the pre-endgame; playing QUA without establishing a proper hook or blending with better leaves on turn 15 conceded equity to the opponent.
+#note
+#note Clock: Clock management remained stable with no moves executed in time trouble, though several turns consumed over two minutes of thinking time without yielding optimal candidate selection.

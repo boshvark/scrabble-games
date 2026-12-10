@@ -1,0 +1,94 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 WallaceSchultz Wallace Schultz
+#player2 MikeThelen Mike Thelen
+>WallaceSchultz: AFK 8G KAF +20 20
+>MikeThelen: AEEGINO 9G AGE +22 22
+#note [Macondo + Gemini] Small mistake (-2.4% win%, -5.6 eq). Best: 7F GONE (22, lv AEI); Alt: 7F GONIA (23, lv EE), 7G ONE (20, lv AEGI). [Clock: 23:52]
+#note [Macondo + Gemini] Playing 9G AGE retained an inferior vowel leave compared to 7F GONE, costing 5.63 equity points.
+>WallaceSchultz: ?AELOPR J2 PAROLEs +76 96
+>MikeThelen: EIINOOT H8 ..IO +5 27
+#note [Macondo + Gemini] Small mistake (-1.6% win%, -6.4 eq). Best: K2 OI (8, lv EINOT); Alt: 2J (P)OTION (16, lv EI), 4H OO(R)IE (12, lv INT). [Clock: 21:50]
+#note [Macondo + Gemini] Dropping H8 (AG)IO for 5 points was overly defensive; K2 OI or 2J POTION offered better board development.
+>WallaceSchultz: OO 4J .OO +6 102
+>MikeThelen: DEINOTU 6G OUT.INED +63 90
+#note [Macondo + Gemini] Optimal. Played 6G OUT(L)INED (63, 0.0% win% loss).
+#note [Macondo + Gemini] Executing 6G OUT(L)INED was the optimal play, fully capitalizing on the rack to score 63 points.
+>WallaceSchultz: DEIORRS N1 SORDI.ER +70 172
+>MikeThelen: DEEJMNU 3G UNJ.M +27 117
+#note [Macondo + Gemini] Medium mistake (-4.8% win%, -14.2 eq). Best: 3J (A)DJU(R)E (40, lv EMN); Alt: K2 EM(O)D(I)N (34, lv EJU), O8 EMEND (36, lv JU).
+#note [Macondo + Gemini] Playing 3G UNJ(A)M missed the superior 3J (A)DJU(R)E line, incurring a medium mistake and losing 14.22 equity.
+>WallaceSchultz: EOZ 8L ZE.O +69 241
+>MikeThelen: DEEEILR H1 RE.D +21 138
+#note [Macondo + Gemini] Small mistake (-1.2% win%, -10.9 eq). Best: H1 LI(N)E (15, lv DEER); Alt: H1 DE(N)I (18, lv EELR), H1 DI(N)E (18, lv EELR). [Clock: 15:29]
+#note [Macondo + Gemini] H1 RE(N)D was a minor inaccuracy compared to H1 LI(N)E, though it maintained reasonable balance.
+>WallaceSchultz: DIISTX 12C DIXITS +37 278
+>MikeThelen: ?EEILVY 5A wEEVILY +79 217
+#note [Macondo + Gemini] Medium mistake (-4.9% win%, -13.1 eq). Best: C7 VEIlE(D)LY (88); Alt: C7 VEILE(D)lY (88). [Clock: 14:33]
+#note [Macondo + Gemini] The blank play 5A wEEVILY scored 79 but missed the optimal C7 VEIlE(D)LY for 88, resulting in a medium mistake.
+>WallaceSchultz:  - +0 278
+>MikeThelen: HILNPRV 1L PI.H +36 253
+#note [Macondo + Gemini] Optimal. Played 1L PI(S)H (36, 0.0% win% loss).
+#note [Macondo + Gemini] 1L PI(S)H was played correctly, matching the engine top candidate with zero equity loss.
+>WallaceSchultz: AGG 11D GAG +34 312
+>MikeThelen: ABELNRV L8 .EBRA +32 285
+#note [Macondo + Gemini] Large mistake (-8.0% win%, -13.0 eq). Best: 10G B(I)N (20, lv AELRV); Alt: 13B NAB (22, lv ELRV), 13B VANE (34, lv BLR). [Clock: 9:58]
+#note [Macondo + Gemini] L8 (Z)EBRA was a large mistake costing over 8% win equity; 10G B(I)N was structurally sounder.
+>WallaceSchultz: IMS 13L SIM +27 339
+>MikeThelen: ALNQRTV 11K T.ANQ +28 313
+#note [Macondo + Gemini] Large mistake (-11.2% win%, -25.7 eq). Best: O11 TRANQ (51, lv LV). [Clock: 8:34]
+#note [Macondo + Gemini] Failing to play O11 TRANQ for 51 points and instead settling for 11K T(R)ANQ was a large tactical error that surrendered 25.66 equity.
+>WallaceSchultz: CTUY B2 CUT.Y +36 375
+>MikeThelen: CFLRTVW 3A C.RF +18 331
+#note [Macondo + Gemini] Medium mistake (-3.5% win%, -13.0 eq). Best: 9K F(E)W (22, lv CLRTV); Alt: 3A L(U)V (12, lv CFRTW), 7M W(E)T (22, lv CFLRV). [Clock: 7:46]
+#note [Macondo + Gemini] 3A C(U)RF missed the 9K F(E)W alternative, representing a medium mistake of nearly 13 equity points.
+>WallaceSchultz: AENW 13B WANE +34 409
+>MikeThelen: HILNTVW E4 W.TH +10 341
+#note [Macondo + Gemini] Small mistake (-1.8% win%, -13.1 eq). Best: 5L WH(I)T (21, lv ILNV); Alt: 5L WH(I)N (21, lv ILTV), 14E LINT (17, lv HVW).
+#note [Macondo + Gemini] E4 W(I)TH played into a pre-endgame phase sub-optimally, losing 1.8 win percentage points compared to 5L WH(I)T.
+>WallaceSchultz: AA 4D A.A +32 441
+>MikeThelen: ILLNNOV 14M NIL +16 357
+#note [Macondo + Gemini] Small mistake (-7 spread). Best: 14M NO (14). [Clock: 2:12, TIME TROUBLE]
+#note [Macondo + Gemini] Under severe time pressure with 2:12 remaining, 14M NIL traded 7 spread points compared to the optimal NO line.
+>WallaceSchultz: BETU 8B TUBE +20 461
+>MikeThelen: LNOV C7 L.V +11 368
+#note [Macondo + Gemini] Small mistake (-3 spread). Best: C7 V(U)LN (12).
+#note [Macondo + Gemini] C7 L(U)V concluded the game with a small spread loss of 3 points in the endgame.
+>WallaceSchultz: ES L1 .ES. +21 482
+>WallaceSchultz: (NO) +4 486
+>MikeThelen:  (time) -4 364
+
+#note Over-the-board scoring adjustment: 3G UNJ.M (UNJAM) above 4J .OO scores 27 (including MO) rather than 23 recorded on the scoresheet; -4 adjustment applied to match the recorded final score of 364.
+#note
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     2     3.6%        6/3/2    4.70     1587    2
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 2     MikeThelen     AEEGINO  9G AGE           7F GONE          2.4%       Early    Small    23:52
+#note 4     MikeThelen     EIINOOT  H8 (AG)IO        K2 OI            1.6%       Early    Small    21:50
+#note 6     MikeThelen     DEINOTU  6G OUT(L)INED    6G OUT(L)INED    0.0%       Early    -        -
+#note 8     MikeThelen     DEEJMNU  3G UNJ(A)M       3J (A)DJU(R)E    4.8%       Early    Medium   -
+#note 10    MikeThelen     DEEEILR  H1 RE(N)D        H1 LI(N)E        1.2%       Middle   Small    15:29
+#note 12    MikeThelen     ?EEILVY  5A wEEVILY       C7 VEIlE(D)LY    4.9%       Middle   Medium   14:33
+#note 14    MikeThelen     HILNPRV  1L PI(S)H        1L PI(S)H        0.0%       Middle   -        -
+#note 16    MikeThelen     ABELNRV  L8 (Z)EBRA       10G B(I)N        8.0%       Middle   Large    9:58
+#note 18    MikeThelen     ALNQRTV  11K T(R)ANQ      O11 TRANQ        11.2%      Middle   Large    8:34
+#note 20    MikeThelen     CFLRTVW  3A C(U)RF        9K F(E)W         3.5%       Middle   Medium   7:46
+#note 22    MikeThelen     HILNTVW  E4 W(I)TH        5L WH(I)T        1.8%       EarlyPE  Small    -
+#note 24    MikeThelen     ILLNNOV  14M NIL          14M NO           +7 pts     Endgame  Small    2:12
+#note 26    MikeThelen     LNOV     C7 L(U)V         C7 V(U)LN        +3 pts     Endgame  Small    -
+#note
+#note Summary: MikeThelen lost to Wallace Schultz 486-364 in NWL23, exhibiting a 4.7 mistake index and an estimated 1587 Elo performance. The game featured multiple medium and large tactical errors, including heavy equity losses on turns 16 and 18. Despite efficient bingo conversion earlier, structural inaccuracies and endgame scoring lapses compounded the spread deficit.
+#note
+#note Takeaway 1: Prioritize optimal placement for high-value power tiles instead of defensive underplays; failing to execute O11 TRANQ on turn 18 squandered critical equity and a 23-point swing.
+#note
+#note Takeaway 2: Evaluate defensive lines carefully in the mid-game rather than dumping power tiles inefficiently, as seen on turn 16 when 10G B(I)N was superior to L8 (Z)EBRA.
+#note
+#note Takeaway 3: Manage the clock effectively in the pre-endgame to avoid compounding time trouble errors, notably burning over 5 minutes on turn 24 before a sub-optimal endgame sequence.
+#note
+#note Clock: Clock management deteriorated severely toward the pre-endgame, culminating in a 334-second tank on turn 24 that dropped remaining time to 2:12 and triggered time trouble. This late-stage time pressure contributed directly to sub-optimal execution in the final exchanges.

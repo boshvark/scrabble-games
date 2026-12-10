@@ -1,0 +1,94 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 JoshSokol Josh Sokol
+>MikeThelen: AIINRTT 8G TI +4 4
+#note [Macondo + Gemini] Optimal. Played 8G TI (4, 0.0% win% loss). [Clock: 24:15]
+#note [Macondo + Gemini] Played 8G TI for 4 points from AIINRTT, keeping AINRT with an even vowel-consonant split.
+>JoshSokol: EFL 7G ELF +16 16
+>MikeThelen: ACGINRT 9E CRATING +69 73
+#note [Macondo + Gemini] Optimal. Played 9E CRATING (69, 0.0% win% loss). [Clock: 23:42]
+#note [Macondo + Gemini] Played 9E CRATING for 69 points, utilizing ACGINRT to clear the rack entirely for maximum immediate value.
+>JoshSokol: ?EMNNOR E6 NON.RiME +72 88
+>MikeThelen: AAENORR 8K ARENA +21 94
+#note [Macondo + Gemini] Medium mistake (-3.7% win%, -7.5 eq). Best: D11 OAR (17, lv AENR); Alt: D12 OAR (16, lv AENR), 12C RA(M)ONA (18, lv ER). [Clock: 22:06]
+#note [Macondo + Gemini] Played 8K ARENA for 21 points from AAENORR, missing the superior D11 OAR which preserved a cleaner AENR leave.
+>JoshSokol: HOW D11 HOW +35 123
+>MikeThelen: DLNORTZ 13C D..LT +20 114
+#note [Macondo + Gemini] Medium mistake (-5.9% win%, -10.9 eq). Best: C12 DOLT (28, lv NRZ). [Clock: 20:29]
+#note [Macondo + Gemini] Played 13C D(WE)LT for 20 points from DLNORTZ, failing to find C12 DOLT which scored higher and left a better NRZ.
+>JoshSokol: EHX 9M HEX +37 160
+>MikeThelen: DENORVZ 8A DOZE. +48 162
+#note [Macondo + Gemini] Optimal. Played 8A DOZE(N) (48, 0.0% win% loss). [Clock: 19:26]
+#note [Macondo + Gemini] Played 8A DOZE(N) for 48 points from DENORVZ, securing a strong score while maintaining an acceptable NRV leave.
+>JoshSokol: AKOS 14B OAKS +45 205
+>MikeThelen: AMNORTV K7 V..RANT +22 184
+#note [Macondo + Gemini] Large mistake (-8.6% win%, -17.1 eq). Best: K4 MART(AG)ON (44, lv V); Alt: 7M MOT (32, lv ANRV), 12A VRO(OM) (18, lv AMNT).
+#note [Macondo + Gemini] Played K7 V(AG)RANT for 22 points from AMNORTV, incurring a large equity loss by missing K4 MART(AG)ON for 44 points.
+>JoshSokol: IQ 15A QI +35 240
+>MikeThelen: AEEIMOS 7M MOS +32 216
+#note [Macondo + Gemini] Medium mistake (-3.9% win%, -7.8 eq). Best: C8 (Z)OEA (19, lv EIMS); Alt: 12H MEA(N)IE (22, lv OS), 12J A(N)OMIE (18, lv ES). [Clock: 15:21]
+#note [Macondo + Gemini] Played 7M MOS for 32 points from AEEIMOS, taking a medium equity loss compared to positional plays like C8 (Z)OEA.
+>JoshSokol: BEIOT B6 BO.TIE +16 256
+>MikeThelen: AEEIIOU -EIIOU +0 216
+#note [Macondo + Gemini] Small mistake (-2.0% win%, -7.8 eq). Best: 13I OU(T)IE (12, lv AEI); Alt: (exch AEEIIOU) (0), (exch AEIIOU) (0, lv E). [Clock: 13:26]
+#note [Macondo + Gemini] Exchanged five vowels (EIIOU) from AEEIIOU, accepting a small loss as the board and rack offered no high-scoring lexical connections.
+>JoshSokol: AAEN 13I AN.AE +12 268
+>MikeThelen: ?AELOPY D4 PYA +18 234
+#note [Macondo + Gemini] Large mistake (-18.5% win%, -22.4 eq). Best: 12H OPE(N)LY (39, lv ?A); Alt: 12I PO(N)Y (34, lv ?AEL), C6 YE(Z) (26, lv ?ALOP). [Clock: 11:33]
+#note [Macondo + Gemini] Played D4 PYA for 18 points from ?AELOPY, missing the optimal 12H OPE(N)LY which scored 39 and preserved the blank.
+>JoshSokol: DGIIR F2 RIGID +21 289
+>MikeThelen: ?EFJLOU C2 JEU +24 258
+#note [Macondo + Gemini] Optimal. Played C2 JEU (24, 0.0% win% loss). [Clock: 9:15]
+#note [Macondo + Gemini] Played C2 JEU for 24 points from ?EFJLOU, correctly executing the top engine choice and retaining the ?FLO leave.
+>JoshSokol: ADEEIST 2F .EADIEST +61 350
+>MikeThelen: ?FLOORW 1G OF +32 290
+#note [Macondo + Gemini] Medium mistake (-6.6% win%, --5.1 eq). Best: J13 (N)OW (8, lv ?FLOR).
+#note [Macondo + Gemini] Played 1G OF for 32 points from ?FLOORW, taking a medium mistake by ignoring J13 (N)OW for better defensive board control.
+>JoshSokol: IPV L2 .PIV +18 368
+>MikeThelen: ?ELORUW M13 .W +5 295
+#note [Macondo + Gemini] Large mistake (-18.6% win%, -0.8 eq). Best: L13 (A)WL (7, lv ?EORU); Alt: K1 W(E) (5, lv ?ELORU), 11A W(E) (5, lv ?ELORU). [Clock: 3:02]
+#note [Macondo + Gemini] Played M13 (E)W for 5 points from ?ELORUW, making a large error by failing to play L13 (A)WL for better spread preservation.
+>JoshSokol: BEGS 15L BEGS +36 404
+>MikeThelen: ?ELORUU M1 U.E +14 309
+#note [Macondo + Gemini] Medium mistake (-12 spread). Best: 14G EUROs (25).
+#note [Macondo + Gemini] Played M1 U(T)E for 14 points from ?ELORUU in the endgame, losing 12 spread by missing 14G EUROs.
+>JoshSokol: LUY 12I LU.Y +28 432
+>MikeThelen: ?LORU 5I LOU.Re +16 325
+#note [Macondo + Gemini] Optimal. Played 5I LOU(V)Re (16, 0.0% win% loss).
+#note [Macondo + Gemini] Played 5I LOU(V)Re for 16 points from ?LORU, matching the optimal line to close out the game cleanly.
+>MikeThelen: (CI) +8 333
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     5     5.7%        1/5/3    5.70     1462    1
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AIINRTT  8G TI            8G TI            0.0%       Early    -        24:15
+#note 3     MikeThelen     ACGINRT  9E CRATING       9E CRATING       0.0%       Early    -        23:42
+#note 5     MikeThelen     AAENORR  8K ARENA         D11 OAR          3.7%       Early    Medium   22:06
+#note 7     MikeThelen     DLNORTZ  13C D(WE)LT      C12 DOLT         5.9%       Early    Medium   20:29
+#note 9     MikeThelen     DENORVZ  8A DOZE(N)       N4 EVZO(NE)      0.0%       Early    -        19:26
+#note 11    MikeThelen     AMNORTV  K7 V(AG)RANT     K4 MART(AG)ON    8.6%       Middle   Large    -
+#note 13    MikeThelen     AEEIMOS  7M MOS           C8 (Z)OEA        3.9%       Middle   Medium   15:21
+#note 15    MikeThelen     AEEIIOU  (exch EIIOU)     13I OU(T)IE      2.0%       Middle   Small    13:26
+#note 17    MikeThelen     ?AELOPY  D4 PYA           12H OPE(N)LY     18.5%      Middle   Large    11:33
+#note 19    MikeThelen     ?EFJLOU  C2 JEU           C2 JEU           0.0%       Middle   -        9:15
+#note 21    MikeThelen     ?FLOORW  1G OF            J13 (N)OW        6.6%       Middle   Medium   -
+#note 23    MikeThelen     ?ELORUW  M13 (E)W         L13 (A)WL        18.6%      EarlyPE  Large    3:02
+#note 25    MikeThelen     ?ELORUU  M1 U(T)E         14G EUROs        +12 pts    Endgame  Medium   -
+#note 27    MikeThelen     ?LORU    5I LOU(V)Re      5I LOU(V)eR      0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen lost to Josh Sokol 333-432 in a game characterized by frequent tactical errors. Engine metrics indicate an estimated ELO of 1462 with a high mistake index of 5.7, featuring three large mistakes and five medium mistakes. These persistent inaccuracies throughout the middle and late game compromised win equity and led to a deficit.
+#note
+#note Takeaway 1: Prioritize optimal leave retention over short-term scoring when board openings permit better tile management, as seen on turn 7 with D(WE)LT.
+#note
+#note Takeaway 2: Calculate complex endgame scoring variations thoroughly to avoid leaving critical points on the board, particularly on turns 23 and 25.
+#note
+#note Takeaway 3: Manage time allocation effectively during prolonged middle-game calculations to prevent rushed or suboptimal choices in the subsequent phase.
+#note
+#note Clock: Clock management was generally steady through the early and middle phases, with adequate time reserves retained past the midpoint. No moves crossed into strict time trouble below three minutes remaining, meaning mistakes stemmed from evaluation errors rather than time pressure.

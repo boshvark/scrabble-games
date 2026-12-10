@@ -1,0 +1,95 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 CherylKagan Cheryl Kagan
+#player2 MikeThelen Mike Thelen
+>CherylKagan: ENRTY H8 ENTRY +24 24
+>MikeThelen: ?ADORWX 10H .AX +26 26
+#note [Macondo + Gemini] Small mistake (-0.4% win%, -1.3 eq). Best: I12 OX (22, lv ?ADRW). [Clock: 23:13]
+#note [Macondo + Gemini] Turn 2: Played (T)AX for 26 leaving ?DORW, narrowly missing the optimal I12 OX which preserved a cleaner ?ADRW leave for a minor equity loss.
+>CherylKagan: DEEIKR 9E REI.KED +38 62
+>MikeThelen: ?DEHORW K2 HEaDWOR. +80 106
+#note [Macondo + Gemini] Optimal. Played K2 HEaDWOR(D) (80, 0.0% win% loss). [Clock: 21:04]
+#note [Macondo + Gemini] Turn 4: Cleanly executed HEaDWOR(D) for 80 points, capturing the optimal top-candidate line with an empty leave.
+>CherylKagan: DEHOOR 8A HOODER +40 102
+>MikeThelen: GINSSUV 8K .UNGS +21 127
+#note [Macondo + Gemini] Large mistake (-7.7% win%, -14.8 eq). Best: L1 VINS (31, lv GSU); Alt: E8 (ER)UVS (16, lv GINS), E8 (ER)UV (14, lv GINSS). [Clock: 16:50]
+#note [Macondo + Gemini] Turn 6: Played (R)UNGS for 21, committing a large mistake by failing to contest or develop with L1 VINS for 31, dropping nearly 8 percentage points of win equity.
+>CherylKagan: EFZ 10D FEZ +70 172
+>MikeThelen: ABIJSTU D10 .UJI +28 155
+#note [Macondo + Gemini] Large mistake (-10.4% win%, -21.3 eq). Best: 2J B(H)AJI (46, lv STU); Alt: 2J T(H)UJA (34, lv BIS), 2J B(H)AJIS (48, lv TU).
+#note [Macondo + Gemini] Turn 8: Dropped 10.39 win percentage points by playing (F)UJI for 28 instead of 2J B(H)AJI for 46, severely undervaluing the scoring and board control of the higher line.
+>CherylKagan: AGM 7C GAM +22 194
+>MikeThelen: ABEOSTU 5F BOUTA.ES +61 216
+#note [Macondo + Gemini] Optimal. Played 5F BOUTA(D)ES (61, 0.0% win% loss). [Clock: 14:09]
+#note [Macondo + Gemini] Turn 10: Executed the optimal BOUTA(D)ES for 61 points, successfully clearing a heavy vowel-consonant rack with zero equity loss.
+>CherylKagan:  - +0 194
+>MikeThelen: CEFLNOO 4J F.NO +23 239
+#note [Macondo + Gemini] Optimal. Played 4J F(a)NO (23, 0.0% win% loss). [Clock: 12:05]
+#note [Macondo + Gemini] Turn 12: Played F(a)NO for 23, correctly matching the engine's top evaluation while maintaining a functional CELO leave.
+>CherylKagan: AIMO H1 MIAO. +24 218
+>MikeThelen: CEEILNO 2J C.IEL +32 271
+#note [Macondo + Gemini] Large mistake (-23.8% win%, -59.8 eq). Best: O1 CINEOLE(S) (83); Alt: 2J C(H)OIL (32, lv EEN), 2J C(H)OLI (32, lv EEN). [Clock: 10:15]
+#note [Macondo + Gemini] Turn 14: Committed a massive error by playing C(H)IEL for 32 instead of the O1 bingo CINEOLE(S) for 83, shedding over 23 percent in win equity.
+>CherylKagan: IORV N6 VI.OR +19 237
+>MikeThelen: AAENNNO 1M NAN +13 284
+#note [Macondo + Gemini] Medium mistake (-6.2% win%, -9.5 eq). Best: 4A ANNONA (18, lv E); Alt: 13B AN(I)ON (10, lv AEN), C3 NONA(GO)N (18, lv AE). [Clock: 8:50]
+#note [Macondo + Gemini] Turn 16: Played NAN for 13 with an AAENNNO rack, a medium mistake that missed the higher-scoring 4A ANNONA and failed to shed duplicate letters efficiently.
+>CherylKagan: IQ C13 QI +44 281
+>MikeThelen: AAAEENO 9A ANA +16 300
+#note [Macondo + Gemini] Small mistake (-0.7% win%, -3.0 eq). Best: 4C ANOA (12, lv AEE). [Clock: 7:41]
+#note [Macondo + Gemini] Turn 18: Played ANA for 16, a minor inaccuracy that slightly worsened the AAAEENO leave compared to the optimal 4C ANOA line.
+>CherylKagan: ACT J9 ..ACT +14 295
+>MikeThelen: AEEELOU 14G OLEA +23 323
+#note [Macondo + Gemini] Large mistake (-14.7% win%, -23.3 eq). Best: 12J (C)OULEE (18, lv AE); Alt: 14I EAU (22, lv EELO), 6F OE (12, lv AEELU). [Clock: 6:31]
+#note [Macondo + Gemini] Turn 20: Played OLEA for 23, incurring a large mistake by ignoring 12J (C)OULEE which held significantly higher win equity in a tightening bag.
+>CherylKagan: DEIP 15E PEDI +30 325
+>MikeThelen: EELRSUY 6F YE +30 353
+#note [Macondo + Gemini] Optimal. Played 6F YE (30, 0.0% win% loss). [Clock: 5:45]
+#note [Macondo + Gemini] Turn 22: Cleanly played YE for 30, matching the optimal candidate and correctly retaining the ELRSU leave entering the late game.
+>CherylKagan: ISV 15A VIS +30 355
+>MikeThelen: ELLRSTU 14B L.S +25 378
+#note [Macondo + Gemini] Large mistake (-16 spread). Best: 15J SUTLER (37, lv L); Alt: 13J (T)RULL (10, lv EST), 11A LUL(U)S (24, lv ERT). [Clock: 2:19, TIME TROUBLE]
+#note [Macondo + Gemini] Turn 24: Under heavy time trouble, played L(I)S for 25 instead of 15J SUTLER for 37, losing 16 spread points and further compromising endgame conversion.
+>CherylKagan: GIW 13J .WIG +16 371
+>MikeThelen: ELRTTU 12D .UTT. +15 393
+#note [Macondo + Gemini] Large mistake (-28 spread). Best: 3C TUTEL(A)R (18).
+#note [Macondo + Gemini] Turn 26: Played (J)UTT(Y) for 15 in the endgame, sacrificing 28 spread points relative to optimal tracking and execution.
+>CherylKagan: ?BP 12L BaP +22 393
+>MikeThelen: ELR 3F RE.L +6 399
+#note [Macondo + Gemini] Small mistake (-3 spread). Best: A8 (HA)LER (9).
+#note [Macondo + Gemini] Turn 28: Concluded the game with RE(A)L for 6, a small endgame inaccuracy costing 3 spread points against the optimal line.
+>MikeThelen: (T) +2 401
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     4     5.3%        3/1/6    7.10     1287    3
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 2     MikeThelen     ?ADORWX  10H (T)AX        I12 OX           0.4%       Early    Small    23:13
+#note 4     MikeThelen     ?DEHORW  K2 HEaDWOR(D)    K2 HEaDWOR(D)    0.0%       Early    -        21:04
+#note 6     MikeThelen     GINSSUV  8K (R)UNGS       L1 VINS          7.7%       Early    Large    16:50
+#note 8     MikeThelen     ABIJSTU  D10 (F)UJI       2J B(H)AJI       10.4%      Early    Large    -
+#note 10    MikeThelen     ABEOSTU  5F BOUTA(D)ES    5F BOUTA(D)ES    0.0%       Middle   -        14:09
+#note 12    MikeThelen     CEFLNOO  4J F(a)NO        4J F(a)NO        0.0%       Middle   -        12:05
+#note 14    MikeThelen     CEEILNO  2J C(H)IEL       O1 CINEOLE(S)    23.8%      Middle   Large    10:15
+#note 16    MikeThelen     AAENNNO  1M NAN           4A ANNONA        6.2%       Middle   Medium   8:50
+#note 18    MikeThelen     AAAEENO  9A ANA           4C ANOA          0.7%       Middle   Small    7:41
+#note 20    MikeThelen     AEEELOU  14G OLEA         12J (C)OULEE     14.7%      Middle   Large    6:31
+#note 22    MikeThelen     EELRSUY  6F YE            6F YE            0.0%       EarlyPE  -        5:45
+#note 24    MikeThelen     ELLRSTU  14B L(I)S        15J SUTLER       0.0% (+16) PEG      Large    2:19
+#note 26    MikeThelen     ELRTTU   12D (J)UTT(Y)    3C TUTEL(A)R     +28 pts    Endgame  Large    -
+#note 28    MikeThelen     ELR      3F RE(A)L        A8 (HA)LER       +3 pts     Endgame  Small    -
+#note
+#note Summary: MikeThelen secured a narrow 401-393 win against Cheryl Kagan in NWL23, but the engine metrics reveal severe technical leakage. With a mistake index of 7.1, six large mistakes, and an average win probability loss exceeding 5%, the victory was heavily insulated by favorable variance rather than sound conversion. Multiple unpunished inaccuracies in the midgame and pre-endgame squandered winning margins and preserved unnecessary tactical risk.
+#note
+#note Takeaway 1: Prioritize high-equity defensive or scoring plays over low-scoring positional blocking when holding balanced or power-tile racks, as seen on Turn 8.
+#note
+#note Takeaway 2: Exhaust board geometry checks before playing low-scoring dump tiles; failing to spot deep scoring lanes like turn 14's CINEOLE(S) destroys winning equity.
+#note
+#note Takeaway 3: Maintain strict tempo awareness in the pre-endgame and endgame phases, as spending excessive time in low-bag states directly correlates with large valuation errors.
+#note
+#note Clock: Clock management deteriorated severely in the latter stages of the game, culminating in time trouble (under three minutes remaining) by turn 24. Heavy time expenditure on earlier complex turns directly precipitated the large valuation errors recorded in the pre-endgame and endgame phases.

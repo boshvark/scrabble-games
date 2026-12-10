@@ -1,0 +1,85 @@
+#character-encoding UTF-8
+#lexicon NWL23
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 CarlJohnson Carl Johnson
+>MikeThelen: ABEIOTV 8B OBVIATE +82 82
+#note [Macondo + Gemini] Optimal. Played 8B OBVIATE (82, 0.0% win% loss). [Clock: 24:51]
+#note [Macondo + Gemini] Played the top-equity opening bingo OBVIATE for 82 points, instantly establishing optimal board control and clearing the entire rack.
+>CarlJohnson: DEGOORS D7 O.ERDOGS +76 76
+>MikeThelen: DEEJNNY F6 JE.N +27 109
+#note [Macondo + Gemini] Large mistake (-17.4% win%, -40.8 eq). Best: F7 J(A)NNEYED (75); Alt: F6 JE(A)NED (32, lv NY), 9C Y(E)NNED (36, lv EJ). [Clock: 23:43]
+#note [Macondo + Gemini] Played JE(A)N for 27 points, missing the optimal 75-point bingo J(A)NNEYED and incurring a large equity loss of 40.79.
+>CarlJohnson: CHINSSU B3 CUSHI.NS +73 149
+>MikeThelen: ?DEHNYZ 4A N.DZH +38 147
+#note [Macondo + Gemini] Optimal. Played 4A N(U)DZH (38, 0.0% win% loss). [Clock: 21:42]
+#note [Macondo + Gemini] Correctly executed N(U)DZH for 38 points using the blank, retaining a strong ?EY leave and holding the top engine evaluation.
+>CarlJohnson: ADILOV 13A VAL.OID +28 177
+>MikeThelen: ?BEGIYY 12F BEIGY +19 166
+#note [Macondo + Gemini] Small mistake (-1.2% win%, -1.9 eq). Best: B12 Y(A)Y (18, lv ?BEGI). [Clock: 18:54]
+#note [Macondo + Gemini] Played BEIGY for 19 points, a small inaccuracy compared to Y(A)Y due to suboptimal handling of the duplicate Y tiles.
+>CarlJohnson: MUX 11J MUX +31 208
+>MikeThelen: ?ALOOWY L9 WA.Y +34 200
+#note [Macondo + Gemini] Medium mistake (-3.5% win%, -6.5 eq). Best: A12 A(V)OW (33, lv ?LOY); Alt: G6 OW(T) (28, lv ?ALOY), A13 (V)OW (27, lv ?ALOY). [Clock: 18:29]
+#note [Macondo + Gemini] Played WA(X)Y for 34 points, committing a medium-sized error by failing to find A12 A(V)OW which offered better defensive leave equity.
+>CarlJohnson: AOW A12 A.OW +33 241
+>MikeThelen: ??ALOOR H1 fLOORAg. +71 271
+#note [Macondo + Gemini] Optimal. Played H1 fLOORAg(E) (71, 0.0% win% loss). [Clock: 16:11]
+#note [Macondo + Gemini] Played fLOORAg(E) for 71 points, accurately capitalizing on the double-blank rack to lock down the top-scoring bingo option.
+>CarlJohnson: PTU D1 PUT. +18 259
+>MikeThelen: CFGIIOT 5G F.ICOT +22 293
+#note [Macondo + Gemini] Optimal. Played 5G F(R)ICOT (22, 0.0% win% loss). [Clock: 13:28]
+#note [Macondo + Gemini] Played F(R)ICOT for 22 points, executing the optimal defensive consonants-heavy placement to manage the CFGIIOT rack.
+>CarlJohnson: IQT 2C Q.IT +15 274
+>MikeThelen: DEGIKRS B12 D.K +31 324
+#note [Macondo + Gemini] Small mistake (-2.4% win%, -2.9 eq). Best: B12 R(A)KE (35, lv DGIS); Alt: J2 DRE(C)K (26, lv GIS), I3 KE(I)R (28, lv DGIS). [Clock: 10:36]
+#note [Macondo + Gemini] Played D(A)K for 31 points, a small error that sacrificed 4 points and lower win equity compared to the optimal R(A)KE.
+>CarlJohnson: ELM 4K MEL +18 292
+>MikeThelen: EGINRST N2 RESTING +76 400
+#note [Macondo + Gemini] Small mistake (-0.3% win%, --2.5 eq). Best: N1 RESTING (76). [Clock: 9:24]
+#note [Macondo + Gemini] Played RESTING at N2 for 76 points, a minor coordinate inaccuracy compared to N1 that slightly impacted equity without losing the bingo.
+>CarlJohnson: EEP 3K EPE. +26 318
+>MikeThelen: EEFNRRU 5A U.E +8 408
+#note [Macondo + Gemini] Small mistake (-0.4% win%, --0.4 eq). Best: M12 ERNE (13, lv FRU); Alt: M12 ENUF (19, lv ERR), M12 ERE (11, lv FNRU). [Clock: 7:16]
+#note [Macondo + Gemini] Played U(S)E for 8 points in the pre-endgame phase, a small preference deviation from ERNE that preserved redundant scoring flexibility.
+>CarlJohnson: AEILNRT 1F IN.LATER +60 378
+>MikeThelen: AEEFNRR E4 .E +10 418
+#note [Macondo + Gemini] Large mistake (-33 spread). Best: M12 ERNE (13). [Clock: 4:53]
+#note [Macondo + Gemini] Played (H)E for 10 points in the endgame, committing a large 33-point spread loss by failing to execute the higher-scoring ERNE line.
+>CarlJohnson: AI O7 AI +17 395
+>MikeThelen: AEFNRR O1 FE +17 435
+#note [Macondo + Gemini] Small mistake (-2 spread). Best: M12 ARF (17).
+#note [Macondo + Gemini] Played FE for 17 points in the closing endgame sequence, conceding a minor 2-point spread loss relative to the optimal ARF placement.
+>CarlJohnson: A 14A ..A. +10 405
+>CarlJohnson: (ANRR) +8 413
+
+#note === Game Summary ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     4     2.5%        5/1/2    3.50     1730    4
+#note
+#note === Turn-by-Turn Engine Breakdown ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ABEIOTV  8B OBVIATE       8B OBVIATE       0.0%       Early    -        24:51
+#note 3     MikeThelen     DEEJNNY  F6 JE(A)N        F7 J(A)NNEYED    17.4%      Early    Large    23:43
+#note 5     MikeThelen     ?DEHNYZ  4A N(U)DZH       4A N(U)DZH       0.0%       Early    -        21:42
+#note 7     MikeThelen     ?BEGIYY  12F BEIGY        B12 Y(A)Y        1.2%       Early    Small    18:54
+#note 9     MikeThelen     ?ALOOWY  L9 WA(X)Y        A12 A(V)OW       3.5%       Middle   Medium   18:29
+#note 11    MikeThelen     ??ALOOR  H1 fLOORAg(E)    H1 fLOORAg(E)    0.0%       Middle   -        16:11
+#note 13    MikeThelen     CFGIIOT  5G F(R)ICOT      5G F(R)ICOT      0.0%       Middle   -        13:28
+#note 15    MikeThelen     DEGIKRS  B12 D(A)K        B12 R(A)KE       2.4%       Middle   Small    10:36
+#note 17    MikeThelen     EGINRST  N2 RESTING       N1 RESTING       0.3%       Middle   Small    9:24
+#note 19    MikeThelen     EEFNRRU  5A U(S)E         M12 ERNE         0.4%       EarlyPE  Small    7:16
+#note 21    MikeThelen     AEEFNRR  E4 (H)E          M12 ERNE         +33 pts    Endgame  Large    4:53
+#note 23    MikeThelen     AEFNRR   O1 FE            M12 ARF          +2 pts     Endgame  Small    -
+#note
+#note Summary: MikeThelen defeated Carl Johnson 435-413 with an estimated ELO of 1730 and a mistake index of 3.50. The performance featured one large early accuracy drop on turn 3 and a costly endgame miscalculation on turn 21, offset by several optimal bingo executions. Time management remained steady throughout, with all moves executed outside of formal time trouble.
+#note
+#note Takeaway 1: Verify complex extension options before playing low-scoring partial anagrams, as missing a 75-point bingo like JANNEYED on turn 3 severely damages win probability.
+#note
+#note Takeaway 2: Pay attention to endgame out-play valuations and precise tile placements, as minor placement errors like turn 21 cost crucial spread points.
+#note
+#note Takeaway 3: Maintain tracking discipline on remaining letters during the pre-endgame phase to optimize leave retention and board closing.
+#note
+#note Clock: Clock usage was well-paced, with remaining time dropping from 24:51 down to 4:53 by the endgame without ever breaching the 3-minute time trouble threshold. Turn decisions averaged over a minute of thought time on complex turns without inducing panic-driven errors.
