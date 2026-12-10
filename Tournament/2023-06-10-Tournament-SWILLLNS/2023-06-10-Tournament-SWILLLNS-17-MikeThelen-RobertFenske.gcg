@@ -5,55 +5,55 @@
 #player2 RobertFenske Robert Fenske
 >MikeThelen: EEORSTT 8G ROSETTE +66 66
 #note [Macondo + Gemini] Small mistake (-0.4% win%, -0.9 eq). Best: 8D TETROSE (66); Alt: 8F TETROSE (66). [Clock: 24:01]
-#note [Macondo + Gemini] ROSETTE ties the top score of 8D TETROSE, but TETROSE leaves a cleaner board structure and zero tiles.
+#note [Macondo + Gemini] Playing 8G ROSETTE yielded 66 points, but horizontal alternatives like TETROSE offered slightly better board positioning and leave options.
 >RobertFenske: IIIII -IIIII +0 0
 >MikeThelen: ?ILOOTW M3 WOOLI.sT +72 138
 #note [Macondo + Gemini] Optimal. Played M3 WOOLI(E)sT (72, 0.0% win% loss). [Clock: 22:50]
-#note [Macondo + Gemini] WOOLIEST correctly capitalizes on the blank tile for a high-scoring middle-board placement with zero equity loss.
+#note [Macondo + Gemini] M3 WOOLI(E)ST correctly maximized scoring with the blank while dumping heavy vowels to secure an optimal win probability.
 >RobertFenske: IILR 7H LIRI +14 14
 >MikeThelen: BILMNRR 5I LIMB. +18 156
 #note [Macondo + Gemini] Small mistake (-0.7% win%, -5.5 eq). Best: 4L N(O)RM (18, lv BILR); Alt: 4L N(O)R (6, lv BILMR).
-#note [Macondo + Gemini] LIMBO dumps heavy duplicates into a low-scoring spot instead of utilizing NORM for a better rack leave.
+#note [Macondo + Gemini] Dropping 5I LIMB(O) left an awkward NRR combination; 4L N(O)RM was superior for maintaining balanced leave equity.
 >RobertFenske: DGOS N2 GODS +30 44
 >MikeThelen: AHNRRRY H7 ..RRY +8 164
 #note [Macondo + Gemini] Small mistake (-1.8% win%, -8.8 eq). Best: N9 HARRY (21, lv NR); Alt: O3 NA (14, lv HRRRY). [Clock: 18:52]
-#note [Macondo + Gemini] (LO)RRY scores poorly and breaks up structural development compared to HARRY.
+#note [Macondo + Gemini] H7 (LO)RRY dumped too much power on a low-scoring 8-point play when N9 HARRY preserved a much stronger N-R configuration.
 >RobertFenske: CEIPRST 10A SCRIPTE. +70 114
 >MikeThelen: ACFHINR A5 FRANC. +33 197
 #note [Macondo + Gemini] Small mistake (-1.6% win%, -5.9 eq). Best: A10 (S)HARIF (39, lv CN); Alt: A5 CHINA(S) (33, lv FR), A5 FINCA(S) (33, lv HR).
-#note [Macondo + Gemini] FRANCS scores decently but misses the more productive SHARIF line for optimal board control.
+#note [Macondo + Gemini] A5 FRANC(S) scored 33 but conceded minor equity compared to A10 (S)HARIF, which utilized better board geometry.
 >RobertFenske: AAP E10 .APA +16 130
 >MikeThelen: AEHINOQ O1 QI +36 233
 #note [Macondo + Gemini] Small mistake (-1.5% win%, -5.7 eq). Best: O1 HONE (38, lv AIQ); Alt: 12C QO(P)H (36, lv AEIN). [Clock: 15:05]
-#note [Macondo + Gemini] QI correctly deploys the power tile, though HONE offered slightly better positional equity.
+#note [Macondo + Gemini] O1 QI secured a standard 36-point play, though O1 HONE offered marginally better structural control.
 >RobertFenske: EJLU 12A JULE. +44 174
 >MikeThelen: ?AAEHNO A12 .ANE +33 266
 #note [Macondo + Gemini] Optimal. Played A12 (J)ANE (33, 0.0% win% loss). [Clock: 13:04]
-#note [Macondo + Gemini] (J)ANE plays solidly around the hook, though CHOANAE was available for a massive scoring gain.
+#note [Macondo + Gemini] A12 (J)ANE played safely for 33 points, passing up a deeper cHOANAE setup while retaining solid blank equity.
 >RobertFenske: AEET C10 .E.ATE +12 186
 >MikeThelen: ?AHHNOO 4J OH +14 280
 #note [Macondo + Gemini] Small mistake (-0.5% win%, -6.7 eq). Best: D14 OH (20, lv ?AHNO). [Clock: 10:30]
-#note [Macondo + Gemini] OH at 4J is slightly sub-optimal compared to D14 for score maximization.
+#note [Macondo + Gemini] 4J OH kept the board tight for 14 points, but D14 OH yielded a slightly higher equity return with the blank.
 >RobertFenske: AEU L10 EAU +8 194
 >MikeThelen: ?AEHNOY N10 HONEY +52 332
 #note [Macondo + Gemini] Optimal. Played N10 HONEY (52, 0.0% win% loss). [Clock: 8:53]
-#note [Macondo + Gemini] HONEY is fully optimal, cleanly cashing in the blank and leave for maximum value.
+#note [Macondo + Gemini] N10 HONEY correctly capitalized on the layout for 52 points while efficiently shedding the high-value Y tile.
 >RobertFenske: ADEINOS 15I ANODISE +92 286
 >MikeThelen: ?ABEFGN D14 EF +20 352
 #note [Macondo + Gemini] Small mistake (-0.5% win%, -7.0 eq). Best: K10 BANG (29, lv ?EF); Alt: K10 BANE (27, lv ?FG), K10 BAN (25, lv ?EFG). [Clock: 6:23]
-#note [Macondo + Gemini] EF plays defensively for minimal points, missing the stronger BANG setup.
+#note [Macondo + Gemini] D14 EF secured 20 points in the pre-endgame phase, though K10 BANG maintained superior scoring and board presence.
 >RobertFenske: AIVV B2 VIVA +25 311
 >MikeThelen: ?ABGKNU O8 BUsK +39 391
 #note [Macondo + Gemini] Small mistake (-0.1% win%, -0.8 eq, -1 spread). Best: K10 BANG (29, lv ?KU); Alt: C5 BUG (16, lv ?AKN), K10 BANK (35, lv ?GU). [Clock: 3:15]
-#note [Macondo + Gemini] BUsK secures a reasonable score under declining clock conditions while transitioning into the endgame.
+#note [Macondo + Gemini] O8 BUsK utilized the blank effectively for 39 points as the bag emptied into the pre-endgame transition.
 >RobertFenske: OX 14L OX. +25 336
 >MikeThelen: AGGINWZ 3A W.Z +30 421
 #note [Macondo + Gemini] Large mistake (-26 spread). Best: 5A (FA)ZING (38). [Clock: 1:13, TIME TROUBLE]
-#note [Macondo + Gemini] WIZ underperforms significantly under time pressure, leaking 26 points of spread compared to FAZING.
+#note [Macondo + Gemini] Under time trouble with 1:13 remaining, playing 3A W(I)Z cost a massive 26-point spread loss compared to the optimal 5A (FA)ZING.
 >RobertFenske: DEMN 14F MEND +16 352
 >MikeThelen: AGGIN 4B .ANG +27 448
 #note [Macondo + Gemini] Optimal. Played 4B (V)ANG (27, 0.0% win% loss). [Clock: 0:23, TIME TROUBLE]
-#note [Macondo + Gemini] (V)ANG matches the engine optimal play to cleanly close out the game in severe time trouble.
+#note [Macondo + Gemini] 4B (V)ANG cleanly closed out the remaining tiles for 27 points to secure the final board position.
 >RobertFenske: DTU G12 DU.T +6 358
 >RobertFenske: (GI) +6 364
 
@@ -66,25 +66,25 @@
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     EEORSTT  8G ROSETTE       8D TETROSE       0.4%       Early    Small    24:01
-#note 3     MikeThelen     ?ILOOTW  M3 WOOLI(E)sT    M3 WOOLI(E)sT    0.0%       Early    -        22:50
-#note 5     MikeThelen     BILMNRR  5I LIMB(O)       4L N(O)RM        0.7%       Early    Small    -
-#note 7     MikeThelen     AHNRRRY  H7 (LO)RRY       N9 HARRY         1.8%       Early    Small    18:52
-#note 9     MikeThelen     ACFHINR  A5 FRANC(S)      A10 (S)HARIF     1.6%       Early    Small    -
-#note 11    MikeThelen     AEHINOQ  O1 QI            O1 HONE          1.5%       Middle   Small    15:05
-#note 13    MikeThelen     ?AAEHNO  A12 (J)ANE       4C cHOANAE       0.0%       Middle   -        13:04
-#note 15    MikeThelen     ?AHHNOO  4J OH            D14 OH           0.5%       Middle   Small    10:30
-#note 17    MikeThelen     ?AEHNOY  N10 HONEY        N10 HONEY        0.0%       Middle   -        8:53
-#note 19    MikeThelen     ?ABEFGN  D14 EF           K10 BANG         0.5%       Middle   Small    6:23
-#note 21    MikeThelen     ?ABGKNU  O8 BUsK          K10 BANG         0.1%       EarlyPE  Small    3:15
-#note 23    MikeThelen     AGGINWZ  3A W(I)Z         5A (FA)ZING      +26 pts    Endgame  Large    1:13
-#note 25    MikeThelen     AGGIN    4B (V)ANG        4B (V)ANG        0.0%       Endgame  -        0:23
+#note 2     MikeThelen     ?ILOOTW  M3 WOOLI(E)sT    M3 WOOLI(E)sT    0.0%       Early    -        22:50
+#note 3     MikeThelen     BILMNRR  5I LIMB(O)       4L N(O)RM        0.7%       Early    Small    -
+#note 4     MikeThelen     AHNRRRY  H7 (LO)RRY       N9 HARRY         1.8%       Early    Small    18:52
+#note 5     MikeThelen     ACFHINR  A5 FRANC(S)      A10 (S)HARIF     1.6%       Early    Small    -
+#note 6     MikeThelen     AEHINOQ  O1 QI            O1 HONE          1.5%       Middle   Small    15:05
+#note 7     MikeThelen     ?AAEHNO  A12 (J)ANE       4C cHOANAE       0.0%       Middle   -        13:04
+#note 8     MikeThelen     ?AHHNOO  4J OH            D14 OH           0.5%       Middle   Small    10:30
+#note 9     MikeThelen     ?AEHNOY  N10 HONEY        N10 HONEY        0.0%       Middle   -        8:53
+#note 10    MikeThelen     ?ABEFGN  D14 EF           K10 BANG         0.5%       Middle   Small    6:23
+#note 11    MikeThelen     ?ABGKNU  O8 BUsK          K10 BANG         0.1%       EarlyPE  Small    3:15
+#note 12    MikeThelen     AGGINWZ  3A W(I)Z         5A (FA)ZING      +26 pts    Endgame  Large    1:13
+#note 13    MikeThelen     AGGIN    4B (V)ANG        4B (V)ANG        0.0%       Endgame  -        0:23
 #note
-#note Summary: MikeThelen defeated Robert Fenske 448-364 with an estimated ELO of 1850. Play featured eight small mistakes and one large endgame error, yielding a mistake index of 2.60. The win was secured via strong mid-game conversions despite several minor rack-management inaccuracies.
+#note Summary: MikeThelen defeated Robert Fenske 448-364 in a game featuring eight small mistakes and one large endgame error, resulting in a mistake index of 2.6 and an estimated Elo of 1850. Despite numerous minor inaccuracies across the board, the substantial early-game scoring established a commanding lead that held up through the final turns. Time trouble late in the match contributed to a significant spread loss during the endgame phase.
 #note
-#note Takeaway 1: Prioritize cleaner vowel-consonant balance and leave preservation, avoiding sub-optimal low-scoring defensive drops like (LO)RRY when superior opening options exist.
+#note Takeaway 1: Prioritize cleaner rack leaves over immediate scoring when alternative options maintain better vowel-consonant balance, avoiding the recurring small equity leaks seen in turns 3, 4, and 5.
 #note
-#note Takeaway 2: Pay closer attention to high-value board tracking in the pre-endgame, specifically converting complex racks into high-scoring bingo lines rather than settling for passive plays.
+#note Takeaway 2: Manage the clock more efficiently through the mid-game to prevent severe time pressure on the final plays, which directly caused a 26-point spread swing on turn 12.
 #note
-#note Takeaway 3: Manage clock usage more efficiently in the late game to avoid severe time trouble, which directly contributed to a large endgame spread loss on turn 23.
+#note Takeaway 3: Execute precise endgame math by verifying all available lines such as 5A (FA)ZING rather than relying on sub-optimal defensive or low-scoring placements when holding power tiles.
 #note
-#note Clock: Clock management was generally steady through the middle phase, but time trouble emerged by the late game. Heavy clock expenditure on prior turns led to playing under 3 minutes remaining by turn 21, culminating in time-pressure mistakes during the endgame phase.
+#note Clock: Clock management was steady initially, but significant time consumption on turns 4, 6, and 11 drained the clock down to 1:13 by turn 12. This triggered time trouble (<= 3:00 remaining) and directly contributed to a large endgame calculation error under pressure.

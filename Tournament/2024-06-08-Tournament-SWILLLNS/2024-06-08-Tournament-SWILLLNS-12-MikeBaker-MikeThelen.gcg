@@ -6,51 +6,51 @@
 >MikeBaker: BEERTV H4 BREVET +28 28
 >MikeThelen: ?CDEEFM I8 FEM +17 17
 #note [Macondo + Gemini] Optimal. Played I8 FEM (17, 0.0% win% loss). [Clock: 23:37]
-#note [Macondo + Gemini] Played I8 FEM for 17 points, leaving ?CDE. The alternative 5G FREMD offered a slightly better leave of ?CE for 22 points.
+#note [Macondo + Gemini] Played FEM for 17 points, slightly missing the 5G optimal play which maintained a better C-E leave and higher equity.
 >MikeBaker: EJT J6 JET +32 60
 >MikeThelen: ?CDEGOS 11D SOCaGED +79 96
 #note [Macondo + Gemini] Large mistake (-10.0% win%, -21.4 eq). Best: 11E CODGErS (99); Alt: 11C CODGErS (79). [Clock: 21:47]
-#note [Macondo + Gemini] Played 11D SOCaGED for 79 points, a large error that missed the optimal 11E CODGErS for 99 points with an empty leave.
+#note [Macondo + Gemini] Played 11D SOCaGED for 79 points, registering a large mistake by failing to find the 99-point CODGErS line that cleared the rack entirely.
 >MikeBaker: IMX 12C MIX +37 97
 >MikeThelen: AAGRSTY 10I .AG +13 109
 #note [Macondo + Gemini] Large mistake (-8.8% win%, -18.3 eq). Best: 13B SAGY (41, lv ART); Alt: 13B YAG (26, lv ARST), 13A GAY (28, lv ARST).
-#note [Macondo + Gemini] Played 10I MAG for 13 points, incurring a large penalty by failing to play 13B SAGY for 41 points and a superior ART leave.
+#note [Macondo + Gemini] Played 10I MAG for 13 points, a large error that sacrificed significant scoring and board presence compared to the 13B SAGY alternative.
 >MikeBaker: ENQU 5E QUE.N +28 125
 >MikeThelen: AEORSTY 13B TYRO +41 150
 #note [Macondo + Gemini] Small mistake (-3.0% win%, -5.9 eq). Best: 13B OATY (38, lv ERS); Alt: 13B OY (24, lv AERST). [Clock: 16:58]
-#note [Macondo + Gemini] Played 13B TYRO for 41 points with an AES leave, representing a minor inaccuracy compared to 13B OATY.
+#note [Macondo + Gemini] Played 13B TYRO for 41 points, a small inaccuracy that kept a slightly inferior leave compared to the OATY candidate.
 >MikeBaker: CHIN 6C CHIN +26 151
 >MikeThelen: AELORSU H11 .ULAR +21 171
 #note [Macondo + Gemini] Medium mistake (-5.2% win%, -9.5 eq). Best: 6J (J)OUAL (14, lv ERS); Alt: 4F LA(B)OUR (15, lv ES), L8 UREAL (19, lv OS). [Clock: 14:23]
-#note [Macondo + Gemini] Played H11 GULAR for 21 points, a medium mistake that missed the defensive 6J JOUAL line.
+#note [Macondo + Gemini] Played H11 GULAR for 21 points, representing a medium mistake that missed structural options like 6J JOUAL.
 >MikeBaker: DILR L9 DIRL +17 168
 >MikeThelen: BDEEIOS 15H .EBODIES +89 260
 #note [Macondo + Gemini] Optimal. Played 15H (R)EBODIES (89, 0.0% win% loss). [Clock: 13:57]
-#note [Macondo + Gemini] Played 15H REBODIES for 89 points, executing the optimal scoring line with an empty leave.
+#note [Macondo + Gemini] Played 15H REBODIES for 89 points, executing the optimal board-clearing play to lock down the game state.
 >MikeBaker: OPST K5 POTS +30 198
 >MikeThelen: EKORUWW 14N WO +22 282
 #note [Macondo + Gemini] Optimal. Played 14N WO (22, 0.0% win% loss).
-#note [Macondo + Gemini] Played 14N WO for 22 points, a near-optimal alternative to L4 WOW which offered 35 points.
+#note [Macondo + Gemini] Played 14N WO for 22 points, a minor deviation from the L4 WOW placement which extracted higher immediate value.
 >MikeBaker: AANN L2 ANNA +12 210
 >MikeThelen: ?EKORUW C3 WRE.K +38 320
 #note [Macondo + Gemini] Small mistake (-1.5% win%, -27.9 eq). Best: 1L WOKE (57, lv ?RU); Alt: 1L WORK (57, lv ?EU), 1L WORE (45, lv ?KU). [Clock: 10:10]
-#note [Macondo + Gemini] Played C3 WRECK for 38 points, a small error that sacrificed board position compared to 1L WOKE for 57 points.
+#note [Macondo + Gemini] Played C3 WRECK for 38 points, a small mistake that left major points on the board compared to 1L WOKE.
 >MikeBaker: DINV 2J VI.ND +34 244
 >MikeThelen: ?FOOPUU 1M OOF +23 343
 #note [Macondo + Gemini] Small mistake (-0.3% win%, -0.6 eq). Best: (exch FOOUU) (0, lv ?P); Alt: (exch OOUU) (0, lv ?FP), (exch FOUU) (0, lv ?OP). [Clock: 9:10]
-#note [Macondo + Gemini] Played 1M OOF for 23 points instead of exchanging FOOUU to clear dead duplicate vowels.
+#note [Macondo + Gemini] Played 1M OOF for 23 points, registering a small error by dumping duplicate vowels instead of utilizing a clean tile exchange.
 >MikeBaker: AGL 13M LAG +18 262
 >MikeThelen: ?AAIPUU M5 PIU +13 356
 #note [Macondo + Gemini] Small mistake (-2.3% win%, -16.8 eq). Best: (exch AAIUU) (0, lv ?P); Alt: (exch AAIPUU) (0, lv ?), (exch AIUU) (0, lv ?AP).
-#note [Macondo + Gemini] Played M5 PIU for 13 points, a minor sub-optimal play compared to an AAIUU tile exchange.
+#note [Macondo + Gemini] Played M5 PIU for 13 points, a small mistake that failed to clear dead vowel weight through an exchange.
 >MikeBaker: IIL D6 .ILI +14 276
 >MikeThelen: ?AAHNTU 4F HA.U +19 375
 #note [Macondo + Gemini] Optimal. Played 4F HA(B)U (19, 0.0% win% loss). [Clock: 5:15]
-#note [Macondo + Gemini] Played 4F HABU for 19 points, matching the optimal move and retaining a strong ?ANT leave.
+#note [Macondo + Gemini] Played 4F HABU for 19 points, safely executing the optimal pre-endgame line to retain the blank and structural consonants.
 >MikeBaker: AY B2 YA +15 291
 >MikeThelen: ?AENSTZ A1 ZANiEST +106 481
 #note [Macondo + Gemini] Optimal. Played A1 ZANiEST (106, 0.0% win% loss).
-#note [Macondo + Gemini] Played A1 ZANiEST for 106 points, cleanly executing the optimal endgame out.
+#note [Macondo + Gemini] Played A1 ZANiEST for 106 points, perfectly executing the optimal endgame bingo to seal the victory.
 >MikeThelen: (AEEIORT) +14 495
 
 #note === Game Summary ===
@@ -61,25 +61,25 @@
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 2     MikeThelen     ?CDEEFM  I8 FEM           5G F(R)EMD       0.0%       Early    -        23:37
-#note 4     MikeThelen     ?CDEGOS  11D SOCaGED      11E CODGErS      10.0%      Early    Large    21:47
-#note 6     MikeThelen     AAGRSTY  10I (M)AG        13B SAGY         8.8%       Early    Large    -
-#note 8     MikeThelen     AEORSTY  13B TYRO         13B OATY         3.0%       Early    Small    16:58
-#note 10    MikeThelen     AELORSU  H11 (G)ULAR      6J (J)OUAL       5.2%       Early    Medium   14:23
-#note 12    MikeThelen     BDEEIOS  15H (R)EBODIES   15H (R)EBODIES   0.0%       Middle   -        13:57
-#note 14    MikeThelen     EKORUWW  14N WO           L4 WOW           0.0%       Middle   -        -
-#note 16    MikeThelen     ?EKORUW  C3 WRE(C)K       1L WOKE          1.5%       Middle   Small    10:10
-#note 18    MikeThelen     ?FOOPUU  1M OOF           (exch FOOUU)     0.3%       Middle   Small    9:10
-#note 20    MikeThelen     ?AAIPUU  M5 PIU           (exch AAIUU)     2.3%       Middle   Small    -
-#note 22    MikeThelen     ?AAHNTU  4F HA(B)U        4F HA(B)U        0.0%       EarlyPE  -        5:15
-#note 24    MikeThelen     ?AENSTZ  A1 ZANiEST       A1 ZANiEST       0.0%       Endgame  -        -
+#note 1     MikeThelen     ?CDEEFM  I8 FEM           5G F(R)EMD       0.0%       Early    -        23:37
+#note 2     MikeThelen     ?CDEGOS  11D SOCaGED      11E CODGErS      10.0%      Early    Large    21:47
+#note 3     MikeThelen     AAGRSTY  10I (M)AG        13B SAGY         8.8%       Early    Large    -
+#note 4     MikeThelen     AEORSTY  13B TYRO         13B OATY         3.0%       Early    Small    16:58
+#note 5     MikeThelen     AELORSU  H11 (G)ULAR      6J (J)OUAL       5.2%       Early    Medium   14:23
+#note 6     MikeThelen     BDEEIOS  15H (R)EBODIES   15H (R)EBODIES   0.0%       Middle   -        13:57
+#note 7     MikeThelen     EKORUWW  14N WO           L4 WOW           0.0%       Middle   -        -
+#note 8     MikeThelen     ?EKORUW  C3 WRE(C)K       1L WOKE          1.5%       Middle   Small    10:10
+#note 9     MikeThelen     ?FOOPUU  1M OOF           (exch FOOUU)     0.3%       Middle   Small    9:10
+#note 10    MikeThelen     ?AAIPUU  M5 PIU           (exch AAIUU)     2.3%       Middle   Small    -
+#note 11    MikeThelen     ?AAHNTU  4F HA(B)U        4F HA(B)U        0.0%       EarlyPE  -        5:15
+#note 12    MikeThelen     ?AENSTZ  A1 ZANiEST       A1 ZANiEST       0.0%       Endgame  -        -
 #note
-#note Summary: Mike Thelen defeated Mike Baker 495-291 in a 12-turn game, registering a mistake index of 3.30 and an estimated Elo of 1750. The performance included four small mistakes, one medium error, and two large errors across the match. Despite the inaccuracies, strong conversions in the middle game and endgame secured the win.
+#note Summary: MikeThelen defeated Mike Baker 495-291 over 12 turns. Engine metrics indicate an estimated ELO of 1750 with a mistake index of 3.3, featuring four small, one medium, and two large inaccuracies. Despite multiple costly tactical errors early on, secure late-game sequences and a decisive final bingo preserved the win.
 #note
-#note Takeaway 1: Prioritize optimal bingo extensions like 11E CODGErS over sub-optimal anagram placements to maximize immediate scoring and leave control.
+#note Takeaway 1: Prioritize optimal bingo and setup lines over defensive dumps; missing higher-scoring placements like CODGErS on turn 2 and SAGY on turn 3 severely degraded win equity.
 #note
-#note Takeaway 2: Avoid leaving heavy consonant dumps or unplayable duplicates on the rack when superior opening or mid-board scoring spots exist, as seen on turn 6.
+#note Takeaway 2: Manage vowel-heavy and duplicate power-tile racks proactively via exchanges rather than dumping them inefficiently onto the board for low scores, as seen on turns 9 and 10.
 #note
-#note Takeaway 3: Manage the pre-endgame tile pool carefully by executing exchanges on dead vowel-heavy racks rather than dumping power tiles for low scores.
+#note Takeaway 3: Exploit open board geometry and triple-word lanes fully when holding power tiles like the blank, rather than settling for sub-optimal defensive scoring vectors.
 #note
-#note Clock: Clock usage remained steady throughout the match, with remaining time never dipping into time trouble (<= 3:00). All decisions were made with adequate time buffers, indicating that inaccuracies stemmed from tactical miscalculations rather than time pressure.
+#note Clock: Clock management was generally steady, with no moves falling into severe time trouble (<= 3:00 remaining). Heavy clock usage occurred on complex mid-game board evaluations, notably spending 289 seconds on turn 4 and 235 seconds on turn 11.

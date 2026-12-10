@@ -15,49 +15,49 @@
 | Turn | Player | Phase (Bag) | Rack | Played | Optimal | Loss | Mistake | Clock |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
 | 1 | MikeThelen | Early (86) | `CDEERVZ` | `8G ZED` (26, lv `CERV`) | `8G ZED` (26, lv `CERV`) | 0.0% | - | 24:02 |
-| 3 | MikeThelen | Early (79) | `ACEIRRV` | `9F VAR` (21, lv `CEIR`) | `9D VICAR` (25, lv `ER`) | 0.6% | Small | 22:47 |
-| 5 | MikeThelen | Early (69) | `BCEIORX` | `G8 (ZA)X` (19, lv `BCEIOR`) | `J4 BOX(HAUL)` (35, lv `CEIR`) | 6.2% | Medium | - |
-| 7 | MikeThelen | Early (63) | `BCEIOPR` | `4L PROB` (32, lv `CEI`) | `4L PROB` (32, lv `CEI`) | 0.0% | - | 15:15 |
-| 9 | MikeThelen | Early (56) | `CEEIINR` | `F9 (V)EIN` (20, lv `CEIR`) | `5E REC(L)INE` (36, lv `I`) | 5.0% | Medium | 13:05 |
-| 11 | MikeThelen | Middle (48) | `CEEIIRS` | `12B EIRE(N)ICS` (76) | `12B EIRE(N)ICS` (76) | 0.0% | - | 12:06 |
-| 13 | MikeThelen | Middle (37) | `BEEKRSS` | `(Pass)` (0, lv `BEEKRSS`) | `E10 SK(E)E` (38, lv `BERS`) | 18.9% | Large | 10:25 |
-| 15 | MikeThelen | Middle (34) | `BEEKRSS` | `E10 SK(E)E` (38, lv `BERS`) | `E10 SK(E)E` (38, lv `BERS`) | 0.0% | - | - |
-| 17 | MikeThelen | Middle (24) | `BDEEORS` | `L8 BORED` (37, lv `ES`) | `L8 BORED` (37, lv `ES`) | 0.0% | - | 7:19 |
-| 19 | MikeThelen | Middle (16) | `DEFISUY` | `15K (D)EIFY` (39, lv `DSU`) | `15K (D)EIFY` (39, lv `DSU`) | 0.0% | - | - |
-| 21 | MikeThelen | Middle (9) | `AADEOSU` | `J13 AD` (16, lv `AEOSU`) | `14C SODA` (25, lv `AEU`) | 4.4% | Medium | 4:10 |
-| 23 | MikeThelen | EarlyPE (4) | `AEOORSU` | `7H (F)O(H)` (14, lv `AEORSU`) | `9B O(C)A` (5, lv `EORSU`) | 2.7% | Small | ⏱️ 2:25 |
-| 25 | MikeThelen | PEG (1) | `AEIORSU` | `1A ARIOSE` (26, lv `U`) | `9B O(C)A` (5, lv `EIRSU`) | 12.5% | Large | ⏱️ 1:34 |
-| 27 | MikeThelen | Endgame (0) | `UY` | `(Pass)` (0) | `D12 (R)YU` (12) | +37 pts | Large | - |
+| 2 | MikeThelen | Early (79) | `ACEIRRV` | `9F VAR` (21, lv `CEIR`) | `9D VICAR` (25, lv `ER`) | 0.6% | Small | 22:47 |
+| 3 | MikeThelen | Early (69) | `BCEIORX` | `G8 (ZA)X` (19, lv `BCEIOR`) | `J4 BOX(HAUL)` (35, lv `CEIR`) | 6.2% | Medium | - |
+| 4 | MikeThelen | Early (63) | `BCEIOPR` | `4L PROB` (32, lv `CEI`) | `4L PROB` (32, lv `CEI`) | 0.0% | - | 15:15 |
+| 5 | MikeThelen | Early (56) | `CEEIINR` | `F9 (V)EIN` (20, lv `CEIR`) | `5E REC(L)INE` (36, lv `I`) | 5.0% | Medium | 13:05 |
+| 6 | MikeThelen | Middle (48) | `CEEIIRS` | `12B EIRE(N)ICS` (76) | `12B EIRE(N)ICS` (76) | 0.0% | - | 12:06 |
+| 7 | MikeThelen | Middle (37) | `BEEKRSS` | `(Pass)` (0, lv `BEEKRSS`) | `E10 SK(E)E` (38, lv `BERS`) | 18.9% | Large | 10:25 |
+| 8 | MikeThelen | Middle (34) | `BEEKRSS` | `E10 SK(E)E` (38, lv `BERS`) | `E10 SK(E)E` (38, lv `BERS`) | 0.0% | - | - |
+| 9 | MikeThelen | Middle (24) | `BDEEORS` | `L8 BORED` (37, lv `ES`) | `L8 BORED` (37, lv `ES`) | 0.0% | - | 7:19 |
+| 10 | MikeThelen | Middle (16) | `DEFISUY` | `15K (D)EIFY` (39, lv `DSU`) | `15K (D)EIFY` (39, lv `DSU`) | 0.0% | - | - |
+| 11 | MikeThelen | Middle (9) | `AADEOSU` | `J13 AD` (16, lv `AEOSU`) | `14C SODA` (25, lv `AEU`) | 4.4% | Medium | 4:10 |
+| 12 | MikeThelen | EarlyPE (4) | `AEOORSU` | `7H (F)O(H)` (14, lv `AEORSU`) | `9B O(C)A` (5, lv `EORSU`) | 2.7% | Small | ⏱️ 2:25 |
+| 13 | MikeThelen | PEG (1) | `AEIORSU` | `1A ARIOSE` (26, lv `U`) | `9B O(C)A` (5, lv `EIRSU`) | 12.5% | Large | ⏱️ 1:34 |
+| 14 | MikeThelen | Endgame (0) | `UY` | `(Pass)` (0) | `D12 (R)YU` (12) | +37 pts | Large | - |
 
 ---
 
 ## High-Level Summary
 
-MikeThelen lost to Carl Johnson 364-431 in NWL23. The engine evaluation reveals a sub-optimal accuracy profile with an estimated ELO of 1562, featuring multiple medium and large errors including a missed bingo and a critical pass. Deficiencies in board management and endgame precision heavily impacted the final spread loss.
+Mike Thelen lost to Carl Johnson 364-431 with an estimated ELO of 1562 and a mistake index of 4.9. The player recorded three medium and three large mistakes, indicating frequent inaccuracies across rack management and board control. Key swings included failing to capitalize on power tiles early and passing with heavy tiles late in the pre-endgame.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Avoid passive tile preservation errors like passing with BEEKRSS on turn 13 when productive scoring plays such as SKEE are available.
-2. Prioritize optimal leave construction and defensive placement over minor point gains, as seen on turn 5 where BOXHAUL was missed for an inferior play.
-3. Maintain endgame tempo discipline by executing available scoring moves rather than passing out with tiles like UY.
+1. Prioritize high-scoring power tile development like BOX(HAUL) over defensive low-scoring drops when holding an active board context.
+2. Monitor tile tracking and bag counts meticulously to avoid unnecessary passes that forfeit crucial tempo during the pre-endgame phase.
+3. Manage time allocations more evenly across middle-game turns to prevent cascading errors under time pressure near the endgame.
 
 ## Clock & Time-Trouble Review
 
-Clock management deteriorated in the late stages, with time trouble (<= 3:00) reached by turn 23. This time pressure contributed directly to execution errors during the pre-endgame and endgame phases.
+Clock management deteriorated severely in the latter half of the game, culminating in time trouble below three minutes by turn 12. Time pressure directly contributed to suboptimal valuation choices and passing errors in the pre-endgame.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 1 (`CDEERVZ` — Optimal | Clock: 24:02):** Played `8G ZED` (26) vs. Optimal `8G ZED` (26). Played ZED at 8G for 26 points, leaving CERV, matching the optimal line and establishing a balanced vowel-consonant structure.
-- **Turn 3 (`ACEIRRV` — Small (0.6%, -1.2 eq) | Clock: 22:47):** Played `9F VAR` (21) vs. Optimal `9D VICAR` (25). Played VAR at 9F for 21 points, leaving CEIR, which is a small error compared to VICAR at 9D for 25 points that maintains a better ER leave.
-- **Turn 5 (`BCEIORX` — Medium (6.2%, -16.7 eq)):** Played `G8 (ZA)X` (19) vs. Optimal `J4 BOX(HAUL)` (35). Played ZA[X] at G8 for 19 points, representing a medium error that misses the higher-scoring BOXHAUL at J4 and sacrifices significant equity.
-- **Turn 7 (`BCEIOPR` — Optimal | Clock: 15:15):** Played `4L PROB` (32) vs. Optimal `4L PROB` (32). Played PROB at 4L for 32 points, leaving CEI, correctly matching the optimal line for score and leave.
-- **Turn 9 (`CEEIINR` — Medium (5.0%, -13.7 eq) | Clock: 13:05):** Played `F9 (V)EIN` (20) vs. Optimal `5E REC(L)INE` (36). Played [V]EIN at F9 for 20 points, a medium mistake that fails to find the superior RECLINE at 5E.
-- **Turn 11 (`CEEIIRS` — Optimal | Clock: 12:06):** Played `12B EIRE(N)ICS` (76) vs. Optimal `12B EIRE(N)ICS` (76). Played EIRE[N]ICS at 12B for 76 points with an empty leave, perfectly executing the game's only available bingo.
-- **Turn 13 (`BEEKRSS` — Large (18.9%, -32.8 eq) | Clock: 10:25):** Played `(Pass)` (0) vs. Optimal `E10 SK(E)E` (38). Passed on a rack of BEEKRSS, a large error that forfeits 38 potential points from SKEE at E10 and destroys win equity.
-- **Turn 15 (`BEEKRSS` — Optimal):** Played `E10 SK(E)E` (38) vs. Optimal `E10 SK(E)E` (38). Played SKEE at E10 for 38 points, leaving BERS, recovering the optimal move previously missed on turn 13.
-- **Turn 17 (`BDEEORS` — Optimal | Clock: 7:19):** Played `L8 BORED` (37) vs. Optimal `L8 BORED` (37). Played BORED at L8 for 37 points, leaving ES, matching the optimal board continuation.
-- **Turn 19 (`DEFISUY` — Optimal):** Played `15K (D)EIFY` (39) vs. Optimal `15K (D)EIFY` (39). [D]EIFY at 15K for 39 points with a DSU leave matches the engine top choice and makes efficient use of the board edge.
-- **Turn 21 (`AADEOSU` — Medium (4.4%, -16.8 eq) | Clock: 4:10):** Played `J13 AD` (16) vs. Optimal `14C SODA` (25). Played AD at J13 for 16 points, a medium mistake that misses SODA at 14C for 25 points.
-- **Turn 23 (`AEOORSU` — Small (2.7%, --20.3 eq) | Clock: 2:25 (Time Trouble)):** Played `7H (F)O(H)` (14) vs. Optimal `9B O(C)A` (5). Played [F]O[H] at 7H for 14 points while under time trouble, incurring a small error by ignoring better board options.
-- **Turn 25 (`AEIORSU` — Large (12.5%) | Clock: 1:34 (Time Trouble)):** Played `1A ARIOSE` (26) vs. Optimal `9B O(C)A` (5). Played ARIOSE at 1A for 26 points under time trouble, representing a large error in win probability loss against defensive alternatives.
-- **Turn 27 (`UY` — Large (+37 pts)):** Played `(Pass)` (0) vs. Optimal `D12 (R)YU` (12). Passed with UY in the endgame, a large error that leaves available points on the board via RYU at D12.
+- **Turn 1 (`CDEERVZ` — Optimal | Clock: 24:02):** Played `8G ZED` (26) vs. Optimal `8G ZED` (26). Played 8G ZED for 26 points, matching the top engine candidate while correctly retaining CERV.
+- **Turn 2 (`ACEIRRV` — Small (0.6%, -1.2 eq) | Clock: 22:47):** Played `9F VAR` (21) vs. Optimal `9D VICAR` (25). Played 9F VAR for 21 points, committing a small mistake by missing the more productive 9D VICAR.
+- **Turn 3 (`BCEIORX` — Medium (6.2%, -16.7 eq)):** Played `G8 (ZA)X` (19) vs. Optimal `J4 BOX(HAUL)` (35). Played G8 ZA(X) for 19 points, marking a medium mistake by failing to leverage J4 BOX(HAUL) for a 35-point gain.
+- **Turn 4 (`BCEIOPR` — Optimal | Clock: 15:15):** Played `4L PROB` (32) vs. Optimal `4L PROB` (32). Played 4L PROB for 32 points, executing the optimal line while keeping a clean CEI leave.
+- **Turn 5 (`CEEIINR` — Medium (5.0%, -13.7 eq) | Clock: 13:05):** Played `F9 (V)EIN` (20) vs. Optimal `5E REC(L)INE` (36). Played F9 VEIN for 20 points, missing the optimal 5E RECLINE line for a medium equity loss.
+- **Turn 6 (`CEEIIRS` — Optimal | Clock: 12:06):** Played `12B EIRE(N)ICS` (76) vs. Optimal `12B EIRE(N)ICS` (76). Played 12B EIRE(N)ICS for 76 points, executing the clear top-engine bingo.
+- **Turn 7 (`BEEKRSS` — Large (18.9%, -32.8 eq) | Clock: 10:25):** Played `(Pass)` (0) vs. Optimal `E10 SK(E)E` (38). Passed with BEEKRSS, a large mistake that sacrificed a massive equity advantage when E10 SKEE was available.
+- **Turn 8 (`BEEKRSS` — Optimal):** Played `E10 SK(E)E` (38) vs. Optimal `E10 SK(E)E` (38). Played E10 SK(E)E for 38 points, correcting the previous turn's omission by taking the optimal scoring line.
+- **Turn 9 (`BDEEORS` — Optimal | Clock: 7:19):** Played `L8 BORED` (37) vs. Optimal `L8 BORED` (37). Played L8 BORED for 37 points, successfully executing the optimal play and retaining ES.
+- **Turn 10 (`DEFISUY` — Optimal):** Played `15K (D)EIFY` (39) vs. Optimal `15K (D)EIFY` (39). Played 15K DEIFY for 39 points, securing the optimal placement with DSU remaining.
+- **Turn 11 (`AADEOSU` — Medium (4.4%, -16.8 eq) | Clock: 4:10):** Played `J13 AD` (16) vs. Optimal `14C SODA` (25). Played J13 AD for 16 points, a medium mistake that missed the higher-scoring 14C SODA.
+- **Turn 12 (`AEOORSU` — Small (2.7%, --20.3 eq) | Clock: 2:25 (Time Trouble)):** Played `7H (F)O(H)` (14) vs. Optimal `9B O(C)A` (5). Played 7H FOH for 14 points under time trouble, registering a small mistake against optimal defensive blocking.
+- **Turn 13 (`AEIORSU` — Large (12.5%) | Clock: 1:34 (Time Trouble)):** Played `1A ARIOSE` (26) vs. Optimal `9B O(C)A` (5). Played 1A ARIOSE for 26 points in time trouble, a large mistake that ignored defensive blocking considerations.
+- **Turn 14 (`UY` — Large (+37 pts)):** Played `(Pass)` (0) vs. Optimal `D12 (R)YU` (12). Passed with UY in the endgame, a large mistake resulting in a 37-point spread loss by missing D12 RYU.

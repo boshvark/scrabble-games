@@ -5,59 +5,59 @@
 #player2 CarlJohnson Carl Johnson
 >MikeThelen: CDEERVZ 8G ZED +26 26
 #note [Macondo + Gemini] Optimal. Played 8G ZED (26, 0.0% win% loss). [Clock: 24:02]
-#note [Macondo + Gemini] Played ZED at 8G for 26 points, leaving CERV, matching the optimal line and establishing a balanced vowel-consonant structure.
+#note [Macondo + Gemini] Played 8G ZED for 26 points, matching the top engine candidate while correctly retaining CERV.
 >CarlJohnson: AHLU J7 HAUL +23 23
 >MikeThelen: ACEIRRV 9F VAR +21 47
 #note [Macondo + Gemini] Small mistake (-0.6% win%, -1.2 eq). Best: 9D VICAR (25, lv ER). [Clock: 22:47]
-#note [Macondo + Gemini] Played VAR at 9F for 21 points, leaving CEIR, which is a small error compared to VICAR at 9D for 25 points that maintains a better ER leave.
+#note [Macondo + Gemini] Played 9F VAR for 21 points, committing a small mistake by missing the more productive 9D VICAR.
 >CarlJohnson: ?FIILNT H1 aNTILIF.. +86 109
 >MikeThelen: BCEIORX G8 ..X +19 66
 #note [Macondo + Gemini] Medium mistake (-6.2% win%, -16.7 eq). Best: J4 BOX(HAUL) (35, lv CEIR); Alt: G3 IBEX (32, lv COR), 2E EXO(N)IC (37, lv BR).
-#note [Macondo + Gemini] Played ZA[X] at G8 for 19 points, representing a medium error that misses the higher-scoring BOXHAUL at J4 and sacrifices significant equity.
+#note [Macondo + Gemini] Played G8 ZA(X) for 19 points, marking a medium mistake by failing to leverage J4 BOX(HAUL) for a 35-point gain.
 >CarlJohnson: AOOTT 3H .ATTOO +14 123
 >MikeThelen: BCEIOPR 4L PROB +32 98
 #note [Macondo + Gemini] Optimal. Played 4L PROB (32, 0.0% win% loss). [Clock: 15:15]
-#note [Macondo + Gemini] Played PROB at 4L for 32 points, leaving CEI, correctly matching the optimal line for score and leave.
+#note [Macondo + Gemini] Played 4L PROB for 32 points, executing the optimal line while keeping a clean CEI leave.
 >CarlJohnson: GLO O1 GLO. +21 144
 >MikeThelen: CEEIINR F9 .EIN +20 118
 #note [Macondo + Gemini] Medium mistake (-5.0% win%, -13.7 eq). Best: 5E REC(L)INE (36, lv I); Alt: 5J NIECE (26, lv IR), F9 (V)EINER (24, lv CI). [Clock: 13:05]
-#note [Macondo + Gemini] Played [V]EIN at F9 for 20 points, a medium mistake that fails to find the superior RECLINE at 5E.
+#note [Macondo + Gemini] Played F9 VEIN for 20 points, missing the optimal 5E RECLINE line for a medium equity loss.
 >CarlJohnson: AINTW 5J WITAN +26 170
 >MikeThelen: CEEIIRS 12B EIRE.ICS +76 194
 #note [Macondo + Gemini] Optimal. Played 12B EIRE(N)ICS (76, 0.0% win% loss). [Clock: 12:06]
-#note [Macondo + Gemini] Played EIRE[N]ICS at 12B for 76 points with an empty leave, perfectly executing the game's only available bingo.
+#note [Macondo + Gemini] Played 12B EIRE(N)ICS for 76 points, executing the clear top-engine bingo.
 >CarlJohnson: CNTU C9 CUN.T +20 190
 >MikeThelen: BEEKRSS - +0 194
 #note [Macondo + Gemini] Large mistake (-18.9% win%, -32.8 eq). Best: E10 SK(E)E (38, lv BERS); Alt: E11 K(E)RB (32, lv EESS), K7 ES (22, lv BEKRS). [Clock: 10:25]
-#note [Macondo + Gemini] Passed on a rack of BEEKRSS, a large error that forfeits 38 potential points from SKEE at E10 and destroys win equity.
+#note [Macondo + Gemini] Passed with BEEKRSS, a large mistake that sacrificed a massive equity advantage when E10 SKEE was available.
 >CarlJohnson: AAV H12 .AVA +27 217
 >MikeThelen: BEEKRSS E10 SK.E +38 232
 #note [Macondo + Gemini] Optimal. Played E10 SK(E)E (38, 0.0% win% loss).
-#note [Macondo + Gemini] Played SKEE at E10 for 38 points, leaving BERS, recovering the optimal move previously missed on turn 13.
+#note [Macondo + Gemini] Played E10 SK(E)E for 38 points, correcting the previous turn's omission by taking the optimal scoring line.
 >CarlJohnson: ?DEELNP K9 PaNELED +73 290
 >MikeThelen: BDEEORS L8 BORED +37 269
 #note [Macondo + Gemini] Optimal. Played L8 BORED (37, 0.0% win% loss). [Clock: 7:19]
-#note [Macondo + Gemini] Played BORED at L8 for 37 points, leaving ES, matching the optimal board continuation.
+#note [Macondo + Gemini] Played L8 BORED for 37 points, successfully executing the optimal play and retaining ES.
 >CarlJohnson: GIR 8L .RIG +21 311
 >MikeThelen: DEFISUY 15K .EIFY +39 308
 #note [Macondo + Gemini] Optimal. Played 15K (D)EIFY (39, 0.0% win% loss).
-#note [Macondo + Gemini] [D]EIFY at 15K for 39 points with a DSU leave matches the engine top choice and makes efficient use of the board edge.
+#note [Macondo + Gemini] Played 15K DEIFY for 39 points, securing the optimal placement with DSU remaining.
 >CarlJohnson: EGM 14M GEM +32 343
 >MikeThelen: AADEOSU J13 AD +16 324
 #note [Macondo + Gemini] Medium mistake (-4.4% win%, -16.8 eq). Best: 14C SODA (25, lv AEU); Alt: 9B O(C)A (5, lv ADESU), (exch AADOU) (0, lv ES). [Clock: 4:10]
-#note [Macondo + Gemini] Played AD at J13 for 16 points, a medium mistake that misses SODA at 14C for 25 points.
+#note [Macondo + Gemini] Played J13 AD for 16 points, a medium mistake that missed the higher-scoring 14C SODA.
 >CarlJohnson: OTW 2F WO.T +17 360
 >MikeThelen: AEOORSU 7H .O. +14 338
 #note [Macondo + Gemini] Small mistake (-2.7% win%, --20.3 eq). Best: 9B O(C)A (5, lv EORSU). [Clock: 2:25, TIME TROUBLE]
-#note [Macondo + Gemini] Played [F]O[H] at 7H for 14 points while under time trouble, incurring a small error by ignoring better board options.
+#note [Macondo + Gemini] Played 7H FOH for 14 points under time trouble, registering a small mistake against optimal defensive blocking.
 >CarlJohnson: JN 6G J.N +14 374
 >MikeThelen: AEIORSU 1A ARIOSE +26 364
 #note [Macondo + Gemini] Large mistake (-12.5% win%). Best: 9B O(C)A (5, lv EIRSU); Alt: 1A AROUSE (26, lv I), 3B OURIE (15, lv AS). [Clock: 1:34, TIME TROUBLE]
-#note [Macondo + Gemini] Played ARIOSE at 1A for 26 points under time trouble, representing a large error in win probability loss against defensive alternatives.
+#note [Macondo + Gemini] Played 1A ARIOSE for 26 points in time trouble, a large mistake that ignored defensive blocking considerations.
 >CarlJohnson: AEMQSU 3A MASQUE +40 414
 >MikeThelen: UY - +0 364
 #note [Macondo + Gemini] Large mistake (-37 spread). Best: D12 (R)YU (12).
-#note [Macondo + Gemini] Passed with UY in the endgame, a large error that leaves available points on the board via RYU at D12.
+#note [Macondo + Gemini] Passed with UY in the endgame, a large mistake resulting in a 37-point spread loss by missing D12 RYU.
 >CarlJohnson: H M2 H... +7 421
 >CarlJohnson: (UY) +10 431
 
@@ -70,26 +70,26 @@
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     CDEERVZ  8G ZED           8G ZED           0.0%       Early    -        24:02
-#note 3     MikeThelen     ACEIRRV  9F VAR           9D VICAR         0.6%       Early    Small    22:47
-#note 5     MikeThelen     BCEIORX  G8 (ZA)X         J4 BOX(HAUL)     6.2%       Early    Medium   -
-#note 7     MikeThelen     BCEIOPR  4L PROB          4L PROB          0.0%       Early    -        15:15
-#note 9     MikeThelen     CEEIINR  F9 (V)EIN        5E REC(L)INE     5.0%       Early    Medium   13:05
-#note 11    MikeThelen     CEEIIRS  12B EIRE(N)ICS   12B EIRE(N)ICS   0.0%       Middle   -        12:06
-#note 13    MikeThelen     BEEKRSS  (Pass)           E10 SK(E)E       18.9%      Middle   Large    10:25
-#note 15    MikeThelen     BEEKRSS  E10 SK(E)E       E10 SK(E)E       0.0%       Middle   -        -
-#note 17    MikeThelen     BDEEORS  L8 BORED         L8 BORED         0.0%       Middle   -        7:19
-#note 19    MikeThelen     DEFISUY  15K (D)EIFY      15K (D)EIFY      0.0%       Middle   -        -
-#note 21    MikeThelen     AADEOSU  J13 AD           14C SODA         4.4%       Middle   Medium   4:10
-#note 23    MikeThelen     AEOORSU  7H (F)O(H)       9B O(C)A         2.7%       EarlyPE  Small    2:25
-#note 25    MikeThelen     AEIORSU  1A ARIOSE        9B O(C)A         12.5%      PEG      Large    1:34
-#note 27    MikeThelen     UY       (Pass)           D12 (R)YU        +37 pts    Endgame  Large    -
+#note 2     MikeThelen     ACEIRRV  9F VAR           9D VICAR         0.6%       Early    Small    22:47
+#note 3     MikeThelen     BCEIORX  G8 (ZA)X         J4 BOX(HAUL)     6.2%       Early    Medium   -
+#note 4     MikeThelen     BCEIOPR  4L PROB          4L PROB          0.0%       Early    -        15:15
+#note 5     MikeThelen     CEEIINR  F9 (V)EIN        5E REC(L)INE     5.0%       Early    Medium   13:05
+#note 6     MikeThelen     CEEIIRS  12B EIRE(N)ICS   12B EIRE(N)ICS   0.0%       Middle   -        12:06
+#note 7     MikeThelen     BEEKRSS  (Pass)           E10 SK(E)E       18.9%      Middle   Large    10:25
+#note 8     MikeThelen     BEEKRSS  E10 SK(E)E       E10 SK(E)E       0.0%       Middle   -        -
+#note 9     MikeThelen     BDEEORS  L8 BORED         L8 BORED         0.0%       Middle   -        7:19
+#note 10    MikeThelen     DEFISUY  15K (D)EIFY      15K (D)EIFY      0.0%       Middle   -        -
+#note 11    MikeThelen     AADEOSU  J13 AD           14C SODA         4.4%       Middle   Medium   4:10
+#note 12    MikeThelen     AEOORSU  7H (F)O(H)       9B O(C)A         2.7%       EarlyPE  Small    2:25
+#note 13    MikeThelen     AEIORSU  1A ARIOSE        9B O(C)A         12.5%      PEG      Large    1:34
+#note 14    MikeThelen     UY       (Pass)           D12 (R)YU        +37 pts    Endgame  Large    -
 #note
-#note Summary: MikeThelen lost to Carl Johnson 364-431 in NWL23. The engine evaluation reveals a sub-optimal accuracy profile with an estimated ELO of 1562, featuring multiple medium and large errors including a missed bingo and a critical pass. Deficiencies in board management and endgame precision heavily impacted the final spread loss.
+#note Summary: Mike Thelen lost to Carl Johnson 364-431 with an estimated ELO of 1562 and a mistake index of 4.9. The player recorded three medium and three large mistakes, indicating frequent inaccuracies across rack management and board control. Key swings included failing to capitalize on power tiles early and passing with heavy tiles late in the pre-endgame.
 #note
-#note Takeaway 1: Avoid passive tile preservation errors like passing with BEEKRSS on turn 13 when productive scoring plays such as SKEE are available.
+#note Takeaway 1: Prioritize high-scoring power tile development like BOX(HAUL) over defensive low-scoring drops when holding an active board context.
 #note
-#note Takeaway 2: Prioritize optimal leave construction and defensive placement over minor point gains, as seen on turn 5 where BOXHAUL was missed for an inferior play.
+#note Takeaway 2: Monitor tile tracking and bag counts meticulously to avoid unnecessary passes that forfeit crucial tempo during the pre-endgame phase.
 #note
-#note Takeaway 3: Maintain endgame tempo discipline by executing available scoring moves rather than passing out with tiles like UY.
+#note Takeaway 3: Manage time allocations more evenly across middle-game turns to prevent cascading errors under time pressure near the endgame.
 #note
-#note Clock: Clock management deteriorated in the late stages, with time trouble (<= 3:00) reached by turn 23. This time pressure contributed directly to execution errors during the pre-endgame and endgame phases.
+#note Clock: Clock management deteriorated severely in the latter half of the game, culminating in time trouble below three minutes by turn 12. Time pressure directly contributed to suboptimal valuation choices and passing errors in the pre-endgame.

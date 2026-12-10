@@ -6,52 +6,52 @@
 >JohnHopkins: DEIRW 8D WEIRD +26 26
 >MikeThelen: ACEEMNT E5 CEM.NTA +44 44
 #note [Macondo + Gemini] Large mistake (-11.2% win%, -23.7 eq). Best: 7A CEMENTA (77). [Clock: 23:00]
-#note [Macondo + Gemini] Playing CEMENTA at 7A was the clear engine preference for 77 points, whereas CEMENTA at E5 sacrificed significant scoring and left a weak single-tile leave.
+#note [Macondo + Gemini] Playing CEMENTA at E5 for 44 missed the optimal 7A CEMENTA for 77, sacrificing 23.73 equity and over 11 percentage points of win probability.
 >JohnHopkins: ACDL 6D D.CAL +14 40
 >MikeThelen: EIIJOPT D6 .O.IE +17 61
 #note [Macondo + Gemini] Medium mistake (-4.5% win%, -9.6 eq). Best: I7 JOE (29, lv IIPT); Alt: I7 POI (19, lv EIJT), I7 JOT (29, lv EIIP). [Clock: 20:00]
-#note [Macondo + Gemini] DOWIE scored only 17 points; playing JOE at I7 was superior for both score and board connectivity.
+#note [Macondo + Gemini] DOWIE at D6 scored 17 points, whereas JOE at I7 was the engine choice to improve the IIPT leave and secure better board position.
 >JohnHopkins: AHO F10 HAO +30 70
 >MikeThelen: BIJNPST C10 BINT +21 82
 #note [Macondo + Gemini] Small mistake (-1.9% win%, -3.8 eq). Best: I3 JIBS (30, lv NPT). [Clock: 20:00]
-#note [Macondo + Gemini] BINT at C10 was a slight sub-optimal choice compared to JIBS at I3, giving up board access and scoring potential.
+#note [Macondo + Gemini] BINT at C10 kept a JPS leave for 21 points, missing the slightly superior JIBS at I3 which left NPT.
 >JohnHopkins: EIILSTW I1 WILIEST +71 141
 >MikeThelen: AIJPRSV 1G JA. +39 121
 #note [Macondo + Gemini] Optimal. Played 1G JA(W) (39, 0.0% win% loss). [Clock: 18:00]
-#note [Macondo + Gemini] JAW at 1G was played correctly, securing optimal score and shape given the awkward IPRSV leave.
+#note [Macondo + Gemini] JAW at 1G was an optimal play, retaining a solid IPRSV leave on a difficult rack.
 >JohnHopkins: AGKNST 4F TAK.NGS +34 175
 >MikeThelen: AIIPRSV 12A VI.A +22 143
 #note [Macondo + Gemini] Optimal. Played 12A VI(N)A (22, 0.0% win% loss). [Clock: 16:00]
-#note [Macondo + Gemini] VINA at 12A correctly matched the engine top line, maintaining the IPRS leave without loss.
+#note [Macondo + Gemini] VINA at 12A correctly matched the engine top choice, keeping the IPRS leave intact.
 >JohnHopkins: NOY 2F YON. +26 201
 >MikeThelen: ?GIPRRS K1 PRI.GeRS +72 215
 #note [Macondo + Gemini] Optimal. Played K1 PRI(G)GeRS (72, 0.0% win% loss). [Clock: 15:00]
-#note [Macondo + Gemini] PRIGERS at K1 was played accurately to clear the rack completely for 72 points.
+#note [Macondo + Gemini] PRIGGeRS at K1 capitalized on the blank tile for 72 points, executing the clear engine-recommended line.
 >JohnHopkins: LNU A12 .ULN +21 222
 >MikeThelen: DEEEFIQ 3D FEE +12 227
 #note [Macondo + Gemini] Small mistake (-0.4% win%, -0.4 eq). Best: 2K (R)EFED (18, lv EIQ); Alt: 2K (R)EEF (14, lv DEIQ).
-#note [Macondo + Gemini] FEE at 3D yielded a minor equity loss compared to the higher-scoring REFED option at 2K.
+#note [Macondo + Gemini] FEE at 3D yielded 12 points with a DEIQ leave, falling slightly short of REFED at 2K which offered better scoring and leave equity.
 >JohnHopkins: OORZ J8 ORZO +35 257
 >MikeThelen: ADEIOQX K10 AX +47 274
 #note [Macondo + Gemini] Medium mistake (-4.9% win%, -8.0 eq). Best: K10 AXED (53, lv IOQ); Alt: 1K (P)OXED (48, lv AIQ). [Clock: 11:00]
-#note [Macondo + Gemini] AX at K10 left an awkward heavy vowel-consonant mix; AXED was superior for both points and leave.
+#note [Macondo + Gemini] AX at K10 scored 47 points but missed AXED at 53, dropping equity by 8.03 points.
 >JohnHopkins: AEGP 4A PAGE +30 287
 >MikeThelen: DEIMOQT A1 TEM.O +27 301
 #note [Macondo + Gemini] Small mistake (-0.8% win%, -1.2 eq). Best: A4 (P)ODITE (27, lv MQ). [Clock: 9:00]
-#note [Macondo + Gemini] TEMPO at A1 was a minor inaccuracy compared to PODITE at A4, though evaluation differences were small.
+#note [Macondo + Gemini] TEMPO at A1 scored 27 points, trailing the PODITE alternative at A4 which maintained a cleaner MQ leave.
 >JohnHopkins: ERVY 1K .ERVY +42 329
 >MikeThelen: DINOOQU 11B Q. +22 323
 #note [Macondo + Gemini] Large mistake (-9.2% win%, -13.5 eq). Best: (exch OOQU) (0, lv DIN); Alt: L11 OUD (18, lv INOQ), (exch DINOO) (0, lv QU). [Clock: 6:00]
-#note [Macondo + Gemini] Dumping Q with QI at 11B was a large error; exchanging OOQU to keep DIN was mandatory.
+#note [Macondo + Gemini] Playing QI at 11B dumped the Q into a poor spot for 22 points instead of executing an OOQU exchange to salvage rack balance.
 >JohnHopkins: BFU I11 FUB +24 353
 >MikeThelen: DHINOOU B1 OHI. +30 353
 #note [Macondo + Gemini] Large mistake (-18.7% win%, -11.6 eq). Best: N1 (V)ODOU (18, lv HIN); Alt: N1 (V)ODUN (18, lv HIO). [Clock: 3:53]
-#note [Macondo + Gemini] OHIA at B1 was a severe large mistake, whereas VODOU at N1 preserved better endgame equity.
+#note [Macondo + Gemini] OHIA at B1 scored 30 points on a pre-endgame board, but VODOU at N1 was the superior play for win probability and tactical leave.
 >JohnHopkins: ADIL N1 .ALID +18 371
 >MikeThelen: DEENOSU O4 DONEES +35 388
 #note Over-the-board scoring error: recorded as 33 on the scoresheet, actual score is 35.
 #note [Macondo + Gemini] Optimal. Played O4 DONEES (35, 0.0% win% loss). [Clock: 0:30, TIME TROUBLE]
-#note [Macondo + Gemini] DONEES at O4 was played correctly as the mandatory optimal move to close out the game under time pressure.
+#note [Macondo + Gemini] DONEES at O4 for 35 points was played under heavy time trouble with only 30 seconds remaining, successfully executing the optimal endgame move.
 >JohnHopkins: ?ERTU 12K ERUpT +20 391
 >JohnHopkins: (U) +2 393
 >MikeThelen:  (time) -2 386
@@ -66,25 +66,25 @@
 #note === Turn-by-Turn Engine Breakdown ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 2     MikeThelen     ACEEMNT  E5 CEM(E)NTA     7A CEMENTA       11.2%      Early    Large    23:00
-#note 4     MikeThelen     EIIJOPT  D6 (D)O(W)IE     I7 JOE           4.5%       Early    Medium   20:00
-#note 6     MikeThelen     BIJNPST  C10 BINT         I3 JIBS          1.9%       Early    Small    20:00
-#note 8     MikeThelen     AIJPRSV  1G JA(W)         1G JA(W)         0.0%       Early    -        18:00
-#note 10    MikeThelen     AIIPRSV  12A VI(N)A       12A VI(N)A       0.0%       Middle   -        16:00
-#note 12    MikeThelen     ?GIPRRS  K1 PRI(G)GeRS    K1 PRI(G)GeRS    0.0%       Middle   -        15:00
-#note 14    MikeThelen     DEEEFIQ  3D FEE           2K (R)EFED       0.4%       Middle   Small    -
-#note 16    MikeThelen     ADEIOQX  K10 AX           K10 AXED         4.9%       Middle   Medium   11:00
-#note 18    MikeThelen     DEIMOQT  A1 TEM(P)O       A4 (P)ODITE      0.8%       Middle   Small    9:00
-#note 20    MikeThelen     DINOOQU  11B Q(I)         (exch OOQU)      9.2%       Middle   Large    6:00
-#note 22    MikeThelen     DHINOOU  B1 OHI(A)        N1 (V)ODOU       18.7%      EarlyPE  Large    3:53
-#note 24    MikeThelen     DEENOSU  O4 DONEES        O4 DONEES        0.0%       Endgame  -        0:30
+#note 1     MikeThelen     ACEEMNT  E5 CEM(E)NTA     7A CEMENTA       11.2%      Early    Large    23:00
+#note 2     MikeThelen     EIIJOPT  D6 (D)O(W)IE     I7 JOE           4.5%       Early    Medium   20:00
+#note 3     MikeThelen     BIJNPST  C10 BINT         I3 JIBS          1.9%       Early    Small    20:00
+#note 4     MikeThelen     AIJPRSV  1G JA(W)         1G JA(W)         0.0%       Early    -        18:00
+#note 5     MikeThelen     AIIPRSV  12A VI(N)A       12A VI(N)A       0.0%       Middle   -        16:00
+#note 6     MikeThelen     ?GIPRRS  K1 PRI(G)GeRS    K1 PRI(G)GeRS    0.0%       Middle   -        15:00
+#note 7     MikeThelen     DEEEFIQ  3D FEE           2K (R)EFED       0.4%       Middle   Small    -
+#note 8     MikeThelen     ADEIOQX  K10 AX           K10 AXED         4.9%       Middle   Medium   11:00
+#note 9     MikeThelen     DEIMOQT  A1 TEM(P)O       A4 (P)ODITE      0.8%       Middle   Small    9:00
+#note 10    MikeThelen     DINOOQU  11B Q(I)         (exch OOQU)      9.2%       Middle   Large    6:00
+#note 11    MikeThelen     DHINOOU  B1 OHI(A)        N1 (V)ODOU       18.7%      EarlyPE  Large    3:53
+#note 12    MikeThelen     DEENOSU  O4 DONEES        O4 DONEES        0.0%       Endgame  -        0:30
 #note
-#note Summary: Mike Thelen lost a close match 393-386 to John Hopkins, hampered by a high mistake index of 4.6 and eight total inaccuracies including three large errors. Engine metrics indicate an estimated performance level of 1600, reflecting persistent tactical lapses in rack management and tile balancing. Costly point losses on turns 2, 20, and 22 ultimately erased equity advantages and decided the outcome.
+#note Summary: MikeThelen lost a close 393-386 game while registering a mistake index of 4.6 across three large errors, three medium errors, and three small errors. Performance was hindered by multiple unforced inaccuracies with power tiles and sub-optimal rack management in the mid-game and pre-endgame phases. Time management deteriorated late, culminating in a critical endgame clock crunch with 30 seconds remaining.
 #note
-#note Takeaway 1: Prioritize high-scoring developmental lines over defensive underplays when opening the board; missing CEMENTA on turn 2 cost 33 points and a large equity swing.
+#note Takeaway 1: Prioritize top-line opening placements like CEMENTA over defensive or truncated sub-optimal scoring lines to maximize early equity and board control.
 #note
-#note Takeaway 2: Manage awkward unplayable consonant-vowel clumps like DINOOQU by exercising the exchange option rather than dumping power tiles for minimal score.
+#note Takeaway 2: Recognize unplayable awkward clusters like DINOOQU and execute an immediate tile exchange rather than dumping power tiles for low scores.
 #note
-#note Takeaway 3: Track bag density and opponent holdings carefully in the pre-endgame phase to avoid leaving terminal defensive liabilities.
+#note Takeaway 3: Preserve correct endgame subtraction math and track out-tiles rigorously to avoid win-percentage bleed when entering the final phase under strict time limits.
 #note
-#note Clock: Clock management deteriorated severely in the final stretch, culminating in time trouble on turn 24 with only 30 seconds remaining. Heavy time expenditure across middle-game turns (such as 240 seconds on turn 16 and 203 seconds on turn 24) created severe time pressure.
+#note Clock: Clock usage was steady through the early and middle phases, but heavy time consumption on turn 8 and turn 12 led to severe time trouble. Entering the final turn with only 30 seconds remaining forced an anxious endgame sequence.

@@ -5,57 +5,57 @@
 #player2 KevinFraley Kevin Fraley
 >MikeThelen: BDEHJNT 8G NTH +12 12
 #note [Macondo + Gemini] Small mistake (-0.3% win%, -0.8 eq). Best: 8F NTH (12, lv BDEJ); Alt: 8H NTH (12, lv BDEJ). [Clock: 24:26]
-#note [Macondo + Gemini] Played 8G NTH for 12 points, a small inaccuracy compared to 8F NTH, though both leaves preserve BDEJ similarly.
+#note [Macondo + Gemini] Played 8G NTH for 12 points, a small inaccuracy compared to 8F NTH which offered identical scoring with a marginally better coordinate structure.
 >KevinFraley: OOW 9F WOO +12 12
 >MikeThelen: BDDEIJT -BDJEDIT +0 12
 #note [Macondo + Gemini] Large mistake (-10.4% win%). Best: 10E DEBT (24, lv DIJ); Alt: 10C JIBED (28, lv DT), 10E DEB (20, lv DIJT). [Clock: 22:59]
-#note [Macondo + Gemini] Executed a large mistake by exchanging BDJEDIT instead of playing 10E DEBT for 24 points, unnecessarily dumping core scoring potential and equity.
+#note [Macondo + Gemini] Failed to dump a poorly balanced rack containing double D and J by playing a full exchange, resulting in a large error that severely damaged early equity.
 >KevinFraley: ACINORT 10E CORTINA +76 88
 >MikeThelen: ?AAISTU L4 AmAUTIS +74 86
 #note [Macondo + Gemini] Optimal. Played L4 AmAUTIS (74, 0.0% win% loss). [Clock: 20:58]
-#note [Macondo + Gemini] Correctly played L4 AmAUTIS for 74 points using the blank, matching the top engine candidate.
+#note [Macondo + Gemini] Executed the optimal bingo line with L4 AmAUTIS for 74 points, correctly utilizing the blank tile to maximize immediate point output.
 >KevinFraley: EX 11J EX +38 126
 >MikeThelen: AFINSTV 9K V.N +20 106
 #note [Macondo + Gemini] Small mistake (-1.7% win%, -3.5 eq). Best: 6K F(A)VA (12, lv INST); Alt: 4K F(A)V (9, lv AINST), 6K F(A)V (9, lv AINST). [Clock: 20:07]
-#note [Macondo + Gemini] Played 9K V(I)N for 20 points, a small mistake that slightly degraded equity compared to 6K F(A)VA.
+#note [Macondo + Gemini] Played 9K VIN for 20 points, missing the defensive positional line 6K FAVA which would have better preserved the consonant-heavy INST leave.
 >KevinFraley: GHI M3 GHI +20 146
 >MikeThelen: AFFIOST 8L .IFF +32 138
 #note [Macondo + Gemini] Small mistake (-2.5% win%, -4.7 eq). Best: 8L (T)OFF (32, lv AIST); Alt: K2 OFFA (33, lv IST). [Clock: 19:16]
-#note [Macondo + Gemini] Played 8L (T)IFF for 32 points, a minor error that kept AOST instead of the slightly superior AIST leave via TOFF.
+#note [Macondo + Gemini] Dropped 8L TIFF for 32 points, a small loss compared to TOFF which maintained a superior vowel-consonant distribution in the leave.
 >KevinFraley: I -I +0 146
 >MikeThelen: AELOSTW 9J O...E +16 154
 #note [Macondo + Gemini] Large mistake (-7.4% win%, -14.5 eq). Best: N8 (F)OWL (25, lv AEST); Alt: N8 (F)EW (24, lv ALOST), E10 (C)OW (16, lv AELST). [Clock: 17:46]
-#note [Macondo + Gemini] Committed a large mistake by playing 9J O(VIN)E for 16 points instead of N8 (F)OWL, losing significant equity and control of the board.
+#note [Macondo + Gemini] Committed a large error by playing 9J OINE for 16 points instead of N8 FOWL, forfeiting critical board control and optimal scoring potential.
 >KevinFraley: ADELR N8 ..DERAL +30 176
 >MikeThelen: AELSTTW 15H WATTLES +95 249
 #note [Macondo + Gemini] Optimal. Played 15H WATTLES (95, 0.0% win% loss). [Clock: 16:13]
-#note [Macondo + Gemini] Executed the optimal middle-game bingo with 15H WATTLES for 95 points, clearing the rack entirely.
+#note [Macondo + Gemini] Cleanly converted the rack into the optimal bingo 15H WATTLES for 95 points, locking down the triple-word lane without loss.
 >KevinFraley: CI I6 IC. +11 187
 >MikeThelen: BEGIJNQ E10 .INQ +30 279
 #note [Macondo + Gemini] Small mistake (-2.3% win%, -9.4 eq). Best: 13K NIQ(A)B (32, lv EGJ). [Clock: 15:10]
-#note [Macondo + Gemini] Played E10 (C)INQ for 30 points, a small mistake that left BEGJ while missing the higher-equity 13K NIQ(A)B.
+#note [Macondo + Gemini] Played E10 CINQ for 30 points, a slight sub-optimal choice relative to 13K NIQAB which managed the Q and power tiles more effectively.
 >KevinFraley: DO M12 OD +14 201
 >MikeThelen: ABEGGJR 5D JAGGER +39 318
 #note [Macondo + Gemini] Optimal. Played 5D JAGGER (39, 0.0% win% loss). [Clock: 14:45]
-#note [Macondo + Gemini] Played the optimal 5D JAGGER for 39 points, correctly retaining the single B leave.
+#note [Macondo + Gemini] Found the optimal play 5D JAGGER for 39 points, cleanly utilizing the duplicate Gs while retaining a minimal leave.
 >KevinFraley: DINS H1 SNID. +24 225
 >MikeThelen: ABEILRV E1 VARI.BLE +63 381
 #note Over-the-board scoring error: recorded as 68 on the scoresheet, actual score is 63.
 #note [Macondo + Gemini] Optimal. Played E1 VARI(A)BLE (63, 0.0% win% loss). [Clock: 14:04]
-#note [Macondo + Gemini] Played the optimal E1 VARI(A)BLE for 63 points, cleanly emptying the rack with maximum equity.
+#note [Macondo + Gemini] Executed the engine-top choice E1 VARIABLE for 63 points, capitalizing on an open board layout to empty the rack efficiently.
 >KevinFraley: AERZ 8A RAZE. +45 270
 >MikeThelen: EIMOOPR B2 MEROPI. +34 415
 #note [Macondo + Gemini] Small mistake (-0.1% win%, -4.5 eq, -4 spread). Best: C8 (Z)OOMER (36, lv IP); Alt: L12 MOI(L) (26, lv EOPR), 14H OPE (20, lv IMOR). [Clock: 9:40]
-#note [Macondo + Gemini] Played B2 MEROPI(A) for 34 points after heavy time consumption, a small mistake compared to the tighter C8 (Z)OOMER.
+#note [Macondo + Gemini] Played B2 MEROPIA for 34 points after burning significant clock time, missing the slightly superior C8 ZOOMER alternative.
 >KevinFraley: ETUU 13C TU.UE +30 300
 >MikeThelen: ?BDEEOO A8 .EBOOtED +83 498
 #note Over-the-board scoring error: recorded as 80 on the scoresheet, actual score is 83.
 #note [Macondo + Gemini] Small mistake (-6.7 eq, -7 spread). Best: 6E (B)O (11, lv ?BDEEO). [Clock: 7:32]
-#note [Macondo + Gemini] Played A8 (R)EBOOtED for 83 points in the pre-endgame, a small equity loss compared to defensive blocking via 6E BO.
+#note [Macondo + Gemini] Dumped the pre-endgame rack via A8 REBOOTED for 83 points; while scoring heavily, the engine preferred a conservative setup play like 6E BO to maintain board control.
 >KevinFraley: EKY A1 KEY +39 339
 >MikeThelen: ALMP K4 PALM +34 532
 #note [Macondo + Gemini] Optimal. Played K4 PALM (34, 0.0% win% loss).
-#note [Macondo + Gemini] Executed the final endgame outplay with K4 PALM for 34 points.
+#note [Macondo + Gemini] Played K4 PALM for 34 points, executing the only available legal move to close out the endgame cleanly.
 >MikeThelen: (NSUY) +14 546
 >MikeThelen:  (challenge) +2 548
 
@@ -70,25 +70,25 @@
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     BDEHJNT  8G NTH           8F NTH           0.3%       Early    Small    24:26
-#note 3     MikeThelen     BDDEIJT  (exch BDJEDIT)   10E DEBT         10.4%      Early    Large    22:59
-#note 5     MikeThelen     ?AAISTU  L4 AmAUTIS       L4 yAUTIAS       0.0%       Early    -        20:58
-#note 7     MikeThelen     AFINSTV  9K V(I)N         6K F(A)VA        1.7%       Early    Small    20:07
-#note 9     MikeThelen     AFFIOST  8L (T)IFF        8L (T)OFF        2.5%       Early    Small    19:16
-#note 11    MikeThelen     AELOSTW  9J O(VIN)E       N8 (F)OWL        7.4%       Early    Large    17:46
-#note 13    MikeThelen     AELSTTW  15H WATTLES      15H WATTLES      0.0%       Middle   -        16:13
-#note 15    MikeThelen     BEGIJNQ  E10 (C)INQ       13K NIQ(A)B      2.3%       Middle   Small    15:10
-#note 17    MikeThelen     ABEGGJR  5D JAGGER        5D JAGGER        0.0%       Middle   -        14:45
-#note 19    MikeThelen     ABEILRV  E1 VARI(A)BLE    E1 VARI(A)BLE    0.0%       Middle   -        14:04
-#note 21    MikeThelen     EIMOOPR  B2 MEROPI(A)     C8 (Z)OOMER      0.1%       Middle   Small    9:40
-#note 23    MikeThelen     ?BDEEOO  A8 (R)EBOOtED    6E (B)O          +7 pts     EarlyPE  Small    7:32
-#note 25    MikeThelen     ALMP     K4 PALM          K4 PALM          0.0%       Endgame  -        -
+#note 2     MikeThelen     BDDEIJT  (exch BDJEDIT)   10E DEBT         10.4%      Early    Large    22:59
+#note 3     MikeThelen     ?AAISTU  L4 AmAUTIS       L4 yAUTIAS       0.0%       Early    -        20:58
+#note 4     MikeThelen     AFINSTV  9K V(I)N         6K F(A)VA        1.7%       Early    Small    20:07
+#note 5     MikeThelen     AFFIOST  8L (T)IFF        8L (T)OFF        2.5%       Early    Small    19:16
+#note 6     MikeThelen     AELOSTW  9J O(VIN)E       N8 (F)OWL        7.4%       Early    Large    17:46
+#note 7     MikeThelen     AELSTTW  15H WATTLES      15H WATTLES      0.0%       Middle   -        16:13
+#note 8     MikeThelen     BEGIJNQ  E10 (C)INQ       13K NIQ(A)B      2.3%       Middle   Small    15:10
+#note 9     MikeThelen     ABEGGJR  5D JAGGER        5D JAGGER        0.0%       Middle   -        14:45
+#note 10    MikeThelen     ABEILRV  E1 VARI(A)BLE    E1 VARI(A)BLE    0.0%       Middle   -        14:04
+#note 11    MikeThelen     EIMOOPR  B2 MEROPI(A)     C8 (Z)OOMER      0.1%       Middle   Small    9:40
+#note 12    MikeThelen     ?BDEEOO  A8 (R)EBOOtED    6E (B)O          +7 pts     EarlyPE  Small    7:32
+#note 13    MikeThelen     ALMP     K4 PALM          K4 PALM          0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated Kevin Fraley 548-339 in NWL23 with an estimated ELO performance of 1762. Despite the large final spread, the engine identified two large mistakes and six small mistakes, yielding a mistake index of 3.2. Costly inaccuracies occurred primarily through sub-optimal tile exchanges and failing to secure superior board positions in the early and middle phases.
+#note Summary: MikeThelen defeated KevinFraley 548 to 339 over 13 turns, generating an estimated ELO of 1762 with a mistake index of 3.2. Despite the wide winning margin, the engine flagged two large mistakes and six small inaccuracies. Costly execution errors included failing to dump dead weight early and missing defensive positional considerations in the midgame.
 #note
-#note Takeaway 1: Avoid dumping heavy power tiles or cluttering racks via panic exchanges like Turn 3 (exch BDJEDIT) when productive scoring plays such as 10E DEBT are available.
+#note Takeaway 1: Recognize when a rack contains unplayable power tile and duplicate clusters (such as BDDEIJT on turn 2) and execute an immediate total exchange rather than holding dead weight.
 #note
-#note Takeaway 2: Prioritize board control and open lane management over passive lowercase plays, as seen in Turn 11 where N8 FOWL was missed for O(VIN)E.
+#note Takeaway 2: Prioritize board geometry and defensive denial over minimal score gains, particularly when holding letters like W and V that enable opponent counter-scoring lanes.
 #note
-#note Takeaway 3: Maintain disciplined pre-endgame tempo by verifying optimal outplay equity rather than routinely dumping raw score potential if it worsens leave structure.
+#note Takeaway 3: Manage pre-endgame tempo strictly; dumping all remaining tiles for large scores when ahead can unnecessarily expose the board or leak equity if holding flexible setup leaves is mathematically superior.
 #note
-#note Clock: Time management was generally sound, with ample clock remaining across all turns and no moves executed in time trouble (<= 3:00). However, heavy clock-burning instances, such as 264 seconds spent on Turn 21, indicate that complex board states occasionally caused bottlenecks.
+#note Clock: Time management was generally sound, with clock remaining comfortably above the 3:00 threshold throughout the match. However, heavy consumption of clock time on turn 11 (264 seconds) indicates potential over-calculation in a situation that required simpler conversion.

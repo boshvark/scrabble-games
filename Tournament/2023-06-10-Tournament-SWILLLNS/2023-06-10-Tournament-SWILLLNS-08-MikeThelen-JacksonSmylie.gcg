@@ -5,55 +5,55 @@
 #player2 JacksonSmylie Jackson Smylie
 >MikeThelen: ADORSXY 8G DOXY +30 30
 #note [Macondo + Gemini] Optimal. Played 8G DOXY (30, 0.0% win% loss). [Clock: 24:11]
-#note [Macondo + Gemini] Played 8G DOXY for 30 points, leaving ARS. This was optimal, maintaining solid equity and a balanced leave.
+#note [Macondo + Gemini] Played 8G DOXY for 30 points, executing the top engine candidate while retaining a balanced ARS leave.
 >JacksonSmylie: ITY G6 TI.Y +13 13
 >MikeThelen: AALRSUV 6E VA.U +9 39
 #note [Macondo + Gemini] Small mistake (-2.7% win%, -6.6 eq). Best: I6 VA(X) (14, lv ALRSU); Alt: F3 ULVA (13, lv ARS). [Clock: 21:45]
-#note [Macondo + Gemini] Played 6E VA(T)U for 9 points, leaving ALRS, which registered as a small mistake. The engine preferred I6 VA(X) for 14 points.
+#note [Macondo + Gemini] Played 6E VA(T)U for 9 points, a small mistake that lost 2.68% win probability compared to the optimal I6 VA(X).
 >JacksonSmylie: EZ J8 .EZ +35 48
 >MikeThelen: AJLLNRS K9 RAJ +33 72
 #note [Macondo + Gemini] Optimal. Played K9 RAJ (33, 0.0% win% loss).
-#note [Macondo + Gemini] Played K9 RAJ for 33 points, leaving LLNS. This matched the engine's optimal choice.
+#note [Macondo + Gemini] Played K9 RAJ for 33 points, matching the optimal line and managing the heavy J-rack effectively.
 >JacksonSmylie: IIII -IIII +0 48
 >MikeThelen: ILLNORS 5H NILL +10 82
 #note [Macondo + Gemini] Small mistake (-0.3% win%, -1.0 eq). Best: 11K (J)ILL (11, lv NORS).
-#note [Macondo + Gemini] Played 5H NILL for 10 points, leaving ORS. This was a small mistake compared to 11K (J)ILL.
+#note [Macondo + Gemini] Played 5H NILL for 10 points, a small mistake yielding 0.3% win probability loss against 11K (J)ILL.
 >JacksonSmylie: EFSTW L1 WEFTS +35 83
 >MikeThelen: DGORSST 1L .ORD +24 106
 #note [Macondo + Gemini] Large mistake (-11.2% win%, -24.2 eq). Best: L10 GOD (32, lv RSST); Alt: L10 GODS (34, lv RST), L10 GO (25, lv DRSST). [Clock: 15:34]
-#note [Macondo + Gemini] Played 1L (W)ORD for 24 points, incurring a large mistake. L10 GOD was the engine-preferred line for 32 points.
+#note [Macondo + Gemini] Played 1L (W)ORD for 24 points, committing a large mistake that cost 11.22% win equity by missing L10 GOD.
 >JacksonSmylie: ?EEGNPU N1 .EPUGNEd +74 157
 >MikeThelen: EGISSTT 8L TE.S +12 118
 #note [Macondo + Gemini] Medium mistake (-5.2% win%, -12.0 eq). Best: O7 TEGS (20, lv IST); Alt: 8L GI(d)S (18, lv ESTT), O7 TEG (17, lv ISST). [Clock: 13:39]
-#note [Macondo + Gemini] Played 8L TE(d)S for 12 points, categorized as a medium mistake. O7 TEGS offered better scoring and structure.
+#note [Macondo + Gemini] Played 8L TE(d)S for 12 points, a medium mistake losing 5.21% win equity compared to O7 TEGS.
 >JacksonSmylie: AMORR 12K ARMOR +27 184
 >MikeThelen: GIOSTTU O11 T.OUT +15 133
 #note [Macondo + Gemini] Small mistake (-2.8% win%, -7.0 eq). Best: O11 G(R)OUT (18, lv IST); Alt: N11 G(O)UT (10, lv IOST), O11 G(R)IOT (18, lv STU).
-#note [Macondo + Gemini] Played O11 T(R)OUT for 15 points, registering a small mistake. O11 G(R)OUT was the optimal play for 18 points.
+#note [Macondo + Gemini] Played O11 T(R)OUT for 15 points, a small mistake losing 2.78% win probability versus O11 G(R)OUT.
 >JacksonSmylie: ?EHIMOT 15H MOTHIEs. +89 273
 >MikeThelen: ADGHIIS O3 AHI +26 159
 #note [Macondo + Gemini] Optimal. Played O3 AHI (26, 0.0% win% loss).
-#note [Macondo + Gemini] Played O3 AHI for 26 points, leaving DGIS. This was the optimal move.
+#note [Macondo + Gemini] Played O3 AHI for 26 points, matching the optimal candidate and securing a steady board continuation.
 >JacksonSmylie: AAB 14I BAA +20 293
 >MikeThelen: ADDGIRS E3 GRA.ID +22 181
 #note [Macondo + Gemini] Small mistake (-1.1% win%, -3.3 eq). Best: 13M AD(O) (19, lv DGIRS); Alt: L8 (T)AG (20, lv DDIRS), 7M D(E) (10, lv ADGIRS). [Clock: 8:15]
-#note [Macondo + Gemini] Played E3 GRA(V)ID for 22 points, a small mistake. The engine preferred 13M AD(O).
+#note [Macondo + Gemini] Played E3 GRA(V)ID for 22 points, a small mistake losing 1.13% win equity compared to 13M AD(O).
 >JacksonSmylie: EEFU 8A FEUE. +30 323
 >MikeThelen: ADILNOS 1H LOAN.... +36 217
 #note [Macondo + Gemini] Optimal. Played 1H LOAN(WORD) (36, 0.0% win% loss). [Clock: 6:24]
-#note [Macondo + Gemini] Played 1H LOAN(WORD) for 36 points, leaving DIS. This was the optimal play.
+#note [Macondo + Gemini] Played 1H LOAN(WORD) for 36 points, executing the top-rated engine play to maximize scoring output.
 >JacksonSmylie: EIPV 4A VIPE. +28 351
 >MikeThelen: CDEILNS C8 .NSLICED +74 291
 #note [Macondo + Gemini] Optimal. Played C8 (U)NSLICED (74, 0.0% win% loss). [Clock: 4:33]
-#note [Macondo + Gemini] Played C8 (U)NSLICED for 74 points with an empty leave, matching a strong top-line candidate closely trailing C7 N(U)CLIDES.
+#note [Macondo + Gemini] Played C8 (U)NSLICED for 74 points, an engine-approved bingo that nearly equaled the optimal C7 N(U)CLIDES.
 >JacksonSmylie: EW 15A WE. +21 372
 >MikeThelen: ACIOQRS F2 QIS +46 337
 #note [Macondo + Gemini] Optimal. Played F2 QIS (46, 0.0% win% loss).
-#note [Macondo + Gemini] Played F2 QIS for 46 points, leaving ACOR. This was the optimal use of the Q tile.
+#note [Macondo + Gemini] Played F2 QIS for 46 points, correctly utilizing the Q-tile with the optimal pegging move.
 >JacksonSmylie: BKNO B2 BO.NK +42 414
 >MikeThelen: ACNOR F9 ACORN +18 355
 #note [Macondo + Gemini] Optimal. Played F9 ACORN (18, 0.0% win% loss).
-#note [Macondo + Gemini] Played F9 ACORN for 18 points to empty the rack in the endgame phase.
+#note [Macondo + Gemini] Played F9 ACORN for 18 points, executing the only available endgame play to close the board.
 >MikeThelen: (EGI) +8 363
 
 #note === Game Summary ===
@@ -65,25 +65,25 @@
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     ADORSXY  8G DOXY          8G DOXY          0.0%       Early    -        24:11
-#note 3     MikeThelen     AALRSUV  6E VA(T)U        I6 VA(X)         2.7%       Early    Small    21:45
-#note 5     MikeThelen     AJLLNRS  K9 RAJ           K9 RAJ           0.0%       Early    -        -
-#note 7     MikeThelen     ILLNORS  5H NILL          11K (J)ILL       0.3%       Early    Small    -
-#note 9     MikeThelen     DGORSST  1L (W)ORD        L10 GOD          11.2%      Early    Large    15:34
-#note 11    MikeThelen     EGISSTT  8L TE(d)S        O7 TEGS          5.2%       Early    Medium   13:39
-#note 13    MikeThelen     GIOSTTU  O11 T(R)OUT      O11 G(R)OUT      2.8%       Middle   Small    -
-#note 15    MikeThelen     ADGHIIS  O3 AHI           O3 AHI           0.0%       Middle   -        -
-#note 17    MikeThelen     ADDGIRS  E3 GRA(V)ID      13M AD(O)        1.1%       Middle   Small    8:15
-#note 19    MikeThelen     ADILNOS  1H LOAN(WORD)    1H LOAN(WORD)    0.0%       Middle   -        6:24
-#note 21    MikeThelen     CDEILNS  C8 (U)NSLICED    C7 N(U)CLIDES    0.0%       Middle   -        4:33
-#note 23    MikeThelen     ACIOQRS  F2 QIS           F2 QIS           0.0%       PEG      -        -
-#note 25    MikeThelen     ACNOR    F9 ACORN         F9 ACORN         0.0%       Endgame  -        -
+#note 2     MikeThelen     AALRSUV  6E VA(T)U        I6 VA(X)         2.7%       Early    Small    21:45
+#note 3     MikeThelen     AJLLNRS  K9 RAJ           K9 RAJ           0.0%       Early    -        -
+#note 4     MikeThelen     ILLNORS  5H NILL          11K (J)ILL       0.3%       Early    Small    -
+#note 5     MikeThelen     DGORSST  1L (W)ORD        L10 GOD          11.2%      Early    Large    15:34
+#note 6     MikeThelen     EGISSTT  8L TE(d)S        O7 TEGS          5.2%       Early    Medium   13:39
+#note 7     MikeThelen     GIOSTTU  O11 T(R)OUT      O11 G(R)OUT      2.8%       Middle   Small    -
+#note 8     MikeThelen     ADGHIIS  O3 AHI           O3 AHI           0.0%       Middle   -        -
+#note 9     MikeThelen     ADDGIRS  E3 GRA(V)ID      13M AD(O)        1.1%       Middle   Small    8:15
+#note 10    MikeThelen     ADILNOS  1H LOAN(WORD)    1H LOAN(WORD)    0.0%       Middle   -        6:24
+#note 11    MikeThelen     CDEILNS  C8 (U)NSLICED    C7 N(U)CLIDES    0.0%       Middle   -        4:33
+#note 12    MikeThelen     ACIOQRS  F2 QIS           F2 QIS           0.0%       PEG      -        -
+#note 13    MikeThelen     ACNOR    F9 ACORN         F9 ACORN         0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen finished with 363 points against Jackson Smylie's 414 across 13 recorded turns. The engine evaluation indicates an estimated ELO of 1900 with a mistake index of 2.3, driven by one large and one medium inaccuracy. Costly sub-optimal placements in the early and middle phases prevented closing the equity gap.
+#note Summary: MikeThelen lost to Jackson Smylie 363-414 in a game featuring an estimated ELO of 1900 and a mistake index of 2.30. Accuracy suffered due to multiple medium and large execution errors in the early and middle phases despite finding 7 optimal moves. Costly tactical inaccuracies on turns 5 and 6 significantly damaged win equity.
 #note
-#note Takeaway 1: Prioritize optimal board positioning on low-scoring racks rather than forcing low-value plays that miss defensive geometry or optimal scoring lines.
+#note Takeaway 1: Prioritize board control and efficient scoring over low-scoring vowel dumps, as demonstrated by the large mistake on turn 5 when ignoring the 32-point L10 GOD.
 #note
-#note Takeaway 2: Monitor tile tracking and anagram potential carefully to avoid missing higher-scoring alternatives like plural extensions or deep-board extensions.
+#note Takeaway 2: Manage time allocations more evenly across early-phase complex racks to avoid compounding errors in subsequent turns.
 #note
-#note Takeaway 3: Manage clock reserves to prevent rushed tactical calculations during complex mid-game board configurations.
+#note Takeaway 3: Maintain precise leave evaluation during late pre-endgame transitions to protect win equity and tile distribution.
 #note
-#note Clock: Clock management was generally steady, though substantial time was burned on Turn 9 prior to a large mistake. No moves occurred under acute time trouble (<= 3:00 remaining).
+#note Clock: Clock management was generally steady with ample time preserved throughout the middle game, and no moves were made under formal time trouble (<= 3:00). However, heavy time investment on turn 5 (371 seconds) preceded a large engine error.
