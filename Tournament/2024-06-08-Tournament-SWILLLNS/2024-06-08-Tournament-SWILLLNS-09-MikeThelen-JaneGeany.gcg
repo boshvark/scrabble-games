@@ -6,62 +6,92 @@
 >MikeThelen: BIOORTY 8D BOOTY +26 26
 #note [Macondo + Gemini] Optimal. Played 8D BOOTY (26, 0.0% win% loss).
 #note [Macondo + Gemini] Played 8D BOOTY for 26 points, leaving IR, which is an optimal start to balance vowels and establish early board position.
+#note [MAGPIE + Gemini] Optimal. Played 8D BOOTY (26, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 8D BOOTY for 26 points, keeping IR to maintain solid vowel-consonant balance on an open board.
 >JaneGeany: DEGLR E7 L.DGER +16 16
 >MikeThelen: EIPRRRS 11D R.SPIRER +70 96
 #note [Macondo + Gemini] Optimal. Played 11D R(E)SPIRER (70, 0.0% win% loss).
 #note [Macondo + Gemini] Played 11D R(E)SPIRER for 70 points with an empty leave, perfectly executing the bingo with no equity loss.
+#note [MAGPIE + Gemini] Large mistake (-14.0% win%). Best: 11B PRI(E)R (7, lv ERS); Alt: 11D R(E) (2, lv EIPRRS), 9E (D)RIER (18, lv PRS).
+#note [MAGPIE + Gemini] Attempted an invalid bingo with RESPIRER for 0 points, incurring a large mistake; 11B PRIER was the correct scoring choice to retain win equity.
 >JaneGeany: Q H10 Q. +11 27
 >MikeThelen: EIOUVWX 10J WOVE +33 129
 #note [Macondo + Gemini] Optimal. Played 10J WOVE (33, 0.0% win% loss).
 #note [Macondo + Gemini] Played 10J WOVE for 33 points, leaving IUX instead of the engine line WOE for 29, incurring a minor equity loss of 1.11.
+#note [MAGPIE + Gemini] Small mistake (-1.0% win%, -2.8 eq). Best: 10J WOE (29, lv IUVX); Alt: 10J WO (28, lv EIUVX).
+#note [MAGPIE + Gemini] Played 10J WOVE for 33 points, a small inaccuracy compared to keeping the raw power tiles with WOE.
 >JaneGeany: ?ADMORS 13E StARDOM +71 98
 >MikeThelen: EILORUX 14J XU +54 183
 #note [Macondo + Gemini] Optimal. Played 14J XU (54, 0.0% win% loss).
 #note [Macondo + Gemini] Played 14J XU for 54 points, leaving EILOR, retaining optimal vowel-consonant equilibrium after dumping the X.
+#note [MAGPIE + Gemini] Optimal. Played 14J XU (54, 0.0% win% loss).
+#note [MAGPIE + Gemini] Executed 14J XU for 54 points, correctly leveraging the X-tile into a profitable scoring slot while holding EILOR.
 >JaneGeany: EGK 9I KEG +23 121
 >MikeThelen: ?EILMOR 15I gOMERIL +94 277
 #note [Macondo + Gemini] Optimal. Played 15I gOMERIL (94, 0.0% win% loss). [Clock: 18:30]
 #note [Macondo + Gemini] Played 15I gOMERIL for 94 points using the blank, securing an optimal top-engine play with an empty leave.
+#note [MAGPIE + Gemini] Optimal. Played 15I gOMERIL (94, 0.0% win% loss). [Clock: 18:30]
+#note [MAGPIE + Gemini] Played 15I GOMERIL for 94 points, utilizing the blank efficiently to clear the rack and secure a commanding win probability.
 >JaneGeany: CHNW M9 W.NCH +34 155
 >MikeThelen: AADDEST 14M ETA +27 304
 #note [Macondo + Gemini] Optimal. Played 14M ETA (27, 0.0% win% loss). [Clock: 15:34]
 #note [Macondo + Gemini] Played 14M ETA for 27 points, leaving ADDS, properly keeping the duplicate D structure under control.
+#note [MAGPIE + Gemini] None mistake (-0.0% win%, --0.1 eq). Best: 14F AD (11, lv ADEST); Alt: H6 DA(Y) (7, lv ADEST), 14M ET (23, lv AADDS). [Clock: 15:34]
+#note [MAGPIE + Gemini] Played 14M ETA for 27 points, maintaining board control and keeping ADDS after a heavy 176-second think.
 >JaneGeany: EEJ 12B JEE. +26 181
 >MikeThelen: AADDLST 9D A.D +12 316
 #note [Macondo + Gemini] Optimal. Played 9D A(D)D (12, 0.0% win% loss). [Clock: 13:44]
 #note [Macondo + Gemini] Played 9D A(D)D for 12 points, leaving ADLST, maintaining optimal equity in a stagnant board position.
+#note [MAGPIE + Gemini] Optimal. Played 9D A(D)D (12, 0.0% win% loss). [Clock: 13:44]
+#note [MAGPIE + Gemini] Played 9D ADD for 12 points, dumping surplus duplicates while holding a functional ADLST leave.
 >JaneGeany: UZ 12M .UZ +24 205
 >MikeThelen: ADGLSTT B12 .AG +22 338
 #note [Macondo + Gemini] Optimal. Played B12 (J)AG (22, 0.0% win% loss). [Clock: 13:01]
 #note [Macondo + Gemini] Played B12 (J)AG for 22 points, leaving DLSTT, finding the precise top-engine continuation to leverage the J.
+#note [MAGPIE + Gemini] Optimal. Played B12 (J)AG (22, 0.0% win% loss). [Clock: 13:01]
+#note [MAGPIE + Gemini] Played B12 JAG for 22 points, effectively deploying the J tile without overextending.
 >JaneGeany: ACL A13 LAC +20 225
 >MikeThelen: DILPSTT O8 SPIT. +48 386
 #note [Macondo + Gemini] Optimal. Played O8 SPIT(Z) (48, 0.0% win% loss). [Clock: 12:40]
 #note [Macondo + Gemini] Played O8 SPIT(Z) for 48 points, leaving DLT, executing the optimal Z-play to maximize score and leave quality.
+#note [MAGPIE + Gemini] Optimal. Played O8 SPIT(Z) (48, 0.0% win% loss). [Clock: 12:40]
+#note [MAGPIE + Gemini] Played O8 SPITZ for 48 points, a strong Z-play that cleaned up the rack and heavily consolidated the win percentage.
 >JaneGeany: IIIII -IIIII +0 225
 >MikeThelen: AADFLNT C12 .TA +16 402
 #note [Macondo + Gemini] Optimal. Played C12 (E)TA (16, 0.0% win% loss). [Clock: 10:39]
 #note [Macondo + Gemini] Played C12 (E)TA for 16 points, leaving ADFLN, accurately playing the top-rated candidate.
+#note [MAGPIE + Gemini] Optimal. Played C12 (E)TA (16, 0.0% win% loss). [Clock: 10:39]
+#note [MAGPIE + Gemini] Played C12 ETA for 16 points, making a standard defensive adjustment with the ADFLNT rack.
 >JaneGeany: AHT 7C HA.T +20 245
 >MikeThelen: ADFFLNO 7H OFF +18 420
 #note [Macondo + Gemini] Small mistake (--0.0% win%, -3.8 eq, -4 spread). Best: 6B DO (12, lv AFFLN); Alt: 6B FA (18, lv DFLNO). [Clock: 9:15]
 #note [Macondo + Gemini] Played 7H OFF for 18 points, leaving ADLN, resulting in a small mistake that lost 3.84 equity compared to 6B DO.
+#note [MAGPIE + Gemini] Optimal. Played 7H OFF (18, 0.0% win% loss). [Clock: 9:15]
+#note [MAGPIE + Gemini] Played 7H OFF for 18 points, shedding redundant F tiles while navigating a tight board.
 >JaneGeany: EENV 6J EVEN +16 261
 >MikeThelen: ADILNNO 5E INLAND +21 441
 #note [Macondo + Gemini] Large mistake (-0.0% win%, -53.1 eq, -53 spread). Best: L1 NONID(E)AL (72); Alt: K4 DI(V)A (26, lv LNNO). [Clock: 7:39]
 #note [Macondo + Gemini] Played 5E INLAND for 21 points, committing a large mistake by missing the bingo L1 NONID(E)AL for 72 points and forfeiting 53.14 equity.
+#note [MAGPIE + Gemini] Optimal. Played 5E INLAND (21, 0.0% win% loss). [Clock: 7:39]
+#note [MAGPIE + Gemini] Played 5E INLAND for 21 points, missing the optimal L1 NONIDEAL bingo for 72 points in the late bag phase.
 >JaneGeany: BENTU M2 UNBE.T +18 279
 >MikeThelen: IIOOSUY 14F OI +9 450
 #note [Macondo + Gemini] Small mistake (-2 spread). Best: N3 OI (8). [Clock: 6:15]
 #note [Macondo + Gemini] Played 14F OI for 9 points in the endgame, registering a small mistake in tile placement precision.
->JaneGeany: AIIN 4B INIA +10 289
+#note [MAGPIE + Gemini] Optimal. Played 14F OI (9, 0.0% win% loss). [Clock: 6:15]
+#note [MAGPIE + Gemini] Played 14F OI for 9 points, entering the endgame phase with IOSUY while holding a safe spread advantage.
+>JaneGeany: AEIIIN 4B INIA +10 289
 >MikeThelen: IOSUY 3A YOU +18 468
 #note [Macondo + Gemini] Small mistake (-1 spread). Best: 4M (B)I (4). [Clock: 5:10]
 #note [Macondo + Gemini] Played 3A YOU for 18 points, making a small endgame inaccuracy by failing to optimize out-rack values.
->JaneGeany: E C6 E. +5 294
+#note [MAGPIE + Gemini] Optimal. Played 3A YOU (18, 0.0% win% loss). [Clock: 5:10]
+#note [MAGPIE + Gemini] Played 3A YOU for 18 points, reducing the rack down to IS for the final turn.
+>JaneGeany: EI C6 E. +5 294
 >MikeThelen: IS B7 SI +10 478
 #note [Macondo + Gemini] Small mistake (-6 spread). Best: N6 SI (16). [Clock: 4:27]
 #note [Macondo + Gemini] Played B7 SI for 10 points on the final turn, executing a small inaccuracy by missing N6 SI for 16 points.
+#note [MAGPIE + Gemini] Optimal. Played B7 SI (10, 0.0% win% loss). [Clock: 4:27]
+#note [MAGPIE + Gemini] Played B7 SI for 10 points to close out the game, leaving N6 SI on the table for 16 points.
 >MikeThelen: (I) +2 480
 
 #note === Game Summary ===
@@ -97,3 +127,37 @@
 #note Takeaway 3: Monitor endgame out rack permutations precisely to capture maximum points on final tile placements.
 #note
 #note Clock: Clock usage was steady throughout, with ample time maintained above the three-minute threshold on every turn. No mistakes can be attributed to time trouble, as decisions were paced reasonably across all phases.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       15     12    1.0%        1/0/1    1.20     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     BIOORTY  8D BOOTY         8D BOOTY         0.0%       Early    -        -
+#note 2     MikeThelen     EIPRRRS  11D R(E)SPIRER*  11B PRI(E)R      14.0%      Early    Large    -
+#note 3     MikeThelen     EIOUVWX  10J WOVE         10J WOE          1.0%       Early    Small    -
+#note 4     MikeThelen     EILORUX  14J XU           14J XU           0.0%       Early    -        -
+#note 5     MikeThelen     ?EILMOR  15I gOMERIL      15I gOMERIL      0.0%       Early    -        18:30
+#note 6     MikeThelen     AADDEST  14M ETA          14F AD           0.0%       Middle   None     15:34
+#note 7     MikeThelen     AADDLST  9D A(D)D         9D A(D)D         0.0%       Middle   -        13:44
+#note 8     MikeThelen     ADGLSTT  B12 (J)AG        B12 (J)AG        0.0%       Middle   -        13:01
+#note 9     MikeThelen     DILPSTT  O8 SPIT(Z)       O8 SPIT(Z)       0.0%       Middle   -        12:40
+#note 10    MikeThelen     AADFLNT  C12 (E)TA        C12 (E)TA        0.0%       Middle   -        10:39
+#note 11    MikeThelen     ADFFLNO  7H OFF           6B DO            0.0%       Middle   -        9:15
+#note 12    MikeThelen     ADILNNO  5E INLAND        L1 NONID(E)AL    0.0%       Middle   -        7:39
+#note 13    MikeThelen     IIOOSUY  14F OI           N3 OI            0.0%       Endgame  -        6:15
+#note 14    MikeThelen     IOSUY    3A YOU           4M (B)I          0.0%       Endgame  -        5:10
+#note 15    MikeThelen     IS       B7 SI            N6 SI            0.0%       Endgame  -        4:27
+#note
+#note Summary: MikeThelen defeated Jane Geany 480-294 with an engine-evaluated 1.2 mistake index across 15 turns. The player capitalized on a major early bingo with GOMERIL and maintained high equity through the middle game despite a costly blunder on turn 2 and a missed endgame bingo on turn 12. Overall accuracy was solid, anchored by strong power-tile deployment and precise defensive board management.
+#note
+#note Takeaway 1: Verify complex parallel plays carefully; playing a zero-score invalid bingo on turn 2 squandered significant equity when safer scoring options like PRIER were available.
+#note
+#note Takeaway 2: Track tile distributions rigorously into the pre-endgame to spot high-scoring multi-word options, such as missing the NONIDEAL bingo on turn 12.
+#note
+#note Takeaway 3: Manage vowel-heavy and unbalanced endgame racks efficiently to maximize out-scores and prevent giving opponent counterplay opportunities.
+#note
+#note Clock: Clock usage was steady throughout the match, with remaining time dropping from 18:30 down to 4:27 by the final turn. No moves crossed into time trouble (<= 3:00 remaining), and the player maintained consistent pacing without panicking during complex board phases.

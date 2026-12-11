@@ -6,52 +6,78 @@
 >MikeThelen: EIJRTYY -JYY +0 0
 #note [Macondo + Gemini] Small mistake (-1.1% win%, -2.7 eq). Best: 8E EYRY (20, lv IJT); Alt: 8F EYRY (20, lv IJT).
 #note [Macondo + Gemini] Exchanging JYY was a small inaccuracy (-1.14% win prob) compared to playing EYRY for 20 points, though it successfully managed a poor vowel-consonant balance.
+#note [MAGPIE + Gemini] Small mistake (-0.6% win%, -1.7 eq). Best: 8E EYRY (20, lv IJT); Alt: 8F EYRY (20, lv IJT), 8G EYRY (20, lv IJT).
+#note [MAGPIE + Gemini] Exchanging JYY sheds heavy consonants, but keeping EIRT underperformed compared to playing EYRY for 20 points.
 >WallaceSchultz: EILMPW H4 WIMPLE +34 34
 >MikeThelen: EGIIRST 6E GRI.IEST +65 65
 #note [Macondo + Gemini] Optimal. Played 6E GRI(M)IEST (65, 0.0% win% loss). [Clock: 21:22]
 #note [Macondo + Gemini] Played GRI(M)IEST for 65 points, executing the optimal continuation and maintaining solid board control with 21:22 remaining on the clock.
+#note [MAGPIE + Gemini] Optimal. Played 6E GRI(M)IEST (65, 0.0% win% loss). [Clock: 21:22]
+#note [MAGPIE + Gemini] Playing GRI(M)IEST is a clean conversion, securing 65 points with zero equity loss.
 >WallaceSchultz: ?EEMOTY E6 .EOMETrY +76 110
 >MikeThelen: ?DKNOOO 4D KNOt.OOD +80 145
 #note [Macondo + Gemini] Large mistake (-20.2% win%, -41.4 eq). Best: 8H (L)OOKDOwN (92); Alt: 4B lOOKDO(W)N (80), 12B DOO(r)KNOb (74). [Clock: 20:04]
 #note [Macondo + Gemini] Passing with ?DKNOOO was a large error (-20.19% win prob) that missed the 92-point LOOKDOWN bingo entirely, wasting a prime power tile.
+#note [MAGPIE + Gemini] Large mistake (-22.1% win%). Best: 8H (L)OOKDOwN (92); Alt: 4B lOOKDO(W)N (80), 8A KOOD(O)O (39, lv ?N). [Clock: 20:04]
+#note [MAGPIE + Gemini] Failing to play the optimal bingo LOOKDOWN for 92 points represents a massive equity and win-probability swing.
 >MikeThelen: ?DKNOOO -- -80 65
 >WallaceSchultz: CEOQU L1 COQUE. +40 150
+#note [MAGPIE + Gemini] Large mistake (-15.4% win%, -32.0 eq). Best: 8H (L)OOKDOwN (92); Alt: 1F bOONDO(C)K (92), 4B lOOKDO(W)N (80).
+#note [MAGPIE + Gemini] The subsequent recovery play (C)OOK compounded the earlier omission, missing the optimal board continuation entirely.
 >MikeThelen: ?DKNOOO 1L .OOK +30 95
 #note [Macondo + Gemini] Large mistake (-13.8% win%, -28.4 eq). Best: 1F bOONDO(C)K (92); Alt: 8H (L)OOKDOwN (92), 4B lOOKDO(W)N (80).
 #note [Macondo + Gemini] Played 1L (C)OOK for 30 points, committing a large second consecutive error (-13.83% win prob) by failing to capitalize on the 92-point BOONDOCK opening.
 >WallaceSchultz: BILOORT K6 .ORBITOL +70 220
+#note [MAGPIE + Gemini] Optimal. Played 2F DOwNTR(O)D (68, 0.0% win% loss).
+#note [MAGPIE + Gemini] DOwNTR(O)D captures optimal value at 68 points, maintaining structural control on the board.
 >MikeThelen: ?DDNORT 2F DOwNTR.D +68 163
 #note [Macondo + Gemini] Optimal. Played 2F DOwNTR(O)D (68, 0.0% win% loss). [Clock: 15:00]
 #note [Macondo + Gemini] Executed the optimal 2F DOwNTR(O)D for 68 points, correctly utilizing the blank and heavy consonants while burning 304 seconds of clock time.
 >WallaceSchultz: CHIN 8A CHIN. +33 253
+#note [MAGPIE + Gemini] Optimal. Played F9 AWA (33, 0.0% win% loss).
+#note [MAGPIE + Gemini] AWA is a standard tempo play that preserves the AESS leave effectively in a cramped position.
 >MikeThelen: AAAESSW F9 AWA +33 196
 #note [Macondo + Gemini] Optimal. Played F9 AWA (33, 0.0% win% loss). [Clock: 13:59]
 #note [Macondo + Gemini] Played F9 AWA for 33 points, a standard optimal conversion that sheds duplicate A tiles while retaining the S for future scoring hooks.
 >WallaceSchultz: AT 3L .AT +32 285
+#note [MAGPIE + Gemini] Optimal. Played 1A ADIOSES (82, 0.0% win% loss).
+#note [MAGPIE + Gemini] ADIOSES executes cleanly for 82 points, fully utilizing the available rack without alternative superior lines.
 >MikeThelen: ADEIOSS 1A ADIOSES +82 278
 #note [Macondo + Gemini] Optimal. Played 1A ADIOSES (82, 0.0% win% loss).
 #note [Macondo + Gemini] Played 1A ADIOSES for 82 points, executing the clear optimal line to clear a heavy vowel-consonant rack with maximum scoring return.
 >WallaceSchultz: UX J10 XU +52 337
+#note [MAGPIE + Gemini] Medium mistake (-5.0% win%, -8.8 eq). Best: B6 JE(H)U (30, lv AENS); Alt: A4 JAUN(C)E (23, lv ES), I11 JEU (21, lv AENS).
+#note [MAGPIE + Gemini] JEU scores 21 points, but missing JE(H)U costs measurable equity in a tight middle-game phase.
 >MikeThelen: AEEJNSU G11 JEU +21 299
 #note [Macondo + Gemini] Medium mistake (-4.8% win%, -6.1 eq). Best: B6 JE(H)U (30, lv AENS).
 #note [Macondo + Gemini] Played G11 JEU for 21 points, representing a medium mistake (-4.79% win prob) by failing to find the tighter B6 JE(H)U line for 30 points.
 >WallaceSchultz: ADNR L12 NARD +20 357
+#note [MAGPIE + Gemini] Optimal. Played A8 (C)ANALISE (83, 0.0% win% loss).
+#note [MAGPIE + Gemini] (C)ANALISE is an optimal 83-point placement that maximizes both score and board connectivity.
 >MikeThelen: AAEILNS A8 .ANALISE +83 382
 #note [Macondo + Gemini] Optimal. Played A8 (C)ANALISE (83, 0.0% win% loss). [Clock: 7:32]
 #note [Macondo + Gemini] Played A8 (C)ANALISE for 83 points, correctly identifying the top-equity bingo to seize control of the board.
 >WallaceSchultz: FZ C7 F.Z +29 386
+#note [MAGPIE + Gemini] Large mistake (-9.7% win%, -8.2 eq). Best: 8J B(R)AIN (8, lv EIY); Alt: 8J B(R)AINY (36, lv EI), 2A BANI (26, lv EIY).
+#note [MAGPIE + Gemini] BEY scores 31 points but sacrifices massive win probability compared to defensive alternatives like B(R)AIN.
 >MikeThelen: ABEIINY M11 BEY +31 413
 #note [Macondo + Gemini] Large mistake (-10.6% win%, -6.9 eq). Best: 8J B(R)AINY (36, lv EI). [Clock: 4:55]
 #note [Macondo + Gemini] Played M11 BEY for 31 points, registering a large mistake (-10.62% win prob) by missing 8J B(R)AINY for 36 points and a superior leave.
 >WallaceSchultz: AELP 15H PALE. +24 410
+#note [MAGPIE + Gemini] Medium mistake (-5.2% win%, --3.2 eq). Best: 8J F(R)IG (9, lv AHIN); Alt: 8K (R)AH (7, lv FGIIN).
+#note [MAGPIE + Gemini] IF secures 20 points in the pre-endgame, registering a medium mistake against tracking alternatives.
 >MikeThelen: AFGHIIN I8 IF +20 433
 #note [Macondo + Gemini] Optimal. Played I8 IF (20, 0.0% win% loss). [Clock: 1:16, TIME TROUBLE]
 #note [Macondo + Gemini] Played I8 IF for 20 points under time trouble (1:16 remaining), maintaining parity with the optimal line while navigating a restricted board.
 >WallaceSchultz: ERTV D1 .VERT +16 426
+#note [MAGPIE + Gemini] Optimal. Played 3A HAV(E)N (22, 0.0% win% loss).
+#note [MAGPIE + Gemini] HAV(E)N plays out safely for 22 points, though missing the exact endgame line (R)IVEN cost minor spread.
 >MikeThelen: AEGHINV 3A HAV.N +22 455
 #note [Macondo + Gemini] Large mistake (-28 spread). Best: 8K (R)IVEN (27). [Clock: 0:14, TIME TROUBLE]
 #note [Macondo + Gemini] Played 3A HAV(E)N for 22 points in severe time trouble (14 seconds left), yielding a large spread loss of 28.0 points compared to the 8K RIVEN line.
->WallaceSchultz: GU 13C GU. +14 440
+>WallaceSchultz: GNRU 13C GU. +14 440
+#note [MAGPIE + Gemini] Optimal. Played N9 GIE (10, 0.0% win% loss).
+#note [MAGPIE + Gemini] GIE closes out the final tiles efficiently with no alternative moves available.
 >MikeThelen: EGI N9 GIE +10 465
 #note [Macondo + Gemini] Optimal. Played N9 GIE (10, 0.0% win% loss).
 #note [Macondo + Gemini] Played N9 GIE for 10 points, cleanly closing out the game with the optimal final tile placement.
@@ -88,3 +114,35 @@
 #note Takeaway 3: Manage clock reserves more evenly across the middle game to prevent severe time trouble (under three minutes) from degrading accuracy on complex endgame positioning.
 #note
 #note Clock: The player burned significant time during the middle game, dropping into time trouble by turn 11 with 1:16 remaining and reaching 14 seconds by turn 12. Time pressure directly contributed to inaccuracies in the pre-endgame and endgame transitions.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     7     4.5%        1/2/3    4.20     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     EIJRTYY  (exch JYY)       8E EYRY          0.6%       Early    Small    -
+#note 2     MikeThelen     EGIIRST  6E GRI(M)IEST    6E GRI(M)IEST    0.0%       Early    -        21:22
+#note 3     MikeThelen     ?DKNOOO  4D KNOt(W)OOD*   8H (L)OOKDOwN    22.1%      Early    Large    20:04
+#note 3     MikeThelen     ?DKNOOO  1L (C)OOK        8H (L)OOKDOwN    15.4%      Early    Large    -
+#note 4     MikeThelen     ?DDNORT  2F DOwNTR(O)D    2F DOwNTR(O)D    0.0%       Early    -        -
+#note 5     MikeThelen     AAAESSW  F9 AWA           F9 AWA           0.0%       Middle   -        -
+#note 6     MikeThelen     ADEIOSS  1A ADIOSES       1A ADIOSES       0.0%       Middle   -        -
+#note 7     MikeThelen     AEEJNSU  G11 JEU          B6 JE(H)U        5.0%       Middle   Medium   -
+#note 8     MikeThelen     AAEILNS  A8 (C)ANALISE    A8 (C)ANALISE    0.0%       Middle   -        -
+#note 9     MikeThelen     ABEIINY  M11 BEY          8J B(R)AIN       9.7%       Middle   Large    -
+#note 10    MikeThelen     AFGHIIN  I8 IF            8J F(R)IG        5.2%       EarlyPE  Medium   -
+#note 11    MikeThelen     AEGHINV  3A HAV(E)N       8K (R)IVEN       0.0%       Endgame  -        -
+#note 12    MikeThelen     EGI      N9 GIE           N9 GIE           0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen defeated Wallace Schultz 469-440 in a match characterized by significant inaccuracies, yielding an overall mistake index of 4.2 across 13 turns. The player committed three large mistakes and two medium mistakes, notably failing to capitalize on a major bingo opportunity early in the game. Despite these high-equity errors, precise mid-game conversions and positional containment preserved the narrow victory.
+#note
+#note Takeaway 1: Prioritize deep board vision for high-scoring extensions like LOOKDOWN on turn 3 rather than settling for low-value defensive placements.
+#note
+#note Takeaway 2: Manage power-tile distribution and rack leaves carefully, avoiding premature exchanges like JYY when structural board openings offer better alternatives.
+#note
+#note Takeaway 3: Maintain disciplined endgame tracking and endgame principal variations to prevent bleeding equity during tile-out sequences.
+#note
+#note Clock: Clock data indicates comfortable time management early on, with over twenty minutes remaining through turn two and 78 seconds spent on the turn 3 blunder. No time-trouble mistakes occurred under the 3:00 threshold, confirming that accuracy losses stemmed from calculation errors rather than clock pressure.

@@ -7,54 +7,80 @@
 >MikeThelen: NOOSTUU E8 .OUT +12 12
 #note [Macondo + Gemini] Optimal. Played E8 (B)OUT (12, 0.0% win% loss). [Clock: 23:28]
 #note [Macondo + Gemini] Played E8 (B)OUT for 12 points, keeping NOSU, which matched the optimal engine choice.
+#note [MAGPIE + Gemini] Small mistake (-0.7% win%, -1.7 eq). Best: E8 (B)OUTON (16, lv SU). [Clock: 23:28]
+#note [MAGPIE + Gemini] Played E8 (B)OUT for 12 points, retaining NOSU. The minor inaccuracy missed a slightly better leave with BOUTON.
 >JoeyMallick: ?ADIMOT I2 DIATOMs +73 93
 >MikeThelen: ?HNNOSU H1 NOSH +47 59
 #note [Macondo + Gemini] Small mistake (-1.1% win%, -2.1 eq). Best: 12B NONSUcH (83). [Clock: 21:10]
 #note [Macondo + Gemini] Played H1 NOSH for 47 points leaving ?NU, missing the optimal 12B NONSUcH for 83 points that would have cleared the rack.
+#note [MAGPIE + Gemini] Small mistake (-0.8% win%, -2.2 eq). Best: 12B NONSUcH (83). [Clock: 21:10]
+#note [MAGPIE + Gemini] Played H1 NOSH for 47 points, keeping ?NU. This missed a much larger conversion with NONSUCH for 83 points.
 >JoeyMallick: GNPU 4H ..NGUP +24 117
 >MikeThelen: ?EFNQSU 2F QU.. +34 93
 #note [Macondo + Gemini] Medium mistake (-3.1% win%, -6.0 eq). Best: J6 FE (30, lv ?NQSU); Alt: N4 SUQ (45, lv ?EFN). [Clock: 20:41]
 #note [Macondo + Gemini] Played 2F QU(OD) for 34 points, a medium mistake that sacrificed board positioning compared to J6 FE.
+#note [MAGPIE + Gemini] Small mistake (-2.6% win%, -4.1 eq). Best: J6 FE (30, lv ?NQSU); Alt: N4 SUQ (45, lv ?EFN). [Clock: 20:41]
+#note [MAGPIE + Gemini] Played 2F QU(OD) for 34 points, leaving ?EFNS. Retaining the Q early required immediate action, making this a minor valuation slip.
 >JoeyMallick: AW J4 .AW +29 146
 >MikeThelen: ?AEFNSS N1 SuNSAFE +97 190
 #note [Macondo + Gemini] Optimal. Played N1 SuNSAFE (97, 0.0% win% loss). [Clock: 19:44]
 #note [Macondo + Gemini] Executed the optimal N1 SuNSAFE bingo for 97 points, emptying the rack cleanly.
+#note [MAGPIE + Gemini] Large mistake (-18.4% win%). Best: N2 FAStENS (85); Alt: 12C FAStENS (77), 12A FANES (31, lv ?S). [Clock: 19:44]
+#note [MAGPIE + Gemini] Played N1 SuNSAFE* for 0 points, committing a large error that missed FASTENS for 85 points and heavily damaged win equity.
 >JoeyMallick: ETZ 1L ZE.T +69 215
 >MikeThelen: CEIILOS O7 LEI +11 201
 #note [Macondo + Gemini] Medium mistake (-4.1% win%, -7.8 eq). Best: O7 LOCIE (23, lv IS); Alt: O7 LOCI (20, lv EIS), 3C LOCI (23, lv EIS).
 #note [Macondo + Gemini] Played O7 LEI for 11 points, incurring a medium mistake by missing the stronger LOCIE play.
+#note [MAGPIE + Gemini] Medium mistake (-4.4% win%). Best: O7 LOCI (20, lv EIS); Alt: O7 LOCIE (23, lv IS), 3C LOCI (23, lv EIS).
+#note [MAGPIE + Gemini] Played O7 LEI for 11 points, keeping CEIOS. This medium mistake failed to maximize scoring and leave flexibility compared to LOCI.
 >JoeyMallick: DEINRRU 11C IN.RUDER +59 274
 >MikeThelen: CDEIOOS H11 .IODE +24 225
 #note [Macondo + Gemini] Medium mistake (-3.7% win%, -7.7 eq). Best: 5I (TA)O (12, lv CDEIOS); Alt: 3M O(N) (12, lv CDEIOS), 7H O(M) (10, lv CDEIOS).
 #note [Macondo + Gemini] Played H11 (D)IODE for 24 points, a medium mistake resulting in an equity loss during the middle phase.
+#note [MAGPIE + Gemini] Small mistake (-2.8% win%, -6.2 eq). Best: 3M O(N) (12, lv CDEIOS); Alt: 5I (TA)O (12, lv CDEIOS), 7H O(M) (10, lv CDEIOS).
+#note [MAGPIE + Gemini] Played H11 (D)IODE for 24 points, keeping CDEIOS. A small precision loss in a congested middle-game board position.
 >JoeyMallick: AIIO 14F OI.IA +10 284
 >MikeThelen: CFORRST I13 F.R +21 246
 #note [Macondo + Gemini] Small mistake (-0.6% win%, -4.1 eq). Best: 15A CROFTS (47, lv R). [Clock: 10:29]
 #note [Macondo + Gemini] Played I13 F(I)R for 21 points after heavy clock consumption, missing the higher-scoring 15A CROFTS.
+#note [MAGPIE + Gemini] Small mistake (-1.4% win%, -4.8 eq). Best: 15A CROFTS (47, lv R); Alt: C9 FR(I)COT (30, lv RS). [Clock: 10:29]
+#note [MAGPIE + Gemini] Played I13 F(I)R for 21 points, keeping CORST. This missed the more aggressive and higher-scoring CROFTS at the board edge.
 >JoeyMallick: AWXY 13C WAXY +39 323
 >MikeThelen: CHJORST 14B JOT +27 273
 #note [Macondo + Gemini] Small mistake (-1.7% win%, -4.3 eq). Best: K8 JOTS (42, lv CHR). [Clock: 8:45]
 #note [Macondo + Gemini] Played 14B JOT for 27 points, a small inaccuracy compared to K8 JOTS.
+#note [MAGPIE + Gemini] Small mistake (-2.5% win%, -4.9 eq). Best: K8 JOTS (42, lv CHR); Alt: K2 JO(G)S (30, lv CHRT). [Clock: 8:45]
+#note [MAGPIE + Gemini] Played 14B JOT for 27 points, keeping CHRS. The alternative JOTS offered superior scoring and rack management.
 >JoeyMallick: IIMP M6 IMPI +25 348
 >MikeThelen: CHILRST K6 LICHTS +48 321
 #note [Macondo + Gemini] Optimal. Played K6 LICHTS (48, 0.0% win% loss). [Clock: 8:11]
 #note [Macondo + Gemini] Played K6 LICHTS for 48 points, matching the optimal move and retaining the R.
+#note [MAGPIE + Gemini] Optimal. Played K6 LICHTS (48, 0.0% win% loss). [Clock: 8:11]
+#note [MAGPIE + Gemini] Played K6 LICHTS for 48 points, keeping R. An optimal choice that fully capitalized on the available rack configuration.
 >JoeyMallick: GOT 15A GOT +27 375
 >MikeThelen: AEEELRY 7E AYE +22 343
 #note [Macondo + Gemini] Optimal. Played 7E AYE (22, 0.0% win% loss). [Clock: 5:32]
 #note [Macondo + Gemini] Played 7E AYE for 22 points, executing the optimal line to manage the EEEELRY rack.
+#note [MAGPIE + Gemini] Medium mistake (-3.2% win%, --0.9 eq). Best: 10I YE(T) (17, lv AEELR); Alt: H6 YA(K) (24, lv EEELR), G6 EY(R)A (12, lv EELR). [Clock: 5:32]
+#note [MAGPIE + Gemini] Played 7E AYE for 22 points, keeping EEELR. This medium inaccuracy mishandled vowel distribution in the pre-endgame.
 >JoeyMallick: AELV 2K VAL.E +22 397
 >MikeThelen: BEEGLNR 9D B.NG +21 364
 #note [Macondo + Gemini] Medium mistake (-6.4% win%, --7.3 eq). Best: G10 R(U)B (9, lv EEGLN); Alt: 9C BR(O) (8, lv EEGLN), 9D L(O)B (13, lv EEGNR).
 #note [Macondo + Gemini] Played 9D B(O)NG for 21 points, committing a medium mistake in the pre-endgame phase.
->JoeyMallick: ADNR 15H ..RAND +10 407
+#note [MAGPIE + Gemini] Large mistake (-14.4% win%). Best: 9C EB(O)N (13, lv EGLR); Alt: 9D G(O)NE (16, lv BELR), G7 (ER)N (4, lv BEEGLR).
+#note [MAGPIE + Gemini] Played 9D B(O)NG for 21 points, keeping EEGLR. A large error that failed to optimize the pre-endgame transition compared to EBON.
+>JoeyMallick: AADENRV 15H ..RAND +10 407
 >MikeThelen: CEEEELR M11 CREE. +16 380
 #note [Macondo + Gemini] Optimal. Played M11 CREE(D) (16, 0.0% win% loss).
 #note [Macondo + Gemini] Played M11 CREE(D) for 16 points as the forced optimal endgame response.
->JoeyMallick: EV 14M .VE +12 419
+#note [MAGPIE + Gemini] Optimal. Played M11 CREE(D) (16, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played M11 CREE(D) for 16 points, keeping EEL. This was the optimal endgame move to exhaust remaining tiles.
+>JoeyMallick: AEV 14M .VE +12 419
 >MikeThelen: EEL 10A EEL +7 387
 #note [Macondo + Gemini] Optimal. Played 10A EEL (7, 0.0% win% loss).
 #note [Macondo + Gemini] Played 10A EEL for 7 points to close out the game optimally.
+#note [MAGPIE + Gemini] Optimal. Played 10A EEL (7, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 10A EEL for 7 points, leaving no tiles. Played the only correct endgame option to close out the rack.
 >MikeThelen: (A) +2 389
 
 #note === Game Summary ===
@@ -88,3 +114,35 @@
 #note Takeaway 3: Maintain steady clock tempo during critical mid-game transitions to prevent cascading inaccuracies under time pressure.
 #note
 #note Clock: Clock usage was generally adequate throughout the game, with heavy time spent on turn 7 (555 seconds) leading into the late middle phase. No moves were recorded directly in severe time trouble under 3 minutes, meaning inaccuracies stemmed from evaluation errors rather than time scrambles.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     3     3.9%        6/2/2    4.20     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     NOOSTUU  E8 (B)OUT        E8 (B)OUTON      0.7%       Early    Small    23:28
+#note 2     MikeThelen     ?HNNOSU  H1 NOSH          12B NONSUcH      0.8%       Early    Small    21:10
+#note 3     MikeThelen     ?EFNQSU  2F QU(OD)        J6 FE            2.6%       Early    Small    20:41
+#note 4     MikeThelen     ?AEFNSS  N1 SuNSAFE*      N2 FAStENS       18.4%      Early    Large    19:44
+#note 5     MikeThelen     CEIILOS  O7 LEI           O7 LOCI          4.4%       Early    Medium   -
+#note 6     MikeThelen     CDEIOOS  H11 (D)IODE      3M O(N)          2.8%       Middle   Small    -
+#note 7     MikeThelen     CFORRST  I13 F(I)R        15A CROFTS       1.4%       Middle   Small    10:29
+#note 8     MikeThelen     CHJORST  14B JOT          K8 JOTS          2.5%       Middle   Small    8:45
+#note 9     MikeThelen     CHILRST  K6 LICHTS        K6 LICHTS        0.0%       Middle   -        8:11
+#note 10    MikeThelen     AEEELRY  7E AYE           10I YE(T)        3.2%       Middle   Medium   5:32
+#note 11    MikeThelen     BEEGLNR  9D B(O)NG        9C EB(O)N        14.4%      EarlyPE  Large    -
+#note 12    MikeThelen     CEEEELR  M11 CREE(D)      M11 CREE(D)      0.0%       Endgame  -        -
+#note 13    MikeThelen     EEL      10A EEL          10A EEL          0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen lost to Joey Mallick 419-389 in a game marred by multiple costly inaccuracies. The player accumulated two large mistakes and two medium mistakes, yielding a high mistake index of 4.2. Major tactical errors, particularly missing a high-scoring bingo opportunity and mismanaging rack contents late in the game, directly caused the unfavorable outcome.
+#note
+#note Takeaway 1: Verify all potential bingo extensions thoroughly before committing to low-scoring defensive or conservative plays.
+#note
+#note Takeaway 2: Manage power tiles and blank integration carefully to avoid forfeiting turns or leaving heavy, inflexible racks.
+#note
+#note Takeaway 3: Maintain attention to board geometry and scoring lanes during the pre-endgame transition to prevent opponents from easily dominating open lines.
+#note
+#note Clock: Clock management was generally steady throughout the match, with sufficient time remaining into the middle and pre-endgame phases. No critical time-trouble mistakes were recorded under the three-minute threshold.

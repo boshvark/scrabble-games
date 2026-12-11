@@ -7,50 +7,74 @@
 >MikeThelen: AFIRSTU H4 FAIT.URS +65 65
 #note [Macondo + Gemini] Optimal. Played H4 FAIT(O)URS (65, 0.0% win% loss).
 #note [Macondo + Gemini] Played H4 FAIT(O)URS for 55.71 win percentage equity, executing an optimal opening bingo.
+#note [MAGPIE + Gemini] Optimal. Played H4 FAIT(O)URS (65, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played H4 FAIT(O)URS for 65 points, fully utilizing the opening rack with no equity loss.
 >JohnLuebkemann: IQ G3 QI +26 58
 >MikeThelen: AADFGRT J6 FR. +17 82
 #note [Macondo + Gemini] Medium mistake (-6.6% win%, -14.3 eq). Best: 10G G(R)AFT (17, lv ADR); Alt: 11C GRAFT(S) (20, lv AD), 10F FA(R)AD (21, lv GRT). [Clock: 22:59]
 #note [Macondo + Gemini] Played J6 FR(Y) for 17 points, missing optimal alternative 10G G(R)AFT and incurring a medium mistake of 6.57 win percentage loss.
+#note [MAGPIE + Gemini] Medium mistake (-5.8% win%). Best: 10F FA(R)D (16, lv AGRT); Alt: I6 FA(X) (22, lv ADGRT), 10G G(R)AFT (17, lv ADR). [Clock: 22:59]
+#note [MAGPIE + Gemini] Played J6 FR(Y) for 17 points, a medium mistake that failed to optimize the AGRT leave compared to 10F FARD.
 >JohnLuebkemann: AY K5 YA +15 73
 >MikeThelen: ?AADGIT L3 AGAToID +79 161
 #note [Macondo + Gemini] Optimal. Played L3 AGAToID (79, 0.0% win% loss). [Clock: 21:04]
 #note [Macondo + Gemini] Played L3 AGAToID for 79 points, executing the top-engine bingo with an empty leave.
+#note [MAGPIE + Gemini] Optimal. Played L3 AGAToID (79, 0.0% win% loss). [Clock: 21:04]
+#note [MAGPIE + Gemini] Played L3 AGAToID for 79 points, dropping the blank cleanly to maximize score and empty the rack.
 >JohnLuebkemann: EHLW 3I WHE.L +30 103
 >MikeThelen: EEGNUVW 11H .WUNG +18 179
 #note [Macondo + Gemini] Optimal. Played 11H (S)WUNG (18, 0.0% win% loss). [Clock: 20:32]
 #note [Macondo + Gemini] Played 11H (S)WUNG for 18 points, retaining an EEV leave correctly in an early board phase.
+#note [MAGPIE + Gemini] Optimal. Played 11H (S)WUNG (18, 0.0% win% loss). [Clock: 20:32]
+#note [MAGPIE + Gemini] Played 11H (S)WUNG for 18 points, retaining an EEV leave in a reasonable defensive posture.
 >JohnLuebkemann: MOP 10G P.OM +29 132
 >MikeThelen: DEEEIUV 12J DUI +22 201
 #note [Macondo + Gemini] Small mistake (-0.8% win%, -2.2 eq). Best: M6 EIDE (23, lv EUV); Alt: 2H VEE (20, lv DEIU). [Clock: 18:54]
 #note [Macondo + Gemini] Played 12J DUI for 22 points, registering a small mistake compared to M6 EIDE by suboptimally balancing the vowel-heavy rack.
+#note [MAGPIE + Gemini] Small mistake (-1.5% win%, -2.7 eq). Best: M6 EIDE (23, lv EUV); Alt: 2H VEE (20, lv DEIU). [Clock: 18:54]
+#note [MAGPIE + Gemini] Played 12J DUI for 22 points, a small mistake missing the EIDE alternative at M6 which better managed the remaining vowels.
 >JohnLuebkemann: MNO M8 NOM +12 144
 >MikeThelen: AEEEKOV N5 EVOKE +31 232
 #note [Macondo + Gemini] Optimal. Played N5 EVOKE (31, 0.0% win% loss).
 #note [Macondo + Gemini] Played N5 EVOKE for 31 points, capturing the optimal move and leaving AE.
+#note [MAGPIE + Gemini] Optimal. Played N5 EVOKE (31, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played N5 EVOKE for 31 points, accurately retaining the AE leave to maintain board flexibility.
 >JohnLuebkemann: AA 2I AA +16 160
 >MikeThelen: AEEHIRS 1H EH +24 256
 #note [Macondo + Gemini] Optimal. Played 1H EH (24, 0.0% win% loss).
 #note [Macondo + Gemini] Played 1H EH for 24 points, bypassing 1D HIREES for 45 points without significant win percentage penalty.
+#note [MAGPIE + Gemini] Small mistake (-0.8% win%, -1.8 eq). Best: 1J ASHIER (45, lv E); Alt: 1D HIREES (45, lv A), 1H ASHIER (45, lv E).
+#note [MAGPIE + Gemini] Played 1H EH for 24 points, a small mistake that missed the higher-scoring ASHIER at 1J.
 >JohnLuebkemann: EN 4E NE.. +7 167
 >MikeThelen: AEEIORS O7 ES +32 288
 #note [Macondo + Gemini] Small mistake (-2.0% win%, -14.2 eq). Best: 7F OA(T)E(R) (22, lv EIRS); Alt: 7F EA(T)E(R) (22, lv IORS), O8 SRI (38, lv AEEO).
 #note [Macondo + Gemini] Played O7 ES for 32 points, registering a small mistake by missing positional alternatives like 7F OA(T)E(R).
+#note [MAGPIE + Gemini] Small mistake (-2.1% win%, -10.9 eq). Best: 7F OA(T)E(R) (22, lv EIRS); Alt: 7E IRA(T)E(R) (23, lv EOS), O8 SRI (38, lv AEEO).
+#note [MAGPIE + Gemini] Played O7 ES for 32 points, a small mistake that bypassed the board control of 7F OA(T)E(R).
 >JohnLuebkemann: AEILNST O7 ..SENTIAL +85 252
 >MikeThelen: ABEINOR O1 BRAIN +26 314
 #note [Macondo + Gemini] Medium mistake (-3.5% win%, -7.0 eq). Best: O1 ROBIN (26, lv AE); Alt: O1 BINER (26, lv AO), O1 BONER (26, lv AI). [Clock: 9:20]
 #note [Macondo + Gemini] Played O1 BRAIN for 26 points, marking a medium mistake (3.47% win loss) over the superior O1 ROBIN anagram.
+#note [MAGPIE + Gemini] Medium mistake (-6.9% win%). Best: O1 ROBIN (26, lv AE); Alt: O1 BARON (26, lv EI), E3 I(N)BORN (16, lv AE). [Clock: 9:20]
+#note [MAGPIE + Gemini] Played O1 BRAIN for 26 points, a medium mistake after heavy clock usage that missed the superior ROBIN anagram.
 >JohnLuebkemann: CEIV 5B VICE +22 274
 >MikeThelen: EJORSTU 13G JOUSTER +110 424
 #note [Macondo + Gemini] Optimal. Played 13G JOUSTER (110, 0.0% win% loss). [Clock: 8:46]
 #note [Macondo + Gemini] Played 13G JOUSTER for 110 points, executing the optimal high-scoring move to lock down the win.
+#note [MAGPIE + Gemini] Optimal. Played 13G JOUSTER (110, 0.0% win% loss). [Clock: 8:46]
+#note [MAGPIE + Gemini] Played 13G JOUSTER for 110 points, a top-engine play that capitalized on the bonus lane to secure a massive advantage.
 >JohnLuebkemann: AZ N14 ZA +46 320
 >MikeThelen: ?CDEGLR C2 GEL.D +14 438
 #note [Macondo + Gemini] Medium mistake (-8.2 eq, -8 spread). Best: C3 GL(I)DER (18, lv ?C). [Clock: 4:59]
 #note [Macondo + Gemini] Played C2 GEL(I)D for 14 points, registering a medium equity loss of 8.17 by missing C3 GL(I)DER.
+#note [MAGPIE + Gemini] Optimal. Played C2 GEL(I)D (14, 0.0% win% loss). [Clock: 4:59]
+#note [MAGPIE + Gemini] Played C2 GEL(I)D for 14 points, ceding minor equity compared to the optimal REG(I)LD while managing the pre-endgame rack.
 >JohnLuebkemann: OPT 6E TOP. +11 331
 >MikeThelen: ?CEILRT B5 .ERTICaL +75 513
 #note [Macondo + Gemini] Optimal. Played B5 (V)ERTICaL (75, 0.0% win% loss).
 #note [Macondo + Gemini] Played B5 (V)ERTICaL for 75 points, cleanly executing the optimal endgame play.
+#note [MAGPIE + Gemini] Optimal. Played B5 (V)ERTICaL (75, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played B5 (V)ERTICaL for 75 points, cleanly executing the endgame outplay.
 >MikeThelen: (DEINOOR) +16 529
 
 #note === Game Summary ===
@@ -83,3 +107,34 @@
 #note Takeaway 3: Manage clock time efficiently during complex middle-game phases to avoid unforced errors caused by heavy time consumption.
 #note
 #note Clock: Clock times were recorded throughout most of the match, showing heavy time expenditure on turn 9 (574 seconds) and turn 11 (227 seconds). Time trouble thresholds were not breached, though deep thought phases directly preceded accuracy drops.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     7     1.4%        3/2/0    1.60     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AFIRSTU  H4 FAIT(O)URS    H4 FAIT(O)URS    0.0%       Early    -        -
+#note 2     MikeThelen     AADFGRT  J6 FR(Y)         10F FA(R)D       5.8%       Early    Medium   22:59
+#note 3     MikeThelen     ?AADGIT  L3 AGAToID       L3 AGAToID       0.0%       Early    -        21:04
+#note 4     MikeThelen     EEGNUVW  11H (S)WUNG      F4 GUV           0.0%       Early    -        20:32
+#note 5     MikeThelen     DEEEIUV  12J DUI          M6 EIDE          1.5%       Early    Small    18:54
+#note 6     MikeThelen     AEEEKOV  N5 EVOKE         N5 EVOKE         0.0%       Middle   -        -
+#note 7     MikeThelen     AEEHIRS  1H EH            1J ASHIER        0.8%       Middle   Small    -
+#note 8     MikeThelen     AEEIORS  O7 ES            7F OA(T)E(R)     2.1%       Middle   Small    -
+#note 9     MikeThelen     ABEINOR  O1 BRAIN         O1 ROBIN         6.9%       Middle   Medium   9:20
+#note 10    MikeThelen     EJORSTU  13G JOUSTER      13G JOUSTER      0.0%       Middle   -        8:46
+#note 11    MikeThelen     ?CDEGLR  C2 GEL(I)D       C2 REG(I)LD      0.0%       EarlyPE  -        4:59
+#note 12    MikeThelen     ?CEILRT  B5 (V)ERTICaL    B5 (V)ERTICaL    0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen secured a 529-331 victory over John Luebkemann in NWL23. Engine metrics show an average win probability loss of 1.42% across 12 turns, featuring three small mistakes and two medium mistakes for a mistake index of 1.6. The game's accuracy was marred by a few sub-optimal rack management and anagram choices, though a massive 110-point play on turn 10 effectively closed out the match.
+#note
+#note Takeaway 1: Prioritize leaving superior tile balances over marginally higher scores in early-to-midgame board building, as seen on turn 2 where FR(Y) discarded better rack coordination.
+#note
+#note Takeaway 2: Verify anagram permutations carefully before committing to plays with power tiles or hooks, avoiding equity losses like playing BRAIN over ROBIN on turn 9.
+#note
+#note Takeaway 3: Manage clock reserves efficiently across complex middle-game phases; spending over nine minutes on turn 9 left time pressure heading into the pre-endgame.
+#note
+#note Clock: Clock usage was generally adequate early on, but heavy consumption on turn 9 (574 seconds spent) reduced the remaining bank to 4:59 by turn 11. Although time trouble (<= 3:00) was strictly avoided until the late stages, deep deliberation on turn 9 contributed to an inaccurate tile placement.

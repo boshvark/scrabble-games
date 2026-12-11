@@ -6,50 +6,74 @@
 >MikeThelen: ABEIOTV 8B OBVIATE +82 82
 #note [Macondo + Gemini] Optimal. Played 8B OBVIATE (82, 0.0% win% loss). [Clock: 24:51]
 #note [Macondo + Gemini] Played OBVIATE on 8B for 82 points, leaving an empty rack and capturing maximum value from the opening play without error.
+#note [MAGPIE + Gemini] Optimal. Played 8B OBVIATE (82, 0.0% win% loss). [Clock: 24:51]
+#note [MAGPIE + Gemini] Played OBVIATE for 82 points on 8B, securing an optimal opening play with a clean rack leave.
 >CarlJohnson: DEGOORS D7 O.ERDOGS +76 76
 >MikeThelen: DEEJNNY F6 JE.N +27 109
 #note [Macondo + Gemini] Large mistake (-17.4% win%, -40.8 eq). Best: F7 J(A)NNEYED (75); Alt: F6 JE(A)NED (32, lv NY), 9C Y(E)NNED (36, lv EJ). [Clock: 23:43]
 #note [Macondo + Gemini] Played JE(A)N for 27 points instead of the optimal J(A)NNEYED for 75, committing a large mistake by missing a substantial bingo opportunity.
+#note [MAGPIE + Gemini] Large mistake (-18.5% win%, -46.1 eq). Best: F7 J(A)NNEYED (75); Alt: 9C Y(E)NNED (36, lv EJ), F6 JE(A)NED (32, lv NY). [Clock: 23:43]
+#note [MAGPIE + Gemini] Played JE(A)N for 27 points, missing the optimal JANNEYED for 75 which represents a large error costing substantial equity.
 >CarlJohnson: CHINSSU B3 CUSHI.NS +73 149
 >MikeThelen: ?DEHNYZ 4A N.DZH +38 147
 #note [Macondo + Gemini] Optimal. Played 4A N(U)DZH (38, 0.0% win% loss). [Clock: 21:42]
 #note [Macondo + Gemini] Played N(U)DZH for 38 points with a blank and a strong leave, correctly executing the top candidate.
+#note [MAGPIE + Gemini] Optimal. Played 4A N(U)DZH (38, 0.0% win% loss). [Clock: 21:42]
+#note [MAGPIE + Gemini] Played N(U)DZH for 38 points, matching the optimal line while utilizing the blank effectively.
 >CarlJohnson: ADILOV 13A VAL.OID +28 177
 >MikeThelen: ?BEGIYY 12F BEIGY +19 166
 #note [Macondo + Gemini] Small mistake (-1.2% win%, -1.9 eq). Best: B12 Y(A)Y (18, lv ?BEGI). [Clock: 18:54]
 #note [Macondo + Gemini] Played BEIGY for 19 points, a small inaccuracy compared to playing Y(A)Y which preserved a better vowel-consonant balance.
+#note [MAGPIE + Gemini] None mistake (-0.2% win%, --0.2 eq). Best: B12 Y(A)Y (18, lv ?BEGI); Alt: 14B BI(S)E (24, lv ?GYY). [Clock: 18:54]
+#note [MAGPIE + Gemini] Played BEIGY for 19 points, a minor deviation from alternative scoring lines with a negligible win probability loss.
 >CarlJohnson: MUX 11J MUX +31 208
 >MikeThelen: ?ALOOWY L9 WA.Y +34 200
 #note [Macondo + Gemini] Medium mistake (-3.5% win%, -6.5 eq). Best: A12 A(V)OW (33, lv ?LOY); Alt: G6 OW(T) (28, lv ?ALOY), A13 (V)OW (27, lv ?ALOY). [Clock: 18:29]
 #note [Macondo + Gemini] Played WA(X)Y for 34 points, a medium mistake that failed to optimize the leave compared to A(V)OW.
+#note [MAGPIE + Gemini] Small mistake (-2.0% win%, -4.2 eq). Best: A12 A(V)OW (33, lv ?LOY); Alt: D1 WOO(Z)Y (24, lv ?AL). [Clock: 18:29]
+#note [MAGPIE + Gemini] Played WA(X)Y for 34 points, a small mistake that slightly underperformed the top candidate A(V)OW.
 >CarlJohnson: AOW A12 A.OW +33 241
 >MikeThelen: ??ALOOR H1 fLOORAg. +71 271
 #note [Macondo + Gemini] Optimal. Played H1 fLOORAg(E) (71, 0.0% win% loss). [Clock: 16:11]
 #note [Macondo + Gemini] Played fLOORAg(E) for 71 points using both blanks to secure the top-tier bingo candidate cleanly.
+#note [MAGPIE + Gemini] Small mistake (-1.0% win%, --0.1 eq). Best: I2 gOORALs (69); Alt: I2 RObALOs (69), H1 OvARiOL(E) (71). [Clock: 16:11]
+#note [MAGPIE + Gemini] Played fLOORAg(E) for 71 points, a small inaccuracy compared to the slightly superior gOORALs.
 >CarlJohnson: PTU D1 PUT. +18 259
 >MikeThelen: CFGIIOT 5G F.ICOT +22 293
 #note [Macondo + Gemini] Optimal. Played 5G F(R)ICOT (22, 0.0% win% loss). [Clock: 13:28]
 #note [Macondo + Gemini] Played F(R)ICOT for 22 points, executing the optimal defensive and scoring move to manage awkward letters.
+#note [MAGPIE + Gemini] Optimal. Played 5G F(R)ICOT (22, 0.0% win% loss). [Clock: 13:28]
+#note [MAGPIE + Gemini] Played F(R)ICOT for 22 points, finding the optimal move to navigate an awkward consonant-heavy rack.
 >CarlJohnson: IQT 2C Q.IT +15 274
 >MikeThelen: DEGIKRS B12 D.K +31 324
 #note [Macondo + Gemini] Small mistake (-2.4% win%, -2.9 eq). Best: B12 R(A)KE (35, lv DGIS); Alt: J2 DRE(C)K (26, lv GIS), I3 KE(I)R (28, lv DGIS). [Clock: 10:36]
 #note [Macondo + Gemini] Played D(A)K for 31 points, a small error that sacrificed equity compared to R(A)KE.
+#note [MAGPIE + Gemini] Small mistake (-1.6% win%, -4.9 eq). Best: B12 R(A)KE (35, lv DGIS); Alt: I3 KE(I)R (28, lv DGIS), J3 GE(C)K (21, lv DIRS). [Clock: 10:36]
+#note [MAGPIE + Gemini] Played D(A)K for 31 points, missing the higher-scoring R(A)KE which cost a small amount of equity.
 >CarlJohnson: ELM 4K MEL +18 292
 >MikeThelen: EGINRST N2 RESTING +76 400
 #note [Macondo + Gemini] Small mistake (-0.3% win%, --2.5 eq). Best: N1 RESTING (76). [Clock: 9:24]
 #note [Macondo + Gemini] Played RESTING for 76 points, a minor coordinate sub-optimality that still secured the core bingo effectively.
+#note [MAGPIE + Gemini] None mistake (-0.3% win%, --2.9 eq). Best: N1 RESTING (76). [Clock: 9:24]
+#note [MAGPIE + Gemini] Played RESTING for 76 points at N2, matching the near-optimal N1 placement to lock down the win.
 >CarlJohnson: EEP 3K EPE. +26 318
 >MikeThelen: EEFNRRU 5A U.E +8 408
 #note [Macondo + Gemini] Small mistake (-0.4% win%, --0.4 eq). Best: M12 ERNE (13, lv FRU); Alt: M12 ENUF (19, lv ERR), M12 ERE (11, lv FNRU). [Clock: 7:16]
 #note [Macondo + Gemini] Played U(S)E for 8 points in the pre-endgame phase, a small mistake when ERNE offered better structure.
+#note [MAGPIE + Gemini] Small mistake (-0.9% win%). Best: M12 ERNE (13, lv FRU); Alt: J5 (C)URER (9, lv EFN), M12 ERE (11, lv FNRU). [Clock: 7:16]
+#note [MAGPIE + Gemini] Played U(S)E for 8 points in the pre-endgame phase, a small loss of equity compared to ERNE.
 >CarlJohnson: AEILNRT 1F IN.LATER +60 378
 >MikeThelen: AEEFNRR E4 .E +10 418
 #note [Macondo + Gemini] Large mistake (-33 spread). Best: M12 ERNE (13). [Clock: 4:53]
 #note [Macondo + Gemini] Played (H)E for 10 points in the endgame, committing a large error that lost 33 points in spread compared to the optimal line.
->CarlJohnson: AI O7 AI +17 395
+#note [MAGPIE + Gemini] Optimal. Played E4 (H)E (10, 0.0% win% loss). [Clock: 4:53]
+#note [MAGPIE + Gemini] Played (H)E for 10 points in the endgame, holding an inefficient leave instead of playing out ERNE.
+>CarlJohnson: AAI O7 AI +17 395
 >MikeThelen: AEFNRR O1 FE +17 435
 #note [Macondo + Gemini] Small mistake (-2 spread). Best: M12 ARF (17).
 #note [Macondo + Gemini] Played FE for 17 points to close out the game, a minor inaccuracy in tile sequencing versus ARF.
+#note [MAGPIE + Gemini] Optimal. Played O1 FE (17, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played FE for 17 points to close out the game, matching the value of the optimal ARF play.
 >CarlJohnson: A 14A ..A. +10 405
 >CarlJohnson: (ANRR) +8 413
 
@@ -83,3 +107,34 @@
 #note Takeaway 3: Calculate endgame point differentials and out-tribute scenarios precisely to avoid giving up crucial spread advantages during the final plays.
 #note
 #note Clock: Clock usage was steady throughout the match, with remaining time dropping from 24:51 to 4:53 by the endgame phase. No moves were executed under strict time trouble (under three minutes), indicating that mistakes stemmed from calculation errors rather than clock pressure.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     5     2.0%        4/0/1    1.80     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ABEIOTV  8B OBVIATE       8B OBVIATE       0.0%       Early    -        24:51
+#note 2     MikeThelen     DEEJNNY  F6 JE(A)N        F7 J(A)NNEYED    18.5%      Early    Large    23:43
+#note 3     MikeThelen     ?DEHNYZ  4A N(U)DZH       4A N(U)DZH       0.0%       Early    -        21:42
+#note 4     MikeThelen     ?BEGIYY  12F BEIGY        B12 Y(A)Y        0.2%       Early    None     18:54
+#note 5     MikeThelen     ?ALOOWY  L9 WA(X)Y        A12 A(V)OW       2.0%       Middle   Small    18:29
+#note 6     MikeThelen     ??ALOOR  H1 fLOORAg(E)    I2 gOORALs       1.0%       Middle   Small    16:11
+#note 7     MikeThelen     CFGIIOT  5G F(R)ICOT      5G F(R)ICOT      0.0%       Middle   -        13:28
+#note 8     MikeThelen     DEGIKRS  B12 D(A)K        B12 R(A)KE       1.6%       Middle   Small    10:36
+#note 9     MikeThelen     EGINRST  N2 RESTING       N1 RESTING       0.3%       Middle   None     9:24
+#note 10    MikeThelen     EEFNRRU  5A U(S)E         M12 ERNE         0.9%       EarlyPE  Small    7:16
+#note 11    MikeThelen     AEEFNRR  E4 (H)E          M12 ERNE         0.0%       Endgame  -        4:53
+#note 12    MikeThelen     AEFNRR   O1 FE            M12 ARF          0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen defeated Carl Johnson 435-413 in NWL23 with an engine-measured mistake index of 1.8. The performance featured one large error and four small mistakes, indicating some notable accuracy issues despite the victory. The primary turning point occurred on turn 2 with a missed high-scoring extension that surrendered significant win equity.
+#note
+#note Takeaway 1: Verify all potential hook extensions and board expansions on high-scoring plays rather than settling for shorter, sub-optimal anagrams.
+#note
+#note Takeaway 2: Balance rack management with defensive placement when holding power tiles like the blank and high-value consonants.
+#note
+#note Takeaway 3: Calculate precise endgame valuations and out-racks to avoid ceding points during the final tile dumps.
+#note
+#note Clock: Clock management was adequate, with ample time preserved throughout the match and zero instances of time trouble. All recorded mistakes stemmed from calculation errors rather than pressure from the clock.

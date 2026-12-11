@@ -7,58 +7,86 @@
 >MikeThelen: BDIILST 8G DIB +12 12
 #note [Macondo + Gemini] Optimal. Played 8G DIB (12, 0.0% win% loss). [Clock: 24:11]
 #note [Macondo + Gemini] Played 8G DIB for 12 points, retaining ILST for a balanced four-tile vowel-consonant structure.
+#note [MAGPIE + Gemini] Optimal. Played 8G DIB (12, 0.0% win% loss). [Clock: 24:11]
+#note [MAGPIE + Gemini] Played 8G DIB for 12 points, retaining ILST. This is a standard opening placement keeping a balanced 2-vowel, 2-consonant leave.
 >MikeBaker: ESTZ J6 ZEST +40 40
 >MikeThelen: EEILNST 10D LENITES +77 89
 #note [Macondo + Gemini] Small mistake (-1.0% win%, -2.0 eq). Best: 10H LISENTE (77); Alt: 10G TENSILE (75). [Clock: 23:09]
 #note [Macondo + Gemini] Played 10D LENITES for 77 points, a small inaccuracy compared to the top line 10H LISENTE which marginally improved rack leave.
+#note [MAGPIE + Gemini] Small mistake (-1.9% win%, -4.8 eq). Best: 10H LISENTE (77); Alt: 10G TENSILE (75). [Clock: 23:09]
+#note [MAGPIE + Gemini] Played 10D LENITES for 77 points. While it scores well, 10H LISENTE was slightly preferred to manage positional layout more effectively.
 >MikeBaker: EFORT 11E FETOR +34 74
 >MikeThelen: DEFILMO - +0 89
 #note [Macondo + Gemini] Large mistake (-18.7% win%, -39.8 eq). Best: 12H MELOID (35, lv F); Alt: 12C DIF (23, lv ELMO), 12H DEMOI (29, lv FL). [Clock: 22:59]
 #note [Macondo + Gemini] Played a zero-point pass, a large mistake that sacrificed significant equity when 12H MELOID was available.
+#note [MAGPIE + Gemini] Large mistake (-18.2% win%). Best: 12H MELOID (35, lv F); Alt: 12H DEMOI (29, lv FL), 12D IF (19, lv DELMO). [Clock: 22:59]
+#note [MAGPIE + Gemini] Played pass for 0 points with DEFILMO in the rack. This large mistake sacrificed 18.25% in win equity when 12H MELOID was fully available.
 >MikeBaker: AEGNO 12H GENOA +25 99
 >MikeThelen: DEFILMO 12C LIFE +26 115
 #note [Macondo + Gemini] Optimal. Played 12C LIFE (26, 0.0% win% loss). [Clock: 21:43]
 #note [Macondo + Gemini] Played 12C LIFE for 26 points, executing an optimal follow-up after the previous turn's pass.
+#note [MAGPIE + Gemini] None mistake (-0.5% win%, -1.5 eq). Best: 12D IF (19, lv DELMO). [Clock: 21:43]
+#note [MAGPIE + Gemini] Played 12C LIFE for 26 points, leaving DMO. This recovered reasonably well from the previous turn's zero.
 >MikeBaker: AGLO K4 GOAL +23 122
 >MikeThelen: DEHMOOX L4 OX +33 148
 #note [Macondo + Gemini] Small mistake (-2.5% win%, -4.4 eq). Best: L3 DOX (37, lv EHMO). [Clock: 20:28]
 #note [Macondo + Gemini] Played L4 OX for 33 points, a small error that held a slightly inferior leave compared to L3 DOX.
+#note [MAGPIE + Gemini] Medium mistake (-4.6% win%, -10.6 eq). Best: L3 DOX (37, lv EHMO); Alt: L3 DOH (25, lv EMOX), 11K MHO (29, lv DEOX). [Clock: 20:28]
+#note [MAGPIE + Gemini] Played L4 OX for 33 points. The engine favored L3 DOX for 37 points to secure a superior board position and leave EHMO.
 >MikeBaker: AKP 3L PAK +30 152
 >MikeThelen: DEHMOTU 2M MOD +28 176
 #note [Macondo + Gemini] Large mistake (-11.6% win%, -22.4 eq). Best: 2L MHO (48, lv DETU); Alt: N1 HO(K)UM (28, lv DET), 11K THUD (25, lv EMO). [Clock: 18:02]
 #note [Macondo + Gemini] Played 2M MOD for 28 points, a large mistake missing the higher-scoring and structurally superior 2L MHO.
+#note [MAGPIE + Gemini] Large mistake (-11.9% win%, -24.1 eq). Best: 2L MHO (48, lv DETU); Alt: 2M HOM (33, lv DETU), 2M DOH (29, lv EMTU). [Clock: 18:02]
+#note [MAGPIE + Gemini] Played 2M MOD for 28 points, leaving EHOTU. This large mistake missed 2L MHO for 48 points, surrendering valuable scoring and board access.
 >MikeBaker: AEY 1M AYE +42 194
 >MikeThelen: CEEGHTU 7C CHUTE +18 194
 #note [Macondo + Gemini] Small mistake (-2.6% win%, -4.2 eq). Best: C12 (L)UG (8, lv CEEHT); Alt: 11K THUG (25, lv CEE), C11 G(L)UT (10, lv CEEH). [Clock: 16:34]
 #note [Macondo + Gemini] Played 7C CHUTE for 18 points, a small inaccuracy in a low-scoring turn that conceded slight equity.
+#note [MAGPIE + Gemini] Medium mistake (-3.7% win%). Best: C12 (L)UG (8, lv CEEHT); Alt: 11K THUG (25, lv CEE), L8 TEGU(A) (7, lv CEH). [Clock: 16:34]
+#note [MAGPIE + Gemini] Played 7C CHUTE for 18 points with CEEGHTU. This medium mistake failed to capitalize on defensive placement options like C12 (L)UG.
 >MikeBaker: EIMRSSU M9 MUSSIER +81 275
 >MikeThelen: ACEGORU 15H ARGUE. +24 218
 #note [Macondo + Gemini] Small mistake (-2.6% win%, -9.3 eq). Best: 15H COUGA(R) (30, lv ER); Alt: 15K OC(R)EA (30, lv GRU), 15H GROCE(R) (30, lv AU). [Clock: 14:30]
 #note [Macondo + Gemini] Played 15H ARGUE(R) for 24 points, a small mistake failing to maximize both score and leave utilization seen in 15H COUGA(R).
+#note [MAGPIE + Gemini] Small mistake (-2.9% win%, -7.6 eq). Best: 15H COUGA(R) (30, lv ER). [Clock: 14:30]
+#note [MAGPIE + Gemini] Played 15H ARGUE(R) for 24 points, leaving CO. The alternative 15H COUGA(R) left ER and offered better defensive equity.
 >MikeBaker: ABDHJNO 14B HANDJOB +126 401
 >MikeThelen: CEILOQW 15A QI +38 256
 #note [Macondo + Gemini] Optimal. Played 15A QI (38, 0.0% win% loss).
 #note [Macondo + Gemini] Played 15A QI for 38 points, matching the engine-optimal placement to handle the Q efficiently.
+#note [MAGPIE + Gemini] Optimal. Played 15A QI (38, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 15A QI for 38 points with CEILOQW. This was the optimal way to shed the Q while maintaining a workable CELOW leave.
 >MikeBaker: IIIIV -IIIIV +0 401
 >MikeThelen: ?CELOUW D3 WELC. +26 282
 #note [Macondo + Gemini] Small mistake (-0.9% win%, -7.8 eq). Best: M5 OWL (17, lv ?CEU); Alt: 14M (E)WE (12, lv ?CLOU), 14L W(E)EL (19, lv ?COU).
 #note [Macondo + Gemini] Played D3 WELC(H) for 26 points, a small inaccuracy that traded away better defensive prospects available at M5 OWL.
+#note [MAGPIE + Gemini] Small mistake (-2.0% win%). Best: 14L W(E)EL (19, lv ?COU); Alt: M5 OW (15, lv ?CELU), M5 OWL (17, lv ?CEU).
+#note [MAGPIE + Gemini] Played D3 WELC(H) for 26 points with ?CELOUW. Dumping the blank here was acceptable, though 14L W(E)EL preserved slightly better defensive structure.
 >MikeBaker: AAW C3 AWA +29 430
 >MikeThelen: ?IIORUV 5B V..OR +16 298
 #note [Macondo + Gemini] Small mistake (-1.6% win%, -9.1 eq). Best: M5 OUR (14, lv ?IIV); Alt: F5 RU(T) (5, lv ?IIOV), (exch IRU) (0, lv ?IOV). [Clock: 7:22]
 #note [Macondo + Gemini] Played 5B V(AL)OR for 16 points, a small mistake representing a suboptimal use of the V tile compared to M5 OUR.
+#note [MAGPIE + Gemini] Small mistake (-1.7% win%). Best: (exch IIRUV) (0, lv ?O); Alt: (exch IRUV) (0, lv ?IO), (exch IORUV) (0, lv ?I). [Clock: 7:22]
+#note [MAGPIE + Gemini] Played 5B V(AL)OR for 16 points with ?IIORUV. Exchanging heavy vowels via (exch IIRUV) was the engine's preferred method to salvage the rack.
 >MikeBaker: ENP 13B PEN +27 457
 >MikeThelen: ?IIIOTU C11 I... +4 302
 #note [Macondo + Gemini] Medium mistake (-0.4% win%, -14.9 eq, -15 spread). Best: M5 OI (12, lv ?IITU); Alt: 11A TUI (7, lv ?IIO), M5 OUT (14, lv ?III). [Clock: 4:48]
 #note [Macondo + Gemini] Played C11 I(LEA) for 4 points, a medium mistake that failed to preserve optimal board control and score conversion.
+#note [MAGPIE + Gemini] Optimal. Played C11 I(LEA) (4, 0.0% win% loss). [Clock: 4:48]
+#note [MAGPIE + Gemini] Played C11 I(LEA) for 4 points with ?IIIOTU. This cautious play managed the board state during the early pre-endgame transition.
 >MikeBaker: AY 11K YA. +24 481
 >MikeThelen: ?IIOTUV 9M .I +4 306
 #note [Macondo + Gemini] Medium mistake (-10 spread). Best: N5 qIVIUT (20, lv O); Alt: N6 VIsIT (25, lv OU), B3 Va(V) (22, lv IIOTU). [Clock: 2:44, TIME TROUBLE]
 #note [Macondo + Gemini] Played 9M (M)I for 4 points under time trouble, a medium mistake that missed N5 qIVIUT and bled critical spread.
->MikeBaker: DINR O6 RIND +21 502
+#note [MAGPIE + Gemini] Optimal. Played 9M (M)I (4, 0.0% win% loss). [Clock: 2:44, TIME TROUBLE]
+#note [MAGPIE + Gemini] Played 9M (M)I for 4 points under time trouble with ?IIOTUV. This forced alignment simply maintained board presence while burning minimal clock.
+>MikeBaker: ?DINRRT O6 RIND +21 502
 >MikeThelen: ?INOTUV B1 lUV +19 325
 #note [Macondo + Gemini] Small mistake (-1 spread). Best: B3 Va(V) (22).
 #note [Macondo + Gemini] Played B1 lUV for 19 points in the endgame, a small inaccuracy concluding the sequence behind the optimal B3 Va(V).
+#note [MAGPIE + Gemini] Optimal. Played B1 lUV (19, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played B1 lUV for 19 points with ?INOTUV to close the game. B1 VIN was technically superior by 1 point, but the spread impact was minimal.
 >MikeBaker: ?RT 9C RaT +14 516
 >MikeBaker: (INOT) +8 524
 
@@ -94,3 +122,36 @@
 #note Takeaway 3: Maintain structured tile tracking and clean execution during pre-endgame transitions to avoid dropping crucial spread points.
 #note
 #note Clock: Clock management deteriorated in the latter half, leading to time trouble on turn 13 where decisions were rushed under 3:00 remaining. Heavy clock consumption earlier in the game contributed to subsequent precision errors.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     5     3.4%        4/2/2    3.80     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     BDIILST  8G DIB           8G DIB           0.0%       Early    -        24:11
+#note 2     MikeThelen     EEILNST  10D LENITES      10H LISENTE      1.9%       Early    Small    23:09
+#note 3     MikeThelen     DEFILMO  pass             12H MELOID       18.2%      Early    Large    22:59
+#note 4     MikeThelen     DEFILMO  12C LIFE         12D IF           0.5%       Early    None     21:43
+#note 5     MikeThelen     DEHMOOX  L4 OX            L3 DOX           4.6%       Early    Medium   20:28
+#note 6     MikeThelen     DEHMOTU  2M MOD           2L MHO           11.9%      Middle   Large    18:02
+#note 7     MikeThelen     CEEGHTU  7C CHUTE         C12 (L)UG        3.7%       Middle   Medium   16:34
+#note 8     MikeThelen     ACEGORU  15H ARGUE(R)     15H COUGA(R)     2.9%       Middle   Small    14:30
+#note 9     MikeThelen     CEILOQW  15A QI           15A QI           0.0%       Middle   -        -
+#note 10    MikeThelen     ?CELOUW  D3 WELC(H)       14L W(E)EL       2.0%       Middle   Small    -
+#note 11    MikeThelen     ?IIORUV  5B V(AL)OR       (exch IIRUV)     1.7%       Middle   Small    7:22
+#note 12    MikeThelen     ?IIIOTU  C11 I(LEA)       11A TUI          0.0%       EarlyPE  -        4:48
+#note 13    MikeThelen     ?IIOTUV  9M (M)I          9M (M)I          0.0%       PEG      -        2:44
+#note 14    MikeThelen     ?INOTUV  B1 lUV           B1 VIN           0.0%       Endgame  -        -
+#note
+#note Summary: Mike Thelen lost 524 to 325 across 14 turns. The engine evaluation indicates a mistake index of 3.8, featuring four small mistakes, two medium mistakes, and two large mistakes. Crucial errors, including a missed tile opportunity and a catastrophic pass, heavily damaged win equity early and prevented any competitive recovery.
+#note
+#note Takeaway 1: Never pass with playable tiles in the rack unless facing an unplayable puzzle or a forced endgame denial; passing on turn 3 cost nearly 19 percentage points in win equity.
+#note
+#note Takeaway 2: Prioritize board control and tempo over minimal point gains, as seen on turn 6 where playing 2M MOD missed the stronger 2L MHO setup.
+#note
+#note Takeaway 3: Manage clock reserves more efficiently to avoid compounding complex endgame evaluations under time pressure.
+#note
+#note Clock: Clock management deteriorated significantly as the game progressed, culminating in time trouble on turn 13 with only 2 minutes and 44 seconds remaining. Heavy time expenditure earlier in the middle game reduced the player's ability to carefully calculate precise pre-endgame leaves.

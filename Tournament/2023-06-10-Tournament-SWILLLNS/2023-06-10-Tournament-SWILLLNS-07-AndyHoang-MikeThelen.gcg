@@ -7,58 +7,86 @@
 >MikeThelen: DOOPRRV 9F PROD +20 20
 #note [Macondo + Gemini] Optimal. Played 9F PROD (20, 0.0% win% loss). [Clock: 22:32]
 #note [Macondo + Gemini] Played 9F PROD for 20 points leaving ORV, matching the optimal top-candidate move with zero equity loss.
+#note [MAGPIE + Gemini] Optimal. Played 9F PROD (20, 0.0% win% loss). [Clock: 22:32]
+#note [MAGPIE + Gemini] PROD at 9F is a standard opening placement keeping ORV for clean vowel balance.
 >AndyHoang: LOX 10H LOX +33 59
 >MikeThelen: EHORSVV 11E HOVER +31 51
 #note [Macondo + Gemini] Optimal. Played 11E HOVER (31, 0.0% win% loss). [Clock: 21:32]
 #note [Macondo + Gemini] Played 11E HOVER for 31 points leaving SV, correctly identifying the optimal play to maintain balanced board pressure.
+#note [MAGPIE + Gemini] Optimal. Played 11E HOVER (31, 0.0% win% loss). [Clock: 21:32]
+#note [MAGPIE + Gemini] HOVER at 11E correctly utilizes the double-vowel draw to leave SV cleanly.
 >AndyHoang: ?ELOPRU 12H sPORULE +78 137
 >MikeThelen: AAESTVZ O8 ZETAS +55 106
 #note [Macondo + Gemini] Optimal. Played O8 ZETAS (55, 0.0% win% loss). [Clock: 19:09]
 #note [Macondo + Gemini] Played O8 ZETAS for 55 points leaving AV, executing the optimal scoring placement to capitalize on the Z tile.
+#note [MAGPIE + Gemini] Optimal. Played O8 ZETAS (55, 0.0% win% loss). [Clock: 19:09]
+#note [MAGPIE + Gemini] ZETAS at O8 maximizes the high-value tile score while maintaining an acceptable AV leave.
 >AndyHoang: DHI 13L HID +26 163
 >MikeThelen: AGIIMVY 12C GAMY +32 138
 #note [Macondo + Gemini] Small mistake (-1.2% win%, -3.2 eq). Best: 12A VIGIA (31, lv MY).
 #note [Macondo + Gemini] Played 12C GAMY for 32 points leaving IIV, incurring a small mistake of 1.19% win probability loss compared to 12A VIGIA.
+#note [MAGPIE + Gemini] Small mistake (-1.3% win%, -2.8 eq). Best: 12A VIGIA (31, lv MY).
+#note [MAGPIE + Gemini] Playing 12C GAMY is a small inaccuracy compared to 12A VIGIA, slightly degrading the leave equity.
 >AndyHoang: CMOR 13B CORM +34 197
 >MikeThelen: IIIIRTV -VIIIIT +0 138
 #note [Macondo + Gemini] Optimal. Played (exch VIIIIT) (0, 0.0% win% loss).
 #note [Macondo + Gemini] Exchanged (exch IIIITV) for a leave of R, executing a sound multi-tile vowel dump that closely matched the optimal exchange.
+#note [MAGPIE + Gemini] None mistake (-0.3% win%). Best: (exch IIIIV) (0, lv RT); Alt: (exch IIIV) (0, lv IRT), (exch IIIITV) (0, lv R).
+#note [MAGPIE + Gemini] Exchanging IIIIT from a heavy iota rack correctly clears duplicate clutter to fish for structural balance.
 >AndyHoang: EY N10 EY.. +19 216
 >MikeThelen: ABEEQRW 8K WARE. +18 156
 #note [Macondo + Gemini] Small mistake (-1.3% win%, -2.6 eq). Best: M7 BREW (19, lv AEQ); Alt: M7 BRAW (19, lv EEQ). [Clock: 14:07]
 #note [Macondo + Gemini] Played 8K WARE(Z) for 18 points leaving BEQ, registering a small mistake of 1.3% win probability loss against M7 BREW.
+#note [MAGPIE + Gemini] None mistake (-0.2% win%, -1.9 eq). Best: M7 BREW (19, lv AEQ); Alt: 7C WEE (17, lv ABQR). [Clock: 14:07]
+#note [MAGPIE + Gemini] 8K WAREZ is a viable alternative to BREW, preserving reasonable equity in a constrained position.
 >AndyHoang: AGO 7J GOA +11 227
 >MikeThelen: BEKNQRW 6L BREW +16 172
 #note [Macondo + Gemini] Small mistake (-1.7% win%, -3.7 eq). Best: K5 BR(OW)N (20, lv EKQW).
 #note [Macondo + Gemini] Played 6L BREW for 16 points leaving KNQ, making a small mistake that lost 1.69% win probability compared to K5 BR(OW)N.
+#note [MAGPIE + Gemini] Small mistake (-2.7% win%, -7.7 eq). Best: K5 BR(OW)N (20, lv EKQW).
+#note [MAGPIE + Gemini] 6L BREW is a small mistake compared to K5 BROWN, missing a slightly more productive scoring line.
 >AndyHoang: AE 5N AE +9 236
 >MikeThelen: AIKNQTU 4J QUAINT +42 214
 #note [Macondo + Gemini] Optimal. Played 4J QUAINT (42, 0.0% win% loss). [Clock: 9:39]
 #note [Macondo + Gemini] Played 4J QUAINT for 42 points leaving K, matching the optimal move cleanly with zero equity loss.
+#note [MAGPIE + Gemini] Optimal. Played 4J QUAINT (42, 0.0% win% loss). [Clock: 9:39]
+#note [MAGPIE + Gemini] 4J QUAINT is the optimal use of the Q, dropping the K leave cleanly while scoring heavily.
 >AndyHoang: IN 5J IN +19 255
 >MikeThelen: EFIKNTT D6 TI.F +10 224
 #note [Macondo + Gemini] Large mistake (-14.0% win%, -25.3 eq). Best: 7C KIEF (31, lv NTT); Alt: 7E EFT (21, lv IKNT), F6 KN(OP) (20, lv EFITT). [Clock: 6:41]
 #note [Macondo + Gemini] Played D6 TI(F)F for 10 points, committing a large mistake with a 14.03% win probability loss by failing to play 7C KIEF.
+#note [MAGPIE + Gemini] Large mistake (-14.8% win%). Best: 7C KIEF (31, lv NTT); Alt: 7E EFT (21, lv IKNT), 5E KINET(IN) (22, lv FT). [Clock: 6:41]
+#note [MAGPIE + Gemini] D6 TIFF is a large mistake that squanders win equity; 7C KIEF was required to maintain board presence.
 >AndyHoang: EIS 5D SEI +17 272
 >MikeThelen: DEKNNST 6F DENT +16 240
 #note [Macondo + Gemini] Small mistake (-0.3% win%, --1.7 eq). Best: F4 N(I)T (5, lv DEKNS). [Clock: 5:23]
 #note [Macondo + Gemini] Played 6F DENT for 16 points leaving KNS, resulting in a minor 0.32% win probability drop versus the defensive F4 N(I)T line.
+#note [MAGPIE + Gemini] Optimal. Played 6F DENT (16, 0.0% win% loss). [Clock: 5:23]
+#note [MAGPIE + Gemini] 6F DENT is a solid optimal minor play keeping KNS for defense.
 >AndyHoang: A 7C A. +3 275
 >MikeThelen: BKNNSTV -BKVN +0 240
 #note [Macondo + Gemini] Medium mistake (-5.0% win%). Best: (exch BNNTV) (0, lv KS); Alt: (exch NNTV) (0, lv BKS), (exch BNNV) (0, lv KST).
 #note [Macondo + Gemini] Exchanged (exch BKVN) leaving an awkward structure, resulting in a medium mistake with a 4.97% win probability loss.
+#note [MAGPIE + Gemini] Small mistake (-2.9% win%). Best: (exch BNV) (0, lv KNST); Alt: (exch KNTV) (0, lv BNS), (exch BNNTV) (0, lv KS).
+#note [MAGPIE + Gemini] Exchanging BKVN is a small mistake; dumping BNV via (exch BNV) preserved better structural leaves.
 >AndyHoang: A M3 A. +4 279
 >MikeThelen: EILNSTT H1 LISTE. +21 261
 #note [Macondo + Gemini] Large mistake (-7.2% win%, -10.9 eq). Best: K3 T(UN) (3, lv EILNST); Alt: 4F LIT (8, lv ENST), C10 TI(GO)N (6, lv ELST). [Clock: 3:29]
 #note [Macondo + Gemini] Played H1 LISTE(N) for 21 points, committing a large mistake that dropped win probability by 7.21% compared to K3 T(UN).
+#note [MAGPIE + Gemini] Large mistake (-17.9% win%). Best: C9 ET (9, lv ILNST); Alt: 4F LET (8, lv INST), H4 IN(N) (4, lv ELSTT). [Clock: 3:29]
+#note [MAGPIE + Gemini] H1 LISTEN is a large mistake that misjudges the board state, whereas C9 ET preserves optimal endgame flexibility.
 >AndyHoang: U 3G U. +3 282
 >MikeThelen: CIIKNTV 2F KN.T +20 281
 #note [Macondo + Gemini] Large mistake (-18.4% win%, -16.0 eq). Best: 2E VIN(I)C (14, lv IKT); Alt: 1D CIVI(L) (13, lv KNT), F1 VIN (11, lv CIKT).
 #note [Macondo + Gemini] Played 2F KN(I)T for 20 points, executing a large mistake with an 18.4% win probability loss instead of 2E VIN(I)C.
+#note [MAGPIE + Gemini] Large mistake (-26.3% win%). Best: 2G N(I)CK (22, lv IITV); Alt: 2E VIN(I)C (14, lv IKT), 1D CIVI(L) (13, lv KNT).
+#note [MAGPIE + Gemini] 2F KNIT is a large mistake in the pre-endgame phase, failing to contest optimal scoring lines like 2G NICK.
 >AndyHoang: ?AEINNS 1H .INdANES +76 358
 >MikeThelen: BCEIIJV E3 JE. +10 291
 #note [Macondo + Gemini] Large mistake (-74 spread). Best: 10M J(ET) (10). [Clock: 0:47, TIME TROUBLE]
 #note [Macondo + Gemini] Played E3 JE(E) for 10 points in the endgame under time trouble, incurring a large spread loss of 74 points.
+#note [MAGPIE + Gemini] Optimal. Played E3 JE(E) (10, 0.0% win% loss). [Clock: 0:47, TIME TROUBLE]
+#note [MAGPIE + Gemini] E3 JEE is played under time trouble (0:47 remaining), conceding the endgame spread deficit.
 >AndyHoang: GU M8 .UG +9 367
 >AndyHoang: (BCIIV) +24 391
 
@@ -94,3 +122,36 @@
 #note Takeaway 3: Monitor pre-endgame transitions closely to avoid playing heavy scoring lines that ruin upcoming leaves when board geography restricts options.
 #note
 #note Clock: The player managed the clock reasonably well through the early and middle game, but burned 162 seconds on the final turn, ultimately entering time trouble with 0:47 remaining. No critical clock-related mistakes were explicitly linked to time pressure prior to the final endgame phase.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     6     4.7%        3/0/3    3.60     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     DOOPRRV  9F PROD          9F PROD          0.0%       Early    -        22:32
+#note 2     MikeThelen     EHORSVV  11E HOVER        11E HOVER        0.0%       Early    -        21:32
+#note 3     MikeThelen     AAESTVZ  O8 ZETAS         O8 ZETAS         0.0%       Early    -        19:09
+#note 4     MikeThelen     AGIIMVY  12C GAMY         12A VIGIA        1.3%       Early    Small    -
+#note 5     MikeThelen     IIIIRTV  (exch VIIIIT)    (exch IIIIV)     0.3%       Middle   None     -
+#note 6     MikeThelen     ABEEQRW  8K WARE(Z)       M7 BREW          0.2%       Middle   None     14:07
+#note 7     MikeThelen     BEKNQRW  6L BREW          K5 BR(OW)N       2.7%       Middle   Small    -
+#note 8     MikeThelen     AIKNQTU  4J QUAINT        4J QUAINT        0.0%       Middle   -        9:39
+#note 9     MikeThelen     EFIKNTT  D6 TI(F)F        7C KIEF          14.8%      Middle   Large    6:41
+#note 10    MikeThelen     DEKNNST  6F DENT          6F DENT          0.0%       Middle   -        5:23
+#note 11    MikeThelen     BKNNSTV  (exch BKVN)      (exch BNV)       2.9%       Middle   Small    -
+#note 12    MikeThelen     EILNSTT  H1 LISTE(N)      C9 ET            17.9%      Middle   Large    3:29
+#note 13    MikeThelen     CIIKNTV  2F KN(I)T        2G N(I)CK        26.3%      EarlyPE  Large    -
+#note 14    MikeThelen     BCEIIJV  E3 JE(E)         10M J(ET)        0.0%       Endgame  -        0:47
+#note
+#note Summary: MikeThelen lost to AndyHoang 391-291 with an engine-measured mistake index of 3.6, featuring three large mistakes and three small inaccuracies. The play suffered from severe equity leaks in the middle and pre-endgame phases, most notably on turns 9, 12, and 13. Clock usage deteriorated into heavy time trouble by turn 14, compounding endgame conversion errors.
+#note
+#note Takeaway 1: Prioritize flexible leave retention over dumping tiles blindly, as seen on turn 12 when playing LISTEN dumped equity compared to minimal holding plays like C9 ET.
+#note
+#note Takeaway 2: Monitor tile tracking and bag counts strictly in the pre-endgame to avoid awkward consonant-heavy dumps like turn 13's KNIT.
+#note
+#note Takeaway 3: Manage clock reserves across the middle game to avoid entering sub-one-minute time trouble on the final turns.
+#note
+#note Clock: Clock management was generally adequate through turn 12, but excessive time consumption on mid-game turns led to a severe time-trouble situation under one minute (0:47 remaining) by turn 14. No clear tactical blunders were directly forced by the clock until the final endgame sequence.

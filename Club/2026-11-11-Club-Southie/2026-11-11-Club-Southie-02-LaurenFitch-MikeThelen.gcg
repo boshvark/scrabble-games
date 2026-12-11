@@ -7,50 +7,74 @@
 >MikeThelen: ABCINNS C7 C.NNABIS +82 82
 #note [Macondo + Gemini] Optimal. Played C7 C(A)NNABIS (82, 0.0% win% loss).
 #note [Macondo + Gemini] Played C7 CANNABIS for 82 points, finding the optimal opening-adjacent play with an empty leave and maximizing immediate scoring.
+#note [MAGPIE + Gemini] Optimal. Played C7 C(A)NNABIS (82, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played C7 C(A)NNABIS for 82 points, instantly establishing dominance with a heavy scoring opening play that left an empty rack.
 >LaurenFitch: DEFKLN 11A FL.NKED +30 104
 >MikeThelen: BDIITUY 10F YID +31 113
 #note [Macondo + Gemini] Optimal. Played 10F YID (31, 0.0% win% loss).
 #note [Macondo + Gemini] Played 10F YID for 31 points, securing an optimal continuation while retaining a flexible BITU leave.
+#note [MAGPIE + Gemini] Optimal. Played 10F YID (31, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 10F YID for 31 points, dumping the redundant vowel/consonant mix while retaining BITU for structural flexibility.
 >LaurenFitch: Q 13B Q. +11 115
 >MikeThelen: ABEIOTU A7 BOEU. +30 143
 #note [Macondo + Gemini] Optimal. Played A7 BOEU(F) (30, 0.0% win% loss). [Clock: 19:00]
 #note [Macondo + Gemini] Played A7 BOEUF for 30 points with 19:00 remaining on the clock, executing the top-ranked line with an AIT leave.
+#note [MAGPIE + Gemini] Optimal. Played A7 BOEU(F) (30, 0.0% win% loss). [Clock: 19:00]
+#note [MAGPIE + Gemini] Played A7 BOEU(F) for 30 points, dumping off-center weight while keeping AIT to fish for letters.
 >LaurenFitch: EEGNR I3 GREEN. +9 124
 >MikeThelen: AAEIRST 12F ASTERIA +76 219
 #note [Macondo + Gemini] Optimal. Played 12F ASTERIA (76, 0.0% win% loss). [Clock: 18:00]
 #note [Macondo + Gemini] Played 12F ASTERIA for 76 points after 60 seconds of thought, executing the top bingo option cleanly.
+#note [MAGPIE + Gemini] Optimal. Played 12F ASTERIA (76, 0.0% win% loss). [Clock: 18:00]
+#note [MAGPIE + Gemini] Played 12F ASTERIA for 76 points, executing the clear top-engine bingo candidate and emptying the rack cleanly.
 >LaurenFitch: AJN 6F JAN. +27 151
 >MikeThelen: EEILTUZ J12 .EZ +32 251
 #note [Macondo + Gemini] Medium mistake (-3.6% win%, -10.6 eq). Best: 14B I(S)TLE (36, lv EUZ); Alt: 14B I(S)LET (36, lv EUZ), 14A LI(S)TEE (38, lv UZ). [Clock: 16:00]
 #note [Macondo + Gemini] Played J12 REZ for 32 points after 120 seconds, committing a medium mistake by missing 14B ISTLE for 36 points and a superior EUZ leave.
+#note [MAGPIE + Gemini] Medium mistake (-3.2% win%, -8.1 eq). Best: 14A LI(S)TEE (38, lv UZ); Alt: 14B I(S)TLE (36, lv EUZ), 14B I(S)LET (36, lv EUZ). [Clock: 16:00]
+#note [MAGPIE + Gemini] Played J12 (R)EZ for 32 points, which was a medium mistake; the engine favored 14A LI(S)TEE for 38 points to manage the UZ leave better.
 >LaurenFitch: ?ACLOOT 4E COLO.AnT +70 221
 >MikeThelen: EILOPTU K3 U.POLITE +68 319
 #note [Macondo + Gemini] Optimal. Played K3 U(n)POLITE (68, 0.0% win% loss). [Clock: 15:00]
 #note [Macondo + Gemini] Played K3 UNPOLITE for 68 points after 60 seconds, converting the optimal bingo to capitalize on the board.
+#note [MAGPIE + Gemini] Optimal. Played K3 U(n)POLITE (68, 0.0% win% loss). [Clock: 15:00]
+#note [MAGPIE + Gemini] Played K3 U(n)POLITE for 68 points, correctly executing the optimal bingo to capitalize on an open board lane.
 >LaurenFitch: MUV 6K .VUM +15 236
 >MikeThelen: OORSTWW M9 WORST +32 351
 #note [Macondo + Gemini] Optimal. Played M9 WORST (32, 0.0% win% loss). [Clock: 12:00]
 #note [Macondo + Gemini] Played M9 WORST for 32 points after spending 180 seconds, narrowly missing the optimal 7E WOW line but retaining a playable OW leave.
+#note [MAGPIE + Gemini] None mistake (-0.3% win%, -7.8 eq). Best: 7E WOW (39, lv ORST); Alt: 7E TOW (33, lv ORSW). [Clock: 12:00]
+#note [MAGPIE + Gemini] Played M9 WORST for 32 points, securing safe scoring while retaining OW over the slightly superior 7E WOW.
 >LaurenFitch: HU J9 UH +28 264
 >MikeThelen: EGIOSWX 7E GOX +51 402
 #note [Macondo + Gemini] Medium mistake (-0.1% win%, -19.8 eq, -20 spread). Best: 14A WI(S) (34, lv EGOSX); Alt: 14A GI(S) (30, lv EOSWX), 14B I(S) (26, lv EGOSWX).
 #note [Macondo + Gemini] Played 7E GOX for 51 points, registering a medium mistake that lost equity compared to defensive options like 14A WIS.
+#note [MAGPIE + Gemini] Optimal. Played 7E GOX (51, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 7E GOX for 51 points, capturing a solid intersection score with a compact leave.
 >LaurenFitch: FR I11 R.F +19 283
 >MikeThelen: AAEEISW N9 EWE +34 436
 #note [Macondo + Gemini] Large mistake (-0.1% win%, -32.4 eq, -32 spread). Best: 14A AI(S) (28, lv AEESW); Alt: 14A WI(S) (34, lv AAEES), 14B I(S) (26, lv AAEESW).
 #note [Macondo + Gemini] Played N9 EWE for 34 points, a large mistake that sacrificed equity relative to 14A AIS.
+#note [MAGPIE + Gemini] Optimal. Played N9 EWE (34, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played N9 EWE for 34 points, maintaining position and sorting the heavy vowel-heavy rack.
 >LaurenFitch: IORV 14A VI.OR +38 321
 >MikeThelen: AADHIIS O7 HID +28 464
 #note [Macondo + Gemini] Medium mistake (-8.3 eq, -8 spread). Best: O11 DASHI (34, lv AI).
 #note [Macondo + Gemini] Played O7 HID for 28 points, constituting a medium mistake that missed the optimal O11 DASHI for 34 points.
+#note [MAGPIE + Gemini] Optimal. Played O7 HID (28, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played O7 HID for 28 points as the pre-endgame phase tightened the available scoring zones.
 >LaurenFitch: ADIRT O11 TRIAD +24 345
 >MikeThelen: AAIMSTY N14 MA +19 483
 #note [Macondo + Gemini] Small mistake (-1 spread). Best: N14 YA (23).
 #note [Macondo + Gemini] Played N14 MA for 19 points in the endgame, a small mistake that slightly underperformed the optimal N14 YA continuation.
->LaurenFitch: IN 14J .IN +12 357
+#note [MAGPIE + Gemini] Optimal. Played N14 MA (19, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played N14 MA for 19 points in the endgame, foregoing the optimal YA for 23 points which cost a small margin of spread.
+>LaurenFitch: EILN 14J .IN +12 357
 >MikeThelen: AISTY D10 A.Y +28 511
 #note [Macondo + Gemini] Optimal. Played D10 A(N)Y (28, 0.0% win% loss).
 #note [Macondo + Gemini] Played D10 ANY for 28 points, executing the optimal endgame line to close out the match.
+#note [MAGPIE + Gemini] Optimal. Played D10 A(N)Y (28, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played D10 A(N)Y for 28 points, executing the precise closing move to finalize the board.
 >LaurenFitch: EL G2 EL. +4 361
 >LaurenFitch: (IST) +6 367
 
@@ -84,3 +108,34 @@
 #note Takeaway 3: Pay attention to board geometry and defense in the middle game, ensuring that plays like GOX on turn 8 do not concede optimal defensive lines.
 #note
 #note Clock: Clock management was generally steady, with the player using 60 to 180 seconds per turn and retaining 12:00 remaining by turn 7. No time-trouble flags were triggered during the recorded turns.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     10    0.3%        0/1/0    0.50     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ABCINNS  C7 C(A)NNABIS    C7 C(A)NNABIS    0.0%       Early    -        -
+#note 2     MikeThelen     BDIITUY  10F YID          10F YID          0.0%       Early    -        -
+#note 3     MikeThelen     ABEIOTU  A7 BOEU(F)       A7 BOEU(F)       0.0%       Early    -        19:00
+#note 4     MikeThelen     AAEIRST  12F ASTERIA      12F ASTERIA      0.0%       Early    -        18:00
+#note 5     MikeThelen     EEILTUZ  J12 (R)EZ        14A LI(S)TEE     3.2%       Middle   Medium   16:00
+#note 6     MikeThelen     EILOPTU  K3 U(n)POLITE    K3 U(n)POLITE    0.0%       Middle   -        15:00
+#note 7     MikeThelen     OORSTWW  M9 WORST         7E WOW           0.3%       Middle   None     12:00
+#note 8     MikeThelen     EGIOSWX  7E GOX           14A WI(S)        0.0%       Middle   -        -
+#note 9     MikeThelen     AAEEISW  N9 EWE           14A WI(S)        0.0%       Middle   -        -
+#note 10    MikeThelen     AADHIIS  O7 HID           O11 DASHI        0.0%       EarlyPE  -        -
+#note 11    MikeThelen     AAIMSTY  N14 MA           N14 YA           0.0%       Endgame  -        -
+#note 12    MikeThelen     AISTY    D10 A(N)Y        D10 A(N)Y        0.0%       Endgame  -        -
+#note
+#note Summary: Mike Thelen defeated Lauren Fitch 511 to 367 in a game featuring 10 optimal moves out of 12 turns. Engine metrics indicate an average win probability loss of 0.002925 and a mistake index of 0.5, driven by one medium error on turn 5. Overall execution maintained a high standard of board control and conversion.
+#note
+#note Takeaway 1: Prioritize candidate plays that dump awkward power tiles or strict leaves over immediate scoring when board positioning allows, as seen on turn 5 where playing LI(S)TEE was superior to REZ.
+#note
+#note Takeaway 2: Maintain strict endgame tile tracking to ensure maximum scoring conversion on terminal plays, such as evaluating YA over MA on turn 11.
+#note
+#note Takeaway 3: Manage clock reserves efficiently across the middle phase to avoid compounding pressure during critical pre-endgame transitions.
+#note
+#note Clock: Clock usage was steady through the early and middle phases with no recorded instances of time trouble below the 3:00 threshold. Time spent peaked at 180 seconds on turn 7 without inducing major errors.

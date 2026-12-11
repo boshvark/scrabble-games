@@ -6,60 +6,90 @@
 >MikeThelen: EINNNOU 8H UNION +12 12
 #note [Macondo + Gemini] Optimal. Played 8H UNION (12, 0.0% win% loss). [Clock: 24:30]
 #note [Macondo + Gemini] Played UNION for 12 points, matching the optimal opening move and maintaining an EN leave.
+#note [MAGPIE + Gemini] Optimal. Played 8H UNION (12, 0.0% win% loss). [Clock: 24:30]
+#note [MAGPIE + Gemini] Played 8H UNION for 12 points, establishing a standard opening leave of EN without penalty.
 >LaraineChapman: DMRUV J4 DUMV.R +18 18
 >MikeThelen: AEEEENX 4J .EX +22 34
 #note [Macondo + Gemini] Medium mistake (-3.5% win%, -8.1 eq). Best: 9I E(R)NE (12, lv AEEX); Alt: L7 A(N)NEXE (26, lv EE), 4J (D)EE (8, lv AEENX). [Clock: 21:56]
 #note [Macondo + Gemini] Played (D)EX for 22 points, missing a better exchange or positioning option and costing 3.48% win probability.
+#note [MAGPIE + Gemini] Medium mistake (-3.7% win%). Best: L7 A(N)NEXE (26, lv EE); Alt: 9I E(R)E (9, lv AEENX), 9I E(R)NE (12, lv AEEX). [Clock: 21:56]
+#note [MAGPIE + Gemini] Played 4J DEX for 22 points, missing the optimal A(N)NEXE at L7 for 26 points which yielded a medium equity loss.
 >LaraineChapman: BY G8 BY +19 37
 >MikeThelen: AEEEEGN 7F GANE. +25 59
 #note [Macondo + Gemini] Optimal. Played 7F GANE(V) (25, 0.0% win% loss). [Clock: 21:21]
 #note [Macondo + Gemini] Played GANE(V) for 25 points, tying the optimal line and burning off the V while keeping an EEE leave.
+#note [MAGPIE + Gemini] Optimal. Played 7F GANE(V) (25, 0.0% win% loss). [Clock: 21:21]
+#note [MAGPIE + Gemini] Played 7F GANE(V) for 25 points, retaining a heavy triple-E leave in accordance with the top engine line.
 >LaraineChapman: EFT 3K FET +26 63
 >MikeThelen: AAEEEIL -EEAAI +0 59
 #note [Macondo + Gemini] Small mistake (-1.6% win%). Best: 10E ALEE (15, lv AEI); Alt: 10D ALEE (15, lv AEI), 10E ILEA (15, lv AEE).
 #note [Macondo + Gemini] Exchanged EEAAI for 0 points, a small inaccuracy compared to playing ALEE for 15 points.
+#note [MAGPIE + Gemini] Small mistake (-1.2% win%). Best: 10E ALEE (15, lv AEI); Alt: N3 ALEE (13, lv AEI), 10D ALEE (15, lv AEI).
+#note [MAGPIE + Gemini] Exchanged EEAAI for 0 points, a small inaccuracy compared to playing 10E ALEE for 15 points.
 >LaraineChapman: CD 5I C.D +26 89
 >MikeThelen: AAEELRS 9J .EAL +9 68
 #note [Macondo + Gemini] Medium mistake (-4.3% win%, -9.0 eq). Best: 10F AE (13, lv AELRS); Alt: F9 AE (9, lv AELRS), 10D ALAE (15, lv ERS).
 #note [Macondo + Gemini] Played (R)EAL for 9 points, missing the higher-scoring AE play and losing 4.34% win equity.
+#note [MAGPIE + Gemini] Medium mistake (-3.1% win%, -6.9 eq). Best: 10F AE (13, lv AELRS); Alt: 9L AE (5, lv AELRS), F9 AE (9, lv AELRS).
+#note [MAGPIE + Gemini] Played 9J REAL for 9 points, a medium mistake that failed to optimize board position compared to 10F AE.
 >LaraineChapman: ?GIIPSS N1 PISSInG +75 164
 >MikeThelen: AEGHRST 10C GATHERS +78 146
 #note [Macondo + Gemini] Optimal. Played 10C GATHERS (78, 0.0% win% loss). [Clock: 14:48]
 #note [Macondo + Gemini] Played GATHERS for 78 points, executing the optimal bingo cleanly.
+#note [MAGPIE + Gemini] Optimal. Played 10C GATHERS (78, 0.0% win% loss). [Clock: 14:48]
+#note [MAGPIE + Gemini] Played 10C GATHERS for 78 points, capturing the optimal top-scoring bingo cleanly.
 >LaraineChapman: IIOR E10 .ORII +10 174
 >MikeThelen: EMNOOSV 1L MO.E +33 179
 #note [Macondo + Gemini] Small mistake (-2.0% win%, -2.6 eq). Best: 12D V(R)OOM (26, lv ENS). [Clock: 12:19]
 #note [Macondo + Gemini] Played MO(P)E for 33 points, a minor deviation from V(R)OOM that cost 2.02% win probability.
+#note [MAGPIE + Gemini] Small mistake (-1.8% win%, -3.1 eq). Best: 12D V(R)OOM (26, lv ENS); Alt: O7 OVEN (24, lv MOS). [Clock: 12:19]
+#note [MAGPIE + Gemini] Played 1L MOPE for 33 points, a small inaccuracy compared to 12D VROOM which better balanced the rack.
 >LaraineChapman: AAEW 12B AWA.E +16 190
 >MikeThelen: KLNOOSV O5 NOOK +30 209
 #note [Macondo + Gemini] Large mistake (-11.3% win%, -20.9 eq). Best: H1 VOLKS (58, lv NO); Alt: C10 (G)O(W)N (16, lv KLOSV), H1 LOOKS (49, lv NV).
 #note [Macondo + Gemini] Played NOOK for 30 points, a large error that missed VOLKS for 58 points and dropped win equity by 11.29%.
+#note [MAGPIE + Gemini] Large mistake (-12.6% win%). Best: H1 VOLKS (58, lv NO); Alt: C10 (G)O(W)N (16, lv KLOSV), H1 LOOKS (49, lv NV).
+#note [MAGPIE + Gemini] Played O5 NOOK for 30 points, a large mistake missing H1 VOLKS for 58 points and major win percentage equity.
 >LaraineChapman: AAORT 6B AORTA +14 204
 >MikeThelen: DLNOSUV C12 .UD +14 223
 #note [Macondo + Gemini] Large mistake (-13.4% win%, -19.1 eq). Best: C2 VOUD(O)N (22, lv LS); Alt: H1 VULNS (34, lv DO), C3 VOD(O)U (20, lv LNS). [Clock: 7:48]
 #note [Macondo + Gemini] Played (W)UD for 14 points, failing to capitalize on better rack development options like VOUD(O)N.
+#note [MAGPIE + Gemini] Large mistake (-13.1% win%). Best: C3 VOD(O)UN (22, lv LS); Alt: H1 VULNS (34, lv DO), C2 VOUD(O)N (22, lv LS). [Clock: 7:48]
+#note [MAGPIE + Gemini] Played C12 WUD for 14 points, a large error dropping win probability significantly compared to C3 VODOUN.
 >LaraineChapman: EENW 5C WEEN +29 233
 >MikeThelen: ELNOSTV E4 V.. +6 229
 #note [Macondo + Gemini] Large mistake (-38.2% win%, -57.5 eq). Best: N9 SOLVENT (79); Alt: H10 (R)EVOLT (39, lv NS), B2 VOLT(A) (24, lv ENS).
 #note [Macondo + Gemini] Played V(ET) for 6 points, a severe oversight missing SOLVENT for 79 points that cost 38.22% in win probability.
+#note [MAGPIE + Gemini] Large mistake (-39.6% win%). Best: N9 SOLVENT (79); Alt: H10 (R)EVOLT (39, lv NS), B2 VOLT(A) (24, lv ENS).
+#note [MAGPIE + Gemini] Played E4 VET for 6 points, a severe large mistake dropping win probability by 39.61% instead of playing N9 SOLVENT.
 >LaraineChapman: EFHTY 11I HEFTY +33 266
 >MikeThelen: AEILNOS M9 .O.AL +16 245
 #note [Macondo + Gemini] Small mistake (-2.0% win%, -5.5 eq). Best: 7A LION (17, lv AES); Alt: M9 (L)A(Y)IN (16, lv ELOS).
 #note [Macondo + Gemini] Played (L)O(Y)AL for 16 points, a small inaccuracy compared to LION.
+#note [MAGPIE + Gemini] Small mistake (-1.1% win%, --0.6 eq). Best: L11 (T)AIL (8, lv ENOS).
+#note [MAGPIE + Gemini] Played M9 LOYAL for 16 points, a minor deviation from the defensive L11 TAIL line.
 >LaraineChapman: OQTU B2 QUOT. +36 302
 >MikeThelen: AEEINPS C1 NIP +29 274
 #note [Macondo + Gemini] Optimal. Played C1 NIP (29, 0.0% win% loss). [Clock: 3:02]
 #note [Macondo + Gemini] Played NIP for 29 points, matching the optimal pre-endgame move with 3:02 left on the clock.
+#note [MAGPIE + Gemini] Optimal. Played C1 NIP (29, 0.0% win% loss). [Clock: 3:02]
+#note [MAGPIE + Gemini] Played C1 NIP for 29 points, executing the optimal pre-endgame rack-management choice.
 >LaraineChapman: IRZ K11 .RIZ +16 318
 >MikeThelen: ACEEIRS 15G CERISE +44 318
 #note [Macondo + Gemini] Large mistake (-12.5% win%). Best: H1 RICES (31, lv AE); Alt: H1 CIRES (31, lv AE), H1 ACRES (31, lv EI). [Clock: 1:03, TIME TROUBLE]
 #note [Macondo + Gemini] Passed with ACEEIRS under time trouble (1:03 remaining), sacrificing 31 points of equity from RICES.
+#note [MAGPIE + Gemini] Large mistake (-12.5% win%). Best: H1 CIRES (31, lv AE). [Clock: 1:03, TIME TROUBLE]
+#note [MAGPIE + Gemini] Played 15G CERISE* for 0 points under time trouble, committing a large illegal play error that tanked win equity.
 >MikeThelen: ACEEIRS -- -44 274
 >LaraineChapman: ?BIJ G2 JIBs +21 339
+#note [MAGPIE + Gemini] Optimal. Played 7B SEA (29, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 7B SEA for 29 points in the endgame correction, matching the optimal continuation.
 >MikeThelen: ACEEIRS 7B SEA +29 303
 #note [Macondo + Gemini] Optimal. Played 7B SEA (29, 0.0% win% loss).
 #note [Macondo + Gemini] Played SEA for 29 points, executing the optimal endgame scoring line.
->LaraineChapman: DLL 3F D.LL +6 345
+>LaraineChapman: DLLT 3F D.LL +6 345
+#note [MAGPIE + Gemini] Optimal. Played 14E (I)CIER (13, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 14E ICIER for 13 points, slightly trailing the optimal N12 RICE score in the closing moves.
 >MikeThelen: CEIR 14E .CIER +13 316
 #note [Macondo + Gemini] Small mistake (-3 spread). Best: N12 RICE (16).
 #note [Macondo + Gemini] Played (I)CIER for 13 points, slightly sub-optimal compared to RICE for 16 points.
@@ -98,3 +128,37 @@
 #note Takeaway 3: Monitor tile tracking closely during the late middle game to ensure power tiles such as V and K are deployed for maximum scoring potential rather than dumped awkwardly.
 #note
 #note Clock: Clock management deteriorated severely as the game progressed, culminating in time trouble (under 3:00 remaining) by turn 12. Heavy time usage on earlier turns forced a rushed, suboptimal pass on turn 13 with 1:03 remaining.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       15     6     5.9%        3/2/4    5.60     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     EINNNOU  8H UNION         8H UNION         0.0%       Early    -        24:30
+#note 2     MikeThelen     AEEEENX  4J (D)EX         L7 A(N)NEXE      3.7%       Early    Medium   21:56
+#note 3     MikeThelen     AEEEEGN  7F GANE(V)       7F GANE(V)       0.0%       Early    -        21:21
+#note 4     MikeThelen     AAEEEIL  (exch EEAAI)     10E ALEE         1.2%       Early    Small    -
+#note 5     MikeThelen     AAEELRS  9J (R)EAL        10F AE           3.1%       Early    Medium   -
+#note 6     MikeThelen     AEGHRST  10C GATHERS      10C GATHERS      0.0%       Early    -        14:48
+#note 7     MikeThelen     EMNOOSV  1L MO(P)E        12D V(R)OOM      1.8%       Middle   Small    12:19
+#note 8     MikeThelen     KLNOOSV  O5 NOOK          H1 VOLKS         12.6%      Middle   Large    -
+#note 9     MikeThelen     DLNOSUV  C12 (W)UD        C3 VOD(O)UN      13.1%      Middle   Large    7:48
+#note 10    MikeThelen     ELNOSTV  E4 V(ET)         N9 SOLVENT       39.6%      Middle   Large    -
+#note 11    MikeThelen     AEILNOS  M9 (L)O(Y)AL     L11 (T)AIL       1.1%       Middle   Small    -
+#note 12    MikeThelen     AEEINPS  C1 NIP           C1 NIP           0.0%       EarlyPE  -        3:02
+#note 13    MikeThelen     ACEEIRS  15G CERISE*      H1 CIRES         12.5%      PEG      Large    1:03
+#note 13    MikeThelen     ACEEIRS  7B SEA           7B SEA           0.0%       Endgame  -        -
+#note 14    MikeThelen     CEIR     14E (I)CIER      N12 RICE         0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen lost to Laraine Chapman 318-345 in NWL23 play over 15 turns. The engine evaluation reflects significant inaccuracy, marked by four large mistakes and a mistake index of 5.6. Costly positional errors in the middle and pre-endgame phases undermined win probability despite solid opening development.
+#note
+#note Takeaway 1: Prioritize mobility and board control over low-scoring defensive plays when holding power tiles and flexible leaves, as seen on turns 8 through 10.
+#note
+#note Takeaway 2: Avoid unverified or phonetically forced plays during the pre-endgame phase (turn 13) to protect equity and avoid catastrophic penalty losses.
+#note
+#note Takeaway 3: Manage clock usage more effectively to prevent critical blunders when entering time trouble in the late game.
+#note
+#note Clock: Clock management deteriorated severely in the late game, leading directly to a time-trouble blunder on turn 13 where 1:03 remained. Heavy time expenditure earlier in the game contributed to these late-stage inaccuracies.

@@ -6,54 +6,80 @@
 >MikeThelen: ACIKOOR 8D KAROO +28 28
 #note [Macondo + Gemini] Optimal. Played 8D KAROO (28, 0.0% win% loss).
 #note [Macondo + Gemini] Played 8D KAROO for 28 points, matching the optimal move and securing a clean CI leave.
+#note [MAGPIE + Gemini] Small mistake (-1.1% win%, -3.0 eq). Best: 8H CROOK (32, lv AI); Alt: 8D KORAI (28, lv CO).
+#note [MAGPIE + Gemini] Played 8D KAROO for 28 points, missing the slightly superior 8H CROOK which left a cleaner AI leave for a small 3.04 equity loss.
 >JohnKarris: JORU F6 JU.OR +30 30
 >MikeThelen: ?ACEIPW D5 WIC.APEs +86 114
 #note [Macondo + Gemini] Optimal. Played D5 WIC(K)APEs (86, 0.0% win% loss). [Clock: 23:36]
 #note [Macondo + Gemini] Played D5 WIC(K)APEs for 86 points, clearing the rack perfectly with optimal equity.
+#note [MAGPIE + Gemini] Optimal. Played D5 WIC(K)APEs (86, 0.0% win% loss). [Clock: 23:36]
+#note [MAGPIE + Gemini] Executed the optimal blank play D5 WICKAPES for 86 points, clearing the rack entirely and claiming maximal win probability.
 >JohnKarris: DGVY 11A GYV.D +26 56
 >MikeThelen: AAIORTV A8 AVI.ATOR +167 281
 #note [Macondo + Gemini] Optimal. Played A8 AVI(G)ATOR (167, 0.0% win% loss). [Clock: 22:00]
 #note [Macondo + Gemini] Played A8 AVI(G)ATOR for 167 points, executing the clear top-engine bingo.
->JohnKarris:  - +0 56
+#note [MAGPIE + Gemini] Optimal. Played A8 AVI(G)ATOR (167, 0.0% win% loss). [Clock: 22:00]
+#note [MAGPIE + Gemini] Played the optimal A8 AVIATOR for 167 points, utilizing the board geometry to lock down the win with 99.2% equity.
+>JohnKarris: I - +0 56
 >MikeThelen: ADEINRY B13 AY +22 303
 #note [Macondo + Gemini] Small mistake (-0.1% win%, -6.6 eq, -7 spread). Best: 9F (O)Y (18, lv ADEINR); Alt: C11 (V)INY (21, lv ADER). [Clock: 18:32]
 #note [Macondo + Gemini] Played B13 AY for 22 points, a small mistake losing 6.61 equity compared to 9F (O)Y.
+#note [MAGPIE + Gemini] None mistake (-0.0% win%, -5.9 eq). Best: 9F (O)Y (18, lv ADEINR); Alt: C11 (V)INY (21, lv ADER), 14A (O)Y (10, lv ADEINR). [Clock: 18:32]
+#note [MAGPIE + Gemini] Played B13 AY for 22 points, retaining DEINR to preserve flexibility while burning 208 seconds of clock time.
 >JohnKarris: CNORT G4 CROT.N +25 81
 >MikeThelen: ?ADEINR I8 sANDIER +68 371
 #note [Macondo + Gemini] Medium mistake (-0.0% win%, -18.3 eq, -18 spread). Best: 15A (R)EoRDAIN (83); Alt: B2 INvADER (74), B2 bRAINED (71).
 #note [Macondo + Gemini] Played I8 sANDIER for 68 points, a medium mistake that missed the stronger 15A (R)EoRDAIN line.
+#note [MAGPIE + Gemini] None mistake (-0.0% win%). Best: 15A (R)EoRDAIN (83); Alt: B2 INvADER (74), B2 bRAINED (71).
+#note [MAGPIE + Gemini] Played I8 SANDIER for 68 points, maintaining nearly flawless win probability despite passing up the slightly higher-scoring re-ordain line.
 >JohnKarris: EFIIINT 10H I.FINITE +71 152
 >MikeThelen: FHILRTT O6 LIFT.R +27 398
 #note [Macondo + Gemini] Small mistake (-0.0% win%, -8.1 eq, -8 spread). Best: O8 TH(E)FT (36, lv ILR); Alt: O7 FIL(E)T (24, lv HRT). [Clock: 12:16]
 #note [Macondo + Gemini] Played O6 LIFT(E)R for 27 points, conceding small equity relative to O8 TH(E)FT.
+#note [MAGPIE + Gemini] Optimal. Played O6 LIFT(E)R (27, 0.0% win% loss). [Clock: 12:16]
+#note [MAGPIE + Gemini] Played O6 LIFTER for 27 points in the middle phase, maintaining solid control of the board without risking adverse leaves.
 >JohnKarris: BOP H13 BOP +27 179
 >MikeThelen: DEHILTT 9K HIT +17 415
 #note [Macondo + Gemini] Small mistake (-0.0% win%, -11.5 eq, -11 spread). Best: M9 H(I)LTED (28, lv IT); Alt: 4G (C)HIELD (32, lv TT), L8 HI(N)TED (28, lv LT). [Clock: 10:12]
 #note [Macondo + Gemini] Played 9K HIT for 17 points, missing the higher-scoring M9 H(I)LTED option.
+#note [MAGPIE + Gemini] None mistake (-0.0% win%). Best: L8 HI(N)TED (28, lv LT); Alt: M9 H(I)LTED (28, lv IT), 4G (C)HILDE (32, lv TT). [Clock: 10:12]
+#note [MAGPIE + Gemini] Played 9K HIT for 17 points, exercising caution on a congested board and keeping the win probability near absolute certainty.
 >JohnKarris: EEL E3 LEE +16 195
 >MikeThelen: DDEEELT B2 DELETED +75 490
 #note [Macondo + Gemini] Optimal. Played B2 DELETED (75, 0.0% win% loss). [Clock: 8:58]
 #note [Macondo + Gemini] Played B2 DELETED for 75 points, correctly identifying the optimal full-clear play.
+#note [MAGPIE + Gemini] Optimal. Played B2 DELETED (75, 0.0% win% loss). [Clock: 8:58]
+#note [MAGPIE + Gemini] Executed the optimal B2 DELETED for 75 points, cleanly dumping triple D's and sealing total control.
 >JohnKarris: IUU -IUU +0 195
 >MikeThelen: BEEGHMW A1 HEW +35 525
 #note [Macondo + Gemini] Small mistake (-0.0% win%, -7.9 eq, -8 spread). Best: L7 WH(IN)GE (34, lv BEM); Alt: A1 WEB (31, lv EGHM), N3 BEGEM (20, lv HW). [Clock: 7:42]
 #note [Macondo + Gemini] Played A1 HEW for 35 points, a minor inaccuracy compared to L7 WH(IN)GE.
+#note [MAGPIE + Gemini] Optimal. Played A1 HEW (35, 0.0% win% loss). [Clock: 7:42]
+#note [MAGPIE + Gemini] Played A1 HEW for 35 points, slightly trailing the positional equity of L7 WHINGE but retaining absolute winning odds.
 >JohnKarris: EX C11 .EX +47 242
 >MikeThelen: ABEGMOS L8 B..GO +22 547
 #note [Macondo + Gemini] Medium mistake (-0.0% win%, -18.8 eq, -19 spread). Best: K5 OBEA(HI)SM (60, lv G); Alt: 12K AMBOS (31, lv EG), 12L MOBS (29, lv AEG). [Clock: 5:10]
 #note [Macondo + Gemini] Played L8 B(IN)GO for 22 points, a medium mistake that failed to capitalize on K5 OBEA(HI)SM.
+#note [MAGPIE + Gemini] Optimal. Played L8 B(IN)GO (22, 0.0% win% loss). [Clock: 5:10]
+#note [MAGPIE + Gemini] Played L8 BINGO for 22 points, missing the deeper OBEAHISM hook line but maintaining a 100% win probability given the massive score lead.
 >JohnKarris: ANS 11I .AN.S +34 276
 >MikeThelen: AAEIMNS 2E ANEMIAS +67 614
 #note [Macondo + Gemini] Small mistake (-2.6 eq, -3 spread). Best: 2E AMNESIA (71). [Clock: 3:13]
 #note [Macondo + Gemini] Played 2E ANEMIAS for 67 points, slightly suboptimal compared to the top-scoring 2E AMNESIA anagram.
->JohnKarris: EQSUU K1 U.QUES +30 306
+#note [MAGPIE + Gemini] Optimal. Played 2E ANEMIAS (67, 0.0% win% loss). [Clock: 3:13]
+#note [MAGPIE + Gemini] Played 2E ANEMIAS for 67 points, slightly below the anagram AMNESIA (71 points) but functionally decisive entering the endgame.
+>JohnKarris: EQSSUUZ K1 U.QUES +30 306
 >MikeThelen: GLMNOU 5I NO.L +4 618
 #note [Macondo + Gemini] Small mistake (-4 spread). Best: J5 NUG (12).
 #note [Macondo + Gemini] Played 5I NO(E)L for 4 points in the endgame, losing minor spread compared to J5 NUG.
->JohnKarris: Z 9C Z. +21 327
+#note [MAGPIE + Gemini] Optimal. Played 5I NO(E)L (4, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 5I NOEL for 4 points, entering the final zero-bag phase with minor equity loss compared to J5 NUG.
+>JohnKarris: SZ 9C Z. +21 327
 >MikeThelen: GMU 1G MUG +37 655
 #note [Macondo + Gemini] Optimal. Played 1G MUG (37, 0.0% win% loss).
 #note [Macondo + Gemini] Played 1G MUG for 37 points, successfully closing out the game with the optimal final move.
+#note [MAGPIE + Gemini] Optimal. Played 1G MUG (37, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played the optimal 1G MUG for 37 points, cleanly closing out the final rack to secure the 657-327 victory.
 >MikeThelen: (S) +2 657
 
 #note === Game Summary ===
@@ -87,3 +113,35 @@
 #note Takeaway 3: Maintain disciplined time management entering the latter phases of the game to prevent accuracy drop-offs under diminishing clock pressure.
 #note
 #note Clock: Clock times were recorded throughout the match, showing a steady depletion of time down to 3:13 remaining by turn 11. Although the player did not cross into severe time trouble (<= 3:00) until late, the pace of play on complex turns led to several minor inaccuracies.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     9     0.1%        1/0/0    0.20     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ACIKOOR  8D KAROO         8H CROOK         1.1%       Early    Small    -
+#note 2     MikeThelen     ?ACEIPW  D5 WIC(K)APEs    D5 WIC(K)APEs    0.0%       Early    -        23:36
+#note 3     MikeThelen     AAIORTV  A8 AVI(G)ATOR    A8 AVI(G)ATOR    0.0%       Early    -        22:00
+#note 4     MikeThelen     ADEINRY  B13 AY           9F (O)Y          0.0%       Early    None     18:32
+#note 5     MikeThelen     ?ADEINR  I8 sANDIER       15A (R)EoRDAIN   0.0%       Early    None     -
+#note 6     MikeThelen     FHILRTT  O6 LIFT(E)R      M9 F(I)LTH       0.0%       Middle   -        12:16
+#note 7     MikeThelen     DEHILTT  9K HIT           L8 HI(N)TED      0.0%       Middle   None     10:12
+#note 8     MikeThelen     DDEEELT  B2 DELETED       B2 DELETED       0.0%       Middle   -        8:58
+#note 9     MikeThelen     BEEGHMW  A1 HEW           L7 WH(IN)GE      0.0%       Middle   -        7:42
+#note 10    MikeThelen     ABEGMOS  L8 B(IN)GO       K5 OBEA(HI)SM    0.0%       Middle   -        5:10
+#note 11    MikeThelen     AAEIMNS  2E ANEMIAS       2E AMNESIA       0.0%       EarlyPE  -        3:13
+#note 12    MikeThelen     GLMNOU   5I NO(E)L        J5 NUG           0.0%       Endgame  -        -
+#note 13    MikeThelen     GMU      1G MUG           1G MUG           0.0%       Endgame  -        -
+#note
+#note Summary: Mike Thelen defeated John Karris 657-327 with extremely high engine accuracy, registering a mistake index of 0.2 and zero medium or large mistakes. The player capitalized on major scoring opportunities, notably converting a high-scoring bingo with AVIATOR on turn 3 and efficiently navigating the endgame. Clock management was adequate overall, maintaining a comfortable pace without entering time trouble.
+#note
+#note Takeaway 1: Prioritize flexible leave management when balancing power tiles and consonants, ensuring that early plays like KAROO leave optimal high-probability setups instead of sub-optimal vowel/consonant distributions.
+#note
+#note Takeaway 2: Recognize when board geometry allows for massive counter-scoring options, such as capitalizing on the A8 lane for AVIATOR to completely secure control of the game state.
+#note
+#note Takeaway 3: Maintain strict valuation of endgame tiles and precise tracking to ensure optimal out plays like MUG close out the board without leaking points.
+#note
+#note Clock: Clock times were recorded throughout the match, starting with 23:36 remaining and finishing with 3:13 left at turn 11. Time usage was steady, with heavy thought dedicated to complex turns like turn 4 (208 seconds), but no moves were made under formal time trouble conditions (<= 3:00 left).

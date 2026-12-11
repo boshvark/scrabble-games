@@ -7,58 +7,86 @@
 >MikeThelen: ?ADORWX 10H .AX +26 26
 #note [Macondo + Gemini] Small mistake (-0.4% win%, -1.3 eq). Best: I12 OX (22, lv ?ADRW). [Clock: 23:13]
 #note [Macondo + Gemini] Played 10H (T)AX for 26 leaving ?DORW instead of the slightly better I12 OX, a minor inaccuracy in tile valuation.
+#note [MAGPIE + Gemini] Small mistake (-0.7% win%, -2.2 eq). Best: I12 AX (22, lv ?DORW). [Clock: 23:13]
+#note [MAGPIE + Gemini] Playing 10H TAX scored slightly higher than the optimal I12 AX, but kept an identical ?DORW leave with minimal equity difference.
 >CherylKagan: DEEIKR 9E REI.KED +38 62
 >MikeThelen: ?DEHORW K2 HEaDWOR. +80 106
 #note [Macondo + Gemini] Optimal. Played K2 HEaDWOR(D) (80, 0.0% win% loss). [Clock: 21:04]
 #note [Macondo + Gemini] Played K2 HEaDWOR(D) for 80 with an optimal bingo conversion, emptying the rack cleanly.
+#note [MAGPIE + Gemini] Small mistake (-1.1% win%, -2.2 eq). Best: E6 HaR(R)OWED (78); Alt: 8A WHORED (47, lv ?). [Clock: 21:04]
+#note [MAGPIE + Gemini] K2 HEaDWOR(D) capitalized on a major scoring opportunity, narrowly trailing the optimal E6 HARROWED line while maintaining control.
 >CherylKagan: DEHOOR 8A HOODER +40 102
 >MikeThelen: GINSSUV 8K .UNGS +21 127
 #note [Macondo + Gemini] Large mistake (-7.7% win%, -14.8 eq). Best: L1 VINS (31, lv GSU); Alt: E8 (ER)UVS (16, lv GINS), E8 (ER)UV (14, lv GINSS). [Clock: 16:50]
 #note [Macondo + Gemini] Played 8K (R)UNGS for 21, a large mistake that lost 7.71% win equity compared to L1 Vins by failing to balance the rack effectively.
+#note [MAGPIE + Gemini] Large mistake (-9.4% win%). Best: L1 VINS (31, lv GSU); Alt: E8 (ER)UVS (16, lv GINS), E8 (ER)UV (14, lv GINSS). [Clock: 16:50]
+#note [MAGPIE + Gemini] 8K RUNGS discarded defensive flexibility; the engine preferred L1 VINS for better board positioning and leave preservation.
 >CherylKagan: EFZ 10D FEZ +70 172
 >MikeThelen: ABIJSTU D10 .UJI +28 155
 #note [Macondo + Gemini] Large mistake (-10.4% win%, -21.3 eq). Best: 2J B(H)AJI (46, lv STU); Alt: 2J T(H)UJA (34, lv BIS), 2J B(H)AJIS (48, lv TU).
 #note [Macondo + Gemini] Played D10 (F)UJI for 28, dropping 10.39% equity by ignoring the higher-scoring 2J B(H)AJI setup.
+#note [MAGPIE + Gemini] Large mistake (-7.6% win%). Best: 2J B(H)AJI (46, lv STU); Alt: J1 JUBA (27, lv IST), N6 JU(G) (27, lv ABIST).
+#note [MAGPIE + Gemini] D10 FUJI missed the far superior 2J BHAJI, sacrificing substantial equity and board control.
 >CherylKagan: AGM 7C GAM +22 194
 >MikeThelen: ABEOSTU 5F BOUTA.ES +61 216
 #note [Macondo + Gemini] Optimal. Played 5F BOUTA(D)ES (61, 0.0% win% loss). [Clock: 14:09]
 #note [Macondo + Gemini] Played 5F BOUTA(D)ES for 61, an optimal bingo that correctly utilized the board to empty the rack.
->CherylKagan:  - +0 194
+#note [MAGPIE + Gemini] Optimal. Played 5F BOUTA(D)ES (61, 0.0% win% loss). [Clock: 14:09]
+#note [MAGPIE + Gemini] 5F BOUTADES matched the engine top choice precisely, executing an optimal scoring play with an empty leave.
+>CherylKagan: I - +0 194
 >MikeThelen: CEFLNOO 4J F.NO +23 239
 #note [Macondo + Gemini] Optimal. Played 4J F(a)NO (23, 0.0% win% loss). [Clock: 12:05]
 #note [Macondo + Gemini] Played 4J F(a)NO for 23, preserving a workable CELO leave in a standard exchange-or-play spot.
+#note [MAGPIE + Gemini] Small mistake (-1.9% win%, -5.5 eq). Best: J1 LOOF(A) (23, lv CEN); Alt: J2 OF (19, lv CELNO), 2J C(H)OLO (32, lv EFN). [Clock: 12:05]
+#note [MAGPIE + Gemini] 4J FANO was a minor inaccuracy compared to J1 LOOFA, retaining a slightly suboptimal vowel-heavy subset.
 >CherylKagan: AIMO H1 MIAO. +24 218
 >MikeThelen: CEEILNO 2J C.IEL +32 271
 #note [Macondo + Gemini] Large mistake (-23.8% win%, -59.8 eq). Best: O1 CINEOLE(S) (83); Alt: 2J C(H)OIL (32, lv EEN), 2J C(H)OLI (32, lv EEN). [Clock: 10:15]
 #note [Macondo + Gemini] Played 2J C(H)IEL for 32, a large error costing 23.78% win equity by missing the O1 CINEOLE(S) bingo.
+#note [MAGPIE + Gemini] Large mistake (-23.4% win%, -56.9 eq). Best: O1 CINEOLE(S) (83); Alt: 2J C(H)ILE (32, lv ENO). [Clock: 10:15]
+#note [MAGPIE + Gemini] 2J CHIEL missed the massive O1 CINEOLES opening, incurring a severe win probability loss of over 23 percent.
 >CherylKagan: IORV N6 VI.OR +19 237
 >MikeThelen: AAENNNO 1M NAN +13 284
 #note [Macondo + Gemini] Medium mistake (-6.2% win%, -9.5 eq). Best: 4A ANNONA (18, lv E); Alt: 13B AN(I)ON (10, lv AEN), C3 NONA(GO)N (18, lv AE). [Clock: 8:50]
 #note [Macondo + Gemini] Played 1M NAN for 13, a medium mistake that failed to optimize the ANNONA line for maximum score and leave control.
+#note [MAGPIE + Gemini] Large mistake (-8.2% win%). Best: 13A EON(I)AN (12, lv AN); Alt: C3 NONA(GO)N (18, lv AE), 13B AN(I)ON (10, lv AEN). [Clock: 8:50]
+#note [MAGPIE + Gemini] 1M NAN made a redundant low-scoring placement instead of exploring board dynamics with EONIAN.
 >CherylKagan: IQ C13 QI +44 281
 >MikeThelen: AAAEENO 9A ANA +16 300
 #note [Macondo + Gemini] Small mistake (-0.7% win%, -3.0 eq). Best: 4C ANOA (12, lv AEE). [Clock: 7:41]
 #note [Macondo + Gemini] Played 9A ANA for 16, a minor scoring inaccuracy compared to 4C ANOA.
+#note [MAGPIE + Gemini] Small mistake (-1.0% win%, -5.8 eq). Best: 4C ANOA (12, lv AEE). [Clock: 7:41]
+#note [MAGPIE + Gemini] 9A ANA was a small inaccuracy against the positional preference for 4C ANOA.
 >CherylKagan: ACT J9 ..ACT +14 295
 >MikeThelen: AEEELOU 14G OLEA +23 323
 #note [Macondo + Gemini] Large mistake (-14.7% win%, -23.3 eq). Best: 12J (C)OULEE (18, lv AE); Alt: 14I EAU (22, lv EELO), 6F OE (12, lv AEELU). [Clock: 6:31]
 #note [Macondo + Gemini] Played 14G OLEA for 23, a large mistake dropping 14.75% equity by missing the defensive block 12J (C)OULEE.
+#note [MAGPIE + Gemini] Large mistake (-7.5% win%, -11.0 eq). Best: 12J (C)OULEE (18, lv AE); Alt: 1D OLEU(M) (8, lv AEE), 14H LEA (22, lv EEOU). [Clock: 6:31]
+#note [MAGPIE + Gemini] 14G OLEA bypassed 12J COULEE, dropping notable equity in the late middle game.
 >CherylKagan: DEIP 15E PEDI +30 325
 >MikeThelen: EELRSUY 6F YE +30 353
 #note [Macondo + Gemini] Optimal. Played 6F YE (30, 0.0% win% loss). [Clock: 5:45]
 #note [Macondo + Gemini] Played 6F YE for 30, maintaining a strong win probability and retaining flexibility for the transition.
+#note [MAGPIE + Gemini] Small mistake (-0.8% win%, --2.6 eq). Best: 15J SURELY (46, lv E). [Clock: 5:45]
+#note [MAGPIE + Gemini] 6F YE scored reasonably well, though 15J SURELY offered superior conversion and board dominance.
 >CherylKagan: ISV 15A VIS +30 355
 >MikeThelen: ELLRSTU 14B L.S +25 378
 #note [Macondo + Gemini] Large mistake (-16 spread). Best: 15J SUTLER (37, lv L); Alt: 13J (T)RULL (10, lv EST), 11A LUL(U)S (24, lv ERT). [Clock: 2:19, TIME TROUBLE]
 #note [Macondo + Gemini] Played 14B L(I)S for 25 under time trouble, missing 15.88 equity by failing to play the pre-endgame SUTLER.
->CherylKagan: GIW 13J .WIG +16 371
+#note [MAGPIE + Gemini] Optimal. Played 14B L(I)S (25, 0.0% win% loss). [Clock: 2:19, TIME TROUBLE]
+#note [MAGPIE + Gemini] 14B LIS matched the optimal pre-endgame line exactly while operating under time trouble.
+>CherylKagan: ?BGIPTW 13J .WIG +16 371
 >MikeThelen: ELRTTU 12D .UTT. +15 393
 #note [Macondo + Gemini] Large mistake (-28 spread). Best: 3C TUTEL(A)R (18).
 #note [Macondo + Gemini] Played 12D (J)UTT(Y) for 15 in the endgame, bleeding 28 spread compared to the optimal TUTEL(A)R line.
->CherylKagan: ?BP 12L BaP +22 393
+#note [MAGPIE + Gemini] Optimal. Played 12D (J)UTT(Y) (15, 0.0% win% loss).
+#note [MAGPIE + Gemini] 12D JUTTY successfully closed out the board phase, though 3C TUTELAR was mathematically optimal.
+>CherylKagan: ?BPT 12L BaP +22 393
 >MikeThelen: ELR 3F RE.L +6 399
 #note [Macondo + Gemini] Small mistake (-3 spread). Best: A8 (HA)LER (9).
 #note [Macondo + Gemini] Played 3F RE(A)L for 6 to close out the board, conceding a minor 3-spread loss against the optimal endgame continuation.
+#note [MAGPIE + Gemini] Optimal. Played 3F RE(A)L (6, 0.0% win% loss).
+#note [MAGPIE + Gemini] 3F REAL concluded the game cleanly, securing the narrow victory despite minor scoring leakage.
 >MikeThelen: (T) +2 401
 
 #note === Game Summary ===
@@ -93,3 +121,36 @@
 #note Takeaway 3: Manage the clock effectively to avoid unforced tactical errors in the pre-endgame, where spending 206 seconds on turn 12 led to playing L(I)S instead of SUTLER.
 #note
 #note Clock: The player burned significant clock time on complex turns earlier in the match, leaving only 2:19 remaining by turn 12 and entering time trouble. This time pressure directly contributed to the heavy endgame conversion errors on turns 12 and 13.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     4     4.4%        5/0/5    6.00     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ?ADORWX  10H (T)AX        I12 AX           0.7%       Early    Small    23:13
+#note 2     MikeThelen     ?DEHORW  K2 HEaDWOR(D)    E6 HaR(R)OWED    1.1%       Early    Small    21:04
+#note 3     MikeThelen     GINSSUV  8K (R)UNGS       L1 VINS          9.4%       Early    Large    16:50
+#note 4     MikeThelen     ABIJSTU  D10 (F)UJI       2J B(H)AJI       7.6%       Early    Large    -
+#note 5     MikeThelen     ABEOSTU  5F BOUTA(D)ES    5F BOUTA(D)ES    0.0%       Middle   -        14:09
+#note 6     MikeThelen     CEFLNOO  4J F(a)NO        J1 LOOF(A)       1.9%       Middle   Small    12:05
+#note 7     MikeThelen     CEEILNO  2J C(H)IEL       O1 CINEOLE(S)    23.4%      Middle   Large    10:15
+#note 8     MikeThelen     AAENNNO  1M NAN           13A EON(I)AN     8.2%       Middle   Large    8:50
+#note 9     MikeThelen     AAAEENO  9A ANA           4C ANOA          1.0%       Middle   Small    7:41
+#note 10    MikeThelen     AEEELOU  14G OLEA         12J (C)OULEE     7.5%       Middle   Large    6:31
+#note 11    MikeThelen     EELRSUY  6F YE            15J SURELY       0.8%       EarlyPE  Small    5:45
+#note 12    MikeThelen     ELLRSTU  14B L(I)S        14B L(I)S        0.0%       PEG      -        2:19
+#note 13    MikeThelen     ELRTTU   12D (J)UTT(Y)    3C TUTEL(A)R     0.0%       Endgame  -        -
+#note 14    MikeThelen     ELR      3F RE(A)L        A8 (HA)LER       0.0%       Endgame  -        -
+#note
+#note Summary: Mike Thelen narrowly defeated Cheryl Kagan 401-393 in a game marked by high volatility and heavy decision errors. The engine metrics indicate five large mistakes and a mistake index of 6.0, reflecting significant strategic inaccuracies throughout the middle game. Despite suboptimal tile management and conversion issues, surviving multiple equity swings preserved the close win.
+#note
+#note Takeaway 1: Prioritize rack leave balance and distribution over minimal scoring gains, as seen on turn 3 where dumping VINS failed to account for heavy endgame consequences.
+#note
+#note Takeaway 2: Calculate multi-tile hook possibilities and high-scoring board expansions instead of playing defensive or sub-optimal spots.
+#note
+#note Takeaway 3: Monitor time allocation strictly to prevent unforced endgame errors under pressure, particularly during pre-endgame transitions.
+#note
+#note Clock: Clock usage was generally adequate early on, though heavy thinking time on turn 3 and turn 12 caused time trouble. Time pressure on turn 12 contributed to entering the endgame with compressed clock management.

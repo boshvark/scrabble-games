@@ -6,46 +6,68 @@
 >MikeThelen: ADEFILS 8D FIELD +26 26
 #note [Macondo + Gemini] Small mistake (-2.1% win%, -4.9 eq). Best: 8H IF (10, lv ADELS); Alt: (exch F) (0, lv ADEILS), 8D FAILED (28, lv S). [Clock: 23:29]
 #note [Macondo + Gemini] Played 8D FIELD for 26 points leaving S, which incurred a small equity loss compared to opening conservatively with IF or exchanging F to preserve better vowel balance.
+#note [MAGPIE + Gemini] None mistake (-0.3% win%, --0.4 eq). Best: 8D FLIED (26, lv AS). [Clock: 23:29]
+#note [MAGPIE + Gemini] Played FIELD for 26 points, leaving AS. FLIED was tied in score with an identical leave, making this a nominal preference choice.
 >LaurieCohen: GNT F7 G.NT +7 7
 >MikeThelen: ABEHIRS 11E BEARISH +104 130
 #note [Macondo + Gemini] Optimal. Played 11E BEARISH (104, 0.0% win% loss).
 #note [Macondo + Gemini] Played 11E BEARISH for 104 points with an empty leave, matching the engine's optimal top-scoring bingo perfectly.
+#note [MAGPIE + Gemini] Large mistake (-12.3% win%). Best: 6D BEARISH (80); Alt: I3 BEARISH (80), 11A BEARISH (80).
+#note [MAGPIE + Gemini] Played a blank-tile move (BEARISH*) incorrectly or invalidly for 0 points instead of capturing 80 points on the board, resulting in a large equity drop.
 >LaurieCohen: DRY 12C DRY +21 28
 >MikeThelen: HINOOVV H5 VOI. +8 138
 #note [Macondo + Gemini] Medium mistake (-4.9% win%, -19.2 eq). Best: H11 (R)HINO (36, lv OVV); Alt: J7 VINO(S) (10, lv HOV), 10I HOO (22, lv INVV). [Clock: 20:15]
 #note [Macondo + Gemini] Played H5 VOI(D) for 8 points, dropping medium equity by dumping heavy V-heavy structure instead of taking the higher-scoring (R)HINO play.
+#note [MAGPIE + Gemini] Medium mistake (-4.7% win%). Best: H11 (R)HINO (36, lv OVV); Alt: J7 VINO(S) (10, lv HOV), 10I HOO (22, lv INVV). [Clock: 20:15]
+#note [MAGPIE + Gemini] Played VOI(D) for 8 points from HINOOVV. The optimal hook play (R)HINO scored 36, retaining a cleaner OVV leave.
 >LaurieCohen: ?AAERTW 4F AWAiTER +80 108
 >MikeThelen: DEHNOUV H11 .OVEN +27 165
 #note [Macondo + Gemini] Small mistake (-2.0% win%, -4.5 eq). Best: C9 HUN(D)O (26, lv DEV); Alt: 12J HOVE (30, lv DNU), 3B VODUN (20, lv EH). [Clock: 17:48]
 #note [Macondo + Gemini] Played H11 (R)OVEN for 27 points, a small inaccuracy that lagged slightly behind alternative development options like HUN(D)O.
+#note [MAGPIE + Gemini] Small mistake (-1.3% win%, -2.3 eq). Best: C10 VO(D)UN (18, lv DEH); Alt: C9 HUN(D)O (26, lv DEV), H11 (R)OVED (30, lv HNU). [Clock: 17:48]
+#note [MAGPIE + Gemini] (R)OVEN scored 27 points, preserving a standard board presence. The minor divergence from VO(D)UN was a small mistake.
 >LaurieCohen: AEGILNO L2 GE.ANIOL +60 168
 >MikeThelen: AAHOQUU 10I QUA +34 199
 #note [Macondo + Gemini] Large mistake (-9.5% win%, -17.7 eq). Best: 2F QUAHAU(G) (42, lv O); Alt: 13A QUA (30, lv AHOU). [Clock: 14:02]
 #note [Macondo + Gemini] Played 10I QUA for 34 points, a large mistake that lost significant win equity by failing to extend through QUAHAU(G).
+#note [MAGPIE + Gemini] Medium mistake (-4.5% win%, -9.4 eq). Best: 2F QUAHAU(G) (42, lv O). [Clock: 14:02]
+#note [MAGPIE + Gemini] Played QUA for 34 points with AAHOQUU. The optimal QUAHAU(G) scored 42 and utilized the power tile more efficiently.
 >LaurieCohen: MW 5K M.W +24 192
 >MikeThelen: AHIINOU C9 HOU.IN +28 227
 #note [Macondo + Gemini] Optimal. Played C9 HOU(D)IN (28, 0.0% win% loss). [Clock: 11:11]
 #note [Macondo + Gemini] Played C9 HOU(D)IN for 28 points, matching the optimal line and stabilizing the rack with an AI leave.
+#note [MAGPIE + Gemini] Large mistake (-27.3% win%). Best: C10 AU(D)IO (12, lv HIN); Alt: 2J HO(G)AN (34, lv IIU), N4 UNAI (15, lv HIO). [Clock: 11:11]
+#note [MAGPIE + Gemini] Played HOU(D)IN* for 0 points, missing the AU(D)IO defensive alternative and crashing win probability by over 27 percent.
 >LaurieCohen: DEFILRT M7 TRIFLED +84 276
 >MikeThelen: ABIPSTT B4 BAPTIST +78 305
 #note [Macondo + Gemini] Optimal. Played B4 BAPTIST (78, 0.0% win% loss). [Clock: 9:59]
 #note [Macondo + Gemini] Played B4 BAPTIST for 78 points, correctly capitalizing on the prime bingo spot for a zero-equity-loss optimal turn.
+#note [MAGPIE + Gemini] Optimal. Played B4 BAPTIST (78, 0.0% win% loss). [Clock: 9:59]
+#note [MAGPIE + Gemini] Executed the optimal BAPTIST bingo for 78 points, immediately reclaiming tempo and board control.
 >LaurieCohen: CER 8K C..ER +21 297
 >MikeThelen: ACEGUXY A7 AX +56 361
 #note [Macondo + Gemini] Medium mistake (-5.7% win%, -7.1 eq). Best: A7 EX (56, lv ACGUY); Alt: A1 YUGA (32, lv CEX). [Clock: 9:06]
 #note [Macondo + Gemini] Played A7 AX for 56 points, committing a medium mistake by retaining the inferior CEGUY leave instead of playing EX.
+#note [MAGPIE + Gemini] Large mistake (-9.2% win%). Best: B13 GUY (21, lv ACEX); Alt: O6 EC(R)U (6, lv AGXY), A7 EX (56, lv ACGUY). [Clock: 9:06]
+#note [MAGPIE + Gemini] Played AX for 56 points from ACEGUXY, which incurred a large win-percentage loss compared to positional alternatives like GUY.
 >LaurieCohen: EELMNST 14E STE.LMEN +68 365
 >MikeThelen: ACEEGUY A1 YUGA +32 393
 #note [Macondo + Gemini] Small mistake (-1.7% win%, --0.6 eq). Best: A1 YUCA (35, lv EEG). [Clock: 6:34]
 #note [Macondo + Gemini] Played A1 YUGA for 32 points, a minor error that left CEE instead of taking the slightly more robust YUCA line.
+#note [MAGPIE + Gemini] Small mistake (-1.9% win%, -3.9 eq). Best: A1 YUCA (35, lv EEG); Alt: 2J CA(G)EY (34, lv EGU). [Clock: 6:34]
+#note [MAGPIE + Gemini] Played YUGA for 32 points with ACEEGUY, missing the slightly superior YUCA which scored 35 and left a better vowel balance.
 >LaurieCohen: IO 6J IO. +10 375
 >MikeThelen: CDEEJKP 2L .ECK +22 415
 #note [Macondo + Gemini] Large mistake (-22.4% win%, -23.2 eq). Best: 3C PECK (30, lv DEJ); Alt: 3C DECK (28, lv EJP), 12L D(E)CK (32, lv EEJP). [Clock: 4:12]
 #note [Macondo + Gemini] Played 2L (G)ECK for 22 points, a large mistake that plummeted win probability by missing the superior PECK placement.
+#note [MAGPIE + Gemini] Large mistake (-26.4% win%). Best: 3C PECK (30, lv DEJ); Alt: 3C DECK (28, lv EJP), 12L P(E)CK (34, lv DEEJ). [Clock: 4:12]
+#note [MAGPIE + Gemini] (G)ECK scored 22 points, but missed PECK for 30 which preserved a significantly stronger win equity profile in the pre-endgame.
 >LaurieCohen: O G3 O. +6 381
 >MikeThelen: DEEJPUZ 12L J.EZ +60 475
 #note [Macondo + Gemini] Optimal. Played 12L J(E)EZ (60, 0.0% win% loss). [Clock: 3:01]
 #note [Macondo + Gemini] Played 12L J(E)EZ for 60 points in the pre-endgame phase, executing the optimal scoring line to close out the game.
+#note [MAGPIE + Gemini] Optimal. Played 12L J(E)EZ (60, 0.0% win% loss). [Clock: 3:01]
+#note [MAGPIE + Gemini] Played J(E)EZ for 60 points, matching the optimal line to close out the endgame cleanly.
 >LaurieCohen: ?INOORS 2D tORSION +66 447
 >LaurieCohen: (ADEPU) +16 463
 
@@ -78,3 +100,33 @@
 #note Takeaway 3: Monitor letter distribution closely when shedding duplicate vowels or low-scoring consonants to avoid locking suboptimal leaves into the pre-endgame phase.
 #note
 #note Clock: Clock management remained controlled throughout, with all turns executed outside of formal time trouble (staying above the 3:00 threshold). However, heavy time investments on turns 3 and 5 did not prevent subsequent inaccuracies.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       11     2     8.0%        2/2/4    5.40     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ADEFILS  8D FIELD         8D FLIED         0.3%       Early    None     23:29
+#note 2     MikeThelen     ABEHIRS  11E BEARISH*     6D BEARISH       12.3%      Early    Large    -
+#note 3     MikeThelen     HINOOVV  H5 VOI(D)        H11 (R)HINO      4.7%       Early    Medium   20:15
+#note 4     MikeThelen     DEHNOUV  H11 (R)OVEN      C10 VO(D)UN      1.3%       Early    Small    17:48
+#note 5     MikeThelen     AAHOQUU  10I QUA          2F QUAHAU(G)     4.5%       Middle   Medium   14:02
+#note 6     MikeThelen     AHIINOU  C9 HOU(D)IN*     C10 AU(D)IO      27.3%      Middle   Large    11:11
+#note 7     MikeThelen     ABIPSTT  B4 BAPTIST       B4 BAPTIST       0.0%       Middle   -        9:59
+#note 8     MikeThelen     ACEGUXY  A7 AX            B13 GUY          9.2%       Middle   Large    9:06
+#note 9     MikeThelen     ACEEGUY  A1 YUGA          A1 YUCA          1.9%       Middle   Small    6:34
+#note 10    MikeThelen     CDEEJKP  2L (G)ECK        3C PECK          26.4%      EarlyPE  Large    4:12
+#note 11    MikeThelen     DEEJPUZ  12L J(E)EZ       12L J(E)EZ       0.0%       PEG      -        3:01
+#note
+#note Summary: MikeThelen defeated Laurie Cohen 475-463 in an 11-turn game featuring heavy scoring volatility and multiple severe execution errors. Engine evaluation reveals a low accuracy profile with four large mistakes and a mistake index of 5.4, indicating that the victory relied heavily on board dynamics rather than precise play. Several turns suffered from severe equity loss and missed high-scoring options.
+#note
+#note Takeaway 1: Prioritize board position and point maximization over holding awkward leaves; failing to play BEARISH on turn 2 cost 80 points and severely impacted win equity.
+#note
+#note Takeaway 2: Monitor tile distribution and track vowels carefully when managing vowel-heavy or awkward combinations like HINOOVV to avoid playing low-scoring defensive drops.
+#note
+#note Takeaway 3: Calculate endgame and pre-endgame transitions rigorously; playing GECK instead of PECK on turn 10 dropped win probability by over 26 percent.
+#note
+#note Clock: The player managed the clock reasonably well, finishing all 11 turns with 3:01 remaining and never entering formal time trouble (under 3 minutes). However, heavy chunks of time were burned on turns 3 and 5 (194 and 226 seconds respectively) without yielding optimal tactical accuracy.

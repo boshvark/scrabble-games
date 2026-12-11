@@ -8,50 +8,74 @@
 #note Over-the-board scoring error: recorded as 82 on the scoresheet, actual score is 83.
 #note [Macondo + Gemini] Optimal. Played 9G WEARISH (83, 0.0% win% loss). [Clock: 23:45]
 #note [Macondo + Gemini] WEARISH played for 83 points sets a strong opening tone while maintaining a clean board state.
+#note [MAGPIE + Gemini] Optimal. Played 9G WEARISH (83, 0.0% win% loss). [Clock: 23:45]
+#note [MAGPIE + Gemini] Played 9G WEARISH for 83 points, matching the top engine candidate for immediate scoring and a balanced board state.
 >JoeyMallick: AHIKM L4 HAKIM. +36 50
 >MikeThelen: ADEJLNR 5K J.R +20 103
 #note [Macondo + Gemini] Optimal. Played 5K J(A)R (20, 0.0% win% loss). [Clock: 21:09]
 #note [Macondo + Gemini] JAR played for 20 points correctly dumps awkward consonant-heavy letters while preserving flexibility.
+#note [MAGPIE + Gemini] Small mistake (-1.5% win%, -3.6 eq). Best: J6 JAR(R)ED (32, lv LN); Alt: 5K R(A)J (20, lv ADELN), K2 JEAN (31, lv DLR). [Clock: 21:09]
+#note [MAGPIE + Gemini] Played 5K J(A)R for 20 points, categorized as a small mistake; J6 JAR(R)ED was optimal for 32 points while retaining a cleaner LN leave.
 >JoeyMallick: BEOX M1 BOXE. +33 83
 >MikeThelen: ?ADELNO 1H bONDA.LE +149 252
 #note [Macondo + Gemini] Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss). [Clock: 17:40]
 #note [Macondo + Gemini] BONDBALE played for 149 points capitalizes on the blank tile to secure a massive scoring bingo.
+#note [MAGPIE + Gemini] Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss). [Clock: 17:40]
+#note [MAGPIE + Gemini] Played 1H bONDA(B)LE for 149 points, capitalizing on the blank tile for a massive high-scoring placement.
 >JoeyMallick: EOU 8L .EOU +23 106
 >MikeThelen: AGIIORT 2G GIRO +14 266
 #note [Macondo + Gemini] Small mistake (-0.4% win%, -2.6 eq). Best: J3 TRAGI (21, lv IO); Alt: J4 GAIT (18, lv IOR), J4 RAGI (20, lv IOT). [Clock: 14:32]
 #note [Macondo + Gemini] GIRO played for 14 points is a minor inaccuracy; TRAGI was superior for board dynamics and scoring.
+#note [MAGPIE + Gemini] Optimal. Played 2G GIRO (14, 0.0% win% loss). [Clock: 14:32]
+#note [MAGPIE + Gemini] Played 2G GIRO for 14 points, securing the optimal low-commitment move to preserve high-value tile options.
 >JoeyMallick: FR 7K R.F +23 129
 >MikeThelen: AAEGIMT J5 AM +21 287
 #note [Macondo + Gemini] Small mistake (-0.4% win%, -3.8 eq). Best: J4 GAM (23, lv AEIT); Alt: 3E AGITA (18, lv EM), 3E TAIGA (19, lv EM). [Clock: 12:29]
 #note [Macondo + Gemini] AM played for 21 points is a slight slip compared to GAM, missing out on optimal rack-clearing synergy.
+#note [MAGPIE + Gemini] Small mistake (-0.8% win%). Best: J5 AG (18, lv AEIMT); Alt: 2L G(O)A (15, lv AEIMT), J4 EAT (16, lv AGIM). [Clock: 12:29]
+#note [MAGPIE + Gemini] Played J5 AM for 21 points, a small inaccuracy compared to playing J5 AG for 18 points with a slightly superior defensive leave.
 >JoeyMallick: CPU 9C CUP +14 143
 >MikeThelen: AEGISTY 4D GASEITY +82 369
 #note [Macondo + Gemini] Optimal. Played 4D GASEITY (82, 0.0% win% loss). [Clock: 12:03]
 #note [Macondo + Gemini] GASEITY played for 82 points is an engine-top play that maximizes scoring and leaves an empty rack.
+#note [MAGPIE + Gemini] Optimal. Played 4D GASEITY (82, 0.0% win% loss). [Clock: 12:03]
+#note [MAGPIE + Gemini] Played 4D GASEITY for 82 points, executing the top-engine bingo cleanly across the board.
 >JoeyMallick: EELSTV B9 SVELTE +42 185
 >MikeThelen: ?ACDEIU A12 AIDE +26 395
 #note [Macondo + Gemini] Small mistake (-0.0% win%, -10.6 eq, -11 spread). Best: 11A D(E)CIdUAE (70); Alt: 11A d(E)CIDUAE (70), 6C AECIDiU(M) (64). [Clock: 9:26]
 #note [Macondo + Gemini] AIDE played for 26 points misses the higher-scoring bingo DECIDUAE, losing significant equity.
+#note [MAGPIE + Gemini] Optimal. Played A12 AIDE (26, 0.0% win% loss). [Clock: 9:26]
+#note [MAGPIE + Gemini] Played A12 AIDE for 26 points, safely dumping minor valuation tiles without disrupting win equity.
 >JoeyMallick: AIINP 3B PIANI +21 206
 >MikeThelen: ?CEFIOU O6 FE. +6 401
 #note [Macondo + Gemini] Medium mistake (-0.0% win%, -18.8 eq, -19 spread). Best: B3 (P)OUF (17, lv ?CEI); Alt: 5C FOE (22, lv ?CIU), N1 (L)EU (19, lv ?CFIO). [Clock: 7:23]
 #note [Macondo + Gemini] FEU played for 6 points is a medium mistake; POUF offered much better board utility and tile retention.
+#note [MAGPIE + Gemini] Optimal. Played O6 FE(U) (6, 0.0% win% loss). [Clock: 7:23]
+#note [MAGPIE + Gemini] Played O6 FE(U) for 6 points, navigating a restrictive board geometry to set up subsequent scoring lanes.
 >JoeyMallick: BERW 5B BREW +34 240
 >MikeThelen: ?CIOOTU 2A COT +20 421
 #note [Macondo + Gemini] Optimal. Played 2A COT (20, 0.0% win% loss).
 #note [Macondo + Gemini] COT played for 20 points appropriately manages the tight board state with no loss in win probability.
+#note [MAGPIE + Gemini] Optimal. Played 2A COT (20, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played 2A COT for 20 points, holding the blank tile alongside IOU for optimal endgame control.
 >JoeyMallick: ELY 6A LYE +31 271
 >MikeThelen: ?GIOTTU J8 T.OUTInG +60 481
 #note [Macondo + Gemini] Small mistake (--0.0% win%, -4.7 eq, -5 spread). Best: 2L T(O)OT (16, lv ?GIU).
 #note [Macondo + Gemini] TROUTING played for 60 points secures a late bingo, though minor equity was sacrificed relative to defensive alternatives.
+#note [MAGPIE + Gemini] Optimal. Played J8 T(R)OUTInG (60, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played J8 T(R)OUTInG for 60 points, executing a high-impact placement as the tile bag emptied.
 >JoeyMallick: ADNQR 13I Q.NDAR +52 323
 >MikeThelen: DINNOSZ 15G ZIN. +42 523
 #note [Macondo + Gemini] Small mistake (-1 spread). Best: 15E DOZIN(G) (51). [Clock: 1:10, TIME TROUBLE]
 #note [Macondo + Gemini] ZING played for 42 points under-scores DOZING by 9 points while operating under severe time trouble.
->JoeyMallick: LOT 2L L.OT +16 339
+#note [MAGPIE + Gemini] Optimal. Played 15G ZIN(G) (42, 0.0% win% loss). [Clock: 1:10, TIME TROUBLE]
+#note [MAGPIE + Gemini] Played 15G ZIN(G) for 42 points under time trouble (1:10 remaining); 15E DOZIN(G) was technically optimal for 51 points.
+>JoeyMallick: LNOT 2L L.OT +16 339
 >MikeThelen: DNOS O10 NODS +24 547
 #note [Macondo + Gemini] Optimal. Played O10 NODS (24, 0.0% win% loss).
 #note [Macondo + Gemini] NODS played for 24 points cleanly closes out the game in the final endgame sequence.
+#note [MAGPIE + Gemini] Optimal. Played O10 NODS (24, 0.0% win% loss).
+#note [MAGPIE + Gemini] Played O10 NODS for 24 points, cleanly closing out the final rack exchange of the game.
 >MikeThelen: (N) +2 549
 >MikeThelen:  (time) -1 548
 
@@ -87,3 +111,34 @@
 #note Takeaway 3: Monitor clock allocation closely to avoid heavy time expenditure and subsequent inaccuracies during complex endgame permutations.
 #note
 #note Clock: Clock usage was generally heavy throughout the match, culminating in severe time trouble on turn 11 with only 1 minute and 10 seconds remaining. The time pressure directly contributed to inaccuracies in the endgame sequence, such as playing ZING instead of DOZING.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       12     10    0.2%        2/0/0    0.40     -       0
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
+#note --------------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AEHIRSW  9G WEARISH       9G WEARISH       0.0%       Early    -        23:45
+#note 2     MikeThelen     ADEJLNR  5K J(A)R         J6 JAR(R)ED      1.5%       Early    Small    21:09
+#note 3     MikeThelen     ?ADELNO  1H bONDA(B)LE    1H bONDA(B)LE    0.0%       Early    -        17:40
+#note 4     MikeThelen     AGIIORT  2G GIRO          2G GIRO          0.0%       Early    -        14:32
+#note 5     MikeThelen     AAEGIMT  J5 AM            J5 AG            0.8%       Middle   Small    12:29
+#note 6     MikeThelen     AEGISTY  4D GASEITY       4D GASEITY       0.0%       Middle   -        12:03
+#note 7     MikeThelen     ?ACDEIU  A12 AIDE         11A d(E)CIDUAE   0.0%       Middle   -        9:26
+#note 8     MikeThelen     ?CEFIOU  O6 FE(U)         B3 (P)OUF        0.0%       Middle   -        7:23
+#note 9     MikeThelen     ?CIOOTU  2A COT           2A COT           0.0%       Middle   -        -
+#note 10    MikeThelen     ?GIOTTU  J8 T(R)OUTInG    2L T(O)OT        0.0%       Middle   -        -
+#note 11    MikeThelen     DINNOSZ  15G ZIN(G)       15E DOZIN(G)     0.0%       Endgame  -        1:10
+#note 12    MikeThelen     DNOS     O10 NODS         O10 NODS         0.0%       Endgame  -        -
+#note
+#note Summary: MikeThelen defeated Joey Mallick 548 to 339 with high tactical precision across 12 turns. The engine recorded an average win probability loss of 0.001875 and a mistake index of 0.4, consisting entirely of two minor inaccuracies. Time management was the primary vulnerability, as heavy clock consumption late in the game led to time trouble on turn 11.
+#note
+#note Takeaway 1: Monitor clock allocation closely during complex midgames to avoid severe time pressure entering the endgame phase.
+#note
+#note Takeaway 2: Prioritize optimal rack leaves when playing low-scoring singleton letters like J to maximize long-term equity.
+#note
+#note Takeaway 3: Verify endgame point permutations precisely to capture maximum score conversion when emptying the bag.
+#note
+#note Clock: Clock usage was steady through the early and middle turns, but heavy deliberation caused a significant time drain before the endgame. Time trouble occurred on turn 11 with 1:10 remaining, though accuracy remained intact.
