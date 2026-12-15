@@ -11,10 +11,10 @@
 #note Exchanging UW off AESSTUW is a small inaccuracy compared to playing AW, retaining an ESSTU leave that slightly underperforms the top candidates.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.7% win%, -4.0 eq).
-#note Best: 8D WASTE (24, lv SU).
-#note Alt: 8H AW (10, lv ESSTU), 8G WAS (12, lv ESTU).
-#note Exchanging UW improves the vowel-consonant balance on AESSTUW, though WASTE was a viable scoring alternative.
+#note Small mistake (-2.1% win%, -4.9 eq).
+#note Best: 8G WAT (12, lv ESSU).
+#note Alt: 8G TAW (12, lv ESSU), 8F TWA (12, lv ESSU).
+#note Exchanging UW on turn one discards the W prematurely and yields a minor win probability loss compared to playing WAT for 12 points while retaining ESSU.
 >WallaceSchultz: BGORU H4 BOURG +22 22
 >MikeThelen: AELSSTU 9B SALUTES +68 68
 #note [Macondo + Gemini]
@@ -23,10 +23,10 @@
 #note Playing SALUTES for 68 is a minor deviation from the optimal SUBRELATES line, missing two points of score while maintaining a completely cleared rack.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.7% win%, -9.4 eq).
+#note Medium mistake (-3.0% win%, -8.2 eq).
 #note Best: 4F SU(B)LATES (70).
 #note Alt: 9D TALUSES (68), 9B TALUSES (68).
-#note SALUTES scores well but misses the optimal hook SUBLATES for a slightly better spread and leave profile.
+#note Playing 9B SALUTES for 68 points is a solid scoring play, though the engine preferred 4F SUBLATES for two more points and a slightly cleaner leave.
 >WallaceSchultz: AACDNW 5E WAC.NDA +52 74
 >MikeThelen: BEEKLMU 8A LEK +29 97
 #note [Macondo + Gemini]
@@ -36,10 +36,10 @@
 #note Dropping LEK instead of LEKE costs 9 equity points by failing to maximize the hook and leaving an inferior vowel-consonant balance.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.6% win%).
-#note Best: 8A LUBE (30, lv EKM).
-#note Alt: 8A LEKE (38, lv BMU), 8A MULE (28, lv BEK).
-#note LEK keeps the scoring moving with BEEKLMU, though LUBE manages the remaining distribution more effectively.
+#note Medium mistake (-5.3% win%).
+#note Best: 8A LEKE (38, lv BMU).
+#note Alt: 8A LUBE (30, lv EKM), 4A BLUME (29, lv EK).
+#note Dropping 8A LEK for 29 points misses the opportunity to extend with 8A LEKE for 38 points while preserving a better mix of vowels and consonants.
 >WallaceSchultz: JR F4 R.J +26 100
 >MikeThelen: ?BEFLMU K3 FL.MBEaU +64 161
 #note [Clock: 17:58]
@@ -51,10 +51,10 @@
 #note Missing the bingo BLaMEFUL for 101 is a large 42-equity error that severely damages win probability compared to the played FLAMBEAU.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-17.3% win%, -44.1 eq).
+#note Large mistake (-19.6% win%).
 #note Best: A1 BLaMEFU(L) (101).
 #note Alt: K3 BL(A)MEFUl (64), K3 Bl(A)MEFUL (64).
-#note Playing FLAMBEAU for 64 points misses the optimal BLAREFUL bingo for 101, dropping equity significantly.
+#note Playing K3 FLAMBEAU for 64 points is a major accuracy drop when A1 BLAMEFUL was available on the board for 101 points and a massive equity gain.
 >WallaceSchultz: ?AGLNOR L8 LANGuOR +72 172
 >MikeThelen: AEOORTT 4D TO. +11 172
 #note [Macondo + Gemini]
@@ -64,10 +64,10 @@
 #note Scoring 11 with TO(R) is a medium mistake that dumps high-equity letters poorly; DOAT offered better board position and scoring value.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.3% win%).
+#note Medium mistake (-6.9% win%).
 #note Best: J5 (D)OAT (20, lv EORT).
-#note Alt: 10A OTTO (20, lv AER), 3J A(F)OOT (16, lv ERT).
-#note TO(R) is a defensive temporary drop, but DOAT yields a superior score and structure from AEOORTT.
+#note Alt: 3K (F)OO (12, lv AERTT), 7B TORTA (28, lv EO).
+#note Opting for 4D TOR for 11 points surrenders board tempo compared to J5 DOAT for 20 points, resulting in a medium-sized win percentage drop.
 >WallaceSchultz: AQT 3C QAT +32 204
 >MikeThelen: AEHIORT 12H THIO.REA +62 234
 #note [Clock: 15:38]
@@ -78,7 +78,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 12H THIO(u)REA (62, 0.0% win% loss).
-#note THIOUREA executes the top-engine bingo cleanly with no equity loss.
+#note Executing 12H THIOUREA for 62 points is fully optimal, correctly balancing the score with tile dump efficiency in the mid-game.
 >WallaceSchultz: EFOX 14J FO.EX +46 250
 >MikeThelen: MNNORTV H12 .ORN +12 246
 #note [Clock: 9:45]
@@ -90,10 +90,10 @@
 #note Playing TORN for 12 is a large error on a 33-bag board, yielding 12 equity points compared to better developmental alternatives like NOM.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.6% win%).
+#note Large mistake (-12.2% win%).
 #note Best: 8J M(EL)TON (24, lv NRV).
-#note Alt: 13G NOM (21, lv NRTV), 7B MON (19, lv NRTV).
-#note TORN dumps weight awkwardly from MNNORTV; MELTON captures better board position and scoring.
+#note Alt: 13G NOM (21, lv NRTV), 7B MORN (20, lv NTV).
+#note Dropping H12 TORN for 12 points is a large mistake that squanders the MNNORTV rack; 8J MELTON for 24 points was far superior.
 >WallaceSchultz: AEGNP O7 PANGE. +27 277
 >MikeThelen: ADMNTUV 15M MUD +31 277
 #note [Clock: 8:16]
@@ -103,9 +103,8 @@
 #note Playing MUD for 31 matches the engine top choice, correctly retaining ANTV for subsequent board development.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.7% win%, -2.0 eq).
-#note Best: N6 VUM (24, lv ADNT).
-#note MUD scores 31 to clear traffic, though VUM preserves minor defensive options.
+#note Optimal. Played 15M MUD (31, 0.0% win% loss).
+#note Playing 15M MUD for 31 points is the optimal move to balance the ADMNTUV rack while scoring efficiently in the corner.
 >WallaceSchultz: Y C8 ..Y +10 287
 >MikeThelen: AEINSTV M2 NATIVES +75 352
 #note [Clock: 7:27]
@@ -116,7 +115,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played M2 NATIVES (75, 0.0% win% loss).
-#note NATIVES drops the optimal 75-point play cleanly to capitalize on AEINSTV.
+#note Spelling M2 NATIVES for 75 points is an optimal, high-scoring continuation that seizes control of the board.
 >WallaceSchultz: E 6J E. +11 298
 >MikeThelen: DHIINYZ F9 .IYIN +10 362
 #note [Macondo + Gemini]
@@ -126,21 +125,21 @@
 #note Playing TIYIN for 10 is a small inaccuracy; HID offered superior board control and scoring output.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.5% win%).
-#note Best: I3 ZI(N) (26, lv DHINY).
-#note Alt: N3 HID (17, lv INYZ), 10E HID (21, lv INYZ).
-#note IYIN plays passively from DHIINYZ, missing the Z-placement optimal ZIN.
+#note Medium mistake (-6.3% win%).
+#note Best: N3 HID (17, lv INYZ).
+#note Alt: B4 INDI(ES) (11, lv HYZ), 10E HID (21, lv INYZ).
+#note Playing F9 TIYIN for 10 points is a medium mistake that mishandle the DHIINYZ rack; N3 HID for 17 points was the preferred alternative.
 >WallaceSchultz: ADEERST D6 RES.ATED +84 382
 >MikeThelen: CDHIIWZ I3 ZI. +26 388
 #note [Macondo + Gemini]
-#note Medium mistake (-6.2% win%, --0.8 eq).
+#note Medium mistake (-6.2% win%, +0.8 eq).
 #note Best: 15F DI(N) (4, lv CHIWZ).
 #note Alt: C12 WIZ (41, lv CDHI), 3M (A)D (3, lv CHIIWZ).
 #note Dropping ZIN for 26 is a medium error in the pre-endgame phase where defensive tile retention and accurate tracking outweigh immediate scoring.
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played I3 ZI(N) (26, 0.0% win% loss).
-#note ZI(N) is played here correctly to manage the CDHIIWZ rack as the bag empties.
+#note Dropping I3 ZIN for 26 points maintains winning equities effectively in the pre-endgame transition.
 >WallaceSchultz: EEIIOPV B6 VI.. +15 397
 >MikeThelen: CDHIIOW C12 WICH +35 423
 #note [Macondo + Gemini]
@@ -149,7 +148,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played C12 WICH (35, 0.0% win% loss).
-#note WICH executes the exact optimal endgame scoring line for 35 points.
+#note Playing C12 WICH for 35 points is the correct optimal endgame play to clear the remaining heavy tiles.
 >WallaceSchultz: EEIOP 15A PE. +24 421
 >MikeThelen: DIO 15F DI.O +5 428
 #note [Macondo + Gemini]
@@ -158,8 +157,9 @@
 #note Exiting with DINO for 5 is a small endgame inaccuracy that costs 4 spread points compared to the optimal OD placement.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 15F DI(N)O (5, 0.0% win% loss).
-#note DINO closes out the game cleanly as the final tile-dump maneuver.
+#note Suboptimal (-4 spread).
+#note Best: B12 OD (14, lv I).
+#note Finishing with 15F DINO for 5 points secures the win, though B12 OD for 14 points was technically optimal to maximize final spread.
 >MikeThelen: (EIO) +6 434
 
 #note === Game Summary ===
@@ -197,31 +197,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     5     3.7%        2/5/1    3.90     -       0
+#note MikeThelen       13     5     4.3%        1/4/2    4.20     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     AESSTUW  (exch UW)        8D WASTE         1.7%       Early    Small    -
-#note 2     MikeThelen     AELSSTU  9B SALUTES       4F SU(B)LATES    3.7%       Early    Medium   -
-#note 3     MikeThelen     BEEKLMU  8A LEK           8A LUBE          4.6%       Early    Medium   -
-#note 4     MikeThelen     ?BEFLMU  K3 FL(A)MBEaU    A1 BLaMEFU(L)    17.3%      Early    Large    17:58
-#note 5     MikeThelen     AEOORTT  4D TO(R)         J5 (D)OAT        5.3%       Middle   Medium   -
+#note 1     MikeThelen     AESSTUW  (exch UW)        8G WAT           2.1%       Early    Small    -
+#note 2     MikeThelen     AELSSTU  9B SALUTES       4F SU(B)LATES    3.0%       Early    Medium   -
+#note 3     MikeThelen     BEEKLMU  8A LEK           8A LEKE          5.3%       Early    Medium   -
+#note 4     MikeThelen     ?BEFLMU  K3 FL(A)MBEaU    A1 BLaMEFU(L)    19.6%      Early    Large    17:58
+#note 5     MikeThelen     AEOORTT  4D TO(R)         J5 (D)OAT        6.9%       Middle   Medium   -
 #note 6     MikeThelen     AEHIORT  12H THIO(u)REA   12H THIO(u)REA   0.0%       Middle   -        15:38
-#note 7     MikeThelen     MNNORTV  H12 (T)ORN       8J M(EL)TON      6.6%       Middle   Medium   9:45
-#note 8     MikeThelen     ADMNTUV  15M MUD          N6 VUM           1.7%       Middle   Small    8:16
+#note 7     MikeThelen     MNNORTV  H12 (T)ORN       8J M(EL)TON      12.2%      Middle   Large    9:45
+#note 8     MikeThelen     ADMNTUV  15M MUD          15M MUD          0.0%       Middle   -        8:16
 #note 9     MikeThelen     AEINSTV  M2 NATIVES       M2 NATIVES       0.0%       Middle   -        7:27
-#note 10    MikeThelen     DHIINYZ  F9 (T)IYIN       I3 ZI(N)         6.5%       Middle   Medium   -
+#note 10    MikeThelen     DHIINYZ  F9 (T)IYIN       N3 HID           6.3%       Middle   Medium   -
 #note 11    MikeThelen     CDHIIWZ  I3 ZI(N)         13B HI(D)        0.0%       EarlyPE  -        -
 #note 12    MikeThelen     CDHIIOW  C12 WICH         C12 WICH         0.0%       Endgame  -        -
-#note 13    MikeThelen     DIO      15F DI(N)O       13H (O)I         0.0%       Endgame  -        -
+#note 13    MikeThelen     DIO      15F DI(N)O       B12 OD           +4 pts     Endgame  None     -
 #note
-#note Summary: MikeThelen defeated Wallace Schultz 434-421 over 13 turns. Play accuracy was subpar for an expert level, featuring five medium inaccuracies and one large mistake yielding an engine mistake index of 3.9. Costly errors included failing to maximize bingo execution on turn four and missing optimal board geometry in the middle phase.
+#note Summary: MikeThelen defeated Wallace Schultz 434-421 in a closely contested match under NWL23 rules. The performance featured a high mistake index of 4.2 with five optimal plays, four medium mistakes, and two large mistakes. Inaccuracies regarding rack management, bingo capitalization, and endgame tracking allowed the opponent to stay close until the final turn.
 #note
-#note Takeaway 1: Prioritize deep board search when holding the blank to ensure maximum-scoring bingo lines are fully realized rather than settling for inferior lower-value setups.
+#note Takeaway 1: Prioritize flexible leave retention over immediate minor scoring; failing to capitalize on high-scoring bingo options on turns four and seven significantly degraded win probability.
 #note
-#note Takeaway 2: Monitor rackleave balance closely during middle-game transitions to avoid locking up low-scoring consonant clusters like MNNORTV.
+#note Takeaway 2: Monitor tile distributions closely during the mid-game and pre-endgame to ensure power tiles and low-equity consonants are deployed efficiently.
 #note
-#note Takeaway 3: Utilize power tiles such as Z efficiently when defensive board control or high-value intersection lanes dictate placement, avoiding passive low-scoring plays.
+#note Takeaway 3: Maintain disciplined tracking during the endgame to secure optimal point maximization and prevent unnecessary spread leakage.
 #note
-#note Clock: Clock usage was generally steady throughout the match, with significant time blocks invested on complex middle-game turns. No time trouble violations or clock-induced blunders occurred.
+#note Clock: Clock usage was managed relatively well through the middle phase, with significant time expended on complex structural turns like turn seven. No time-trouble mistakes (<= 3:00 left) were recorded.

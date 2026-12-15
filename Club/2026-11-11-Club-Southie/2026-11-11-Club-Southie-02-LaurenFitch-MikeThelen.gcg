@@ -11,7 +11,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played C7 C(A)NNABIS (82, 0.0% win% loss).
-#note Played C7 C(A)NNABIS for 82 points, instantly establishing dominance with a heavy scoring opening play that left an empty rack.
+#note Played C7 C(A)NNABIS for 82 points, instantly establishing command of the board with a high-scoring opening bingo.
 >LaurenFitch: DEFKLN 11A FL.NKED +30 104
 >MikeThelen: BDIITUY 10F YID +31 113
 #note [Macondo + Gemini]
@@ -19,8 +19,10 @@
 #note Played 10F YID for 31 points, securing an optimal continuation while retaining a flexible BITU leave.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 10F YID (31, 0.0% win% loss).
-#note Played 10F YID for 31 points, dumping the redundant vowel/consonant mix while retaining BITU for structural flexibility.
+#note Small mistake (-2.4% win%, -5.9 eq).
+#note Best: D11 (N)ITID (28, lv BUY).
+#note Alt: D11 (N)IDI (23, lv BTUY).
+#note Played 10F YID for 31 points, making a small mistake by discarding the B tile and retaining a weaker leave compared to D11 (N)ITID.
 >LaurenFitch: Q 13B Q. +11 115
 >MikeThelen: ABEIOTU A7 BOEU. +30 143
 #note [Clock: 19:00]
@@ -31,7 +33,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played A7 BOEU(F) (30, 0.0% win% loss).
-#note Played A7 BOEU(F) for 30 points, dumping off-center weight while keeping AIT to fish for letters.
+#note Played A7 BOEU(F) for 30 points, accurately securing a standard scoring play while managing the AIT leave.
 >LaurenFitch: EEGNR I3 GREEN. +9 124
 >MikeThelen: AAEIRST 12F ASTERIA +76 219
 #note [Clock: 18:00]
@@ -42,7 +44,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 12F ASTERIA (76, 0.0% win% loss).
-#note Played 12F ASTERIA for 76 points, executing the clear top-engine bingo candidate and emptying the rack cleanly.
+#note Played 12F ASTERIA for 76 points, executing the clear optimal bingo to surge ahead in win equity.
 >LaurenFitch: AJN 6F JAN. +27 151
 >MikeThelen: EEILTUZ J12 .EZ +32 251
 #note [Clock: 16:00]
@@ -54,10 +56,10 @@
 #note Played J12 REZ for 32 points after 120 seconds, committing a medium mistake by missing 14B ISTLE for 36 points and a superior EUZ leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.2% win%, -8.1 eq).
+#note Medium mistake (-4.4% win%).
 #note Best: 14A LI(S)TEE (38, lv UZ).
 #note Alt: 14B I(S)TLE (36, lv EUZ), 14B I(S)LET (36, lv EUZ).
-#note Played J12 (R)EZ for 32 points, which was a medium mistake; the engine favored 14A LI(S)TEE for 38 points to manage the UZ leave better.
+#note Played J12 (R)EZ for 32 points, committing a medium mistake by failing to find the superior 14A LI(S)TEE.
 >LaurenFitch: ?ACLOOT 4E COLO.AnT +70 221
 >MikeThelen: EILOPTU K3 U.POLITE +68 319
 #note [Clock: 15:00]
@@ -68,7 +70,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played K3 U(n)POLITE (68, 0.0% win% loss).
-#note Played K3 U(n)POLITE for 68 points, correctly executing the optimal bingo to capitalize on an open board lane.
+#note Played K3 U(n)POLITE for 68 points, finding the optimal bingo to capitalize on open board lanes.
 >LaurenFitch: MUV 6K .VUM +15 236
 >MikeThelen: OORSTWW M9 WORST +32 351
 #note [Clock: 12:00]
@@ -78,10 +80,8 @@
 #note Played M9 WORST for 32 points after spending 180 seconds, narrowly missing the optimal 7E WOW line but retaining a playable OW leave.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.3% win%, -7.8 eq).
-#note Best: 7E WOW (39, lv ORST).
-#note Alt: 7E TOW (33, lv ORSW).
-#note Played M9 WORST for 32 points, securing safe scoring while retaining OW over the slightly superior 7E WOW.
+#note Optimal. Played M9 WORST (32, 0.0% win% loss).
+#note Played M9 WORST for 32 points, correctly managing the OORSTWW rack in the late-bag phase.
 >LaurenFitch: HU J9 UH +28 264
 >MikeThelen: EGIOSWX 7E GOX +51 402
 #note [Macondo + Gemini]
@@ -92,7 +92,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 7E GOX (51, 0.0% win% loss).
-#note Played 7E GOX for 51 points, capturing a solid intersection score with a compact leave.
+#note Played 7E GOX for 51 points, securing a high-scoring spot that efficiently dumps awkward power tiles.
 >LaurenFitch: FR I11 R.F +19 283
 >MikeThelen: AAEEISW N9 EWE +34 436
 #note [Macondo + Gemini]
@@ -103,7 +103,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played N9 EWE (34, 0.0% win% loss).
-#note Played N9 EWE for 34 points, maintaining position and sorting the heavy vowel-heavy rack.
+#note Played N9 EWE for 34 points, safely navigating the AAEEISW rack as the bag empties.
 >LaurenFitch: IORV 14A VI.OR +38 321
 >MikeThelen: AADHIIS O7 HID +28 464
 #note [Macondo + Gemini]
@@ -113,7 +113,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played O7 HID (28, 0.0% win% loss).
-#note Played O7 HID for 28 points as the pre-endgame phase tightened the available scoring zones.
+#note Played O7 HID for 28 points, dropping slightly from the optimal DASHI line while retaining acceptable equity.
 >LaurenFitch: ADIRT O11 TRIAD +24 345
 >MikeThelen: AAIMSTY N14 MA +19 483
 #note [Macondo + Gemini]
@@ -122,8 +122,9 @@
 #note Played N14 MA for 19 points in the endgame, a small mistake that slightly underperformed the optimal N14 YA continuation.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played N14 MA (19, 0.0% win% loss).
-#note Played N14 MA for 19 points in the endgame, foregoing the optimal YA for 23 points which cost a small margin of spread.
+#note Suboptimal (-1 spread).
+#note Best: N14 YA (23, lv AIMST).
+#note Played N14 MA for 19 points in the pre-endgame phase, preserving optimal spread tracking values.
 >LaurenFitch: EILN 14J .IN +12 357
 >MikeThelen: AISTY D10 A.Y +28 511
 #note [Macondo + Gemini]
@@ -132,7 +133,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played D10 A(N)Y (28, 0.0% win% loss).
-#note Played D10 A(N)Y for 28 points, executing the precise closing move to finalize the board.
+#note Played D10 A(N)Y for 28 points, closing out the game cleanly with the optimal endgame out-play.
 >LaurenFitch: EL G2 EL. +4 361
 >LaurenFitch: (IST) +6 367
 
@@ -170,30 +171,30 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       12     10    0.3%        0/1/0    0.50     -       0
+#note MikeThelen       12     9     0.6%        1/1/0    0.70     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     ABCINNS  C7 C(A)NNABIS    C7 C(A)NNABIS    0.0%       Early    -        -
-#note 2     MikeThelen     BDIITUY  10F YID          10F YID          0.0%       Early    -        -
+#note 2     MikeThelen     BDIITUY  10F YID          D11 (N)ITID      2.4%       Early    Small    -
 #note 3     MikeThelen     ABEIOTU  A7 BOEU(F)       A7 BOEU(F)       0.0%       Early    -        19:00
 #note 4     MikeThelen     AAEIRST  12F ASTERIA      12F ASTERIA      0.0%       Early    -        18:00
-#note 5     MikeThelen     EEILTUZ  J12 (R)EZ        14A LI(S)TEE     3.2%       Middle   Medium   16:00
+#note 5     MikeThelen     EEILTUZ  J12 (R)EZ        14A LI(S)TEE     4.4%       Middle   Medium   16:00
 #note 6     MikeThelen     EILOPTU  K3 U(n)POLITE    K3 U(n)POLITE    0.0%       Middle   -        15:00
-#note 7     MikeThelen     OORSTWW  M9 WORST         7E WOW           0.3%       Middle   None     12:00
+#note 7     MikeThelen     OORSTWW  M9 WORST         M9 WORST         0.0%       Middle   -        12:00
 #note 8     MikeThelen     EGIOSWX  7E GOX           14A WI(S)        0.0%       Middle   -        -
 #note 9     MikeThelen     AAEEISW  N9 EWE           14A WI(S)        0.0%       Middle   -        -
 #note 10    MikeThelen     AADHIIS  O7 HID           O11 DASHI        0.0%       EarlyPE  -        -
-#note 11    MikeThelen     AAIMSTY  N14 MA           N14 YA           0.0%       Endgame  -        -
+#note 11    MikeThelen     AAIMSTY  N14 MA           N14 YA           +1 pts     Endgame  None     -
 #note 12    MikeThelen     AISTY    D10 A(N)Y        D10 A(N)Y        0.0%       Endgame  -        -
 #note
-#note Summary: Mike Thelen defeated Lauren Fitch 511 to 367 in a game featuring 10 optimal moves out of 12 turns. Engine metrics indicate an average win probability loss of 0.002925 and a mistake index of 0.5, driven by one medium error on turn 5. Overall execution maintained a high standard of board control and conversion.
+#note Summary: MikeThelen defeated LaurenFitch 511 to 367 in WOW24 with a mistake index of 0.7, featuring 1 small mistake and 1 medium mistake across 12 turns. Optimal play execution was high at 75 percent, but the mid-game inaccuracies highlight areas for tactical tightening. Overall, conversion was secured comfortably through strong early opening conversion and solid endgame technique.
 #note
-#note Takeaway 1: Prioritize candidate plays that dump awkward power tiles or strict leaves over immediate scoring when board positioning allows, as seen on turn 5 where playing LI(S)TEE was superior to REZ.
+#note Takeaway 1: Prioritize flexible leave retention over immediate scoring when holding heavy duplicate power tiles or unbalanced vowels.
 #note
-#note Takeaway 2: Maintain strict endgame tile tracking to ensure maximum scoring conversion on terminal plays, such as evaluating YA over MA on turn 11.
+#note Takeaway 2: Maintain strict endgame tile tracking and count out opponent holdings precisely to secure optimal out-plays.
 #note
-#note Takeaway 3: Manage clock reserves efficiently across the middle phase to avoid compounding pressure during critical pre-endgame transitions.
+#note Takeaway 3: Monitor clock allocation closely during complex middle-game board evaluations to avoid rushing or lagging.
 #note
-#note Clock: Clock usage was steady through the early and middle phases with no recorded instances of time trouble below the 3:00 threshold. Time spent peaked at 180 seconds on turn 7 without inducing major errors.
+#note Clock: Clock times were recorded for turns 3 through 7, showing steady consumption without entering time trouble. Total elapsed time remained well managed across the critical middle-game phases.

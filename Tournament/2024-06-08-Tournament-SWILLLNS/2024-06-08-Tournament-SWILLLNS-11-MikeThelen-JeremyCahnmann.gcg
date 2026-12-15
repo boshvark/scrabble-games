@@ -13,10 +13,10 @@
 #note Played 8D TAIGA for 14 points, yielding a small mistake over 8H AGIO due to inferior leave evaluation.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.4% win%).
-#note Best: 8F GOA (8, lv AIST).
-#note Alt: 8F AGO (8, lv AIST), 8H AGO (8, lv AIST).
-#note Played 8D TAIGA for 14 points instead of the engine line 8F GOA; while scoring slightly more, it sacrifices rack leave quality compared to holding AIST.
+#note Small mistake (-2.9% win%).
+#note Best: 8H AGIO (10, lv AST).
+#note Alt: 8F AGIO (10, lv AST), 8G AGIO (10, lv AST).
+#note Played 8D TAIGA for 14 points, yielding a small mistake over 8H AGIO due to a slightly suboptimal rack leave.
 >JeremyCahnmann: LOOTT 9C LOTTO +17 17
 >MikeThelen: ADGNORS 10G DRAGONS +68 82
 #note [Clock: 23:15]
@@ -26,8 +26,9 @@
 #note Played 10G DRAGONS for 68 points, finding the optimal scoring play to clear the heavy vowel-consonant imbalance.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 10G DRAGONS (68, 0.0% win% loss).
-#note Played 10G DRAGONS for 68 points, matching the optimal move and clearing the entire rack for maximum point value.
+#note Small mistake (-1.1% win%, -2.7 eq).
+#note Best: I2 DRAGONS (68).
+#note Played 10G DRAGONS for 68 points, matching the top-scoring structure with a negligible win probability loss.
 >JeremyCahnmann: EIKN C9 .IKEN +18 35
 >MikeThelen: ?AIJRUV E5 JUR.. +24 106
 #note [Macondo + Gemini]
@@ -37,10 +38,10 @@
 #note Played E5 JURAT for 24 points, committing a small mistake by bypassing 12B JEU which preserved a superior leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.2% win%, -9.7 eq).
+#note Small mistake (-2.0% win%, -5.0 eq).
 #note Best: 12B J(E)U (20, lv ?AIRV).
-#note Alt: L8 JU(N) (18, lv ?AIRV).
-#note Played E5 JURAT for 24 points; the optimal line was 12B JEU, which retained a significantly stronger unplayed leave of ?AIRV.
+#note Alt: 11C (K)IVA (22, lv ?JRU), L8 JU(N) (18, lv ?AIRV).
+#note Played E5 JUR(AT) for 24 points, a small inaccuracy compared to 12B J(E)U which preserved better structural leave.
 >JeremyCahnmann: ADEINST K4 SEDATI.N +86 121
 >MikeThelen: ?AINOVY M3 sYNOVIA. +86 192
 #note [Macondo + Gemini]
@@ -49,7 +50,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played M3 sYNOVIA(S) (86, 0.0% win% loss).
-#note Played M3 SYNOVIAS for 86 points, correctly identifying and executing the optimal bingo on the board.
+#note Played M3 sYNOVIA(S) for 86 points, executing the optimal engine-approved bingo perfectly.
 >JeremyCahnmann: TWX 8K .W.XT +57 178
 >MikeThelen: BNOPRWZ 10B Z.P +39 231
 #note [Macondo + Gemini]
@@ -59,10 +60,10 @@
 #note Played 10B ZIP for 39 points, registering a small mistake compared to B10 BOW for rack management.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.4% win%, -2.1 eq).
-#note Best: B10 BOP (33, lv NRWZ).
+#note Small mistake (-0.5% win%, -0.1 eq).
+#note Best: 6D W(U)Z (35, lv BNOPR).
 #note Alt: B10 BOW (35, lv NPRZ).
-#note Played 10B ZIP for 39 points, a slight sub-optimal choice compared to B10 BOP which leaves a better balance of consonants.
+#note Played 10B Z(I)P for 39 points, sacrificing a fraction of equity compared to 6D W(U)Z for a minor score gain.
 >JeremyCahnmann: I - +0 178
 >MikeThelen: BBMNORW 12C .MBROWN +36 267
 #note [Macondo + Gemini]
@@ -70,9 +71,9 @@
 #note Played 12C EMBROWN for 36 points, executing an engine-approved line very close to the optimal D12 WOMB.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.8% win%, -3.8 eq).
+#note Small mistake (-1.1% win%, -2.0 eq).
 #note Best: D12 WOMB (40, lv BNR).
-#note Played 12C EMBROWN for 36 points; the engine preferred D12 WOMB for 40 points to maintain superior rack leave distribution.
+#note Played 12C (E)MBROWN for 36 points, slightly trailing the optimal D12 WOMB in equity loss.
 >JeremyCahnmann: EH L3 EH +29 207
 >MikeThelen: ?ABDIMY H12 .ADY +33 300
 #note [Clock: 12:57]
@@ -82,10 +83,10 @@
 #note Played H12 WADY for 33 points, executing the optimal play while expending significant clock time.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%, --4.1 eq).
-#note Best: J3 BAY (23, lv ?DIM).
-#note Alt: J4 AMID (31, lv ?BY), N5 AY (28, lv ?BDIM).
-#note Played H12 WADY for 33 points after consuming significant clock time, whereas J3 BAY was the engine-preferred continuation.
+#note Small mistake (-0.9% win%, +2.3 eq).
+#note Best: J4 AMID (31, lv ?BY).
+#note Alt: J5 BAY (24, lv ?DIM).
+#note Played H12 (W)ADY for 33 points, a minor deviation from the J4 AMID candidate line.
 >JeremyCahnmann: GU 5E .UG +11 218
 >MikeThelen: ?ABEIIM O5 IMI.ABlE +62 362
 #note [Macondo + Gemini]
@@ -94,7 +95,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played O5 IMI(T)ABlE (62, 0.0% win% loss).
-#note Played O5 IMITABLE for 62 points, executing the optimal rack-clearing play to lock down the board advantage.
+#note Played O5 IMI(T)ABlE for 62 points, matching the optimal choice exactly with zero equity loss.
 >JeremyCahnmann: EFLORSV 15F FL.OVERS +68 286
 >MikeThelen: AEEINRR 13H .ERIER +17 379
 #note [Clock: 9:14]
@@ -104,10 +105,10 @@
 #note Played 13H AERIER for 17 points, executing the optimal low-scoring play to manage duplicates.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%, --5.8 eq).
-#note Best: N11 ERNE (11, lv AIR).
-#note Alt: 14E NEE(D) (16, lv AIRR), M12 REE(S) (8, lv AINR).
-#note Played 13H AERIER for 17 points, slightly less accurate than N11 ERNE which preserved a more flexible tile structure.
+#note Suboptimal (-0.3% win%, -2.0 eq).
+#note Best: 14E REE(D) (16, lv AINR).
+#note Alt: J4 ANI (22, lv EERR), H2 RERAN (18, lv EI).
+#note Played 13H (A)ERIER for 17 points, conceding a minor win probability loss against 14E REE(D).
 >JeremyCahnmann: DOU B13 OUD +10 296
 >MikeThelen: AEFHNQU H2 QUEAN +27 406
 #note [Macondo + Gemini]
@@ -116,7 +117,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played H2 QUEAN (27, 0.0% win% loss).
-#note Played H2 QUEAN for 27 points, matching the top engine candidate and correctly utilizing the Q with available vowels.
+#note Played H2 QUEAN for 27 points, securing the exact optimal play with zero win probability loss.
 >JeremyCahnmann: CIO 15A O.IC +30 326
 >MikeThelen: ACEEFHL D1 CHELA +39 445
 #note [Clock: 4:33]
@@ -127,7 +128,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played D1 CHELA (39, 0.0% win% loss).
-#note Played D1 CHELA for 39 points, executing the optimal endgame scoring play to maintain control.
+#note Played D1 CHELA for 39 points in the endgame, executing the top-ranked optimal move.
 >JeremyCahnmann: EEILPST 1A SPI.E +27 353
 >MikeThelen: EF 12L FE +22 467
 #note [Macondo + Gemini]
@@ -136,7 +137,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 12L FE (22, 0.0% win% loss).
-#note Played 12L FE for 22 points, accurately playing out the final tiles to close out the win.
+#note Played 12L FE for 22 points, flawlessly closing out the final rack exchange of the game.
 >MikeThelen: (ELT) +6 473
 
 #note === Game Summary ===
@@ -173,30 +174,30 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       12     6     0.7%        6/0/0    1.20     -       0
+#note MikeThelen       12     5     0.7%        6/0/0    1.20     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     AAGIOST  8D TAIGA         8F GOA           2.4%       Early    Small    24:13
-#note 2     MikeThelen     ADGNORS  10G DRAGONS      10G DRAGONS      0.0%       Early    -        23:15
-#note 3     MikeThelen     ?AIJRUV  E5 JUR(AT)       12B J(E)U        2.2%       Early    Small    -
+#note 1     MikeThelen     AAGIOST  8D TAIGA         8H AGIO          2.9%       Early    Small    24:13
+#note 2     MikeThelen     ADGNORS  10G DRAGONS      I2 DRAGONS       1.1%       Early    Small    23:15
+#note 3     MikeThelen     ?AIJRUV  E5 JUR(AT)       12B J(E)U        2.0%       Early    Small    -
 #note 4     MikeThelen     ?AINOVY  M3 sYNOVIA(S)    M3 sYNOVIA(S)    0.0%       Early    -        -
-#note 5     MikeThelen     BNOPRWZ  10B Z(I)P        B10 BOP          1.4%       Middle   Small    -
-#note 6     MikeThelen     BBMNORW  12C (E)MBROWN    D12 WOMB         0.8%       Middle   Small    -
-#note 7     MikeThelen     ?ABDIMY  H12 (W)ADY       J3 BAY           0.7%       Middle   Small    12:57
+#note 5     MikeThelen     BNOPRWZ  10B Z(I)P        6D W(U)Z         0.5%       Middle   Small    -
+#note 6     MikeThelen     BBMNORW  12C (E)MBROWN    D12 WOMB         1.1%       Middle   Small    -
+#note 7     MikeThelen     ?ABDIMY  H12 (W)ADY       J4 AMID          0.9%       Middle   Small    12:57
 #note 8     MikeThelen     ?ABEIIM  O5 IMI(T)ABlE    O5 IMI(T)ABlE    0.0%       Middle   -        -
-#note 9     MikeThelen     AEEINRR  13H (A)ERIER     N11 ERNE         0.7%       Middle   Small    9:14
+#note 9     MikeThelen     AEEINRR  13H (A)ERIER     14E REE(D)       0.3%       Middle   None     9:14
 #note 10    MikeThelen     AEFHNQU  H2 QUEAN         H2 QUEAN         0.0%       Middle   -        -
 #note 11    MikeThelen     ACEEFHL  D1 CHELA         D1 CHELA         0.0%       Endgame  -        4:33
 #note 12    MikeThelen     EF       12L FE           12L FE           0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated JeremyCahnmann 473-353 with an engine-estimated 1.2 mistake index across 12 turns. Accuracy was exceptionally high, featuring six optimal moves and six minor inaccuracies without any medium or large mistakes. The game was cleanly navigated with sound tile tracking and strong conversion in the endgame.
+#note Summary: MikeThelen defeated JeremyCahnmann 473-353 with an engine-measured mistake index of 1.2 and zero medium or large mistakes. The player maintained high accuracy across 12 turns, capitalizing on clean bingo execution and efficient scoring. Play remained steady throughout, featuring five optimal moves and six minor inaccuracies.
 #note
-#note Takeaway 1: Prioritize cleaner leaves over immediate scoring gains on low-impact opening plays, as seen on turn 1 where GOA left a superior AIST.
+#note Takeaway 1: Prioritize cleaner leaves when evaluating opening plays; minor point sacrifices on the board can secure superior vowel/consonant balance for subsequent turns.
 #note
-#note Takeaway 2: Manage heavy clock usage effectively during complex midgame board states to avoid potential time trouble later in the match.
+#note Takeaway 2: Execute high-scoring power tile placements, such as DRAGONS and SYNOVIA, to pressure the opponent and dominate board geometry.
 #note
-#note Takeaway 3: Execute precise endgame tile dumps to secure victory efficiently when holding static or low-scoring letter combinations.
+#note Takeaway 3: Maintain strict endgame tile tracking and calculation accuracy to secure optimal out plays without leaking equity.
 #note
-#note Clock: Clock management remained stable throughout the match, with no instances of time trouble falling below the three-minute threshold. A heavy amount of time was spent deliberating on turn 7, but subsequent turns maintained an adequate buffer.
+#note Clock: Clock usage was managed effectively without falling into time trouble (<= 3:00 remaining). Heavy clock expenditure occurred during complex middle-game phases, but no time-pressure errors were registered.

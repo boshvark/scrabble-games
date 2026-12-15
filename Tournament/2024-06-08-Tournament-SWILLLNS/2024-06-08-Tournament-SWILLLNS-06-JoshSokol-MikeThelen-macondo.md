@@ -53,7 +53,7 @@ The player burnt significant clock time on turn five (393 seconds) and turn nine
 - **Turn 6 (`EGLNRRS` — Optimal | Clock: 15:06):** Played `4I GR(AY)` (8) vs. Optimal `10D L(O)R` (5). Played 4I GRAY for 8 points, an acceptable defensive placement keeping the board closed.
 - **Turn 7 (`EIKLNRS` — Optimal | Clock: 14:00):** Played `13I SLINKER` (79) vs. Optimal `13I SLINKER` (79). Found the optimal bingo 13I SLINKER for 79 points, emptying the rack cleanly.
 - **Turn 8 (`EOOPRWY` — Small (0.0%, -9.2 eq) | Clock: 11:38):** Played `13B YOW` (23) vs. Optimal `13F OW` (20). Played 13B YOW for 23 points, a small equity loss compared to 13F OW.
-- **Turn 9 (`DEFNOPR` — Small (0.6%, --1.6 eq) | Clock: 5:49):** Played `14A ROPED` (36) vs. Optimal `14A FOP` (30). Played 14A ROPED for 36 points after heavy clock consumption, conceding slight equity to 14A FOP.
+- **Turn 9 (`DEFNOPR` — Small (0.6%, +1.6 eq) | Clock: 5:49):** Played `14A ROPED` (36) vs. Optimal `14A FOP` (30). Played 14A ROPED for 36 points after heavy clock consumption, conceding slight equity to 14A FOP.
 - **Turn 10 (`EFGNUUV` — Small (0.3%, -4.2 eq) | Clock: 4:03):** Played `F9 EF` (27) vs. Optimal `L11 FU(N)` (17). Played F9 EF for 27 points in the pre-endgame phase, a minor inaccuracy relative to L11 FUN.
 - **Turn 11 (`AGNTUUV` — Optimal):** Played `8A VAUN(T)` (27) vs. Optimal `8A VAUN(T)` (27). Executed the optimal terminal-phase play 8A VAUNT for 27 points.
 - **Turn 12 (`GITU` — Small (+2 pts) | Clock: 0:48 (Time Trouble)):** Played `L11 TU(N)G` (12) vs. Optimal `G8 GIT` (18). Played L11 TUNG for 12 points under time trouble, missing the optimal G8 execution by 6 points.

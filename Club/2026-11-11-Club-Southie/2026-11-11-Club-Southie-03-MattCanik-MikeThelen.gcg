@@ -12,10 +12,9 @@
 #note Played I5 FLEET for 22 points, registering a small mistake compared to the optimal I3 LEFT by leaving a slightly worse balance.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.5% win%).
-#note Best: 6F FL(A)T (15, lv DEEN).
-#note Alt: I3 DEF (18, lv ELNT), 5H (O)F (5, lv DEELNT).
-#note Played I5 FLEET for 22 points, missing the slightly better leave preservation of 6F FLAT.
+#note Suboptimal (-0.1% win%, -0.2 eq).
+#note Best: I3 LEFT (19, lv DEN).
+#note Turn 1: Played I5 FLEET for 22 points, leaving DN, which closely matches the equity of the top-ranked I3 LEFT leave DEN.
 >MattCanik: ACEINOT J9 ACONITE +69 89
 >MikeThelen: ADNORSX 15H AX.D +36 58
 #note [Macondo + Gemini]
@@ -25,10 +24,10 @@
 #note Played 15H AX(E)D for 36 points, missing the slightly higher-scoring I11 DOX which offered superior leave retention.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.5% win%, -8.3 eq).
+#note Medium mistake (-3.5% win%, -8.1 eq).
 #note Best: I11 DOX (41, lv ANRS).
-#note Alt: I12 AX (36, lv DNORS), I12 OX (36, lv ADNRS).
-#note Played 15H AXED for 36 points, recording a medium mistake by failing to maximize board access with I11 DOX.
+#note Alt: 15H OX(E)N (33, lv ADRS), I12 OX (36, lv ADNRS).
+#note Turn 2: Played 15H AXED for 36 points, registering a medium mistake by missing I11 DOX for 41 points with a superior ANRS leave.
 >MattCanik: ORW G13 ROW +23 112
 >MikeThelen: ?ELNORS 11E bORNE.LS +78 136
 #note [Clock: 18:00]
@@ -39,7 +38,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 11E bORNE(O)LS (78, 0.0% win% loss).
-#note Played 11E BORNEOLS for 78 points, executing the optimal blank draw bingo cleanly.
+#note Turn 3: Executed the optimal 11E BORNEOLS for 78 points, emptying the rack cleanly to seize the lead with zero equity loss.
 >MattCanik: DILO 12L IDOL +16 128
 >MikeThelen: AABEGOY N10 BO.GEY +36 172
 #note Over-the-board scoring error: recorded as 38 on the scoresheet, actual score is 36.
@@ -50,8 +49,9 @@
 #note Played N10 BO(O)GEY for 36 points, finding the optimal move while retaining double A's in 120 seconds of thinking time.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played N10 BO(O)GEY (36, 0.0% win% loss).
-#note Played N10 BOOGEY for 36 points, maintaining the optimal AA leave in an early position.
+#note Small mistake (-1.0% win%, -1.5 eq).
+#note Best: F10 G(O)OEY (36, lv AAB).
+#note Turn 4: Played N10 BOOGEY for 36 points, a small mistake compared to F10 GOOEY which held a better win probability.
 >MattCanik: EIN O12 .INE +32 160
 >MikeThelen: AAAEHSU 10E AHA +30 202
 #note [Clock: 15:00]
@@ -62,7 +62,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 10E AHA (30, 0.0% win% loss).
-#note Played 10E AHA for 30 points, correctly retaining AESU for subsequent draw flexibility.
+#note Turn 5: Played the optimal 10E AHA for 30 points, maintaining the AESU leave with zero win probability loss.
 >MattCanik: ?DEERSU O4 RESiDUE +78 238
 >MikeThelen: AEEPSUY F13 AY +28 230
 #note [Macondo + Gemini]
@@ -70,10 +70,8 @@
 #note Played F13 AY for 28 points, matching the engine top candidate to preserve the heavy scoring potential of EEPISU.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.0% win%, --0.4 eq).
-#note Best: 12D AYE (23, lv EPSU).
-#note Alt: J6 PE (24, lv AESUY).
-#note Played F13 AY for 28 points, matching the optimal equity profile by dumping a duplicate vowel.
+#note Optimal. Played F13 AY (28, 0.0% win% loss).
+#note Turn 6: Played F13 AY for 28 points, matching the optimal engine line while keeping EEPSU.
 >MattCanik: JOW 9E JOW +42 280
 >MikeThelen: AEEIPSU N4 EAU +13 243
 #note [Clock: 12:00]
@@ -85,10 +83,10 @@
 #note Played N4 EAU for 13 points, incurring a small mistake by failing to contest J6 PI for 24 points after spending 180 seconds on the clock.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.6% win%, -6.2 eq).
+#note Medium mistake (-4.1% win%, -7.0 eq).
 #note Best: J6 PI (24, lv AEESU).
 #note Alt: J6 PE (24, lv AEISU), I13 PI(X) (24, lv AEESU).
-#note Played N4 EAU for 13 points, a medium mistake that sacrificed board positioning compared to J6 PI.
+#note Turn 7: Played N4 EAU for 13 points, incurring a medium mistake and dropping 4.08% win equity compared to J6 PI.
 >MattCanik: HIMU 8K HUMI. +12 292
 >MikeThelen: EIPRSTT M2 TIP +15 258
 #note [Clock: 6:00]
@@ -100,10 +98,10 @@
 #note Played M2 TIP for 15 points, a medium mistake that sacrificed equity compared to playing J3 PIT for 11 points after burning 360 seconds.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.7% win%).
-#note Best: J3 PIT (11, lv ERST).
-#note Alt: 5F PR(OF)IT (22, lv EST), I13 PI(X) (24, lv ERSTT).
-#note Played M2 TIP for 15 points, incurring a medium mistake in tile placement over J3 PIT.
+#note Large mistake (-9.6% win%).
+#note Best: K7 P(H)T (11, lv EIRST).
+#note Alt: 15M T(YE) (6, lv EIPRST), J6 PI (24, lv ERSTT).
+#note Turn 8: Played M2 TIP for 15 points, representing a large mistake that sacrificed 9.59% win probability over K7 PT.
 >MattCanik: AGIN L3 GAIN +25 317
 >MikeThelen: AEEKRST G3 KA +15 273
 #note [Clock: 4:20]
@@ -115,10 +113,10 @@
 #note Played G3 KA for 15 points, a large mistake missing the powerful I13 KE(X) for 32 points which would have maximized board control.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.6% win%, -7.9 eq).
+#note Medium mistake (-6.9% win%, -9.9 eq).
 #note Best: I13 KE(X) (32, lv AERST).
-#note Alt: K5 KA (26, lv EERST).
-#note Played G3 KA for 15 points, missing the heavier scoring lane with I13 KEX.
+#note Alt: K5 KA (26, lv EERST), I11 (E)EK (25, lv AERST).
+#note Turn 9: Played G3 KA for 15 points, a medium mistake that missed the stronger I13 KEX line worth 32 points.
 >MattCanik: MU I13 MU. +24 341
 >MikeThelen: EENRSTV 2A VENTERS +81 354
 #note [Clock: 3:52]
@@ -129,7 +127,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 2A VENTERS (81, 0.0% win% loss).
-#note Played 2A VENTERS for 81 points, executing the optimal high-scoring hook conversion.
+#note Turn 10: Executed the optimal 2A VENTERS for 81 points, fully clearing the rack and recovering win equity.
 >MattCanik: P 5K P. +8 349
 >MikeThelen: CGILOST F8 C... +9 363
 #note [Clock: 2:30, TIME TROUBLE]
@@ -141,10 +139,10 @@
 #note Played F8 C(OHO) for 9 points under time trouble with 2:30 left, committing a large mistake by failing to secure the board with 6G G(AL).
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-37.6% win%).
+#note Large mistake (-35.3% win%).
 #note Best: F4 COL (14, lv GIST).
 #note Alt: F2 (R)OC (18, lv GILST), F4 CLOG (16, lv IST).
-#note Played F8 COHO for 9 points under time pressure, committing a large mistake by failing to play F4 COL or ROC.
+#note Turn 11: Played F8 COHO for 9 points under time trouble, a large mistake costing 35.27% win equity compared to F4 COL.
 >MattCanik: EZ 6F ZE.. +33 382
 >MikeThelen: GILOSTV 12A VLOGS +36 399
 #note [Macondo + Gemini]
@@ -153,7 +151,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 12A VLOGS (36, 0.0% win% loss).
-#note Played 12A VLOGS for 36 points, executing the forced optimal endgame play.
+#note Turn 12: Executed the optimal 12A VLOGS for 36 points in the endgame, locking down the win.
 >MattCanik: DFIINQR N1 QI +26 408
 >MikeThelen: IT O1 IT +42 441
 #note [Macondo + Gemini]
@@ -162,7 +160,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played O1 IT (42, 0.0% win% loss).
-#note Played O1 IT for 42 points, cleanly closing out the board in the final endgame position.
+#note Turn 13: Played O1 IT for 42 points to close out the game cleanly with zero equity loss.
 >MikeThelen: (DFINR) +18 459
 #note Over-the-board scoring error: recorded as 10 on the scoresheet, actual score is 18.
 >MikeThelen:  (time) -6 453
@@ -204,31 +202,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     6     4.3%        1/4/1    3.20     -       0
+#note MikeThelen       13     6     4.7%        1/3/2    3.70     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     DEEFLNT  I5 FLEET         6F FL(A)T        1.5%       Early    Small    -
+#note 1     MikeThelen     DEEFLNT  I5 FLEET         I3 LEFT          0.1%       Early    None     -
 #note 2     MikeThelen     ADNORSX  15H AX(E)D       I11 DOX          3.5%       Early    Medium   -
 #note 3     MikeThelen     ?ELNORS  11E bORNE(O)LS   11E bORNE(O)LS   0.0%       Early    -        18:00
-#note 4     MikeThelen     AABEGOY  N10 BO(O)GEY     N10 BO(O)GEY     0.0%       Early    -        16:00
+#note 4     MikeThelen     AABEGOY  N10 BO(O)GEY     F10 G(O)OEY      1.0%       Early    Small    16:00
 #note 5     MikeThelen     AAAEHSU  10E AHA          10E AHA          0.0%       Middle   -        15:00
-#note 6     MikeThelen     AEEPSUY  F13 AY           12D AYE          0.0%       Middle   None     -
-#note 7     MikeThelen     AEEIPSU  N4 EAU           J6 PI            4.6%       Middle   Medium   12:00
-#note 8     MikeThelen     EIPRSTT  M2 TIP           J3 PIT           5.7%       Middle   Medium   6:00
-#note 9     MikeThelen     AEEKRST  G3 KA            I13 KE(X)        3.6%       Middle   Medium   4:20
+#note 6     MikeThelen     AEEPSUY  F13 AY           F13 AY           0.0%       Middle   -        -
+#note 7     MikeThelen     AEEIPSU  N4 EAU           J6 PI            4.1%       Middle   Medium   12:00
+#note 8     MikeThelen     EIPRSTT  M2 TIP           K7 P(H)T         9.6%       Middle   Large    6:00
+#note 9     MikeThelen     AEEKRST  G3 KA            I13 KE(X)        6.9%       Middle   Medium   4:20
 #note 10    MikeThelen     EENRSTV  2A VENTERS       2A VENTERS       0.0%       Middle   -        3:52
-#note 11    MikeThelen     CGILOST  F8 C(OHO)        F4 COL           37.6%      EarlyPE  Large    2:30
+#note 11    MikeThelen     CGILOST  F8 C(OHO)        F4 COL           35.3%      EarlyPE  Large    2:30
 #note 12    MikeThelen     GILOSTV  12A VLOGS        12A VLOGS        0.0%       Endgame  -        -
 #note 13    MikeThelen     IT       O1 IT            O1 IT            0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated MattCanik 453-408 in a 13-turn game under the WOW24 lexicon. Engine evaluation reveals a mistake index of 3.2 across four medium mistakes and one large mistake, indicating significant sub-optimal decision-making despite the winning margin. The match pivoted on a high-leverage pre-endgame error on turn 11 compounded by time trouble.
+#note Summary: MikeThelen defeated Matt Canik 453-408 in a 13-turn match under the WOW24 lexicon. Engine evaluation indicates sub-optimal accuracy, featuring three medium inaccuracies and two large mistakes that lowered win probability. Despite these costly structural and tactical errors, strong tile-drawing phases and high-scoring plays preserved enough equity to secure the win.
 #note
-#note Takeaway 1: Prioritize board control and coordinate efficiency over marginal scoring gains when playing high-value consonant power tiles like X or Z.
+#note Takeaway 1: Prioritize optimal board positioning and leave preservation over minor score boosts, especially on power-tile turns like the missed DOX opportunity.
 #note
-#note Takeaway 2: Monitor the bag count closely during the pre-endgame transition to ensure accurate leave evaluation and defensive blocking.
+#note Takeaway 2: Manage clock usage effectively during pre-endgame transitions to avoid severe equity drops under time pressure, such as the large mistake on turn 11.
 #note
-#note Takeaway 3: Manage clock reserves more evenly to prevent steep win-probability losses under time pressure in the late game.
+#note Takeaway 3: Maintain disciplined rack management in the midgame to prevent inefficient consonant or vowel dumps that surrender win percentage.
 #note
-#note Clock: Clock management deteriorated severely in the pre-endgame phase, culminating in a large error on turn 11 when playing under 2:30 remaining. Earlier turns consumed steady amounts of time without immediate penalty, but the failure to reserve buffer for the 3-tile pre-endgame induced a critical blunder.
+#note Clock: Time management was generally controlled early on, with clock remaining dropping steadily from 18:00 down to 4:20 by turn 9. However, time trouble (<= 3:00 remaining) was hit on turn 11, where a large mistake occurred after spending 82 seconds.

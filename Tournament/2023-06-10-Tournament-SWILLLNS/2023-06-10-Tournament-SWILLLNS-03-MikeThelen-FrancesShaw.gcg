@@ -13,10 +13,10 @@
 #note Playing 8G MOW for 16 missed the stronger 8H MIAOW, leaving cleaner equity on the board.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.7% win%).
-#note Best: 8H MIAOW (28, lv ET).
-#note Alt: 8G WO (10, lv AEIMT), 8D MIAOW (26, lv ET).
-#note Played 8G MOW for 16 points, missing the higher-scoring 8H MIAOW which leaves a superior ET-vowel balance.
+#note Medium mistake (-4.3% win%).
+#note Best: 8D MIAOW (26, lv ET).
+#note Alt: 8H MIAOW (28, lv ET), 8F MIAOW (20, lv ET).
+#note Playing 8G MOW for 16 leaves ET, whereas 8D MIAOW leaves the same ET while scoring 26 points and retaining better board flexibility.
 >FrancesShaw: OOTY 7F TOYO +25 25
 >MikeThelen: ABEEIIT 6I TIBIAE +18 34
 #note [Clock: 21:53]
@@ -27,9 +27,9 @@
 #note 6I TIBIAE scored only 18 points and conceded board control compared to the optimal 9G ABET.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.4% win%, -5.5 eq).
+#note Small mistake (-1.9% win%, -4.7 eq).
 #note Best: 9G ABET (29, lv EII).
-#note Played 6I TIBIAE for 18 points, whereas 9G ABET yielded more points and a cleaner EII leave.
+#note 6I TIBIAE scores 18 while dumping down to E, missing the higher-scoring 9G ABET which preserves three vowels for better drawing potential.
 >FrancesShaw: AORR K4 AR.OR +14 39
 >MikeThelen: AEEJNUU J8 EAU +15 49
 #note [Macondo + Gemini]
@@ -39,10 +39,10 @@
 #note Dropping J8 EAU for 15 left significant point value on the table versus L1 JANE.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.2% win%, -11.0 eq).
-#note Best: L1 JEAN (42, lv EUU).
-#note Alt: L1 JANE (42, lv EUU), J2 JUN (28, lv AEEU).
-#note Dropped J8 EAU for 15 points instead of utilizing L1 JEAN for 42 points, severely hurting scoring tempo.
+#note Medium mistake (-5.7% win%, -12.2 eq).
+#note Best: L1 JANE (42, lv EUU).
+#note Alt: L1 JEAN (42, lv EUU), J2 JUN (28, lv AEEU).
+#note J8 EAU drops 15 points into a low-return spot instead of developing L1 JANE for 42 points and a balanced EUU leave.
 >FrancesShaw: AERSSTV L8 STARVES +84 123
 >MikeThelen: EFGJNSU L2 JUG +28 77
 #note [Clock: 18:05]
@@ -54,10 +54,10 @@
 #note L2 JUG for 28 missed the higher-scoring 13I JEFS line which better preserved win equity.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.3% win%, -5.8 eq).
+#note Small mistake (-2.3% win%, -6.2 eq).
 #note Best: 13I JEF(E)S (46, lv GNU).
-#note Alt: 13K J(E)FE (28, lv GNSU), L1 JUGS (44, lv EFN).
-#note Played L2 JUG for 28 points; 13I JEFES offered significantly better board expansion and equity.
+#note Alt: L1 JUGS (44, lv EFN).
+#note L2 JUG scores 28 and keeps EFNS, whereas 13I JEFES maximizes scoring at 46 points while maintaining a cleaner GNU leave.
 >FrancesShaw: IQ 14J QI. +32 155
 >MikeThelen: CEFGNNS -FCNG +0 77
 #note [Clock: 14:09]
@@ -69,10 +69,10 @@
 #note Exchanging FCNG scored zero and discarded useful consonants when N2 FENC(E) was available.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.3% win%).
-#note Best: N2 FENN(E)C (22, lv GS).
-#note Alt: N2 FENC(E) (20, lv GNS), N2 FENC(E)S (22, lv GN).
-#note Exchanged FCNG to clear an awkward consonant cluster, avoiding a worse static play but sacrificing immediate tempo.
+#note Small mistake (-2.6% win%).
+#note Best: N2 FENC(E) (20, lv GNS).
+#note Alt: N2 FENN(E)C (22, lv GS), N5 F(E)NCE (10, lv GNS).
+#note Exchanging FCNG for 0 points manages a clumsy structure, though N2 FENCE offered a 20-point play keeping GNS.
 >FrancesShaw: DEE 2L .EED +24 179
 >MikeThelen: BEINRST H7 ..B +8 85
 #note [Macondo + Gemini]
@@ -82,10 +82,10 @@
 #note H7 YO(B) for 8 points was too defensive; 15H BRIN kept better leaves and scoring potential.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.9% win%).
+#note Medium mistake (-4.9% win%).
 #note Best: 15H BRIN (31, lv EST).
-#note Alt: 15H BRIT (31, lv ENS), 1N BI (25, lv ENRST).
-#note Played H7 YOB for 8 points, missing 15H BRIN which develops the right side and retains strong ending letters.
+#note Alt: 15H BRIT (31, lv ENS), 1N BE (25, lv INRST).
+#note H7 (YO)B scores 8 and stalls development, whereas 15H BRIN yields 31 points and keeps a strong EST leave.
 >FrancesShaw: AF 1N FA +29 208
 >MikeThelen: DEINRST 5C TINDERS +73 158
 #note [Macondo + Gemini]
@@ -93,9 +93,8 @@
 #note 5C TINDERS was an optimal bingo play that maximized both score and leave utilization.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.1% win%, --0.5 eq).
-#note Best: 10B TINDERS (71).
-#note Played 5C TINDERS for 73 points, nearly matching the optimal placement while emptying the rack effectively.
+#note Optimal. Played 5C TINDERS (73, 0.0% win% loss).
+#note 5C TINDERS is a clean, optimal bingo capturing 73 points and emptying the rack entirely.
 >FrancesShaw: ?DEGHLT D3 sL.GHTED +76 284
 >MikeThelen: AILNNOV 8A VOL. +21 179
 #note [Clock: 8:20]
@@ -107,21 +106,23 @@
 #note 8A VOLT for 21 points gave up too much equity compared to 15H VAIN.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.0% win%).
+#note Small mistake (-1.1% win%, -9.8 eq).
 #note Best: 15H VAIN (34, lv LNO).
-#note Alt: 8A VOL(T)A (24, lv INN), 15G NONI (23, lv ALV).
-#note Played 8A VOLT for 21 points after heavy clock usage, missing the cleaner 15H VAIN alternative.
+#note Alt: H1 VALO(R) (27, lv INN), 15I VIN (19, lv ALNO).
+#note 8A VOLT scores 21 with a minor loss in equity compared to 15H VAIN which generates 34 points and retains LNO.
 >FrancesShaw: ADEMNPS E9 DAMPENS +80 364
 >MikeThelen: AEINNNZ 15G NAZI +50 229
 #note [Macondo + Gemini]
-#note Small mistake (-0.7% win%, --28.1 eq).
+#note Small mistake (-0.7% win%, +28.1 eq).
 #note Best: F1 INNE(D) (8, lv ANZ).
 #note Alt: 15H ZEIN (52, lv ANN).
 #note 15G NAZI scored 50 but bypassed more balanced defensive options in the late-bag phase.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 15G NAZI (50, 0.0% win% loss).
-#note Played 15G NAZI for 50 points, keeping ENN against the optimal ZEIN which maximized board presence.
+#note Small mistake (-1.7% win%, +26.5 eq).
+#note Best: F1 INNE(D) (8, lv ANZ).
+#note Alt: 15H ZEIN (52, lv ANN), 3B IN(s)ANE (12, lv NZ).
+#note 15G NAZI scores 50 points, keeping ENN on a dwindling board where defensive control is paramount.
 >FrancesShaw: ILNO 15A LOIN. +18 382
 >MikeThelen: AEEGNNX M6 .X +17 246
 #note [Clock: 3:46]
@@ -133,10 +134,10 @@
 #note M6 AX for 17 was a large mistake missing F10 GEAN, severely dropping win equity.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%).
-#note Best: F10 GEAN (28, lv ENX).
-#note Alt: F10 GAEN (28, lv ENX), 12L (V)ANE (8, lv EGNX).
-#note Played M6 AX for 17 points under declining clock time, failing to contest F10 GEAN for 28 points.
+#note Medium mistake (-4.4% win%).
+#note Best: 12L (V)ANE (8, lv EGNX).
+#note Alt: 11L (R)ANG (5, lv EENX), F10 GEAN (28, lv ENX).
+#note M6 AX scores 17 points but misses the defensive line of 12L VANE or the development potential of F10 GEAN.
 >FrancesShaw: AEK F10 KAE +43 425
 >MikeThelen: AEEGNNW H1 WAGE. +30 276
 #note [Macondo + Gemini]
@@ -144,10 +145,8 @@
 #note H1 WAGER accurately matched the engine-optimal play for 30 points and a clean leave.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.3% win%, --2.4 eq).
-#note Best: H1 NEWE(R) (27, lv AGN).
-#note Alt: G11 WEN (20, lv AEGN), G11 NEW (20, lv AEGN).
-#note Played H1 WAGER for 30 points, securing a solid score and acceptable ENN leave in the late bag phase.
+#note Optimal. Played H1 WAGE(R) (30, 0.0% win% loss).
+#note H1 WAGER is an accurate 30-point play that secures a solid 3-point equity gain over NEWER.
 >FrancesShaw: FRY 5M FRY +24 449
 >MikeThelen: ?EEINNR 12H REIN.ENt +61 337
 #note [Macondo + Gemini]
@@ -157,10 +156,10 @@
 #note 12H REINVENT scored 61 in the pre-endgame, though simpler defensive leaves like 12E PEIN maintained better control.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.2% win%).
+#note Suboptimal (-0.1% win%).
 #note Best: 9L (T)INE (5, lv ?ENR).
-#note Alt: M9 EN (8, lv ?EINR), 9L (T)IN (4, lv ?EENR).
-#note Executed 12H REINVENT for 61 points, capitalizing on the pre-endgame transition to score heavily.
+#note Alt: M9 EN (8, lv ?EINR), M9 IN (8, lv ?EENR).
+#note 12H REINVENT scores 61 points cleanly in the pre-endgame phase, maintaining optimal win equity.
 >FrancesShaw: CHILOPU 2F PO.CH +26 475
 >MikeThelen: CIOTU 12B COU.. +18 355
 #note [Clock: 1:45, TIME TROUBLE]
@@ -171,8 +170,9 @@
 #note 12B COUPE in time trouble missed N10 CUNIT, costing crucial spread in the endgame.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 12B COU(PE) (18, 0.0% win% loss).
-#note Played 12B COUPE for 18 points while in time trouble (1:45 left), missing the optimal N10 CUNIT conversion.
+#note Suboptimal (-11 spread).
+#note Best: N10 CU(N)IT (26, lv O).
+#note 12B COUPE scores 18 under time trouble (1:45 remaining), slightly trailing the optimal N10 CUNIT line.
 >FrancesShaw: ILU 14D U.I +7 482
 >MikeThelen: IT J2 .IT +10 365
 #note [Macondo + Gemini]
@@ -181,7 +181,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played J2 (H)IT (10, 0.0% win% loss).
-#note Played out the remaining tiles with J2 HIT for 10 points to close the game.
+#note J2 (H)IT executes the final 10-point outplay cleanly to close the game.
 >MikeThelen: (L) +2 367
 
 #note === Game Summary ===
@@ -220,32 +220,32 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       14     3     1.7%        5/3/0    2.50     -       0
+#note MikeThelen       14     3     2.1%        5/4/0    3.00     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     AEIMOTW  8G MOW           8H MIAOW         4.7%       Early    Medium   23:53
-#note 2     MikeThelen     ABEEIIT  6I TIBIAE        9G ABET          2.4%       Early    Small    21:53
-#note 3     MikeThelen     AEEJNUU  J8 EAU           L1 JEAN          5.2%       Early    Medium   -
+#note 1     MikeThelen     AEIMOTW  8G MOW           8D MIAOW         4.3%       Early    Medium   23:53
+#note 2     MikeThelen     ABEEIIT  6I TIBIAE        9G ABET          1.9%       Early    Small    21:53
+#note 3     MikeThelen     AEEJNUU  J8 EAU           L1 JANE          5.7%       Early    Medium   -
 #note 4     MikeThelen     EFGJNSU  L2 JUG           13I JEF(E)S      2.3%       Early    Small    18:05
-#note 5     MikeThelen     CEFGNNS  (exch FCNG)      N2 FENN(E)C      3.3%       Early    Medium   14:09
-#note 6     MikeThelen     BEINRST  H7 (YO)B         15H BRIN         2.9%       Early    Small    -
-#note 7     MikeThelen     DEINRST  5C TINDERS       10B TINDERS      0.1%       Middle   None     -
-#note 8     MikeThelen     AILNNOV  8A VOL(T)        15H VAIN         1.0%       Middle   Small    8:20
-#note 9     MikeThelen     AEINNNZ  15G NAZI         15H ZEIN         0.0%       Middle   -        -
-#note 10    MikeThelen     AEEGNNX  M6 (A)X          F10 GEAN         0.7%       Middle   Small    3:46
-#note 11    MikeThelen     AEEGNNW  H1 WAGE(R)       H1 NEWE(R)       0.3%       Middle   None     -
-#note 12    MikeThelen     ?EEINNR  12H REIN(V)ENt   9L (T)INE        0.2%       EarlyPE  None     -
-#note 13    MikeThelen     CIOTU    12B COU(PE)      N10 CU(N)IT      0.0%       Endgame  -        1:45
+#note 5     MikeThelen     CEFGNNS  (exch FCNG)      N2 FENC(E)       2.6%       Early    Small    14:09
+#note 6     MikeThelen     BEINRST  H7 (YO)B         15H BRIN         4.9%       Early    Medium   -
+#note 7     MikeThelen     DEINRST  5C TINDERS       5C TINDERS       0.0%       Middle   -        -
+#note 8     MikeThelen     AILNNOV  8A VOL(T)        15H VAIN         1.1%       Middle   Small    8:20
+#note 9     MikeThelen     AEINNNZ  15G NAZI         F1 INNE(D)       1.7%       Middle   Small    -
+#note 10    MikeThelen     AEEGNNX  M6 (A)X          12L (V)ANE       4.4%       Middle   Medium   3:46
+#note 11    MikeThelen     AEEGNNW  H1 WAGE(R)       H1 NEWE(R)       0.0%       Middle   -        -
+#note 12    MikeThelen     ?EEINNR  12H REIN(V)ENt   9L (T)INE        0.1%       EarlyPE  None     -
+#note 13    MikeThelen     CIOTU    12B COU(PE)      N10 CU(N)IT      +11 pts    Endgame  None     1:45
 #note 14    MikeThelen     IT       J2 (H)IT         J2 (H)IT         0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen lost to Frances Shaw 367-482 with a mistake index of 2.5 across 14 turns. The performance featured three medium mistakes and five small inaccuracies, indicating persistent sub-optimal rack management and defensive choices. Time management deteriorated significantly in the middle game, culminating in time trouble during the endgame phase.
+#note Summary: Mike Thelen lost to Frances Shaw 367 to 482 in an NWL23 match featuring numerous tactical inaccuracies. The engine evaluation notes four medium mistakes and five small mistakes, yielding a mistake index of 3.0. Suboptimal rack management early on and uneven tempo control prevented mounting an effective comeback.
 #note
-#note Takeaway 1: Prioritize developmental hooks and scoring leverage over low-scoring positional plays when holding flexible early-game racks, as seen on turns 1 and 3.
+#note Takeaway 1: Prioritize high-equity openings like MIAOW on turn 1 rather than settling for low-scoring plays that ruin rack leaves and concede early tempo.
 #note
-#note Takeaway 2: Manage high-consonant clusters and heavy duplicates via timely exchanges rather than dumping power tiles into low-scoring slots.
+#note Takeaway 2: Manage the clock more evenly across the middle game to avoid rushing complex endgame counting and precision plays under time pressure.
 #note
-#note Takeaway 3: Monitor clock consumption closely in the middle game to avoid entering the endgame under three minutes, which restricts calculation depth on critical out plays.
+#note Takeaway 3: Balance vowel and consonant distributions carefully when dumping or exchanging tiles to avoid leaving redundant letters like double Ns or heavy hooks.
 #note
-#note Clock: Clock management was inefficient, with heavy time expenditures on turns 4, 8, and 10 leading directly to time trouble (1:45 remaining) by turn 13. This time deficit reduced calculation accuracy during the crucial pre-endgame transition.
+#note Clock: Clock management was uneven, with heavy time spent on turns 4, 8, and 10 draining the clock before entering severe time trouble on turn 13 with only 1:45 remaining.

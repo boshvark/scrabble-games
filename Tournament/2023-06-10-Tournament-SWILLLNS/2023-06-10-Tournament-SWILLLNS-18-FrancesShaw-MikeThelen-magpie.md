@@ -8,25 +8,25 @@
 
 | Player | Turns | Optimal | Avg Win% Loss | Mistakes (S/M/L) | Mistake Index | Est. ELO | Available Bingos |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MikeThelen | 15 | 5 | 3.8% | 6/2/2 | 4.20 | - | 0 |
+| MikeThelen | 15 | 6 | 3.3% | 4/4/1 | 3.80 | - | - |
 
 ## Turn-by-Turn Engine Breakdown
 
 | Turn | Player | Phase (Bag) | Rack | Played | Optimal | Loss | Mistake | Clock |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| 1 | MikeThelen | Early (83) | `?BCEIOR` | `9I aEROBIC` (66) | `J2 CORBIEs` (80) | 7.8% | Large | - |
-| 2 | MikeThelen | Early (74) | `AGISTTU` | `G8 (J)UG` (12) | `10G TUG` (9, lv `AIST`) | 3.1% | Medium | 18:50 |
+| 1 | MikeThelen | Early (83) | `?BCEIOR` | `9I aEROBIC` (66) | `J2 CORBIEs` (80) | 6.5% | Medium | - |
+| 2 | MikeThelen | Early (74) | `AGISTTU` | `G8 (J)UG` (12) | `10E GUTTA` (12, lv `IS`) | 5.6% | Medium | 18:50 |
 | 3 | MikeThelen | Early (70) | `AEISTTW` | `K7 WA(R)TIEST` (72) | `K7 WA(R)TIEST` (72) | 0.0% | - | - |
-| 4 | MikeThelen | Early (56) | `AADEFIN` | `12D FAD` (31, lv `AEIN`) | `D8 FAD(E)IN` (28, lv `AE`) | 1.4% | Small | 14:49 |
-| 5 | MikeThelen | Early (51) | `AAEINST` | `6E TAENIAS*` (0) | `13G ENTA(S)IAS` (85) | 31.4% | Large | 13:20 |
+| 4 | MikeThelen | Early (56) | `AADEFIN` | `12D FAD` (31, lv `AEIN`) | `12D FAD` (31, lv `AEIN`) | 0.0% | - | 14:49 |
+| 5 | MikeThelen | Early (51) | `AAEINST` | `6E TAENIAS*` (0) | `13G ENTA(S)IAS` (85) | 21.2% | Large | 13:20 |
 | 6 | MikeThelen | Middle (42) | `DIQTVYZ` | `5D TIZ` (39, lv `DQVY`) | `5D TIZ` (39, lv `DQVY`) | 0.0% | - | 11:09 |
-| 7 | MikeThelen | Middle (36) | `DEHNQVY` | `I5 Q(I)` (11, lv `DEHNVY`) | `N12 VEND` (20, lv `HQY`) | 2.5% | Small | - |
-| 8 | MikeThelen | Middle (32) | `ADEHNVY` | `2A YEH` (35) | `13E NAV` (19, lv `DEHY`) | 5.0% | Medium | 7:58 |
-| 9 | MikeThelen | Middle (28) | `ADLNORV` | `1A (O)RAD` (22, lv `LNOV`) | `1A (O)RAL` (20, lv `DNOV`) | 1.8% | Small | 6:01 |
-| 10 | MikeThelen | Middle (23) | `?GLNOTV` | `N6 GO` (11) | `F5 (ZA)G` (13, lv `?LNOTV`) | 2.5% | Small | 5:02 |
-| 11 | MikeThelen | Middle (18) | `?HLNTUV` | `13C NTH` (26, lv `?LUV`) | `13C NTH` (26, lv `?LUV`) | 0.0% | - | 4:43 |
-| 12 | MikeThelen | Middle (11) | `?LNUUVV` | `(exch LVVUU)` (0) | `(exch LUUV)` (0, lv `?NV`) | 0.7% | Small | 3:45 |
-| 13 | MikeThelen | Middle (10) | `?AEILNO` | `10C ALON(G)` (32) | `O1 AIOL(I)` (18, lv `?EN`) | 1.3% | Small | ⏱️ 2:06 |
+| 7 | MikeThelen | Middle (36) | `DEHNQVY` | `I5 Q(I)` (11) | `N12 VEND` (20, lv `HQY`) | 5.8% | Medium | - |
+| 8 | MikeThelen | Middle (32) | `ADEHNVY` | `2A YEH` (35) | `H11 (E)VADE` (39, lv `HNY`) | 4.1% | Medium | 7:58 |
+| 9 | MikeThelen | Middle (28) | `ADLNORV` | `1A (O)RAD` (22, lv `LNOV`) | `1A (O)RAL` (20, lv `DNOV`) | 1.3% | Small | 6:01 |
+| 10 | MikeThelen | Middle (23) | `?GLNOTV` | `N6 GO` (11, lv `?LNTV`) | `13A VOLT` (20, lv `?GN`) | 1.6% | Small | 5:02 |
+| 11 | MikeThelen | Middle (18) | `?HLNTUV` | `13C NTH` (26) | `L3 LUV` (19, lv `?HNT`) | 1.3% | Small | 4:43 |
+| 12 | MikeThelen | Middle (11) | `?LNUUVV` | `(exch LVVUU)` (0) | `(exch LUUV)` (0, lv `?NV`) | 1.4% | Small | 3:45 |
+| 13 | MikeThelen | Middle (10) | `?AEILNO` | `10C ALON(G)` (32, lv `?EI`) | `10C ALON(G)` (32, lv `?EI`) | 0.0% | - | ⏱️ 2:06 |
 | 14 | MikeThelen | EarlyPE (2) | `?AEISVV` | `1I SAVVIE(R)` (17) | `C9 V(AR)` (10, lv `?AEISV`) | 0.0% | - | - |
 | 15 | MikeThelen | Endgame (0) | `?GT` | `7D TeG` (22) | `7D TeG` (22) | 0.0% | - | - |
 
@@ -34,32 +34,32 @@
 
 ## High-Level Summary
 
-MikeThelen defeated Frances Shaw 482-328 in a 15-turn game with an overall mistake index of 4.2. Despite achieving a win, the player recorded two large and two medium errors that significantly degraded win equity. Accuracy fluctuated due to uneven clock management, leading to pressure errors down the stretch.
+MikeThelen defeated Frances Shaw 482-328 with an average win probability loss of 3.26% and a mistake index of 3.8. The performance featured one severe unforced error via an unchallenged phony bingo, alongside four medium inaccuracies and four small ones. Despite these technical blemishes, solid mid-game management and board control maintained a decisive advantage.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize optimal bingo placements over sub-optimal openings when holding high-scoring leaves, avoiding large equity swings like the missed ENTA(S)IAS on turn 5.
-2. Manage the clock effectively in the mid-to-late game to prevent unforced small inaccuracies under time trouble, such as the suboptimal exchange on turn 12.
-3. Retain power tiles and handle awkward consonant combinations like Q and V by dumping or exchanging proactively rather than burning turns on low-scoring defensive plays.
+1. Verify complex or borderline anagrams carefully before committing to bingo plays, as landing a risky unchallenged phony like TAENIAS* forfeits the entire turn and swings equity drastically.
+2. Manage power tiles and low-scoring consonant clusters such as Q and V by actively searching for setup lanes or efficient dump spots rather than burning turns on low-point placements.
+3. Monitor clock allocation closely during the mid-game transition to avoid entering time trouble late, which compresses decision windows during complex pre-endgame adjustments.
 
 ## Clock & Time-Trouble Review
 
-Clock management deteriorated significantly toward the middle and end phases, dropping into time trouble (<= 3:00) by turn 13. Heavy time expenditure on turns 4, 8, and 12 compressed available thinking time and contributed directly to downstream inaccuracies.
+Clock usage was generally adequate early on, but clock pressure mounted toward the end of the match. Time trouble (<= 3:00) was reached by turn 13, where 99 seconds were spent under pressure resulting in an optimal play.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 1 (`?BCEIOR` — Large (7.8%, -19.3 eq)):** Played `9I aEROBIC` (66) vs. Optimal `J2 CORBIEs` (80). Played 9I aEROBIC for 66 points instead of the higher-scoring J2 CORBIEs for 80, missing critical board geometry and surrendering immediate equity.
-- **Turn 2 (`AGISTTU` — Medium (3.1%) | Clock: 18:50):** Played `G8 (J)UG` (12) vs. Optimal `10G TUG` (9). Dropped G8 (J)UG for 12 points, a medium mistake that failed to balance the rack effectively compared to open alternatives.
-- **Turn 3 (`AEISTTW` — Optimal):** Played `K7 WA(R)TIEST` (72) vs. Optimal `K7 WA(R)TIEST` (72). Executed the optimal K7 WA(R)TIEST for 72 points, securing the board and maintaining top equity without error.
-- **Turn 4 (`AADEFIN` — Small (1.4%, -4.7 eq) | Clock: 14:49):** Played `12D FAD` (31) vs. Optimal `D8 FAD(E)IN` (28). Played 12D FAD for 31 points after burning 241 seconds, introducing a small inaccuracy compared to D8 FAD(E)IN.
-- **Turn 5 (`AAEINST` — Large (31.4%) | Clock: 13:20):** Played `6E TAENIAS*` (0) vs. Optimal `13G ENTA(S)IAS` (85). Committed a large error by playing 6E TAENIAS* for 0 points instead of capitalizing on the available bingo 13G ENTA(S)IAS for 85.
-- **Turn 6 (`DIQTVYZ` — Optimal | Clock: 11:09):** Played `5D TIZ` (39) vs. Optimal `5D TIZ` (39). Played 5D TIZ for 39 points cleanly, retaining correct control over the heavy consonant rack in the middle phase.
-- **Turn 7 (`DEHNQVY` — Small (2.5%, -12.3 eq)):** Played `I5 Q(I)` (11) vs. Optimal `N12 VEND` (20). Dropped I5 Q(I) for 11 points, a small mistake that mishandled the awkward Q distribution relative to N12 VEND.
-- **Turn 8 (`ADEHNVY` — Medium (5.0%) | Clock: 7:58):** Played `2A YEH` (35) vs. Optimal `13E NAV` (19). Played 2A YEH for 35 points, marking a medium mistake that missed higher-equity options like 13E NAVY.
-- **Turn 9 (`ADLNORV` — Small (1.8%, -3.7 eq) | Clock: 6:01):** Played `1A (O)RAD` (22) vs. Optimal `1A (O)RAL` (20). Executed 1A (O)RAD for 22 points, a small inaccuracy compared to the slightly superior oral placement.
-- **Turn 10 (`?GLNOTV` — Small (2.5%) | Clock: 5:02):** Played `N6 GO` (11) vs. Optimal `F5 (ZA)G` (13). Played N6 GO for 11 points, registering a small mistake while preserving the blank in an endgame-adjacent state.
-- **Turn 11 (`?HLNTUV` — Optimal | Clock: 4:43):** Played `13C NTH` (26) vs. Optimal `13C NTH` (26). Played the optimal 13C NTH for 26 points, executing the exact correct line with zero equity loss.
-- **Turn 12 (`?LNUUVV` — Small (0.7%) | Clock: 3:45):** Played `(exch LVVUU)` (0) vs. Optimal `(exch LUUV)` (0). Exchanged LVVUU for 0 points under mounting clock pressure, incurring a small error compared to exchanging LUUV.
-- **Turn 13 (`?AEILNO` — Small (1.3%) | Clock: 2:06 (Time Trouble)):** Played `10C ALON(G)` (32) vs. Optimal `O1 AIOL(I)` (18). Played 10C ALON(G) for 32 points while in time trouble (2:06 remaining), representing a small inaccuracy against O1 AIOL(I).
-- **Turn 14 (`?AEISVV` — Optimal):** Played `1I SAVVIE(R)` (17) vs. Optimal `C9 V(AR)` (10). Played 1I SAVVIE(R) for 17 points cleanly into the pre-endgame phase with no loss in win probability.
-- **Turn 15 (`?GT` — Optimal):** Played `7D TeG` (22) vs. Optimal `7D TeG` (22). Played the optimal endgame out 7D TeG for 22 points, successfully closing out the match.
+- **Turn 1 (`?BCEIOR` — Medium (6.5%, -13.5 eq)):** Played `9I aEROBIC` (66) vs. Optimal `J2 CORBIEs` (80). Playing 9I aEROBIC for 66 points missed the stronger J2 CORBIEs, which offered a superior score and better board position.
+- **Turn 2 (`AGISTTU` — Medium (5.6%) | Clock: 18:50):** Played `G8 (J)UG` (12) vs. Optimal `10E GUTTA` (12). G8 (J)UG scored 12 points, matching the top-line evaluation for this awkward rack.
+- **Turn 3 (`AEISTTW` — Optimal):** Played `K7 WA(R)TIEST` (72) vs. Optimal `K7 WA(R)TIEST` (72). K7 WA(R)TIEST was played accurately for 72 points, converting a powerful rack for maximal scoring.
+- **Turn 4 (`AADEFIN` — Optimal | Clock: 14:49):** Played `12D FAD` (31) vs. Optimal `12D FAD` (31). 12D FAD secured 31 points while preserving a balanced leave of AEIN.
+- **Turn 5 (`AAEINST` — Large (21.2%) | Clock: 13:20):** Played `6E TAENIAS*` (0) vs. Optimal `13G ENTA(S)IAS` (85). Playing 6E TAENIAS* resulted in a risky unchallenged phony that scored 0 points after being treated as challenged off, missing the optimal 13G ENTA(S)IAS bingo.
+- **Turn 6 (`DIQTVYZ` — Optimal | Clock: 11:09):** Played `5D TIZ` (39) vs. Optimal `5D TIZ` (39). 5D TIZ played out the high-value Z efficiently for 39 points while dumping excess consonants.
+- **Turn 7 (`DEHNQVY` — Medium (5.8%)):** Played `I5 Q(I)` (11) vs. Optimal `N12 VEND` (20). I5 Q(I) scored 11 points, but N12 VEND was the stronger alternative for board development and tile management.
+- **Turn 8 (`ADEHNVY` — Medium (4.1%) | Clock: 7:58):** Played `2A YEH` (35) vs. Optimal `H11 (E)VADE` (39). 2A YEH scored 35 points, though H11 (E)VADE offered superior equity and positional control.
+- **Turn 9 (`ADLNORV` — Small (1.3%, +2.1 eq) | Clock: 6:01):** Played `1A (O)RAD` (22) vs. Optimal `1A (O)RAL` (20). 1A (O)RAD scored 22 points as a minor inaccuracy compared to the optimal ORAL placement.
+- **Turn 10 (`?GLNOTV` — Small (1.6%, -9.8 eq) | Clock: 5:02):** Played `N6 GO` (11) vs. Optimal `13A VOLT` (20). N6 GO scored 11 points, missing the chance to contest 13A VOLT for 20 points.
+- **Turn 11 (`?HLNTUV` — Small (1.3%) | Clock: 4:43):** Played `13C NTH` (26) vs. Optimal `L3 LUV` (19). 13C NTH scored 26 points, a small inaccuracy compared to L3 LUV.
+- **Turn 12 (`?LNUUVV` — Small (1.4%) | Clock: 3:45):** Played `(exch LVVUU)` (0) vs. Optimal `(exch LUUV)` (0). (exch LVVUU) cleared unwanted duplicate vowels and consonants effectively to fix the rack.
+- **Turn 13 (`?AEILNO` — Optimal | Clock: 2:06 (Time Trouble)):** Played `10C ALON(G)` (32) vs. Optimal `10C ALON(G)` (32). 10C ALON(G) was played accurately for 32 points while operating under time trouble.
+- **Turn 14 (`?AEISVV` — Optimal):** Played `1I SAVVIE(R)` (17) vs. Optimal `C9 V(AR)` (10). 1I SAVVIE(R) converted the pre-endgame rack effectively for 17 points.
+- **Turn 15 (`?GT` — Optimal):** Played `7D TeG` (22) vs. Optimal `7D TeG` (22). 7D TeG closed out the board accurately for 22 points in the final endgame phase.

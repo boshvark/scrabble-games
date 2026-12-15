@@ -52,7 +52,7 @@ Clock management showed heavy time consumption early, spending over 14 minutes o
 - **Turn 4 (`EEIORST` — Optimal):** Played `13D EROTISE` (64) vs. Optimal `13D EROTISE` (64). EROTISE for 64 points correctly capitalized on the available rack to execute a clean bingo with no equity loss.
 - **Turn 5 (`AAAEEOR` — Optimal):** Played `12A AREAE` (18) vs. Optimal `12A AREAE` (18). AREAE for 18 points was an optimal dump of a cumbersome AAAEEOR rack given the restricted board state.
 - **Turn 6 (`AAEENOT` — Medium (3.4%, -15.3 eq)):** Played `B6 AEON` (17) vs. Optimal `M1 EATEN` (28). AEON for 17 points was a medium inaccuracy, missing EATEN for 28 which maintained a superior leave.
-- **Turn 7 (`AAEEIST` — Small (1.7%, --4.4 eq)):** Played `11K AE` (12) vs. Optimal `B11 I(R)ATE` (15). AE for 12 points was a minor sub-optimal placement compared to I(R)ATE.
+- **Turn 7 (`AAEEIST` — Small (1.7%, +4.4 eq)):** Played `11K AE` (12) vs. Optimal `B11 I(R)ATE` (15). AE for 12 points was a minor sub-optimal placement compared to I(R)ATE.
 - **Turn 8 (`AEISTTW` — Small (2.8%, -7.0 eq) | Clock: 9:24):** Played `14E AW` (29) vs. Optimal `O1 W(A)T` (29). AW for 29 points closely mirrored the top engine candidates, incurring only a slight equity penalty.
 - **Turn 9 (`BEILSTT` — Small (1.0%, -30.9 eq) | Clock: 8:09):** Played `A8 (JINGAL)LS` (48) vs. Optimal `3B S(U)BTITLE` (62). (JINGAL)LS for 48 points scored well, though S(U)BTITLE was the cleaner engine preference.
 - **Turn 10 (`BEGIRTT` — Large (0.3%, -57.3 eq)):** Played `(Pass)` (0) vs. Optimal `A1 BITTER` (29). Passing with BEGIRTT was a large error costing 57 equity points when A1 BITTER was available for 29.

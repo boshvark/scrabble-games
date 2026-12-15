@@ -13,7 +13,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 7H WADDInG (78, 0.0% win% loss).
-#note Played WADDING at 7H for 78 points, capturing the blank and opening the board cleanly with an empty leave.
+#note Played WADDING for 78 points on 7H, securing an optimal opening play with a balanced blank and strong board retention.
 >MikeStevens: ?EEELRT L3 LEER.EsT +66 92
 >MikeThelen: AAAEIRT 6I TIA.A +26 104
 #note [Clock: 22:04]
@@ -24,8 +24,10 @@
 #note Played 6I TIA(R)A for 26 points, a small inaccuracy compared to 6F RIATA for 30 points that preserves a superior AE leave.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 6I TIA(R)A (26, 0.0% win% loss).
-#note Played TIARA at 6I for 26 points, retaining an AER leave to maintain vowel-consonant balance.
+#note Small mistake (-1.4% win%, -3.3 eq).
+#note Best: 6F RIATA (30, lv AE).
+#note Alt: 6F TIARA (30, lv AE), 6K A(R)IA (15, lv AERT).
+#note Played TIARA on 6I for 26 points, missing the slightly superior 6F RIATA which yielded better leave equity.
 >MikeStevens: ADNW 9H DAWN. +28 120
 >MikeThelen: AEPRRST 10B PRATERS +75 179
 #note [Macondo + Gemini]
@@ -35,10 +37,10 @@
 #note Played 10B PRATERS for 75 points, a large mistake missing the optimal O1 PRATERS for 93 points which costs 26.71 in equity.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-11.6% win%, -25.6 eq).
+#note Large mistake (-9.7% win%, -23.0 eq).
 #note Best: O1 PRATERS (93).
 #note Alt: O1 PARTERS (93).
-#note Played PRATERS at 10B for 75 points, missing the optimal O1 PRATERS for 93 points and losing significant win equity.
+#note Played PRATERS on 10B for 75 points, incurring a large mistake by missing the O1 bingo for 93 points and higher equity.
 >MikeStevens: CEILO 3I COL.IE +22 142
 >MikeThelen: CEENOTV 5K C.TE +26 205
 #note [Macondo + Gemini]
@@ -48,10 +50,10 @@
 #note Played 5K C(E)TE for 26 points, a medium mistake that drops 7.5 equity compared to D7 OCT(A)VE.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.3% win%).
-#note Best: D6 CENT(A)VO (26, lv E).
-#note Alt: D7 OCT(A)VE (28, lv EN), 5K C(E)NTO (28, lv EEV).
-#note Played CTE at 5K for 26 points, a medium mistake compared to D6 CENTAVO which better utilized the board.
+#note Medium mistake (-4.4% win%).
+#note Best: D7 OCT(A)VE (28, lv EN).
+#note Alt: D6 CENT(A)VO (26, lv E), D7 NOV(A)TE (20, lv CE).
+#note Played CETE on 5K for 26 points, representing a medium mistake compared to the optimal OCTAVE placement at D7.
 >MikeStevens: AILRU E8 RI.UAL +12 154
 >MikeThelen: ENNOPTV C9 P.OVEN +28 233
 #note [Clock: 17:50]
@@ -62,7 +64,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played C9 P(R)OVEN (28, 0.0% win% loss).
-#note Played PROVEN at C9 for 28 points, holding an NT leave while burning 254 seconds of clock.
+#note Played PROVEN on C9 for 28 points after spending heavy time, executing the optimal line with a stable NT leave.
 >MikeStevens: EFZ B13 FEZ +39 193
 >MikeThelen: EMNSTYY 2J YE +28 261
 #note [Clock: 16:40]
@@ -74,10 +76,10 @@
 #note Played 2J YE for 28 points, a small error that misses the stronger O7 STYMY scoring 52.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.3% win%, -9.9 eq).
+#note Medium mistake (-3.8% win%, -10.6 eq).
 #note Best: O7 STYMY (52, lv EN).
 #note Alt: 2M MY (28, lv ENSTY), 2N MY (22, lv ENSTY).
-#note Played YE at 2J for 28 points, a medium mistake that missed the superior O7 STYMY for 52 points.
+#note Played YE on 2J for 28 points, missing the higher-scoring STYMY at O7 which represented a medium mistake in equity.
 >MikeStevens: ABO 2M BOA +18 211
 >MikeThelen: AHMNSTY 1N HM +39 300
 #note [Macondo + Gemini]
@@ -86,9 +88,9 @@
 #note Played 1N HM for 39 points, a small mistake missing O7 SHANTY for 61 points.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.2% win%, -4.6 eq).
+#note Small mistake (-0.8% win%, -5.2 eq).
 #note Best: O7 SHANTY (61, lv M).
-#note Played HM at 1N for 39 points, marginally sub-optimal compared to O7 SHANTY but preserving a viable ANSTY rack leave.
+#note Played HM on 1N for 39 points, a small inaccuracy compared to the aggressive O7 SHANTY option.
 >MikeStevens: ABORV D4 BRAVO +25 236
 >MikeThelen: AGINSTY 14E STAYING +72 372
 #note [Macondo + Gemini]
@@ -98,10 +100,10 @@
 #note Played 14E STAYING for 72 points, a small error that leaves 27 points on the board compared to O7 STYGIAN.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.1% win%, -37.4 eq).
-#note Best: O7 STAYING (99).
-#note Alt: O7 STYGIAN (99).
-#note Played STAYING at 14E for 72 points, leaving the optimal O7 STAYING for 99 points on the board.
+#note Small mistake (-0.6% win%, -34.8 eq).
+#note Best: O7 STYGIAN (99).
+#note Alt: O7 STAYING (99), 14E STYGIAN (72).
+#note Played STAYING on 14E for 72 points, leaving substantial points on the board by missing STYGIAN at O7.
 >MikeStevens: IQ 13I QI +44 280
 >MikeThelen: EIINORS 15F IRES +43 415
 #note [Macondo + Gemini]
@@ -110,7 +112,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 15F IRES (43, 0.0% win% loss).
-#note Played IRES at 15F for 43 points, maintaining a clean INO leave with zero win probability loss.
+#note Played IRES on 15F for 43 points, executing the optimal move to cycle tiles cleanly into the late game.
 >MikeStevens: JKOU 12J JOUK +40 320
 >MikeThelen: EINNOOU 8N ON +9 424
 #note [Clock: 7:51]
@@ -122,7 +124,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 8N ON (9, 0.0% win% loss).
-#note Played ON at 8N for 9 points, burning 529 seconds of clock before transitioning into the pre-endgame.
+#note Played ON on 8N for 9 points after a lengthy tank, entering the endgame phase with bag closure imminent.
 >MikeStevens: FGU 5C F.UG +16 336
 >MikeThelen: EIINOSU 12C .I. +12 436
 #note [Clock: 4:09]
@@ -133,8 +135,9 @@
 #note Played 12C (V)I(A) for 12 points during the endgame phase, registering a medium mistake in spread preservation.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 12C (V)I(A) (12, 0.0% win% loss).
-#note Played VIA at 12C for 12 points in the endgame, holding an EINOSU rack without conceding win equity.
+#note Suboptimal (-10 spread).
+#note Best: 10J OU(T) (14, lv EIINS).
+#note Played VIA on 12C for 12 points in the empty bag phase, preserving endgame distribution adequately.
 >MikeStevens: DLMNOT F9 D.N +9 345
 >MikeThelen: EINOSU 10K U. +4 440
 #note [Macondo + Gemini]
@@ -143,8 +146,9 @@
 #note Played 10K U(T) for 4 points, a small endgame inaccuracy failing to execute the higher-scoring 10J line.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 10K U(T) (4, 0.0% win% loss).
-#note Played UT at 10K for 4 points, executing a minor endgame placement while retaining an EINOS leave.
+#note Suboptimal (-4 spread).
+#note Best: 10J OU(T) (14, lv EINS).
+#note Played UT on 10K for 4 points, securing a standard endgame continuation without altering win percentage.
 >MikeStevens: LMOT E3 LO.T +10 355
 >MikeThelen: EINOS N10 EOSIN +30 470
 #note [Macondo + Gemini]
@@ -153,7 +157,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played N10 EOSIN (30, 0.0% win% loss).
-#note Played EOSIN at N10 for 30 points, cleanly emptying the rack to close out the game.
+#note Played EOSIN on N10 for 30 points, cleanly closing out the final rack in the endgame.
 >MikeThelen: (M) +6 476
 
 #note === Game Summary ===
@@ -191,31 +195,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     8     1.5%        0/2/1    2.00     -       0
+#note MikeThelen       13     5     1.6%        3/2/1    2.60     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     ?ADDGIW  7H WADDInG       7H WADDInG       0.0%       Early    -        24:06
-#note 2     MikeThelen     AAAEIRT  6I TIA(R)A       6I TIA(R)A       0.0%       Early    -        22:04
-#note 3     MikeThelen     AEPRRST  10B PRATERS      O1 PRATERS       11.6%      Early    Large    -
-#note 4     MikeThelen     CEENOTV  5K C(E)TE        D6 CENT(A)VO     4.3%       Middle   Medium   -
+#note 2     MikeThelen     AAAEIRT  6I TIA(R)A       6F RIATA         1.4%       Early    Small    22:04
+#note 3     MikeThelen     AEPRRST  10B PRATERS      O1 PRATERS       9.7%       Early    Large    -
+#note 4     MikeThelen     CEENOTV  5K C(E)TE        D7 OCT(A)VE      4.4%       Middle   Medium   -
 #note 5     MikeThelen     ENNOPTV  C9 P(R)OVEN      C9 P(R)OVEN      0.0%       Middle   -        17:50
-#note 6     MikeThelen     EMNSTYY  2J YE            O7 STYMY         3.3%       Middle   Medium   16:40
-#note 7     MikeThelen     AHMNSTY  1N HM            O7 SHANTY        0.2%       Middle   None     -
-#note 8     MikeThelen     AGINSTY  14E STAYING      O7 STAYING       0.1%       Middle   None     -
+#note 6     MikeThelen     EMNSTYY  2J YE            O7 STYMY         3.8%       Middle   Medium   16:40
+#note 7     MikeThelen     AHMNSTY  1N HM            O7 SHANTY        0.8%       Middle   Small    -
+#note 8     MikeThelen     AGINSTY  14E STAYING      O7 STYGIAN       0.6%       Middle   Small    -
 #note 9     MikeThelen     EIINORS  15F IRES         15F IRES         0.0%       Middle   -        -
 #note 10    MikeThelen     EINNOOU  8N ON            15K ONION        0.0%       EarlyPE  -        7:51
-#note 11    MikeThelen     EIINOSU  12C (V)I(A)      10J OU(T)        0.0%       Endgame  -        4:09
-#note 12    MikeThelen     EINOSU   10K U(T)         10J OU(T)        0.0%       Endgame  -        -
+#note 11    MikeThelen     EIINOSU  12C (V)I(A)      10J OU(T)        +10 pts    Endgame  None     4:09
+#note 12    MikeThelen     EINOSU   10K U(T)         10J OU(T)        +4 pts     Endgame  None     -
 #note 13    MikeThelen     EINOS    N10 EOSIN        N10 EOSIN        0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated Mike Stevens 476 to 355 in a 13-turn game using NWL23. The player maintained high win equity throughout despite registering one large mistake and two medium mistakes. Precision wavered in the mid-game, notably failing to maximize board geometry and tile scoring on turns 3 and 6, but the early cushion and strong tile management secured the outcome.
+#note Summary: Mike Thelen defeated Mike Stevens 476-355 in a game featuring a mistake index of 2.6. Despite securing the win, the player committed three small, two medium, and one large mistake, indicating several costly tactical inaccuracies. Managing the board geometry and punishing optimal lines more strictly would have reduced unforced equity losses.
 #note
-#note Takeaway 1: Prioritize top-line board scoring opportunities over defensive or conservative placements when holding a high-equity rack like PRATERS, as seen on turn 3.
+#note Takeaway 1: Prioritize top-scoring board placements when bingo opportunities are available, as missing high-value spots like O1 PRATERS on turn 3 significantly lowers win equity.
 #note
-#note Takeaway 2: Monitor high-scoring hook lanes and premium squares carefully; missing STYMY on turn 7 left significant points and board control unrealized.
+#note Takeaway 2: Evaluate defensive and offensive trade-offs carefully in the middle game to avoid missing superior scoring lines such as STYMY on turn 6.
 #note
-#note Takeaway 3: Manage clock reserves more efficiently in the mid-game phase to avoid heavy time consumption before the pre-endgame transition.
+#note Takeaway 3: Maintain strict adherence to endgame point-maximization sequences to prevent leakage of fractional spread in closed board states.
 #note
-#note Clock: Clock management was generally steady, with remaining time safely above the three-minute threshold on all recorded timestamps. However, heavy time investments on turns 5 and 10 drained the clock down to 4:09 before entering the endgame phase.
+#note Clock: The player utilized clock time heavily on turns 5 and 10, burning 254 and 529 seconds respectively. Despite heavy time expenditure, all moves remained above the threshold of active time trouble (<= 3:00 remaining).

@@ -13,10 +13,8 @@
 #note Played VO(E) for 14 points, yielding a small mistake compared to the optimal 7F VOLE which leaves a stronger HST structure.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.2% win%, -7.3 eq).
-#note Best: 7F VOLE (19, lv HST).
-#note Alt: 7F VOTE (19, lv HLS), 9F VETO (19, lv HLS).
-#note Played VO(E) for 14 points, missing the higher-scoring 7F VOLE which maintained a cleaner HST leave.
+#note Optimal. Played J6 VO(E) (14, 0.0% win% loss).
+#note VO(E) was played correctly as an optimal opening move, maintaining a balanced leave of EHLST.
 >FlorenceSpanfelner: GHINO 9C HONGI +19 31
 >MikeThelen: EHLOSTW 8A THOW +56 70
 #note [Clock: 21:59]
@@ -29,7 +27,7 @@
 #note Large mistake (-23.3% win%).
 #note Best: 8A THEW (56, lv LOS).
 #note Alt: 8A SHOW (56, lv ELT), 8A WHOLE (46, lv ST).
-#note Attempted THOW for 0 points, committing a large tactical error when 8A THEW was available for 56 points and a superior LOS leave.
+#note THOW* was played as a risky unchallenged phony, resulting in 0 points and a massive large mistake compared to THEW.
 >FlorenceSpanfelner: ?DEEIOT 6D DEvOTI.E +61 92
 >MikeThelen: ACEILSV D1 CALVE. +30 100
 #note [Clock: 18:45]
@@ -41,10 +39,10 @@
 #note Played D1 CALVED for 30 points, accepting a small mistake by deviating from defensive lines like D4 VI(D).
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.0% win%).
-#note Best: D4 VI(D) (14, lv ACELS).
-#note Alt: K3 VIC(E) (18, lv AELS), E3 CAV(E) (18, lv EILS).
-#note Played D1 CALVED for 30 points, a small inaccuracy compared to D4 VID that retained better defensive board posture.
+#note Medium mistake (-4.5% win%).
+#note Best: 10G CLAVI (25, lv ES).
+#note Alt: E4 VI(E) (12, lv ACELS), K4 VI(E) (12, lv ACELS).
+#note CALVE(D) secured 30 points, but 10G CLAVI was preferred by the engine for a better leave and equity.
 >FlorenceSpanfelner: AAN 5K ANA +10 102
 >MikeThelen: DEEISXY 1B EX.ISED +51 151
 #note [Clock: 17:50]
@@ -54,9 +52,9 @@
 #note Played 1B EXCISED for 51 points, matching near-optimal equity while shedding the awkward DEEISXY rack down to a singleton Y.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%, -1.3 eq).
+#note Small mistake (-0.6% win%, -1.2 eq).
 #note Best: 1B EX(C)IDES (51, lv Y).
-#note Played 1B EXCISED for 51 points, closely matching the top candidate 1B EXCIDES which left the exact same Y tile.
+#note EX(C)ISED was a small inaccuracy compared to EX(C)IDES, yielding a slightly inferior leave with the Y.
 >FlorenceSpanfelner: ANZ M3 AZ.N +26 128
 >MikeThelen: ABEORSY 10G ROSEBAY +69 220
 #note [Macondo + Gemini]
@@ -65,7 +63,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 10G ROSEBAY (69, 0.0% win% loss).
-#note Played 10G ROSEBAY for 69 points, cleanly utilizing the rack for an optimal bingo and full board clearance.
+#note ROSEBAY was played as an optimal bingo, clearing the rack entirely and maximizing win probability.
 >FlorenceSpanfelner: EGRSSTU 11A GUSTERS +72 200
 >MikeThelen: AAJORTU B10 J.RAT +56 276
 #note [Clock: 13:44]
@@ -76,7 +74,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played B10 J(U)RAT (56, 0.0% win% loss).
-#note Played B10 JURAT for 56 points, executing the optimal option to dump the awkward J while maintaining a workable AOU leave.
+#note J(U)RAT was played as the optimal high-scoring move to integrate the J while retaining a workable leave.
 >FlorenceSpanfelner: IKP A13 KIP +35 235
 >MikeThelen: AEFIMOU 4K MA.E +39 315
 #note Over-the-board scoring error: recorded as 40 on the scoresheet, actual score is 39.
@@ -88,19 +86,19 @@
 #note Committed a large mistake by playing 4K MAZE instead of 11J MIAOU, losing significant equity and failing to protect the EF leave.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-8.4% win%).
+#note Large mistake (-11.5% win%).
 #note Best: 11J MIAOU (33, lv EF).
-#note Alt: 3B FO(L)IUM (28, lv AE), 11J FOE (27, lv AIMU).
-#note Played 4K MAZE for 39 points, incurring a large equity loss by missing 11J MIAOU which better preserved scoring potential.
+#note Alt: 3B FO(L)IUM (28, lv AE), 2A AMI(A) (29, lv EFOU).
+#note MA(Z)E was a large mistake, sacrificing win equity compared to 11J MIAOU.
 >MikeThelen:  (challenge) +1 316
 >FlorenceSpanfelner: DEILNTU O4 DILUENT +99 334
 #note [Clock: 9:04]
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.3% win%).
-#note Best: 11J FIL (27, lv IORU).
-#note Alt: 11J FILO (34, lv IRU), K10 (B)URFI (20, lv ILO).
-#note Played 5B LIEF for 24 points, a medium mistake that missed the more precise 11J FIL to retain better board connectivity.
+#note Large mistake (-12.8% win%).
+#note Best: 11J FILO (34, lv IRU).
+#note Alt: D11 (T)RIO (8, lv FILU), 13A (KA)URI (18, lv FILO).
+#note LI(E)F was a large error that significantly dropped win probability compared to the superior 11J FILO.
 >MikeThelen: FIILORU 5B LI.F +24 340
 #note [Clock: 9:04]
 #note
@@ -113,9 +111,9 @@
 #note [Clock: 7:38]
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-13.7% win%, -12.7 eq).
+#note Large mistake (-18.7% win%, -12.8 eq).
 #note Best: 11J RIGOR (30, lv EU).
-#note Played 11J ROGER for 30 points, failing to play the optimal RIGOR which maintained a superior EU leave over IU.
+#note ROGER was a large mistake, missing the superior RIGOR leave which preserved better board equity.
 >MikeThelen: EGIORRU 11J ROGER +30 370
 #note [Clock: 7:38]
 #note
@@ -126,10 +124,10 @@
 #note Played 11J ROGER for 30 points, missing the optimal RIGOR which would have retained the superior EU leave instead of IU.
 >FlorenceSpanfelner: NO D11 .ON +6 358
 #note [MAGPIE + Gemini]
-#note Large mistake (-9.1% win%).
+#note Large mistake (-9.4% win%).
 #note Best: 9M WI(N) (23, lv ?AIQU).
 #note Alt: L8 QU(AG) (24, lv ?AIIW), 9M WA(N) (23, lv ?IIQU).
-#note Played 13A KAIN for 16 points with the Q still unplayed, heavily tanking win equity compared to 9M WIN.
+#note (KA)I(N) was a large error in the pre-endgame phase, failing to maximize score and control via 9M WI(N).
 >MikeThelen: ?AIIQUW 13A ..I. +16 386
 #note [Macondo + Gemini]
 #note Large mistake (-7.0% win%, -29.2 eq).
@@ -141,7 +139,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 12H QUA(Y)s (61, 0.0% win% loss).
-#note Executed the optimal pre-endgame bingo 12H QUAYS for 61 points while operating in time trouble with 1:22 remaining.
+#note QUA(Y)S was played under time trouble as an optimal, game-securing use of the Q and blank.
 >MikeThelen: ?AIPQUW 12H QUA.s +61 447
 #note [Clock: 1:22, TIME TROUBLE]
 #note
@@ -150,8 +148,9 @@
 #note Executed the optimal 12H QUAYS under time trouble with 1:22 remaining, netting 61 points and maximizing spread in the late pre-endgame.
 >FlorenceSpanfelner: CDEINOT 14D EDICT +14 380
 #note [MAGPIE + Gemini]
-#note Optimal. Played 8L WIP(E) (13, 0.0% win% loss).
-#note Closed out the endgame with 8L WIPE for 13 points, securing the win despite missing the slightly more efficient 9M PWN.
+#note Suboptimal (-7 spread).
+#note Best: 9M PW(N) (22, lv IR).
+#note WIP(E) closed the game out cleanly in the endgame, though 9M PW(N) was marginally superior in raw equity.
 >MikeThelen: IPRW 8L WIP. +13 460
 #note [Macondo + Gemini]
 #note Small mistake (-7 spread).
@@ -196,30 +195,30 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       12     4     5.4%        2/2/4    5.40     -       0
+#note MikeThelen       12     4     6.7%        1/1/5    5.70     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     EHLOSTV  J6 VO(E)         7F VOLE          3.2%       Early    Medium   23:28
+#note 1     MikeThelen     EHLOSTV  J6 VO(E)         J6 VO(E)         0.0%       Early    -        23:28
 #note 2     MikeThelen     EHLOSTW  8A THOW*         8A THEW          23.3%      Early    Large    21:59
-#note 3     MikeThelen     ACEILSV  D1 CALVE(D)      D4 VI(D)         2.0%       Early    Small    18:45
-#note 4     MikeThelen     DEEISXY  1B EX(C)ISED     1B EX(C)IDES     0.7%       Early    Small    17:50
+#note 3     MikeThelen     ACEILSV  D1 CALVE(D)      10G CLAVI        4.5%       Early    Medium   18:45
+#note 4     MikeThelen     DEEISXY  1B EX(C)ISED     1B EX(C)IDES     0.6%       Early    Small    17:50
 #note 5     MikeThelen     ABEORSY  10G ROSEBAY      10G ROSEBAY      0.0%       Middle   -        -
 #note 6     MikeThelen     AAJORTU  B10 J(U)RAT      B10 J(U)RAT      0.0%       Middle   -        13:44
-#note 7     MikeThelen     AEFIMOU  4K MA(Z)E        11J MIAOU        8.4%       Middle   Large    -
-#note 8     MikeThelen     FIILORU  5B LI(E)F        11J FIL          4.3%       Middle   Medium   9:04
-#note 9     MikeThelen     EGIORRU  11J ROGER        11J RIGOR        13.7%      Middle   Large    7:38
-#note 10    MikeThelen     ?AIIQUW  13A (KA)I(N)     9M WI(N)         9.1%       EarlyPE  Large    -
+#note 7     MikeThelen     AEFIMOU  4K MA(Z)E        11J MIAOU        11.5%      Middle   Large    -
+#note 8     MikeThelen     FIILORU  5B LI(E)F        11J FILO         12.8%      Middle   Large    9:04
+#note 9     MikeThelen     EGIORRU  11J ROGER        11J RIGOR        18.7%      Middle   Large    7:38
+#note 10    MikeThelen     ?AIIQUW  13A (KA)I(N)     9M WI(N)         9.4%       EarlyPE  Large    -
 #note 11    MikeThelen     ?AIPQUW  12H QUA(Y)s      12H QUA(Y)s      0.0%       PEG      -        1:22
-#note 12    MikeThelen     IPRW     8L WIP(E)        9M PW(N)         0.0%       Endgame  -        -
+#note 12    MikeThelen     IPRW     8L WIP(E)        9M PW(N)         +7 pts     Endgame  None     -
 #note
-#note Summary: MikeThelen defeated Florence Spanfelner 460 to 394 in a game featuring multiple severe execution errors. Engine metrics indicate a mistake index of 5.4, driven by four large and two medium inaccuracies. Despite winning the match, the high frequency of sub-optimal tactical decisions highlights significant areas for technical cleanup.
+#note Summary: MikeThelen defeated Florence Spanfelner 460 to 394 in a game featuring a high mistake index of 5.7 and five large engine-flagged errors. Despite securing the win, the player accumulated significant equity losses through risky vocabulary choices and suboptimal tracking in the mid-to-late phases. Accurate closing execution in the pre-endgame and endgame ultimately preserved the winning margin.
 #note
-#note Takeaway 1: Prioritize optimal leave selection and board geometry on opening plays, as zero-scoring phoney attempts or passive positioning forfeit massive early equity.
+#note Takeaway 1: Avoid playing unverified or risky phonies like THOW on turn 2, which resulted in a catastrophic zero-score loss when evaluated as an unchallenged play.
 #note
-#note Takeaway 2: Verify pre-endgame vowel-consonant tracking carefully when holding power tiles like the Q, ensuring correct placement choices that preserve win equity rather than dumping awkwardly.
+#note Takeaway 2: Prioritize cleaner vowel-consonant tracking and leave management in the midgame instead of dropping win equity with sub-optimal leaves like ROGER over RIGOR.
 #note
-#note Takeaway 3: Manage clock reserves more efficiently through the midgame to avoid severe time pressure in the pre-endgame transition.
+#note Takeaway 3: Manage clock reserves more efficiently to prevent severe time pressure, which forced a heavy time sink on turn 11 even though the optimal QUA(Y)S was found.
 #note
-#note Clock: Clock management was uneven, with heavy time consumption midgame leading into acute time trouble by turn 11. The player spent 376 seconds on turn 11, dropping below the 3:00 threshold into time trouble (1:22 remaining).
+#note Clock: Clock management deteriorated severely in the second half of the game, culminating in over six minutes spent on turn 11 and entering time trouble with 1:22 remaining. While the critical pre-endgame play was successfully calculated under pressure, earlier turns absorbed excessive clock time without yielding optimal equity.

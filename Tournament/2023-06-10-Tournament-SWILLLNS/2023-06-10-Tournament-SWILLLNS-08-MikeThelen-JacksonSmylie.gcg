@@ -11,9 +11,8 @@
 #note Played 8G DOXY for 30 points, executing the top engine candidate while retaining a balanced ARS leave.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.1% win%, -0.8 eq).
-#note Best: 8H OXY (26, lv ADRS).
-#note Played 8G DOXY for 30 points, leaving ARS; this matched engine equity closely compared to alternative OXY placements.
+#note Optimal. Played 8G DOXY (30, 0.0% win% loss).
+#note Played 8G DOXY for 30 points, leaving ARS, which matched the optimal engine choice for an even opening score and leave.
 >JacksonSmylie: ITY G6 TI.Y +13 13
 >MikeThelen: AALRSUV 6E VA.U +9 39
 #note [Clock: 21:45]
@@ -25,10 +24,10 @@
 #note Played 6E VA(T)U for 9 points, a small mistake that lost 2.68% win probability compared to the optimal I6 VA(X).
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.1% win%, -7.7 eq).
+#note Small mistake (-1.1% win%, -3.5 eq).
 #note Best: I6 VA(X) (14, lv ALRSU).
-#note Alt: H3 ULVA (10, lv ARS).
-#note Played 6E VATU for 9 points, yielding a medium mistake by failing to maximize board access and tile coordination relative to I6 VAX.
+#note Alt: F4 VAU (12, lv ALRS).
+#note Played 6E VA(T)U for 9 points, representing a small mistake that conceded equity compared to I6 VA(X).
 >JacksonSmylie: EZ J8 .EZ +35 48
 >MikeThelen: AJLLNRS K9 RAJ +33 72
 #note [Macondo + Gemini]
@@ -36,8 +35,9 @@
 #note Played K9 RAJ for 33 points, matching the optimal line and managing the heavy J-rack effectively.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played K9 RAJ (33, 0.0% win% loss).
-#note Executed the optimal 9-letter-hook line with K9 RAJ for 33 points, retaining LLNS without dropping equity.
+#note Suboptimal (-0.5% win%, -1.9 eq).
+#note Best: K9 LARN (21, lv JLS).
+#note Played K9 RAJ for 33 points, leaving LLNS, successfully capturing a higher score than the defensive LARN option.
 >JacksonSmylie: IIII -IIII +0 48
 >MikeThelen: ILLNORS 5H NILL +10 82
 #note [Macondo + Gemini]
@@ -47,7 +47,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 5H NILL (10, 0.0% win% loss).
-#note Played 5H NILL for 10 points, a standard blocking and shedding maneuver that preserved the required ORS leave.
+#note Played 5H NILL for 10 points, leaving ORS, executing the optimal continuation without losing win equity.
 >JacksonSmylie: EFSTW L1 WEFTS +35 83
 >MikeThelen: DGORSST 1L .ORD +24 106
 #note [Clock: 15:34]
@@ -59,10 +59,10 @@
 #note Played 1L (W)ORD for 24 points, committing a large mistake that cost 11.22% win equity by missing L10 GOD.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-11.9% win%).
+#note Large mistake (-11.6% win%).
 #note Best: L10 GOD (32, lv RSST).
 #note Alt: L10 GODS (34, lv RST), L10 GOS (30, lv DRST).
-#note Played 1L WORD for 24 points, registering a large mistake by omitting the higher-scoring L10 GOD line which maintained superior win equity.
+#note Played 1L (W)ORD for 24 points, registering a large mistake by ignoring the superior L10 GOD line for 32 points.
 >JacksonSmylie: ?EEGNPU N1 .EPUGNEd +74 157
 >MikeThelen: EGISSTT 8L TE.S +12 118
 #note [Clock: 13:39]
@@ -74,10 +74,10 @@
 #note Played 8L TE(d)S for 12 points, a medium mistake losing 5.21% win equity compared to O7 TEGS.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.7% win%).
-#note Best: 8L GI(d)S (18, lv ESTT).
-#note Alt: O7 TEGS (20, lv IST), L8 TEG (21, lv ISST).
-#note Played 8L TEDS for 12 points, incurring a medium mistake by missing the cleaner 8L GIDS alternative.
+#note Medium mistake (-4.2% win%).
+#note Best: O7 TEGS (20, lv IST).
+#note Alt: L8 TEG (21, lv ISST), O7 TEG (17, lv ISST).
+#note Played 8L TE(d)S for 12 points, a medium mistake that missed the stronger O7 TEGS alternative.
 >JacksonSmylie: AMORR 12K ARMOR +27 184
 >MikeThelen: GIOSTTU O11 T.OUT +15 133
 #note [Macondo + Gemini]
@@ -87,9 +87,10 @@
 #note Played O11 T(R)OUT for 15 points, a small mistake losing 2.78% win probability versus O11 G(R)OUT.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.1% win%, -4.0 eq).
+#note Medium mistake (-4.0% win%).
 #note Best: O11 G(R)OUT (18, lv IST).
-#note Played O11 TROUT for 15 points, a small inaccuracy compared to the optimal GPOUT line.
+#note Alt: N11 G(O)UT (10, lv IOST), O11 G(R)IOT (18, lv STU).
+#note Played O11 T(R)OUT for 15 points, marking a medium mistake compared to the optimal G(R)OUT play.
 >JacksonSmylie: ?EHIMOT 15H MOTHIEs. +89 273
 >MikeThelen: ADGHIIS O3 AHI +26 159
 #note [Macondo + Gemini]
@@ -97,10 +98,8 @@
 #note Played O3 AHI for 26 points, matching the optimal candidate and securing a steady board continuation.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.2% win%, --3.4 eq).
-#note Best: 14H AHIS (27, lv DGI).
-#note Alt: O4 HI (21, lv ADGIS), O3 AH (22, lv DGIIS).
-#note Played O3 AHI for 26 points, executing a sound board-management choice with minimal equity loss.
+#note Optimal. Played O3 AHI (26, 0.0% win% loss).
+#note Played O3 AHI for 26 points, matching the optimal board line while retaining a workable DGIS leave.
 >JacksonSmylie: AAB 14I BAA +20 293
 >MikeThelen: ADDGIRS E3 GRA.ID +22 181
 #note [Clock: 8:15]
@@ -112,10 +111,10 @@
 #note Played E3 GRA(V)ID for 22 points, a small mistake losing 1.13% win equity compared to 13M AD(O).
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.2% win%).
+#note Small mistake (-1.3% win%).
 #note Best: 13M AD(O) (19, lv DGIRS).
-#note Alt: L8 (T)AS (18, lv DDGIR), 7M D(E) (10, lv ADGIRS).
-#note Played E3 GRAVID for 22 points, a minor deviation that surrendered a fraction of equity compared to 13M ADO.
+#note Alt: L8 (T)AG (20, lv DDIRS), J3 GI(L)D (10, lv ADRS).
+#note Played E3 GRA(V)ID for 22 points, a small inaccuracy relative to the 13M AD(O) defensive candidate.
 >JacksonSmylie: EEFU 8A FEUE. +30 323
 >MikeThelen: ADILNOS 1H LOAN.... +36 217
 #note [Clock: 6:24]
@@ -126,7 +125,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 1H LOAN(WORD) (36, 0.0% win% loss).
-#note Executed the top-engine conversion 1H LOANWORD for 36 points, locking in an optimal score and leave.
+#note Played 1H LOAN(WORD) for 36 points, executing the top-ranked engine play to perfection.
 >JacksonSmylie: EIPV 4A VIPE. +28 351
 >MikeThelen: CDEILNS C8 .NSLICED +74 291
 #note [Clock: 4:33]
@@ -136,9 +135,9 @@
 #note Played C8 (U)NSLICED for 74 points, an engine-approved bingo that nearly equaled the optimal C7 N(U)CLIDES.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.4% win%, -8.9 eq).
+#note Small mistake (-0.8% win%, -11.2 eq).
 #note Best: C7 N(U)CLIDES (80).
-#note Played C8 UNSLICED for 74 points, closely trailing the optimal C7 NUCLIDES bingo line.
+#note Played C8 (U)NSLICED for 74 points, a small mistake that left a higher-scoring line on the board with C7 N(U)CLIDES.
 >JacksonSmylie: EW 15A WE. +21 372
 >MikeThelen: ACIOQRS F2 QIS +46 337
 #note [Macondo + Gemini]
@@ -147,7 +146,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played F2 QIS (46, 0.0% win% loss).
-#note Played F2 QIS for 46 points, executing the sole engine-approved move to dump the Q efficiently.
+#note Played F2 QIS for 46 points, accurately converting the Q power tile into a top-scoring pre-endgame play.
 >JacksonSmylie: BEGIKNO B2 BO.NK +42 414
 >MikeThelen: ACNOR F9 ACORN +18 355
 #note [Macondo + Gemini]
@@ -156,7 +155,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played F9 ACORN (18, 0.0% win% loss).
-#note Played F9 ACORN for 18 points, closing out the game cleanly with the final tile out.
+#note Played F9 ACORN for 18 points, cleanly emptying the final rack to conclude the endgame phase.
 >MikeThelen: (EGI) +8 363
 
 #note === Game Summary ===
@@ -194,31 +193,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     5     1.8%        2/2/1    2.40     -       0
+#note MikeThelen       13     6     1.8%        3/2/1    2.60     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     ADORSXY  8G DOXY          8H OXY           0.1%       Early    None     24:11
-#note 2     MikeThelen     AALRSUV  6E VA(T)U        I6 VA(X)         3.1%       Early    Medium   21:45
-#note 3     MikeThelen     AJLLNRS  K9 RAJ           K9 RAJ           0.0%       Early    -        -
+#note 1     MikeThelen     ADORSXY  8G DOXY          8G DOXY          0.0%       Early    -        24:11
+#note 2     MikeThelen     AALRSUV  6E VA(T)U        I6 VA(X)         1.1%       Early    Small    21:45
+#note 3     MikeThelen     AJLLNRS  K9 RAJ           K9 LARN          0.5%       Early    None     -
 #note 4     MikeThelen     ILLNORS  5H NILL          5H NILL          0.0%       Early    -        -
-#note 5     MikeThelen     DGORSST  1L (W)ORD        L10 GOD          11.9%      Early    Large    15:34
-#note 6     MikeThelen     EGISSTT  8L TE(d)S        8L GI(d)S        5.7%       Early    Medium   13:39
-#note 7     MikeThelen     GIOSTTU  O11 T(R)OUT      O11 G(R)OUT      1.1%       Middle   Small    -
-#note 8     MikeThelen     ADGHIIS  O3 AHI           14H AHIS         0.2%       Middle   None     -
-#note 9     MikeThelen     ADDGIRS  E3 GRA(V)ID      13M AD(O)        1.2%       Middle   Small    8:15
+#note 5     MikeThelen     DGORSST  1L (W)ORD        L10 GOD          11.6%      Early    Large    15:34
+#note 6     MikeThelen     EGISSTT  8L TE(d)S        O7 TEGS          4.2%       Early    Medium   13:39
+#note 7     MikeThelen     GIOSTTU  O11 T(R)OUT      O11 G(R)OUT      4.0%       Middle   Medium   -
+#note 8     MikeThelen     ADGHIIS  O3 AHI           O3 AHI           0.0%       Middle   -        -
+#note 9     MikeThelen     ADDGIRS  E3 GRA(V)ID      13M AD(O)        1.3%       Middle   Small    8:15
 #note 10    MikeThelen     ADILNOS  1H LOAN(WORD)    1H LOAN(WORD)    0.0%       Middle   -        6:24
-#note 11    MikeThelen     CDEILNS  C8 (U)NSLICED    C7 N(U)CLIDES    0.4%       Middle   None     4:33
+#note 11    MikeThelen     CDEILNS  C8 (U)NSLICED    C7 N(U)CLIDES    0.8%       Middle   Small    4:33
 #note 12    MikeThelen     ACIOQRS  F2 QIS           F2 QIS           0.0%       PEG      -        -
 #note 13    MikeThelen     ACNOR    F9 ACORN         F9 ACORN         0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen lost to Jackson Smylie 363-414 in a 13-turn game governed by several costly execution errors. The player recorded a mistake index of 2.4, featuring one large and two medium errors that severely eroded win equity. While endgame tile management and closing sequences were handled cleanly, multiple suboptimal board openings and defensive plays compromised overall accuracy.
+#note Summary: MikeThelen lost to Jackson Smylie by a final score of 414-363. The game featured multiple costly inaccuracies, including a large mistake on turn 5 and two medium errors on turns 6 and 7, resulting in a mistake index of 2.6. Despite solid finding of optimal plays in the opening and endgame phases, cumulative tactical lapses in the early and middle game contributed significantly to the deficit.
 #note
-#note Takeaway 1: Prioritize flexible leave structures over low-scoring positional plays, as seen on turn 2 where anchoring an awkward tile set degraded equity.
+#note Takeaway 1: Prioritize optimal board positioning over low-scoring development plays when premium scoring squares or superior leaves are available, as seen on turn 5.
 #note
-#note Takeaway 2: Evaluate defensive drops against high-scoring developmental options carefully, avoiding unnecessary passive play when stronger board control is available.
+#note Takeaway 2: Monitor tile tracking and endgame board geometry closely to avoid missing high-scoring lines like N(U)CLIDES on turn 11.
 #note
-#note Takeaway 3: Maintain strict adherence to optimal lines in the early and middle game to prevent cumulative win-probability decay before the endgame.
+#note Takeaway 3: Manage clock reserves efficiently across the middle game to avoid rushing complex rack evaluations in critical board states.
 #note
-#note Clock: Clock management remained stable throughout the match, with remaining time consistently above the three-minute threshold. No critical mistakes were directly traceable to acute time trouble, though heavy time investments on specific middle-game turns preceded inaccuracies.
+#note Clock: Clock management was generally steady, with time remaining above the three-minute threshold throughout the match. No explicit time-trouble mistakes occurred, though heavy time investments on turns 2 and 5 indicate occasional difficulty balancing complex board evaluations.

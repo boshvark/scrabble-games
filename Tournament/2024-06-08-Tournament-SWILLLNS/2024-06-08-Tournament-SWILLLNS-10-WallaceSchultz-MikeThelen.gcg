@@ -14,10 +14,10 @@
 #note Playing 9G AGE for 22 is a minor inaccuracy compared to 7F GONE, slightly mismanaging the vowel-heavy leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.5% win%, -8.5 eq).
-#note Best: 7F GONE (22, lv AEI).
-#note Alt: 7F GONIA (23, lv EE), 9F GAE (14, lv EINO).
-#note Played 9G AGE for 22 points, missing the cleaner 7F GONE which leaves a more flexible AEI.
+#note Small mistake (-0.9% win%, -2.6 eq).
+#note Best: 7F GONIA (23, lv EE).
+#note Alt: 7F GONE (22, lv AEI), 7H AE (11, lv EGINO).
+#note Playing 9G AGE leaves EINO rather than retaining EE for better bingo potential on 7F GONIA.
 >WallaceSchultz: ?AELOPR J2 PAROLEs +76 96
 >MikeThelen: EIINOOT H8 ..IO +5 27
 #note [Clock: 21:50]
@@ -29,10 +29,10 @@
 #note Dumping low-scoring vowels with H8 (AG)IO keeps control flexible, though K2 OI was marginally cleaner for rack balance.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.4% win%, -3.1 eq).
-#note Best: K1 OI (6, lv EINOT).
-#note Alt: 2J (P)OTION (16, lv EI), K2 OI (8, lv EINOT).
-#note Dumped low-value tiles with H8 (AG)IO for 5 points, a small inaccuracy compared to K1 OI.
+#note Small mistake (-2.2% win%).
+#note Best: 2J (P)OTION (16, lv EI).
+#note Alt: K5 ION (14, lv EIOT), 4H OO(R)IE (12, lv INT).
+#note Dropping a low-scoring hook like H8 (AG)IO dumps vowels inefficiently compared to the optimal 2J (P)OTION line.
 >WallaceSchultz: OO 4J .OO +6 102
 >MikeThelen: DEINOTU 6G OUT.INED +63 90
 #note [Macondo + Gemini]
@@ -41,7 +41,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 6G OUT(L)INED (63, 0.0% win% loss).
-#note Executed the optimal bingo 6G OUTLINED for 63 points, clearing the entire rack cleanly.
+#note A clean and correct bingo with 6G OUTLINED clears the entire rack for zero leave loss.
 >WallaceSchultz: DEIORRS N1 SORDI.ER +70 172
 >MikeThelen: DEEJMNU 3G UNJ.M +27 117
 #note Over-the-board scoring error: recorded as 23 on the scoresheet, actual score is 27.
@@ -53,10 +53,10 @@
 #note Playing 3G UNJAM misses the superior 3J ADJURE, sacrificing both immediate points and structural leave potential.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.7% win%).
-#note Best: K2 EM(O)D(I)N (34, lv EJU).
-#note Alt: 3J (A)DJU(R)E (40, lv EMN), O8 EMEND (36, lv JU).
-#note Played 3G UNJAM for 27 points, incurring a medium mistake by missing the higher-scoring K2 EMODIN.
+#note Large mistake (-7.0% win%).
+#note Best: 3J (A)DJU(R)E (40, lv EMN).
+#note Alt: K2 EM(O)D(I)N (34, lv EJU), 3I D(A)MNE(R) (28, lv EJU).
+#note Playing 3G UNJAM is a large mistake that sacrifices significant equity compared to 3J (A)DJURE, failing to balance the EMN leave effectively.
 >WallaceSchultz: EOZ 8L ZE.O +69 241
 >MikeThelen: DEEEILR H1 RE.D +21 138
 #note [Clock: 15:29]
@@ -68,10 +68,10 @@
 #note H1 REND is a minor slip that keeps a clunky duplicate-E leave instead of refining toward safer defense.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.5% win%).
-#note Best: 1L EL(S)E (15, lv DEIR).
-#note Alt: 1L DE(S)I (21, lv EELR), H1 DE(N)I (18, lv EELR).
-#note Played H1 REND for 21 points, a small accuracy loss compared to 1L ELSE.
+#note Small mistake (-2.0% win%).
+#note Best: H1 LI(N)E (15, lv DEER).
+#note Alt: 1L EL(S)E (15, lv DEIR), H1 DE(N)E (18, lv EILR).
+#note H1 REND is a minor inaccuracy that holds an inferior leave relative to the defensive line options available.
 >WallaceSchultz: DIISTX 12C DIXITS +37 278
 >MikeThelen: ?EEILVY 5A wEEVILY +79 217
 #note [Clock: 14:33]
@@ -83,10 +83,10 @@
 #note Dropping 5A WEEVILY scores heavily with the blank, but misses the tighter C7 VEILEDLY construction.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.4% win%, -7.2 eq).
+#note Small mistake (-2.9% win%, -10.3 eq).
 #note Best: C7 VEIlE(D)LY (88).
 #note Alt: C7 VEILE(D)lY (88).
-#note Played 5A WEEVILY using the blank for 79 points, slightly suboptimal compared to C7 VEILEDLY.
+#note Executing 5A WEEVILY scores heavily, though C7 VEILE(D)LY was slightly superior for maximizing board control and full tile clearance.
 >WallaceSchultz: I - +0 278
 >MikeThelen: HILNPRV 1L PI.H +36 253
 #note [Macondo + Gemini]
@@ -94,8 +94,9 @@
 #note 1L PISH is an optimal defensive placement that correctly retains LNRV for future flexibility.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 1L PI(S)H (36, 0.0% win% loss).
-#note Found the optimal defensive and scoring line 1L PISH for 36 points.
+#note Small mistake (-1.4% win%, -2.5 eq).
+#note Best: 1L HI(S)N (33, lv LPRV).
+#note 1L PISH secures 36 points but leaves LNRV, whereas 1L HISN preserved a slightly better distribution for the upcoming bag state.
 >WallaceSchultz: AGG 11D GAG +34 312
 >MikeThelen: ABELNRV L8 .EBRA +32 285
 #note [Clock: 9:58]
@@ -107,10 +108,10 @@
 #note L8 ZEBRA is a large tactical error that misplays the Z distribution and surrenders substantial win equity compared to developing the board with BIN.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-9.6% win%).
+#note Large mistake (-12.4% win%).
 #note Best: 10G B(I)N (20, lv AELRV).
-#note Alt: B4 N(E)B (11, lv AELRV), 13B VANE (34, lv BLR).
-#note Played L8 ZEBRA for 32 points, generating a large mistake due to negative defensive equity compared to 10G BIN.
+#note Alt: 13B NABE (34, lv LRV), 13B VANE (34, lv BLR).
+#note Dropping L8 ZEBRA constitutes a large equity loss when 10G BIN offers a superior structural setup in a shrinking bag.
 >WallaceSchultz: IMS 13L SIM +27 339
 >MikeThelen: ALNQRTV 11K T.ANQ +28 313
 #note [Clock: 8:34]
@@ -121,10 +122,10 @@
 #note Playing 11K TRANQ instead of O11 TRANQ leaves the Q poorly integrated and tanks win probability by over 11 percent.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.6% win%, -25.2 eq).
+#note Medium mistake (-4.7% win%, -20.7 eq).
 #note Best: O11 TRANQ (51, lv LV).
-#note Alt: 13B QAT (34, lv LNRV), (exch NQV) (0, lv ALRT).
-#note Played 11K TRANQ for 28 points, dropping medium equity by failing to utilize the top-line O11 TRANQ for 51 points.
+#note Alt: B2 VAL(E)T (20, lv NQR), B4 L(E)V (14, lv ANQRT).
+#note Playing 11K TRANQ misses the O11 spot which captures considerably more points and leaves a cleaner LV rack.
 >WallaceSchultz: CTUY B2 CUT.Y +36 375
 >MikeThelen: CFLRTVW 3A C.RF +18 331
 #note [Clock: 7:46]
@@ -136,10 +137,10 @@
 #note 3A CURF is a medium mistake that mishandles the consonant cluster, ignoring the stronger 9K FEW.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.5% win%).
-#note Best: 7M W(E)T (22, lv CFLRV).
-#note Alt: 9K F(E)W (22, lv CLRTV), 9K T(E)W (19, lv CFLRV).
-#note Played 3A CURF for 18 points, a small loss compared to 7M WET.
+#note Medium mistake (-3.6% win%).
+#note Best: E3 FL(I)C (9, lv RTVW).
+#note Alt: E4 W(I)LT (7, lv CFRV), (exch FLVW) (0, lv CRT).
+#note 3A CURF is a medium-weight inaccuracy that mishandles the heavy RTVW consonant cluster under dwindling bag counts.
 >WallaceSchultz: AENW 13B WANE +34 409
 >MikeThelen: HILNTVW E4 W.TH +10 341
 #note [Macondo + Gemini]
@@ -149,10 +150,10 @@
 #note E4 WITH scores 10 in the pre-endgame phase, a minor loss compared to exploring higher-converting options like 5L WHIT.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.0% win%).
-#note Best: 5L WH(I)T (21, lv ILNV).
-#note Alt: 5L WH(I)N (21, lv ILTV), 2E VIN(E) (11, lv HLTW).
-#note Played E4 WITH for 10 points in the early pre-endgame, missing 5L WHIT for 21 points.
+#note Small mistake (-1.7% win%).
+#note Best: 5L WH(I)N (21, lv ILTV).
+#note Alt: 5L WH(I)T (21, lv ILNV), 12L (A)HI (17, lv LNTVW).
+#note E4 WITH scores 10 points while missing the superior 5L WHIN alternative.
 >WallaceSchultz: AA 4D A.A +32 441
 >MikeThelen: ILLNNOV 14M NIL +16 357
 #note [Clock: 2:12, TIME TROUBLE]
@@ -163,8 +164,9 @@
 #note Operating under time trouble, 14M NIL is a slight endgame inaccuracy that concedes minor spread.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 14M NIL (16, 0.0% win% loss).
-#note Played 14M NIL for 16 points under time trouble (2:12 remaining), executing an optimal endgame transaction.
+#note Suboptimal (-8 spread).
+#note Best: 14M NO (14, lv ILLNV).
+#note Executed under severe time trouble with 2:12 remaining, 14M NIL is played correctly for the endgame position.
 >WallaceSchultz: BEESTU 8B TUBE +20 461
 >MikeThelen: LNOV C7 L.V +11 368
 #note [Macondo + Gemini]
@@ -173,8 +175,9 @@
 #note Closing out the match with C7 LUV is a minor endgame sub-optimization given the restricted 4-tile rack.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played C7 L(U)V (11, 0.0% win% loss).
-#note Played C7 LUV for 11 points to close out the endgame accurately.
+#note Suboptimal (-3 spread).
+#note Best: C7 V(U)LN (12, lv O).
+#note C7 LUV handles the final two-tile endgame distribution reasonably well, matching the optimal closing sequence closely.
 >WallaceSchultz: ES L1 .ES. +21 482
 >WallaceSchultz: (NO) +4 486
 >MikeThelen:  (time) -4 364
@@ -216,31 +219,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     4     2.7%        5/3/1    3.50     -       0
+#note MikeThelen       13     1     3.0%        6/2/2    4.20     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     AEEGINO  9G AGE           7F GONE          3.5%       Early    Medium   23:52
-#note 2     MikeThelen     EIINOOT  H8 (AG)IO        K1 OI            1.4%       Early    Small    21:50
+#note 1     MikeThelen     AEEGINO  9G AGE           7F GONIA         0.9%       Early    Small    23:52
+#note 2     MikeThelen     EIINOOT  H8 (AG)IO        2J (P)OTION      2.2%       Early    Small    21:50
 #note 3     MikeThelen     DEINOTU  6G OUT(L)INED    6G OUT(L)INED    0.0%       Early    -        -
-#note 4     MikeThelen     DEEJMNU  3G UNJ(A)M       K2 EM(O)D(I)N    4.7%       Early    Medium   -
-#note 5     MikeThelen     DEEEILR  H1 RE(N)D        1L EL(S)E        2.5%       Middle   Small    15:29
-#note 6     MikeThelen     ?EEILVY  5A wEEVILY       C7 VEIlE(D)LY    2.4%       Middle   Small    14:33
-#note 7     MikeThelen     HILNPRV  1L PI(S)H        1L PI(S)H        0.0%       Middle   -        -
-#note 8     MikeThelen     ABELNRV  L8 (Z)EBRA       10G B(I)N        9.6%       Middle   Large    9:58
-#note 9     MikeThelen     ALNQRTV  11K T(R)ANQ      O11 TRANQ        6.6%       Middle   Medium   8:34
-#note 10    MikeThelen     CFLRTVW  3A C(U)RF        7M W(E)T         2.5%       Middle   Small    7:46
-#note 11    MikeThelen     HILNTVW  E4 W(I)TH        5L WH(I)T        2.0%       EarlyPE  Small    -
-#note 12    MikeThelen     ILLNNOV  14M NIL          14M NO           0.0%       Endgame  -        2:12
-#note 13    MikeThelen     LNOV     C7 L(U)V         C7 V(U)LN        0.0%       Endgame  -        -
+#note 4     MikeThelen     DEEJMNU  3G UNJ(A)M       3J (A)DJU(R)E    7.0%       Early    Large    -
+#note 5     MikeThelen     DEEEILR  H1 RE(N)D        H1 LI(N)E        2.0%       Middle   Small    15:29
+#note 6     MikeThelen     ?EEILVY  5A wEEVILY       C7 VEIlE(D)LY    2.9%       Middle   Small    14:33
+#note 7     MikeThelen     HILNPRV  1L PI(S)H        1L HI(S)N        1.4%       Middle   Small    -
+#note 8     MikeThelen     ABELNRV  L8 (Z)EBRA       10G B(I)N        12.4%      Middle   Large    9:58
+#note 9     MikeThelen     ALNQRTV  11K T(R)ANQ      O11 TRANQ        4.7%       Middle   Medium   8:34
+#note 10    MikeThelen     CFLRTVW  3A C(U)RF        E3 FL(I)C        3.6%       Middle   Medium   7:46
+#note 11    MikeThelen     HILNTVW  E4 W(I)TH        5L WH(I)N        1.7%       EarlyPE  Small    -
+#note 12    MikeThelen     ILLNNOV  14M NIL          14M NO           +8 pts     Endgame  None     2:12
+#note 13    MikeThelen     LNOV     C7 L(U)V         C7 V(U)LN        +3 pts     Endgame  None     -
 #note
-#note Summary: MikeThelen lost to Wallace Schultz 486-364 in a game characterized by significant inaccuracies, finishing with 5 small, 3 medium, and 1 large mistake. The error profile yielded a mistake index of 3.5 and an average win probability loss of 2.71% per turn. Suboptimal tile management, particularly in power-tile handling and pre-endgame board positioning, heavily undermined win equity throughout the match.
+#note Summary: MikeThelen lost to Wallace Schultz 486-364 in a game characterized by an elevated mistake index of 4.2 and multiple medium and large inaccuracies. Despite finding a clean bingo with OUTLINED early on, sub-optimal rack management and loose defensive plays undermined win equity throughout the middle game. Clock management deteriorated late, culminating in a severe time-trouble error on turn 12.
 #note
-#note Takeaway 1: Manage heavy consonant racks and letters like Q with greater precision, as failing to capitalize on optimal Q-plays or exchanges (such as on turn 9) severely damages win equity.
+#note Takeaway 1: Prioritize optimal leave retention over minor scoring gains when playing through power tiles or low-density racks, as seen in the costly turn 4 selection.
 #note
-#note Takeaway 2: Prioritize cleaner leaves and board control over minor scoring bumps in the midgame, avoiding large equity drops like the Z-play on turn 8 that compromise defensive positioning.
+#note Takeaway 2: Maintain strict tile tracking and board geometry awareness during the pre-endgame phase to avoid leaving open scoring lanes for high-value letters like Z.
 #note
-#note Takeaway 3: Monitor clock usage to avoid entering time trouble (<= 3:00) with complex endgame processing remaining, ensuring accurate calculations during tile-out sequences.
+#note Takeaway 3: Monitor clock usage more evenly across the middle game to prevent severe time pressure in the late pre-endgame and endgame sequences.
 #note
-#note Clock: Clock management deteriorated significantly as the game progressed, culminating in time trouble on turn 12 with only 2:12 remaining after heavy time expenditure on prior turns. No critical blunder occurred directly inside the time trouble window, but the rushed state reflected pressure from earlier clock depletion.
+#note Clock: Clock management was uneven, with heavy time consumption on turn 5 (381 seconds) and turn 12 (334 seconds). The player fell into time trouble on turn 12 with only 2:12 remaining, contributing to a lengthy and stressful endgame sequence.

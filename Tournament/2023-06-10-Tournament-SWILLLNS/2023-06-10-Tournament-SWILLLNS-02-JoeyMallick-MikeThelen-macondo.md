@@ -56,6 +56,6 @@ Clock usage was generally adequate throughout the game, with heavy time spent on
 - **Turn 8 (`CHJORST` — Small (1.7%, -4.3 eq) | Clock: 8:45):** Played `14B JOT` (27) vs. Optimal `K8 JOTS` (42). Played 14B JOT for 27 points, a small inaccuracy compared to K8 JOTS.
 - **Turn 9 (`CHILRST` — Optimal | Clock: 8:11):** Played `K6 LICHTS` (48) vs. Optimal `K6 LICHTS` (48). Played K6 LICHTS for 48 points, matching the optimal move and retaining the R.
 - **Turn 10 (`AEEELRY` — Optimal | Clock: 5:32):** Played `7E AYE` (22) vs. Optimal `7E AYE` (22). Played 7E AYE for 22 points, executing the optimal line to manage the EEEELRY rack.
-- **Turn 11 (`BEEGLNR` — Medium (6.4%, --7.3 eq)):** Played `9D B(O)NG` (21) vs. Optimal `G10 R(U)B` (9). Played 9D B(O)NG for 21 points, committing a medium mistake in the pre-endgame phase.
+- **Turn 11 (`BEEGLNR` — Medium (6.4%, +7.3 eq)):** Played `9D B(O)NG` (21) vs. Optimal `G10 R(U)B` (9). Played 9D B(O)NG for 21 points, committing a medium mistake in the pre-endgame phase.
 - **Turn 12 (`CEEEELR` — Optimal):** Played `M11 CREE(D)` (16) vs. Optimal `M11 CREE(D)` (16). Played M11 CREE(D) for 16 points as the forced optimal endgame response.
 - **Turn 13 (`EEL` — Optimal):** Played `10A EEL` (7) vs. Optimal `10A EEL` (7). Played 10A EEL for 7 points to close out the game optimally.

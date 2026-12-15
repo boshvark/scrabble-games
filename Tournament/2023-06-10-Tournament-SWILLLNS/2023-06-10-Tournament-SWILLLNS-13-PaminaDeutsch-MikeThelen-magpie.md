@@ -8,52 +8,52 @@
 
 | Player | Turns | Optimal | Avg Win% Loss | Mistakes (S/M/L) | Mistake Index | Est. ELO | Available Bingos |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MikeThelen | 12 | 6 | 1.7% | 3/2/1 | 2.60 | - | 0 |
+| MikeThelen | 12 | 3 | 1.8% | 6/2/0 | 2.20 | - | - |
 
 ## Turn-by-Turn Engine Breakdown
 
 | Turn | Player | Phase (Bag) | Rack | Played | Optimal | Loss | Mistake | Clock |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| 1 | MikeThelen | Early (81) | `AABEIOR` | `7B AEROBIA` (63) | `7B AEROBIA` (63) | 0.0% | - | 23:52 |
-| 2 | MikeThelen | Early (69) | `AEILOOS` | `L4 LOOI(E)` (10, lv `AES`) | `L4 LOOI(E)` (10, lv `AES`) | 0.0% | - | 21:53 |
-| 3 | MikeThelen | Early (62) | `AAEEOOS` | `J7 O(D)EA` (7, lv `AEOS`) | `(exch AEOO)` (0, lv `AES`) | 1.3% | Small | 21:06 |
-| 4 | MikeThelen | Early (56) | `ACEHORS` | `5D CHOREAS` (80) | `A8 (T)HORACES` (92) | 5.0% | Medium | 20:28 |
-| 5 | MikeThelen | Middle (49) | `ACIRRUY` | `J2 CUR(S)` (12) | `H1 CURI(E)` (24, lv `ARY`) | 7.9% | Large | 14:13 |
-| 6 | MikeThelen | Middle (39) | `AGILRUY` | `2L YAG` (20) | `M10 UGLY` (18, lv `AIR`) | 3.7% | Medium | 11:26 |
-| 7 | MikeThelen | Middle (33) | `GILRRUU` | `K10 GURU` (13) | `H1 GUIL(E)` (21, lv `RRU`) | 1.7% | Small | 11:04 |
+| 1 | MikeThelen | Early (81) | `AABEIOR` | `7B AEROBIA` (63) | `9B AEROBIA` (63) | 0.9% | Small | 23:52 |
+| 2 | MikeThelen | Early (69) | `AEILOOS` | `L4 LOOI(E)` (10, lv `AES`) | `M3 LOOIES` (21, lv `A`) | 1.2% | Small | 21:53 |
+| 3 | MikeThelen | Early (62) | `AAEEOOS` | `J7 O(D)EA` (7, lv `AEOS`) | `(exch AAEO)` (0, lv `EOS`) | 1.4% | Small | 21:06 |
+| 4 | MikeThelen | Early (56) | `ACEHORS` | `5D CHOREAS` (80) | `N1 CHOREAS` (88) | 4.8% | Medium | 20:28 |
+| 5 | MikeThelen | Middle (49) | `ACIRRUY` | `J2 CUR(S)` (12) | `H1 CURI(E)` (24, lv `ARY`) | 6.3% | Medium | 14:13 |
+| 6 | MikeThelen | Middle (39) | `AGILRUY` | `2L YAG` (20) | `M10 UGLY` (18, lv `AIR`) | 3.0% | Small | 11:26 |
+| 7 | MikeThelen | Middle (33) | `GILRRUU` | `K10 GURU` (13) | `H1 GUIL(E)` (21, lv `RRU`) | 2.7% | Small | 11:04 |
 | 8 | MikeThelen | Middle (29) | `EFILORV` | `12D FRIVOLE(R)` (80) | `12D FRIVOLE(R)` (80) | 0.0% | - | 10:50 |
-| 9 | MikeThelen | Middle (18) | `EGMNNRT` | `H1 TENG(E)` (24, lv `MNR`) | `H11 N(O)MEN` (21, lv `GRT`) | 0.7% | Small | - |
+| 9 | MikeThelen | Middle (18) | `EGMNNRT` | `H1 TENG(E)` (24, lv `MNR`) | `H1 MERG(E)` (30, lv `NNT`) | 1.0% | Small | - |
 | 10 | MikeThelen | Middle (8) | `AEIMNNR` | `A8 (T)RAINMEN` (83) | `A8 (T)RAINMEN` (83) | 0.0% | - | - |
-| 11 | MikeThelen | Endgame (0) | `DHOQSTZ` | `10A (A)ZOTH` (37, lv `DQS`) | `10A (A)ZO` (32, lv `DHQST`) | 0.0% | - | 3:38 |
+| 11 | MikeThelen | Endgame (0) | `DHOQSTZ` | `10A (A)ZOTH` (37, lv `DQS`) | `10A (A)ZO` (32, lv `DHQST`) | +13 pts | None | 3:38 |
 | 12 | MikeThelen | Endgame (0) | `DQS` | `F1 Q(i)S` (11, lv `D`) | `F1 Q(i)S` (11, lv `D`) | 0.0% | - | 3:25 |
 
 ---
 
 ## High-Level Summary
 
-MikeThelen defeated Pamina Deutsch 440 to 316 in a 12-turn game using the NWL23 lexicon. The engine evaluation noted a mistake index of 2.6 across six optimal moves, featuring one large mistake and two medium inaccuracies that cost win equity. Despite these technical missteps, the final outcome remained secure due to strong scoring plays later in the match.
+MikeThelen defeated Pamina Deutsch 440-316 in a twelve-turn match using NWL23. The performance featured an average win probability loss of 1.78% per turn, punctuated by six small mistakes and two medium mistakes. Despite these inaccuracies, solid board control and efficient scoring runs secured the win.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize candidate moves that yield superior leave and board position over conservative dumping; missing the optimal bingo slot on turn 4 with CHOREAS cost substantial equity.
-2. Manage clock allocation effectively to avoid deep sinks that force suboptimal tactical choices in the middle game, such as spending over six minutes on turn 5.
-3. Retain precise tile tracking entering the endgame to optimize low-value leaves, as seen when dumping auxiliary consonants with AZOTH.
+1. Prioritize optimal bingo placements over local scoring options, as missing N1 CHOREAS on turn four surrendered 8 points of immediate value.
+2. Manage clock usage effectively during complex middle-game spots to avoid sinking over six minutes on a single turn like the 375 seconds spent on turn five.
+3. Evaluate high-scoring defensive lines versus development plays carefully, ensuring accurate tile tracking in the pre-endgame phase.
 
 ## Clock & Time-Trouble Review
 
-Clock tracking shows a significant time sink on turn 5, consuming 375 seconds. Although no moves fell strictly under the 3-minute time trouble threshold, heavy clock usage in the middle game compressed available time for subsequent turns.
+Clock management was generally sound, with the player avoiding strict time trouble below three minutes remaining. However, a major time sink of 375 seconds on turn five heavily drained the clock reserves.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 1 (`AABEIOR` — Optimal | Clock: 23:52):** Played `7B AEROBIA` (63) vs. Optimal `7B AEROBIA` (63). Played 7B AEROBIA for 63 points, matching the optimal opening move and emptying the rack cleanly.
-- **Turn 2 (`AEILOOS` — Optimal | Clock: 21:53):** Played `L4 LOOI(E)` (10) vs. Optimal `L4 LOOI(E)` (10). Played L4 LOOI(E) for 10 points, a standard low-scoring dump that preserves a workable AES leave.
-- **Turn 3 (`AAEEOOS` — Small (1.3%, -1.1 eq) | Clock: 21:06):** Played `J7 O(D)EA` (7) vs. Optimal `(exch AEOO)` (0). Played J7 O(D)EA for 7 points instead of exchanging AEOO, marking a small mistake that slightly degraded win equity.
-- **Turn 4 (`ACEHORS` — Medium (5.0%, -10.4 eq) | Clock: 20:28):** Played `5D CHOREAS` (80) vs. Optimal `A8 (T)HORACES` (92). Played 5D CHOREAS for 80 points, missing the optimal A8 (T)HORACES which scored 92 and left nothing, registering as a medium mistake.
-- **Turn 5 (`ACIRRUY` — Large (7.9%) | Clock: 14:13):** Played `J2 CUR(S)` (12) vs. Optimal `H1 CURI(E)` (24). Played J2 CUR(S) for 12 points after a 375-second think, missing H1 CURI(E) for 24 points and causing a large mistake.
-- **Turn 6 (`AGILRUY` — Medium (3.7%) | Clock: 11:26):** Played `2L YAG` (20) vs. Optimal `M10 UGLY` (18). Played 2L YAG for 20 points, a medium mistake that bypassed M10 UGLY for 18 points due to inferior leave coordination.
-- **Turn 7 (`GILRRUU` — Small (1.7%) | Clock: 11:04):** Played `K10 GURU` (13) vs. Optimal `H1 GUIL(E)` (21). Played K10 GURU for 13 points, a small mistake that failed to secure the higher-scoring H1 GUIL(E) line.
-- **Turn 8 (`EFILORV` — Optimal | Clock: 10:50):** Played `12D FRIVOLE(R)` (80) vs. Optimal `12D FRIVOLE(R)` (80). Played 12D FRIVOLE(R) for 80 points, accurately executing the optimal move to clear a heavy rack.
-- **Turn 9 (`EGMNNRT` — Small (0.7%, --5.3 eq)):** Played `H1 TENG(E)` (24) vs. Optimal `H11 N(O)MEN` (21). Played H1 TENG(E) for 24 points, a small inaccuracy compared to H11 N(O)MEN.
-- **Turn 10 (`AEIMNNR` — Optimal):** Played `A8 (T)RAINMEN` (83) vs. Optimal `A8 (T)RAINMEN` (83). Played A8 (T)RAINMEN for 83 points, matching the optimal move to seal a dominant board position.
-- **Turn 11 (`DHOQSTZ` — Optimal | Clock: 3:38):** Played `10A (A)ZOTH` (37) vs. Optimal `10A (A)ZO` (32). Played 10A (A)ZOTH for 37 points, choosing extra score over the optimal 10A (A)ZO leave refinement in the endgame.
-- **Turn 12 (`DQS` — Optimal | Clock: 3:25):** Played `F1 Q(i)S` (11) vs. Optimal `F1 Q(i)S` (11). Played F1 Q(i)S for 11 points, executing the optimal endgame disposal of the Q tile.
+- **Turn 1 (`AABEIOR` — Small (0.9%, -2.3 eq) | Clock: 23:52):** Played `7B AEROBIA` (63) vs. Optimal `9B AEROBIA` (63). Played 7B AEROBIA for 63 points, which was a small inaccuracy compared to the top-engine candidate 9B AEROBIA.
+- **Turn 2 (`AEILOOS` — Small (1.2%, -3.8 eq) | Clock: 21:53):** Played `L4 LOOI(E)` (10) vs. Optimal `M3 LOOIES` (21). Played L4 LOOIE for 10 points instead of extending to M3 LOOIES for 21 points, missing a chance to improve both score and leave.
+- **Turn 3 (`AAEEOOS` — Small (1.4%, -0.8 eq) | Clock: 21:06):** Played `J7 O(D)EA` (7) vs. Optimal `(exch AAEO)` (0). Played J7 ODEA for 7 points while holding AAEEOOS, failing to exchange heavy vowels to clean up the rack.
+- **Turn 4 (`ACEHORS` — Medium (4.8%, -11.4 eq) | Clock: 20:28):** Played `5D CHOREAS` (80) vs. Optimal `N1 CHOREAS` (88). Played 5D CHOREAS for 80 points, missing the higher-scoring N1 CHOREAS for 88 points and the associated board control.
+- **Turn 5 (`ACIRRUY` — Medium (6.3%) | Clock: 14:13):** Played `J2 CUR(S)` (12) vs. Optimal `H1 CURI(E)` (24). Played J2 CURS for 12 points after burning 375 seconds of clock, missing H1 CURIE for 24 points.
+- **Turn 6 (`AGILRUY` — Small (3.0%) | Clock: 11:26):** Played `2L YAG` (20) vs. Optimal `M10 UGLY` (18). Played 2L YAG for 20 points, a small inaccuracy compared to exploring alternative rack preservation moves like M10 UGLY.
+- **Turn 7 (`GILRRUU` — Small (2.7%) | Clock: 11:04):** Played `K10 GURU` (13) vs. Optimal `H1 GUIL(E)` (21). Played K10 GURU for 13 points, retaining a heavy duplicate-R rack leave instead of taking H1 GUILE.
+- **Turn 8 (`EFILORV` — Optimal | Clock: 10:50):** Played `12D FRIVOLE(R)` (80) vs. Optimal `12D FRIVOLE(R)` (80). Played 12D FRIVOLER for 80 points, matching the engine top choice perfectly to clear the rack.
+- **Turn 9 (`EGMNNRT` — Small (1.0%, +2.5 eq)):** Played `H1 TENG(E)` (24) vs. Optimal `H1 MERG(E)` (30). Played H1 TENGE for 24 points, slightly sub-optimal compared to H1 MERGE for 30 points.
+- **Turn 10 (`AEIMNNR` — Optimal):** Played `A8 (T)RAINMEN` (83) vs. Optimal `A8 (T)RAINMEN` (83). Played A8 TRAINMEN for 83 points, executing the exact optimal line to capitalize on the late-board setup.
+- **Turn 11 (`DHOQSTZ` — Suboptimal (+13 pts, -13.0 eq) | Clock: 3:38):** Played `10A (A)ZOTH` (37) vs. Optimal `10A (A)ZO` (32). Played 10A AZOTH for 37 points, choosing the higher score over the engine preference of 10A AZO while managing the endgame timer.
+- **Turn 12 (`DQS` — Optimal | Clock: 3:25):** Played `F1 Q(i)S` (11) vs. Optimal `F1 Q(i)S` (11). Played F1 QIS for 11 points in the final turn, matching the exact optimal endgame disposal.

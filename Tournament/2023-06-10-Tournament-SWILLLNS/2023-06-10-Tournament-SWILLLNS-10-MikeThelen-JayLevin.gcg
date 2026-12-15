@@ -13,10 +13,10 @@
 #note Turn 1: Played ETUI for 8 points while holding EIINOTU, missing the chance to exchange IOU and retain a superior EINT leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.5% win%).
-#note Best: 8F OUTIE (10, lv IN).
-#note Alt: 8D OUTIE (12, lv IN), 8E OUTIE (10, lv IN).
-#note Played 8F ETUI for 8 points, missing 8F OUTIE which yields a better IN leave and higher equity.
+#note Medium mistake (-3.0% win%).
+#note Best: (exch IOU) (0, lv EINT).
+#note Alt: 8D OUTIE (12, lv IN), 8F OUTIE (10, lv IN).
+#note Playing 8F ETUI for 8 points wastes the EIINOTU rack when an immediate exchange of IOU preserves structural flexibility.
 >JayLevin: BEEINO G3 EBONI.E +12 12
 >MikeThelen: ADIMNOY H1 MONY +52 60
 #note [Macondo + Gemini]
@@ -24,9 +24,9 @@
 #note Turn 2: Found the optimal MONY play for 52 points, maintaining an efficient ADI leave.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.2% win%, --0.4 eq).
+#note Small mistake (-0.6% win%, -2.0 eq).
 #note Best: H1 DYNAMO (52, lv I).
-#note Played H1 MONY for 52 points, securing an acceptable ADI leave while matching the top-scoring DYNAMO line.
+#note H1 MONY scores 52 and retains ADI, though the engine preferred DYNAMO for board control and full use of the rack.
 >JayLevin: JO F5 JO +24 36
 >MikeThelen: ADIIKRV 7I KIR +23 83
 #note [Macondo + Gemini]
@@ -36,10 +36,10 @@
 #note Turn 3: Played KIR for 23 points, committing a medium mistake by bypassing KIVA for 27 points which offered a better DIR leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.6% win%, -6.0 eq).
+#note Medium mistake (-3.5% win%).
 #note Best: 7I KIVA (27, lv DIR).
-#note Alt: 2H (O)IK (17, lv ADIRV), 1H (M)IKVA (15, lv DIR).
-#note Played 7I KIR for 23 points, missing the cleaner DIR leave available via 7I KIVA.
+#note Alt: 7I KID (24, lv AIRV), 1H (M)IKVA (15, lv DIR).
+#note 7I KIR scores 23, but KIVA was superior by 4 points and maintained a better defensive leave.
 >JayLevin: DEX 6J XED +54 90
 >MikeThelen: AADIRVV 9I DIVA +20 103
 #note [Macondo + Gemini]
@@ -49,10 +49,10 @@
 #note Turn 4: Played DIVA for 20 points with AADIRVV, a small inaccuracy compared to setting up RAVIER.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.0% win%, -4.7 eq).
+#note Small mistake (-2.2% win%, -4.8 eq).
 #note Best: K2 VARI(ER) (18, lv ADV).
-#note Alt: 8K AVID (15, lv ARV), K2 RAVI(ER) (18, lv ADV).
-#note Played 9I DIVA for 20 points, slightly mismanaging the heavy vowel/consonant distribution compared to K2 VARI(ER).
+#note Alt: K2 RAVI(ER) (18, lv ADV), 8K AVID (15, lv ARV).
+#note 9I DIVA plays out a heavy duplication of V tiles for 20 points, missing the defensive posture of K2 VARI(ER).
 >JayLevin: FHNO 8L FOHN +51 141
 >MikeThelen: AAIRRSV K3 RAV.. +16 119
 #note [Clock: 12:59]
@@ -64,10 +64,10 @@
 #note Turn 5: Played RAVER for 16 points, a small inaccuracy compared to taking VAR on 10L to preserve a stronger AIRS leave.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.5% win%, -1.7 eq).
-#note Best: K2 VARI(ER) (18, lv ARS).
-#note Alt: 10L VAR (17, lv AIRS).
-#note Played K3 RAV(ER) for 16 points after heavy clock expenditure, retaining an adequate AIRS leave.
+#note Small mistake (-1.4% win%, -3.2 eq).
+#note Best: 10L VAR (17, lv AIRS).
+#note Alt: K2 RAVI(ER) (18, lv ARS), K2 VARI(ER) (18, lv ARS).
+#note K3 RAV(ER) trades minor scoring for a mediocre leave, burning substantial clock time (676 seconds) for a small accuracy loss.
 >JayLevin: AE I1 AE +8 149
 >MikeThelen: AAFIRSW K9 .AW +18 137
 #note [Clock: 11:09]
@@ -77,8 +77,9 @@
 #note Turn 6: Executed the optimal VAW play for 18 points, keeping the AFIRS leave intact.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played K9 (V)AW (18, 0.0% win% loss).
-#note Played K9 (V)AW for 18 points, correctly holding the AFIRS leave in a locked board state.
+#note Small mistake (-0.7% win%, -1.5 eq).
+#note Best: 10C WAIFS (29, lv AR).
+#note K9 (V)AW secures 18 points while retaining AFIRS, though 10C WAIFS offered significantly more offensive output.
 >JayLevin: AAI 3J A.IA +8 157
 >MikeThelen: AAEFIRS J9 .F +26 163
 #note [Macondo + Gemini]
@@ -88,10 +89,10 @@
 #note Turn 7: Played IF for 26 points, missing a medium-error opportunity to play AFAR for the same score with a superior AEIS leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.3% win%).
+#note Large mistake (-7.8% win%).
 #note Best: 4K (A)FAR (26, lv AEIS).
-#note Alt: L1 FA(I)R (26, lv AEIS), 7N AI (9, lv AEFRS).
-#note Played J9 (I)F for 26 points, committing a medium mistake by failing to play 4K (A)FAR for a superior AEIS leave.
+#note Alt: L1 FA(I)R (26, lv AEIS), 10J F(A)RE (34, lv AAIS).
+#note J9 (I)F is a large strategic error costing 7.75% win equity by failing to utilize the board aggressively with 4K (A)FAR.
 >JayLevin: ?EHIORT 12H HOIsTER +85 242
 >MikeThelen: AAEIRSS H12 .AES +21 184
 #note [Macondo + Gemini]
@@ -99,10 +100,8 @@
 #note Turn 8: Played HAES for 21 points, matching the optimal move and retaining AIRS.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.1% win%, -2.1 eq).
-#note Best: H10 AS(H)IER (27, lv AS).
-#note Alt: O10 AIS (15, lv AERS).
-#note Played H12 (H)AES for 21 points, maintaining parity with the top candidate evaluations.
+#note Optimal. Played H12 (H)AES (21, 0.0% win% loss).
+#note H12 (H)AES correctly mirrors the optimal engine line, maintaining parity on a congested board.
 >JayLevin: ACGL 2K CLAG +29 271
 >MikeThelen: AINPRSZ N7 P.IZ +38 222
 #note [Clock: 6:31]
@@ -114,10 +113,10 @@
 #note Turn 9: Played PHIZ for 38 points, a medium mistake that missed the higher-scoring SPAZ for 59 points.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.5% win%, -10.4 eq).
+#note Medium mistake (-5.8% win%, -10.1 eq).
 #note Best: O12 SPAZ (59, lv INR).
-#note Alt: G13 ZA (44, lv INPRS), M7 Z(O)NA (34, lv IPRS).
-#note Played N7 P(H)IZ for 38 points, missing the much stronger O12 SPAZ alternative which maximizes both score and equity.
+#note Alt: G13 ZA (44, lv INPRS), 13G Z(A)PS (37, lv AINR).
+#note N7 P(H)IZ scores 38 but misses the stronger O12 SPAZ line which maximizes scoring and board leverage.
 >JayLevin: GLSU O12 SLUG +29 300
 >MikeThelen: AEINRSU 15A ANURESI. +77 299
 #note [Clock: 6:00]
@@ -128,7 +127,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 15A ANURESI(S) (77, 0.0% win% loss).
-#note Played 15A ANURESI(S) for 77 points, successfully clearing the rack with an optimal full bingo.
+#note 15A ANURESI(S) is an optimal bingo execution yielding 77 points and clearing the rack entirely.
 >JayLevin: GY 13G G.Y +22 322
 >MikeThelen: EEENPTU M11 T.PEE +14 313
 #note [Clock: 4:48]
@@ -140,10 +139,10 @@
 #note Turn 11: Played TEPEE for 14 points, a medium error that sacrificed board equity compared to PLIE.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.3% win%).
-#note Best: A10 NEPET(A) (11, lv EU).
-#note Alt: 4J T(A)P (22, lv EEENU), O4 UNPE(N)T (15, lv EE).
-#note Played M11 T(E)PEE for 14 points, registering a medium mistake by mishandling the EEENPTU rack.
+#note Small mistake (-1.5% win%, -10.9 eq).
+#note Best: L1 P(LI)E (22, lv EENTU).
+#note Alt: O4 UNPE(N)T (15, lv EE), 14A TUNE (18, lv EEP).
+#note M11 T(E)PEE scores 14 points, yielding ground to L1 P(LI)E which generated superior equity in the late-middle phase.
 >JayLevin: DEILN 14A LINED +25 347
 >MikeThelen: ENOOOQU D11 QUE.. +28 341
 #note [Macondo + Gemini]
@@ -153,10 +152,10 @@
 #note Turn 12: Played QUEER for 28 points, representing a large mistake that severely damaged win equity with an awkward KNOOOQ rack.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-21.6% win%).
+#note Large mistake (-22.7% win%).
 #note Best: 4J N(A)E (14, lv OOOQU).
-#note Alt: E12 NO(DE) (5, lv EOOQU), 4K (A)N (10, lv EOOOQU).
-#note Played D11 QUE(ER) for 28 points, committing a large error (-21.56% win prob loss) by dumping the awkward Q-rack inefficiently.
+#note Alt: E12 NO(DE) (5, lv EOOQU), 5K (V)OE (9, lv NOOQU).
+#note D11 QUE(ER) represents a large 22.7% win-probability swing error, mishandling the Q versus conservative board alternatives.
 >JayLevin: ?DM E10 DiM +34 381
 >MikeThelen: LNOOOST 4J L.T +14 355
 #note Over-the-board scoring error: recorded as 16 on the scoresheet, actual score is 14.
@@ -168,12 +167,13 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 4J L(A)T (14, 0.0% win% loss).
-#note Played 4J L(A)T for 14 points under time pressure, initiating the endgame phase.
+#note 4J L(A)T correctly initiates the endgame sequence under mounting clock pressure.
 >MikeThelen:  (challenge) +2 357
 >JayLevin: BCRRTTW 15L B.R. +10 391
 #note [MAGPIE + Gemini]
-#note Optimal. Played O5 NOO(N) (8, 0.0% win% loss).
-#note Played O5 NOO(N) for 8 points, leaving unnecessary points on the board compared to F10 OS.
+#note Suboptimal (-7 spread).
+#note Best: F10 OS (20, lv NOO).
+#note O5 NOO(N) drops 8 points in the endgame, foregoing the higher-scoring F10 OS conversion.
 >MikeThelen: NOOOS O5 NOO. +8 365
 #note [Macondo + Gemini]
 #note Small mistake (-7 spread).
@@ -181,8 +181,9 @@
 #note Turn 14: Played NOON for 8 points, a small inaccuracy losing 7 spread points compared to OS.
 >JayLevin: CRTTW 9F W. +10 401
 #note [MAGPIE + Gemini]
-#note Optimal. Played 1G O(MA) (5, 0.0% win% loss).
-#note Played 1G O(MA) for 5 points, failing to secure the optimal O1 OS clearance.
+#note Suboptimal (-12 spread).
+#note Best: O1 OS (14).
+#note 1G O(MA) plays for 5 points, missing the tighter O1 OS endgame closure.
 >MikeThelen: OS 1G O.. +5 370
 #note [Macondo + Gemini]
 #note Medium mistake (-12 spread).
@@ -192,8 +193,9 @@
 #note [Clock: 0:10, TIME TROUBLE]
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 11D (Qi)S (11, 0.0% win% loss).
-#note Played 11D (Qi)S for 11 points in acute time trouble, closing out the match with a standard scoring play.
+#note Suboptimal (-1 spread).
+#note Best: 10J (FA)S (12).
+#note 11D (Qi)S concludes the match under severe time trouble (10 seconds remaining), matching optimal endgame valuation closely.
 >MikeThelen: S 11D ..S +11 381
 #note [Clock: 0:10, TIME TROUBLE]
 #note
@@ -243,34 +245,34 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       16     6     3.0%        3/3/1    3.10     -       0
+#note MikeThelen       16     3     3.1%        5/3/2    4.50     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     EIINOTU  8F ETUI          8F OUTIE         2.5%       Early    Small    24:15
-#note 2     MikeThelen     ADIMNOY  H1 MONY          H1 DYNAMO        0.2%       Early    None     -
-#note 3     MikeThelen     ADIIKRV  7I KIR           7I KIVA          2.6%       Early    Small    -
-#note 4     MikeThelen     AADIRVV  9I DIVA          K2 VARI(ER)      2.0%       Early    Small    -
-#note 5     MikeThelen     AAIRRSV  K3 RAV(ER)       K2 VARI(ER)      0.5%       Early    None     12:59
-#note 6     MikeThelen     AAFIRSW  K9 (V)AW         K9 (V)AW         0.0%       Early    -        11:09
-#note 7     MikeThelen     AAEFIRS  J9 (I)F          4K (A)FAR        6.3%       Middle   Medium   -
-#note 8     MikeThelen     AAEIRSS  H12 (H)AES       H10 AS(H)IER     0.1%       Middle   None     -
-#note 9     MikeThelen     AINPRSZ  N7 P(H)IZ        O12 SPAZ         6.5%       Middle   Medium   6:31
+#note 1     MikeThelen     EIINOTU  8F ETUI          (exch IOU)       3.0%       Early    Medium   24:15
+#note 2     MikeThelen     ADIMNOY  H1 MONY          H1 DYNAMO        0.6%       Early    Small    -
+#note 3     MikeThelen     ADIIKRV  7I KIR           7I KIVA          3.5%       Early    Medium   -
+#note 4     MikeThelen     AADIRVV  9I DIVA          K2 VARI(ER)      2.2%       Early    Small    -
+#note 5     MikeThelen     AAIRRSV  K3 RAV(ER)       10L VAR          1.4%       Early    Small    12:59
+#note 6     MikeThelen     AAFIRSW  K9 (V)AW         10C WAIFS        0.7%       Early    Small    11:09
+#note 7     MikeThelen     AAEFIRS  J9 (I)F          4K (A)FAR        7.8%       Middle   Large    -
+#note 8     MikeThelen     AAEIRSS  H12 (H)AES       H12 (H)AES       0.0%       Middle   -        -
+#note 9     MikeThelen     AINPRSZ  N7 P(H)IZ        O12 SPAZ         5.8%       Middle   Medium   6:31
 #note 10    MikeThelen     AEINRSU  15A ANURESI(S)   15A ANURESI(S)   0.0%       Middle   -        6:00
-#note 11    MikeThelen     EEENPTU  M11 T(E)PEE      A10 NEPET(A)     6.3%       Middle   Medium   4:48
-#note 12    MikeThelen     ENOOOQU  D11 QUE(ER)      4J N(A)E         21.6%      EarlyPE  Large    -
+#note 11    MikeThelen     EEENPTU  M11 T(E)PEE      L1 P(LI)E        1.5%       Middle   Small    4:48
+#note 12    MikeThelen     ENOOOQU  D11 QUE(ER)      4J N(A)E         22.7%      EarlyPE  Large    -
 #note 13    MikeThelen     LNOOOST  4J L(A)T         4J L(A)T         0.0%       Endgame  -        1:31
-#note 13    MikeThelen     NOOOS    O5 NOO(N)        F10 OS           0.0%       Endgame  -        -
-#note 14    MikeThelen     OS       1G O(MA)         O1 OS            0.0%       Endgame  -        -
-#note 15    MikeThelen     S        11D (Qi)S        10J (FA)S        0.0%       Endgame  -        0:10
+#note 13    MikeThelen     NOOOS    O5 NOO(N)        F10 OS           +7 pts     Endgame  None     -
+#note 14    MikeThelen     OS       1G O(MA)         O1 OS            +12 pts    Endgame  None     -
+#note 15    MikeThelen     S        11D (Qi)S        10J (FA)S        +1 pts     Endgame  None     0:10
 #note
-#note Summary: MikeThelen lost a close match 387-409 to Jay Levin in NWL23, registering a 3.1 mistake index with three medium errors and one large error. Engine metrics indicate significant equity bleed through suboptimal leaves and endgame sequencing inaccuracies, notably dumping power tiles incorrectly in the pre-endgame phase. Time management deteriorated late, culminating in time trouble during the final endgame turns.
+#note Summary: MikeThelen lost a close match to Jay Levin 409-387 across 16 turns. Engine metrics indicate a subpar performance with a mistake index of 4.5, featuring two large errors and three medium inaccuracies. Costly execution lapses in the middle game and pre-endgame squandered winning equity.
 #note
-#note Takeaway 1: Manage awkward Q and vowel distributions carefully in the pre-endgame rather than forcing low-scoring dumps that concede massive win probability.
+#note Takeaway 1: Prioritize exchanges over dumping awkward vowels like IOU on an unformed board, as seen on turn 1.
 #note
-#note Takeaway 2: Prioritize rack leaves that maintain vowel/consonant balance over marginal scoring gains, particularly when holding flexible helper tiles.
+#note Takeaway 2: Manage pre-endgame tile tracking and power-tile retention carefully to avoid catastrophic win-prob drops like the Q-dump on turn 12.
 #note
-#note Takeaway 3: Calculate endgame point-differential and out-tiles strictly before committing to low-scoring plays that fail to clear dead weight efficiently.
+#note Takeaway 3: Monitor clock pressure entering the endgame to prevent valuation errors during time trouble.
 #note
-#note Clock: Clock usage was heavy in the early phase, notably consuming 676 seconds on turn 5. Time trouble (under 3:00 remaining) was reached by turn 13, leading to hurried decisions in the endgame phase.
+#note Clock: Clock management deteriorated severely in the pre-endgame and endgame phases, culminating in time trouble below 1:31 remaining by turn 13 and dropping to 10 seconds on the final play. Heavy time expenditure earlier in the game directly contributed to endgame inaccuracy.

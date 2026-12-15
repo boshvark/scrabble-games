@@ -55,7 +55,7 @@ Clock management was generally adequate during the early and middle phases, thou
 - **Turn 6 (`BEINRST` — Small (2.8%, -9.4 eq)):** Played `H7 (YO)B` (8) vs. Optimal `15H BRIN` (31). H7 YO(B) for 8 points was too defensive; 15H BRIN kept better leaves and scoring potential.
 - **Turn 7 (`DEINRST` — Optimal):** Played `5C TINDERS` (73) vs. Optimal `5C TINDERS` (73). 5C TINDERS was an optimal bingo play that maximized both score and leave utilization.
 - **Turn 8 (`AILNNOV` — Small (0.8%, -11.1 eq) | Clock: 8:20):** Played `8A VOL(T)` (21) vs. Optimal `15H VAIN` (34). 8A VOLT for 21 points gave up too much equity compared to 15H VAIN.
-- **Turn 9 (`AEINNNZ` — Small (0.7%, --28.1 eq)):** Played `15G NAZI` (50) vs. Optimal `F1 INNE(D)` (8). 15G NAZI scored 50 but bypassed more balanced defensive options in the late-bag phase.
+- **Turn 9 (`AEINNNZ` — Small (0.7%, +28.1 eq)):** Played `15G NAZI` (50) vs. Optimal `F1 INNE(D)` (8). 15G NAZI scored 50 but bypassed more balanced defensive options in the late-bag phase.
 - **Turn 10 (`AEEGNNX` — Large (0.1%, -39.1 eq) | Clock: 3:46):** Played `M6 (A)X` (17) vs. Optimal `F10 GEAN` (28). M6 AX for 17 was a large mistake missing F10 GEAN, severely dropping win equity.
 - **Turn 11 (`AEEGNNW` — Optimal):** Played `H1 WAGE(R)` (30) vs. Optimal `H1 WAGE(R)` (30). H1 WAGER accurately matched the engine-optimal play for 30 points and a clean leave.
 - **Turn 12 (`?EEINNR` — Small (1.4%, -14.3 eq)):** Played `12H REIN(V)ENt` (61) vs. Optimal `12E (PE)IN` (7). 12H REINVENT scored 61 in the pre-endgame, though simpler defensive leaves like 12E PEIN maintained better control.

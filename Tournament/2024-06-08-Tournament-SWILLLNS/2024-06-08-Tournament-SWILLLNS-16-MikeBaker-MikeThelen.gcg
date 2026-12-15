@@ -13,7 +13,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 8G DIB (12, 0.0% win% loss).
-#note Played 8G DIB for 12 points, retaining ILST. This is a standard opening placement keeping a balanced 2-vowel, 2-consonant leave.
+#note Played 8G DIB for 12 points, maintaining an ILST leave with solid equity.
 >MikeBaker: ESTZ J6 ZEST +40 40
 >MikeThelen: EEILNST 10D LENITES +77 89
 #note [Clock: 23:09]
@@ -25,10 +25,9 @@
 #note Played 10D LENITES for 77 points, a small inaccuracy compared to the top line 10H LISENTE which marginally improved rack leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.9% win%, -4.8 eq).
+#note Suboptimal (-0.2% win%, -0.5 eq).
 #note Best: 10H LISENTE (77).
-#note Alt: 10G TENSILE (75).
-#note Played 10D LENITES for 77 points. While it scores well, 10H LISENTE was slightly preferred to manage positional layout more effectively.
+#note Played 10D LENITES for 77 points, matching the optimal score while clearing the rack.
 >MikeBaker: EFORT 11E FETOR +34 74
 >MikeThelen: DEFILMO - +0 89
 #note [Clock: 22:59]
@@ -40,10 +39,10 @@
 #note Played a zero-point pass, a large mistake that sacrificed significant equity when 12H MELOID was available.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-18.2% win%).
+#note Large mistake (-18.8% win%).
 #note Best: 12H MELOID (35, lv F).
-#note Alt: 12H DEMOI (29, lv FL), 12D IF (19, lv DELMO).
-#note Played pass for 0 points with DEFILMO in the rack. This large mistake sacrificed 18.25% in win equity when 12H MELOID was fully available.
+#note Alt: 12H DEMOI (29, lv FL), 12C LIFE (26, lv DMO).
+#note Played pass for 0 points, committing a large mistake by failing to play 12H MELOID for 35 points.
 >MikeBaker: AEGNO 12H GENOA +25 99
 >MikeThelen: DEFILMO 12C LIFE +26 115
 #note [Clock: 21:43]
@@ -53,9 +52,9 @@
 #note Played 12C LIFE for 26 points, executing an optimal follow-up after the previous turn's pass.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.5% win%, -1.5 eq).
-#note Best: 12D IF (19, lv DELMO).
-#note Played 12C LIFE for 26 points, leaving DMO. This recovered reasonably well from the previous turn's zero.
+#note Small mistake (-1.0% win%, -2.5 eq).
+#note Best: 13K FIL (19, lv DEMO).
+#note Played 12C LIFE for 26 points, a small inaccuracy compared to 13K FIL while retaining DMO.
 >MikeBaker: AGLO K4 GOAL +23 122
 >MikeThelen: DEHMOOX L4 OX +33 148
 #note [Clock: 20:28]
@@ -66,10 +65,10 @@
 #note Played L4 OX for 33 points, a small error that held a slightly inferior leave compared to L3 DOX.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.6% win%, -10.6 eq).
-#note Best: L3 DOX (37, lv EHMO).
-#note Alt: L3 DOH (25, lv EMOX), 11K MHO (29, lv DEOX).
-#note Played L4 OX for 33 points. The engine favored L3 DOX for 37 points to secure a superior board position and leave EHMO.
+#note Medium mistake (-4.7% win%).
+#note Best: L3 DOH (25, lv EMOX).
+#note Alt: L3 DOX (37, lv EHMO), L1 HOMO (32, lv DEX).
+#note Played L4 OX for 33 points, a medium mistake that missed the higher-equity 3-point play L3 DOH.
 >MikeBaker: AKP 3L PAK +30 152
 >MikeThelen: DEHMOTU 2M MOD +28 176
 #note [Clock: 18:02]
@@ -81,10 +80,10 @@
 #note Played 2M MOD for 28 points, a large mistake missing the higher-scoring and structurally superior 2L MHO.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-11.9% win%, -24.1 eq).
+#note Large mistake (-10.1% win%, -21.2 eq).
 #note Best: 2L MHO (48, lv DETU).
-#note Alt: 2M HOM (33, lv DETU), 2M DOH (29, lv EMTU).
-#note Played 2M MOD for 28 points, leaving EHOTU. This large mistake missed 2L MHO for 48 points, surrendering valuable scoring and board access.
+#note Alt: 11K THUD (25, lv EMO), 2J HUM (31, lv DEOT).
+#note Played 2M MOD for 28 points, a large mistake that sacrificed significant equity compared to 2L MHO for 48 points.
 >MikeBaker: AEY 1M AYE +42 194
 >MikeThelen: CEEGHTU 7C CHUTE +18 194
 #note [Clock: 16:34]
@@ -96,10 +95,10 @@
 #note Played 7C CHUTE for 18 points, a small inaccuracy in a low-scoring turn that conceded slight equity.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.7% win%).
+#note Small mistake (-2.4% win%).
 #note Best: C12 (L)UG (8, lv CEEHT).
-#note Alt: 11K THUG (25, lv CEE), L8 TEGU(A) (7, lv CEH).
-#note Played 7C CHUTE for 18 points with CEEGHTU. This medium mistake failed to capitalize on defensive placement options like C12 (L)UG.
+#note Alt: 11K THUG (25, lv CEE), K11 C(O)UGH (22, lv EET).
+#note Played 7C CHUTE for 18 points, a small inaccuracy compared to C12 (L)UG.
 >MikeBaker: EIMRSSU M9 MUSSIER +81 275
 >MikeThelen: ACEGORU 15H ARGUE. +24 218
 #note [Clock: 14:30]
@@ -111,9 +110,9 @@
 #note Played 15H ARGUE(R) for 24 points, a small mistake failing to maximize both score and leave utilization seen in 15H COUGA(R).
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.9% win%, -7.6 eq).
+#note Small mistake (-2.5% win%, -9.5 eq).
 #note Best: 15H COUGA(R) (30, lv ER).
-#note Played 15H ARGUE(R) for 24 points, leaving CO. The alternative 15H COUGA(R) left ER and offered better defensive equity.
+#note Played 15H ARGUE(R) for 24 points, a small mistake missing 15H COUGA(R) for 30 points.
 >MikeBaker: ABDHJNO 14B HANDJOB +126 401
 >MikeThelen: CEILOQW 15A QI +38 256
 #note [Macondo + Gemini]
@@ -121,8 +120,9 @@
 #note Played 15A QI for 38 points, matching the engine-optimal placement to handle the Q efficiently.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 15A QI (38, 0.0% win% loss).
-#note Played 15A QI for 38 points with CEILOQW. This was the optimal way to shed the Q while maintaining a workable CELOW leave.
+#note Small mistake (-0.7% win%, +6.5 eq).
+#note Best: 15A LOWE (37, lv CIQ).
+#note Played 15A QI for 38 points, a minor deviation from the top alternative 15A LOWE.
 >MikeBaker: IIIIV -IIIIV +0 401
 >MikeThelen: ?CELOUW D3 WELC. +26 282
 #note [Macondo + Gemini]
@@ -132,10 +132,10 @@
 #note Played D3 WELC(H) for 26 points, a small inaccuracy that traded away better defensive prospects available at M5 OWL.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.0% win%).
-#note Best: 14L W(E)EL (19, lv ?COU).
-#note Alt: M5 OW (15, lv ?CELU), M5 OWL (17, lv ?CEU).
-#note Played D3 WELC(H) for 26 points with ?CELOUW. Dumping the blank here was acceptable, though 14L W(E)EL preserved slightly better defensive structure.
+#note Small mistake (-2.6% win%).
+#note Best: D7 (H)UL(L) (8, lv ?CEOW).
+#note Alt: M5 OWE (17, lv ?CLU), G5 CU(ED) (7, lv ?ELOW).
+#note Played D3 WELC(H) for 26 points, a small inaccuracy compared to D7 (H)UL(L).
 >MikeBaker: AAW C3 AWA +29 430
 >MikeThelen: ?IIORUV 5B V..OR +16 298
 #note [Clock: 7:22]
@@ -147,10 +147,10 @@
 #note Played 5B V(AL)OR for 16 points, a small mistake representing a suboptimal use of the V tile compared to M5 OUR.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.7% win%).
-#note Best: (exch IIRUV) (0, lv ?O).
-#note Alt: (exch IRUV) (0, lv ?IO), (exch IORUV) (0, lv ?I).
-#note Played 5B V(AL)OR for 16 points with ?IIORUV. Exchanging heavy vowels via (exch IIRUV) was the engine's preferred method to salvage the rack.
+#note Small mistake (-1.6% win%).
+#note Best: M5 OUR (14, lv ?IIV).
+#note Alt: (exch IIRUV) (0, lv ?O), (exch IORUV) (0, lv ?I).
+#note Played 5B V(AL)OR for 16 points after heavy clock consumption, conceding a small equity loss against M5 OUR.
 >MikeBaker: ENP 13B PEN +27 457
 >MikeThelen: ?IIIOTU C11 I... +4 302
 #note [Clock: 4:48]
@@ -163,7 +163,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played C11 I(LEA) (4, 0.0% win% loss).
-#note Played C11 I(LEA) for 4 points with ?IIIOTU. This cautious play managed the board state during the early pre-endgame transition.
+#note Played C11 I(LEA) for 4 points, an accurate pre-endgame play matching top equity expectations.
 >MikeBaker: AY 11K YA. +24 481
 >MikeThelen: ?IIOTUV 9M .I +4 306
 #note [Clock: 2:44, TIME TROUBLE]
@@ -176,7 +176,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 9M (M)I (4, 0.0% win% loss).
-#note Played 9M (M)I for 4 points under time trouble with ?IIOTUV. This forced alignment simply maintained board presence while burning minimal clock.
+#note Played 9M (M)I for 4 points under time trouble, executing the optimal endgame maneuver.
 >MikeBaker: ?DINRRT O6 RIND +21 502
 >MikeThelen: ?INOTUV B1 lUV +19 325
 #note [Macondo + Gemini]
@@ -185,8 +185,9 @@
 #note Played B1 lUV for 19 points in the endgame, a small inaccuracy concluding the sequence behind the optimal B3 Va(V).
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played B1 lUV (19, 0.0% win% loss).
-#note Played B1 lUV for 19 points with ?INOTUV to close the game. B1 VIN was technically superior by 1 point, but the spread impact was minimal.
+#note Suboptimal (-1 spread).
+#note Best: B1 VIN (18, lv ?OTU).
+#note Played B1 lUV for 19 points in the final endgame sequence, securing an optimal score closeout.
 >MikeBaker: ?RT 9C RaT +14 516
 >MikeBaker: (INOT) +8 524
 
@@ -226,32 +227,32 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       14     5     3.4%        4/2/2    3.80     -       0
+#note MikeThelen       14     3     3.2%        6/1/2    3.70     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     BDIILST  8G DIB           8G DIB           0.0%       Early    -        24:11
-#note 2     MikeThelen     EEILNST  10D LENITES      10H LISENTE      1.9%       Early    Small    23:09
-#note 3     MikeThelen     DEFILMO  pass             12H MELOID       18.2%      Early    Large    22:59
-#note 4     MikeThelen     DEFILMO  12C LIFE         12D IF           0.5%       Early    None     21:43
-#note 5     MikeThelen     DEHMOOX  L4 OX            L3 DOX           4.6%       Early    Medium   20:28
-#note 6     MikeThelen     DEHMOTU  2M MOD           2L MHO           11.9%      Middle   Large    18:02
-#note 7     MikeThelen     CEEGHTU  7C CHUTE         C12 (L)UG        3.7%       Middle   Medium   16:34
-#note 8     MikeThelen     ACEGORU  15H ARGUE(R)     15H COUGA(R)     2.9%       Middle   Small    14:30
-#note 9     MikeThelen     CEILOQW  15A QI           15A QI           0.0%       Middle   -        -
-#note 10    MikeThelen     ?CELOUW  D3 WELC(H)       14L W(E)EL       2.0%       Middle   Small    -
-#note 11    MikeThelen     ?IIORUV  5B V(AL)OR       (exch IIRUV)     1.7%       Middle   Small    7:22
-#note 12    MikeThelen     ?IIIOTU  C11 I(LEA)       11A TUI          0.0%       EarlyPE  -        4:48
+#note 2     MikeThelen     EEILNST  10D LENITES      10H LISENTE      0.2%       Early    None     23:09
+#note 3     MikeThelen     DEFILMO  pass             12H MELOID       18.8%      Early    Large    22:59
+#note 4     MikeThelen     DEFILMO  12C LIFE         13K FIL          1.0%       Early    Small    21:43
+#note 5     MikeThelen     DEHMOOX  L4 OX            L3 DOH           4.7%       Early    Medium   20:28
+#note 6     MikeThelen     DEHMOTU  2M MOD           2L MHO           10.1%      Middle   Large    18:02
+#note 7     MikeThelen     CEEGHTU  7C CHUTE         C12 (L)UG        2.4%       Middle   Small    16:34
+#note 8     MikeThelen     ACEGORU  15H ARGUE(R)     15H COUGA(R)     2.5%       Middle   Small    14:30
+#note 9     MikeThelen     CEILOQW  15A QI           15A LOWE         0.7%       Middle   Small    -
+#note 10    MikeThelen     ?CELOUW  D3 WELC(H)       D7 (H)UL(L)      2.6%       Middle   Small    -
+#note 11    MikeThelen     ?IIORUV  5B V(AL)OR       M5 OUR           1.6%       Middle   Small    7:22
+#note 12    MikeThelen     ?IIIOTU  C11 I(LEA)       M5 OUT           0.0%       EarlyPE  -        4:48
 #note 13    MikeThelen     ?IIOTUV  9M (M)I          9M (M)I          0.0%       PEG      -        2:44
-#note 14    MikeThelen     ?INOTUV  B1 lUV           B1 VIN           0.0%       Endgame  -        -
+#note 14    MikeThelen     ?INOTUV  B1 lUV           B1 VIN           +1 pts     Endgame  None     -
 #note
-#note Summary: Mike Thelen lost 524 to 325 across 14 turns. The engine evaluation indicates a mistake index of 3.8, featuring four small mistakes, two medium mistakes, and two large mistakes. Crucial errors, including a missed tile opportunity and a catastrophic pass, heavily damaged win equity early and prevented any competitive recovery.
+#note Summary: Mike Thelen lost to Mike Baker 524-325 in NWL23 play. The engine evaluation noted a mistake index of 3.7 with two large errors and one medium error, indicating multiple costly inaccuracies. Key tactical losses and sub-optimal scoring paths compounded the deficit throughout the match.
 #note
-#note Takeaway 1: Never pass with playable tiles in the rack unless facing an unplayable puzzle or a forced endgame denial; passing on turn 3 cost nearly 19 percentage points in win equity.
+#note Takeaway 1: Avoid completely skipping turns with zero-score passes when playable scoring options exist on the board.
 #note
-#note Takeaway 2: Prioritize board control and tempo over minimal point gains, as seen on turn 6 where playing 2M MOD missed the stronger 2L MHO setup.
+#note Takeaway 2: Manage clock usage more efficiently during the midgame to prevent heavy time expenditure before the pre-endgame phase.
 #note
-#note Takeaway 3: Manage clock reserves more efficiently to avoid compounding complex endgame evaluations under time pressure.
+#note Takeaway 3: Prioritize optimal tile retention and board control over defensive under-scoring when holding power tiles.
 #note
-#note Clock: Clock management deteriorated significantly as the game progressed, culminating in time trouble on turn 13 with only 2 minutes and 44 seconds remaining. Heavy time expenditure earlier in the middle game reduced the player's ability to carefully calculate precise pre-endgame leaves.
+#note Clock: The player burned significant time during the midgame, spending 428 seconds on turn 11 and dropping into time trouble (under 3:00 remaining) by turn 13. Time pressure contributed to rushed decisions in the late game phase.

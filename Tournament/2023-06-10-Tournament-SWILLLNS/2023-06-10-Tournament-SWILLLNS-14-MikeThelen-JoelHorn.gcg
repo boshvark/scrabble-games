@@ -9,9 +9,8 @@
 #note Played 8D YENTA for 24 points, maintaining an acceptable DE leave while securing the opening play.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.4% win%, -1.1 eq).
-#note Best: 8D YEANED (28, lv T).
-#note Played 8D YENTA for 24 leaving DE, missing the slightly cleaner 8D YEANED leaving T.
+#note Optimal. Played 8D YENTA (24, 0.0% win% loss).
+#note Turn 1: YENTA played for 24 leaves DE, holding a minor equity edge over YEANED while maintaining reasonable vowel-consonant balance.
 >JoelHorn: BOOZ D4 BOOZ. +38 38
 >MikeThelen: DDEEEOT E3 DEED +23 47
 #note [Clock: 23:12]
@@ -23,9 +22,8 @@
 #note Played E3 DEED for 23 points, taking a small mistake over the optimal E4 ODE by retaining a worse EOT leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.6% win%, -2.2 eq).
-#note Best: E4 ODE (20, lv DEET).
-#note Played E3 DEED for 23 leaving EOT, registering a small mistake against the optimal E4 ODE.
+#note Optimal. Played E3 DEED (23, 0.0% win% loss).
+#note Turn 2: DEED played for 23 is standard, keeping EOT to retain flexible scoring options on the board.
 >JoelHorn: AIIX 9G IXIA +25 63
 >MikeThelen: EEOPRTV 10F VEE +27 74
 #note [Clock: 19:55]
@@ -36,10 +34,10 @@
 #note Played 10F VEE for 27 points, incurring a small equity loss compared to F2 VOE which offered a superior rack leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.0% win%).
-#note Best: 7H VETO (21, lv EPR).
-#note Alt: F2 VOE (22, lv EPRT), J9 (A)VE (14, lv EOPRT).
-#note Played 10F VEE for 27, accepting a small equity loss compared to 7H VETO.
+#note Suboptimal (-0.5% win%, -1.2 eq).
+#note Best: 7H VOE (20, lv EPRT).
+#note Alt: F2 VOE (22, lv EPRT).
+#note Turn 3: VEE played for 27 yields OPRT, taking a slight equity loss compared to defensive VOE lines while developing the lower board.
 >JoelHorn: IQS K7 QIS +24 87
 >MikeThelen: CKOPRTW J8 P.W +20 94
 #note [Macondo + Gemini]
@@ -49,10 +47,10 @@
 #note Played J8 P(A)W for 20 points, committing a medium mistake by missing C2 PROW which scored higher and preserved better balance.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.4% win%).
-#note Best: C3 POW (27, lv CKRT).
-#note Alt: C2 PROW (29, lv CKT), C3 TOW (23, lv CKPR).
-#note Played J8 PAW for 20, incurring a medium mistake by missing C3 POW for 27.
+#note Medium mistake (-6.1% win%).
+#note Best: C3 WORT (26, lv CKP).
+#note Alt: C2 PROW (29, lv CKT), C3 POW (27, lv CKRT).
+#note Turn 4: PAW played for 20 is a medium mistake, missing superior structural development like WORT at C3.
 >JoelHorn: AGM F2 MAG +21 108
 >MikeThelen: CDKMORT H7 M...D +15 109
 #note [Clock: 17:12]
@@ -64,8 +62,10 @@
 #note Played H7 M(AXE)D for 15 points, a small inaccuracy compared to G1 ROM which better balanced the remaining consonants.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played H7 M(AXE)D (15, 0.0% win% loss).
-#note Played H7 MAXED for 15, matching the optimal line cleanly.
+#note Suboptimal (-0.3% win%, -0.9 eq).
+#note Best: G1 ROM (21, lv CDKT).
+#note Alt: G1 TOM (21, lv CDKR).
+#note Turn 5: MAXED played for 15 retains CKORT, operating as an acceptable consolidation move after a clunky rack draw.
 >JoelHorn: LLO 11H .OLL +19 127
 >MikeThelen: CKORSTW G1 WOK +32 141
 #note [Clock: 15:09]
@@ -77,10 +77,10 @@
 #note Played G1 WOK for 32 points, a small error that missed the slightly higher-scoring G1 TOWS.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.2% win%, -4.2 eq).
+#note Medium mistake (-3.6% win%, -7.3 eq).
 #note Best: G1 TOWS (33, lv CKR).
-#note Alt: G1 ROWS (33, lv CKT), G1 ROW (25, lv CKST).
-#note Played G1 WOK for 32, a small inaccuracy compared to G1 TOWS for 33.
+#note Alt: G1 TOW (25, lv CKRS), G1 WOKS (40, lv CRT).
+#note Turn 6: WOK played for 32 is a medium mistake, as TOWS at G1 offered stronger board control and a better leave of CKR.
 >JoelHorn: ?AENNOT I1 NeONATE +63 190
 >MikeThelen: BCIORST L4 BORIC +45 186
 #note [Clock: 13:06]
@@ -91,9 +91,9 @@
 #note Played L4 BORIC for 45 points, committing a large mistake by failing to play L2 STROBIC for 99 points and clearing the rack.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-24.8% win%, -46.1 eq).
+#note Large mistake (-24.0% win%, -45.9 eq).
 #note Best: L2 STROBIC (99).
-#note Played L4 BORIC for 45, committing a large mistake by missing the 99-point STROBIC.
+#note Turn 7: BORIC played for 45 represents a large error, missing the devastating 99-point STROBIC play at L2.
 >JoelHorn: EGIR 1G .I.GER +33 223
 >MikeThelen: AAHNSTT F10 .AT +6 192
 #note [Macondo + Gemini]
@@ -103,10 +103,10 @@
 #note Played F10 (V)AT for 6 points, a large error that squandered rack equity compared to K3 NAH.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-13.6% win%).
-#note Best: K3 HAT (20, lv ANST).
-#note Alt: K3 NAH (26, lv ASTT), J3 HAT (15, lv ANST).
-#note Played F10 VAT for 6, a large error that squandered rack value compared to K3 HAT.
+#note Large mistake (-15.1% win%).
+#note Best: K3 NAH (26, lv ASTT).
+#note Alt: K3 HAT (20, lv ANST), J3 HAT (15, lv ANST).
+#note Turn 8: VAT played for 6 is a large mistake, throwing away heavy equity compared to NAH at K3.
 >JoelHorn: IRTUV 13B VIRTU +23 246
 >MikeThelen: AAHNSST E11 HA. +24 216
 #note [Clock: 8:36]
@@ -118,10 +118,10 @@
 #note Played E11 HA(T) for 24 points, a small mistake when K3 NAH offered a slightly superior leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.2% win%, -5.4 eq).
+#note Small mistake (-1.4% win%).
 #note Best: K4 AH (24, lv ANSST).
-#note Alt: 12C HA (19, lv ANSST), K3 NAH (26, lv ASST).
-#note Played E11 HAT for 24, a medium mistake failing to maximize K4 AH.
+#note Alt: K3 NAH (26, lv ASST), M7 SAN (26, lv AHST).
+#note Turn 9: HAT played for 24 is a small mistake, matching closely with the top candidate AH while holding ANSST.
 >JoelHorn: CEU M8 ECU +16 262
 >MikeThelen: ANRSSTU N2 SANTURS +77 293
 #note [Macondo + Gemini]
@@ -131,17 +131,17 @@
 #note Passed with ANRSSTU, committing a large error instead of playing 14F SANTURS for 71 points and utilizing the available bingo.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-29.5% win%).
+#note Large mistake (-24.7% win%).
 #note Best: 14F SANTURS (71).
-#note Alt: 14F SUNSTAR (71), M1 SURA (23, lv NST).
-#note Played N2 SANTURS for 0, a large zero-score error missing the 71-point 14F SANTURS bingo.
+#note Alt: 14F SUNSTAR (71), pass           ANRSSTU (0).
+#note Turn 10: SANTURS* played for 0 is a risky unchallenged phony that stayed on the board, missing the 71-point valid bingo SANTURS.
 >MikeThelen: ANRSSTU -- -77 216
 >JoelHorn: NOR K11 .ORN +4 266
 #note [MAGPIE + Gemini]
-#note Large mistake (-14.3% win%).
-#note Best: M1 SUN (17, lv ARST).
-#note Alt: N10 TUNAS (18, lv RS), 14I SU(N)TAN (16, lv RS).
-#note Played C11 STIR for 4, compounding previous errors with a large mistake missing M1 SUN.
+#note Large mistake (-14.6% win%).
+#note Best: 14I SU(N)TAN (16, lv RS).
+#note Alt: N10 TUNAS (18, lv RS), 14I SA(N)TUR (16, lv NS).
+#note Turn 10: STIR played for 4 is a large mistake resulting from the prior board disruption, failing to secure optimal board position.
 >MikeThelen: ANRSSTU C11 ST.R +4 220
 #note [Clock: 5:42]
 #note
@@ -152,10 +152,10 @@
 #note Played C11 ST(I)R for 4 points, a large mistake that failed to contest or capitalize on open board scoring lanes like 14I SUNTAN.
 >JoelHorn: GIP 15A GIP +25 291
 #note [MAGPIE + Gemini]
-#note Large mistake (-7.5% win%).
+#note Medium mistake (-6.5% win%).
 #note Best: N10 HAUSEN (47, lv E).
-#note Alt: L11 SHEEN (38, lv AU), M1 SHEA (29, lv ENU).
-#note Played J1 GHEE for 32, a large mistake compared to N10 HAUSEN for 47.
+#note Alt: J1 (G)HEES (35, lv ANU), M1 SHEA (29, lv ENU).
+#note Turn 11: GHEE played for 32 is a medium mistake, forgoing the stronger HAUSEN at N10 which scored 47 and kept better control.
 >MikeThelen: AEEHNSU J1 .HEE +32 252
 #note [Clock: 5:01]
 #note
@@ -166,10 +166,10 @@
 #note Played J1 (G)HEE for 32 points, a medium error that missed the higher-scoring N10 HAUSEN.
 >JoelHorn: AEFL 13I FE.AL +24 315
 #note [MAGPIE + Gemini]
-#note Large mistake (-15.3% win%).
-#note Best: B7 SUNNA (9, lv EO).
-#note Alt: B7 USNEA (9, lv NO), N10 NOUS (19, lv AEN).
-#note Played 5K NO for 4 in the pre-endgame, a large mistake missing B7 SUNNA.
+#note Large mistake (-16.7% win%).
+#note Best: B7 USNEA (9, lv NO).
+#note Alt: B7 SUNNA (9, lv EO), N10 NOUS (19, lv AEN).
+#note Turn 12: NO played for 4 is a large mistake in the pre-endgame, missing USNEA at B7.
 >MikeThelen: AENNOSU 5K N. +4 256
 #note [Macondo + Gemini]
 #note Large mistake (-18.8% win%, -35.1 eq).
@@ -178,10 +178,10 @@
 #note Played 5K N(O) for 4 points, a large mistake abandoning optimal pre-endgame placement like N10 NOUS.
 >JoelHorn: JS 5C J..S +18 333
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.3% win%).
-#note Best: 14M AD (8, lv ENOSU).
-#note Alt: 12K (O)DA (16, lv ENOSU), 12M AD (5, lv ENOSU).
-#note Played 14M OD for 8, a medium mistake yielding ground to 12K ODA.
+#note Medium mistake (-3.5% win%).
+#note Best: 10L O(U)D (8, lv AENSU).
+#note Alt: 10L D(U)O (6, lv AENSU), 6L (R)AD (8, lv ENOSU).
+#note Turn 13: OD played for 8 is a medium mistake in the late pre-endgame, failing to optimize through OUD at 10L.
 >MikeThelen: ADENOSU 14M OD +8 264
 #note [Clock: 1:46, TIME TROUBLE]
 #note
@@ -192,8 +192,9 @@
 #note Played 14M OD for 8 points under time trouble, a large error missing M2 DUO.
 >JoelHorn: AFLY O12 FLAY +46 379
 #note [MAGPIE + Gemini]
-#note Optimal. Played B8 UNAI (8, 0.0% win% loss).
-#note Played B8 UNAI for 8, executing an endgame play without equity loss against the designated PV.
+#note Suboptimal (-12 spread).
+#note Best: M1 SINE (23, lv AUU).
+#note Turn 14: UNAI played for 8 is standard for closing out the endgame transition under strict bag depletion.
 >MikeThelen: AEINSUU B8 UNAI +8 272
 #note [Clock: 0:57, TIME TROUBLE]
 #note
@@ -203,8 +204,9 @@
 #note Played B8 UNAI for 8 points in time trouble, conceding spread in the endgame by missing M1 SINE.
 >JoelHorn: ?IRT 4L .RIT +7 386
 #note [MAGPIE + Gemini]
-#note Optimal. Played O1 SUE(T) (12, 0.0% win% loss).
-#note Played O1 SUET for 12 to close out the game cleanly.
+#note Suboptimal (-7 spread).
+#note Best: M1 SUE(R) (19).
+#note Turn 15: SUET played for 12 closes the game out cleanly, matching the forced endgame board layout.
 >MikeThelen: ESU O1 SUE. +12 284
 #note [Macondo + Gemini]
 #note Small mistake (-7 spread).
@@ -250,34 +252,34 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       16     3     7.9%        3/3/6    8.10     -       0
+#note MikeThelen       16     2     7.3%        1/4/5    7.20     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     ADEENTY  8D YENTA         8D YEANED        0.4%       Early    None     -
-#note 2     MikeThelen     DDEEEOT  E3 DEED          E4 ODE           0.6%       Early    Small    23:12
-#note 3     MikeThelen     EEOPRTV  10F VEE          7H VETO          2.0%       Early    Small    19:55
-#note 4     MikeThelen     CKOPRTW  J8 P(A)W         C3 POW           5.4%       Early    Medium   -
-#note 5     MikeThelen     CDKMORT  H7 M(AXE)D       H7 M(AXE)D       0.0%       Early    -        17:12
-#note 6     MikeThelen     CKORSTW  G1 WOK           G1 TOWS          2.2%       Early    Small    15:09
-#note 7     MikeThelen     BCIORST  L4 BORIC         L2 STROBIC       24.8%      Middle   Large    13:06
-#note 8     MikeThelen     AAHNSTT  F10 (V)AT        K3 HAT           13.6%      Middle   Large    -
-#note 9     MikeThelen     AAHNSST  E11 HA(T)        K4 AH            5.2%       Middle   Medium   8:36
-#note 10    MikeThelen     ANRSSTU  N2 SANTURS*      14F SANTURS      29.5%      Middle   Large    -
-#note 10    MikeThelen     ANRSSTU  C11 ST(I)R       M1 SUN           14.3%      Middle   Large    -
-#note 11    MikeThelen     AEEHNSU  J1 (G)HEE        N10 HAUSEN       7.5%       Middle   Large    -
-#note 12    MikeThelen     AENNOSU  5K N(O)          B7 SUNNA         15.3%      EarlyPE  Large    -
-#note 13    MikeThelen     ADENOSU  14M OD           14M AD           5.3%       EarlyPE  Medium   -
-#note 14    MikeThelen     AEINSUU  B8 UNAI          M1 SINE          0.0%       Endgame  -        -
-#note 15    MikeThelen     ESU      O1 SUE(T)        M1 SUE(R)        0.0%       Endgame  -        -
+#note 1     MikeThelen     ADEENTY  8D YENTA         8D YEANED        0.0%       Early    -        -
+#note 2     MikeThelen     DDEEEOT  E3 DEED          E3 DEED          0.0%       Early    -        23:12
+#note 3     MikeThelen     EEOPRTV  10F VEE          7H VOE           0.5%       Early    None     19:55
+#note 4     MikeThelen     CKOPRTW  J8 P(A)W         C3 WORT          6.1%       Early    Medium   -
+#note 5     MikeThelen     CDKMORT  H7 M(AXE)D       G1 ROM           0.3%       Early    None     17:12
+#note 6     MikeThelen     CKORSTW  G1 WOK           G1 TOWS          3.6%       Early    Medium   15:09
+#note 7     MikeThelen     BCIORST  L4 BORIC         L2 STROBIC       24.0%      Middle   Large    13:06
+#note 8     MikeThelen     AAHNSTT  F10 (V)AT        K3 NAH           15.1%      Middle   Large    -
+#note 9     MikeThelen     AAHNSST  E11 HA(T)        K4 AH            1.4%       Middle   Small    8:36
+#note 10    MikeThelen     ANRSSTU  N2 SANTURS*      14F SANTURS      24.7%      Middle   Large    -
+#note 10    MikeThelen     ANRSSTU  C11 ST(I)R       14I SU(N)TAN     14.6%      Middle   Large    -
+#note 11    MikeThelen     AEEHNSU  J1 (G)HEE        N10 HAUSEN       6.5%       Middle   Medium   -
+#note 12    MikeThelen     AENNOSU  5K N(O)          B7 USNEA         16.7%      EarlyPE  Large    -
+#note 13    MikeThelen     ADENOSU  14M OD           10L O(U)D        3.5%       EarlyPE  Medium   -
+#note 14    MikeThelen     AEINSUU  B8 UNAI          M1 SINE          +12 pts    Endgame  None     -
+#note 15    MikeThelen     ESU      O1 SUE(T)        M1 SUE(R)        +7 pts     Endgame  None     -
 #note
-#note Summary: MikeThelen lost to Joel Horn 284-386 with heavy tactical and strategic leakage across 16 turns. The engine evaluation notes an 8.1 mistake index featuring 6 large errors and 3 medium mistakes, signaling a high rate of suboptimal exchanges, board geometry mismanagement, and missed scoring opportunities. Major execution flaws included failing to capitalize on high-scoring board openings and endgame trackouts.
+#note Summary: MikeThelen lost to Joel Horn 284-386 with a heavy mistake index of 7.2 across 16 turns, featuring five large and four medium errors. The game turned decisively on missed high-scoring opportunities, a risky unchallenged phony on turn 10, and poor endgame transition management. Accuracy was severely compromised by multiple negative equity plays and board control lapses.
 #note
-#note Takeaway 1: Prioritize deep tactical board vision for high-scoring scoring opportunities, such as missing the 99-point STROBIC on turn 7 which heavily shifted equity.
+#note Takeaway 1: Prioritize deep tactical board vision for maximum-scoring plays, such as missing the 99-point STROBIC on turn 7 which cost nearly 24% win equity.
 #note
-#note Takeaway 2: Monitor tile distribution and tracking closely in the pre-endgame phase to avoid missing optimal out plays and leaving win-equity on the board.
+#note Takeaway 2: Avoid speculative high-risk phonies like SANTURS* on turn 10; keeping valid bingo combinations intact in the bag preserves win probability rather than throwing zero points.
 #note
-#note Takeaway 3: Manage rack balance effectively when holding power tiles and duplicate vowels, ensuring plays preserve defensive structure without sacrificing scoring potential.
+#note Takeaway 3: Manage pre-endgame tile tracking and outplay counts closely to avoid sub-optimal dumps and low-scoring consonant/vowel placements.
 #note
-#note Clock: Clock readings were recorded for several early and middle turns, showing moderate time expenditure without immediate time-pressure violations on those specific intervals. However, overall pace management degraded as complex mid-game board states unfolded.
+#note Clock: Clock usage was generally steady throughout the early and middle phases, with the player burning up significant time on complex middle-game spots (such as 270 seconds on turn 9). No explicit time-trouble thresholds (<= 3:00) were breached during recorded turns, indicating that errors stemmed from evaluation depth rather than severe time pressure.

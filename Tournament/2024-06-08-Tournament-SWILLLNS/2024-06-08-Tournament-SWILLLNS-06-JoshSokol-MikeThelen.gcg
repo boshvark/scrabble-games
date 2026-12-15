@@ -12,10 +12,10 @@
 #note Played 7H JOW for 14 points, missing the engine preference 6F WUD for 27 points which secures a much superior AEOT leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.3% win%).
-#note Best: 6F WUD (27, lv AEOT).
-#note Alt: 6H DOW (27, lv AETU), 6F WADE (28, lv OTU).
-#note Played 7H JOW for 14 points, missing the stronger 6F WUD which balances the leave much better.
+#note Medium mistake (-3.6% win%).
+#note Best: 7H (J)AW (14, lv DEOTU).
+#note Alt: 6H DOW (27, lv AETU), 6D TOWED (29, lv AU).
+#note Played 7H (J)OW for 14 points leaving DEOTU, missing the top-scoring line 6H DOW that preserved a superior AETU balance.
 >JoshSokol: ACENOST K1 OCTANES +82 102
 >MikeThelen: AEEIITU 1K .UTIE +18 32
 #note [Clock: 23:12]
@@ -26,7 +26,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 1K (O)UTIE (18, 0.0% win% loss).
-#note Played 1K OUTIE for 18 points, accepting an optimal score while retaining an acceptable AEI leave.
+#note Played 1K (O)UTIE for 18 points, an optimal continuation given the forced board constraints and weak exchange options.
 >JoshSokol: DEMOV 6D MOVED +31 133
 >MikeThelen: ADEEITY L3 AYE +26 58
 #note [Macondo + Gemini]
@@ -34,8 +34,10 @@
 #note Played L3 AYE for 26 points, matching the optimal line and holding DEIT.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played L3 AYE (26, 0.0% win% loss).
-#note Played L3 AYE for 26 points, matching the engine top line to maintain adequate tile flow.
+#note Small mistake (-2.9% win%).
+#note Best: 5C DEY (28, lv AEIT).
+#note Alt: L3 EYED (33, lv AIT), L4 YE (22, lv ADEIT).
+#note Played L3 AYE for 26 points, a small inaccuracy compared to 5C DEY which maintained a cleaner AEIT leave.
 >JoshSokol: IX M1 .IX +40 173
 >MikeThelen: BDEEIMT M5 BEDTIME +70 128
 #note [Macondo + Gemini]
@@ -44,7 +46,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played M5 BEDTIME (70, 0.0% win% loss).
-#note Played M5 BEDTIME for 70 points, securing the bingo cleanly with zero equity loss.
+#note Played M5 BEDTIME for 70 points, correctly cashing in the bingo to empty the rack.
 >JoshSokol: ?GIOSTU E5 G.ITrOUS +82 255
 >MikeThelen: EGLNORR 8M .OR +9 137
 #note [Clock: 16:39]
@@ -56,10 +58,10 @@
 #note Played 8M TOR for 9 points, a small mistake that sacrificed strong positional alternatives like 10D LOGON.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.1% win%).
-#note Best: L9 LONGER (22, lv R).
-#note Alt: 10C OR(O)GEN (24, lv LR), 10H NOR (18, lv EGLR).
-#note Played 8M TOR for 9 points after burning 393 seconds, committing a medium mistake by missing the development line L9 LONGER.
+#note Small mistake (-1.9% win%).
+#note Best: 11J ORL(E) (8, lv EGNR).
+#note Alt: N11 LORN (10, lv EGR), L9 LOR (11, lv EGNR).
+#note Played 8M (T)OR for 9 points after spending 393 seconds on the clock, yielding a small equity loss relative to 11J ORL(E).
 >JoshSokol: ?ACDLNO O4 CALD.ONs +63 318
 >MikeThelen: EGLNRRS 4I GR.. +8 145
 #note [Clock: 15:06]
@@ -69,10 +71,10 @@
 #note Played 4I GRAY for 8 points, an acceptable defensive placement keeping the board closed.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.1% win%, -1.2 eq).
-#note Best: 9L G(I)R(O) (7, lv ELNRS).
-#note Alt: 10D L(O)R (5, lv EGNRS), (exch LR) (0, lv EGNRS).
-#note Played 4I GRAY for 8 points, a standard defensive continuation keeping a workable ELNRS leave.
+#note Suboptimal (-0.2% win%).
+#note Best: 4J R(AY) (6, lv EGLNRS).
+#note Alt: (exch RR) (0, lv EGLNS), N10 ERR (14, lv GLNS).
+#note Played 4I GR(AY) for 8 points, maintaining reasonable board control while retaining four consonants.
 >JoshSokol: AAEIRT 12D A.TERIA +16 334
 >MikeThelen: EIKLNRS 13I SLINKER +79 224
 #note [Clock: 14:00]
@@ -82,8 +84,10 @@
 #note Found the optimal bingo 13I SLINKER for 79 points, emptying the rack cleanly.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 13I SLINKER* (0, 0.0% win% loss).
-#note Played 13I SLINKER for 0 points, navigating a phonological or validation issue while preserving overall equity parity.
+#note Small mistake (-1.2% win%).
+#note Best: G8 KERN(E) (19, lv ILS).
+#note Alt: J12 (A)RK (17, lv EILNS), 13I SINKER (27, lv L).
+#note Played 13I SLINKER* for 0 points, a risky unchallenged phony that stayed on the board and cost significant win equity compared to G8 KERN(E).
 >JoshSokol: AHN J6 H.AN +31 365
 >MikeThelen: EOOPRWY 13B YOW +23 247
 #note [Clock: 11:38]
@@ -95,23 +99,21 @@
 #note Played 13B YOW for 23 points, a small equity loss compared to 13F OW.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.1% win%).
-#note Best: 11G YEW (22, lv OOPR).
-#note Alt: 13F OW (20, lv EOPRY), 8A REPO(T) (24, lv OWY).
-#note Played 13B YOW for 23 points, registering a small mistake when 11G YEW offered superior board structure.
+#note Optimal. Played 13B YOW (23, 0.0% win% loss).
+#note Played 13B YOW for 23 points, securing an optimal scoring fit while holding EOPR.
 >JoshSokol: P J12 ..P +11 376
 >MikeThelen: DEFNOPR 14A ROPED +36 283
 #note [Clock: 5:49]
 #note
 #note [Macondo + Gemini]
-#note Small mistake (-0.6% win%, --1.6 eq).
+#note Small mistake (-0.6% win%, +1.6 eq).
 #note Best: 14A FOP (30, lv DENR).
 #note Alt: 8A DROP(T) (33, lv EFN), 14A NOPE (32, lv DFR).
 #note Played 14A ROPED for 36 points after heavy clock consumption, conceding slight equity to 14A FOP.
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 14A ROPED (36, 0.0% win% loss).
-#note Played 14A ROPED for 36 points after consuming 349 seconds, forgoing the optimal PERNOD for 44.
+#note Played 14A ROPED for 36 points after spending 349 seconds, passing up the higher-scoring 14A PERNOD.
 >JoshSokol: ABELS 15D SABLE +35 411
 >MikeThelen: EFGNUUV F9 EF +27 310
 #note [Clock: 4:03]
@@ -124,7 +126,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played F9 EF (27, 0.0% win% loss).
-#note Played F9 EF for 27 points in the early pre-endgame, keeping the board closed and managing the awkward EFGNUUV rack.
+#note Played F9 EF for 27 points in the pre-endgame phase, an optimal placement for shedding awkward letter combinations.
 >JoshSokol: FZ N12 F.Z +30 441
 >MikeThelen: AGNTUUV 8A VAUN. +27 337
 #note [Macondo + Gemini]
@@ -133,7 +135,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 8A VAUN(T) (27, 0.0% win% loss).
-#note Played 8A VAUNT for 27 points, executing the optimal pre-endgame transition line.
+#note Played 8A VAUN(T) for 27 points, keeping GTU into the final bag state.
 >JoshSokol: AEHILQR C7 Q.IRE +25 466
 >MikeThelen: GITU L11 TU.G +12 349
 #note [Clock: 0:48, TIME TROUBLE]
@@ -144,8 +146,9 @@
 #note Played L11 TUNG for 12 points under time trouble, missing the optimal G8 execution by 6 points.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played L11 TU(N)G (12, 0.0% win% loss).
-#note Played L11 TUNG for 12 points under 48 seconds of time trouble, missing the optimal G8 GIT out-play for 18.
+#note Suboptimal (-2 spread).
+#note Best: G8 GIT (18, lv U).
+#note Played L11 TU(N)G for 12 points under time trouble (48 seconds remaining), missing the tighter G8 GIT endgame conversion.
 >JoshSokol: AHL 11G LAH +16 482
 >JoshSokol: (I) +2 484
 
@@ -183,30 +186,30 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       12     8     0.5%        2/1/0    0.90     -       0
+#note MikeThelen       12     6     0.8%        3/1/0    1.10     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     ADEOTUW  7H (J)OW         6F WUD           3.3%       Early    Medium   -
+#note 1     MikeThelen     ADEOTUW  7H (J)OW         7H (J)AW         3.6%       Early    Medium   -
 #note 2     MikeThelen     AEEIITU  1K (O)UTIE       1K (O)UTIE       0.0%       Early    -        23:12
-#note 3     MikeThelen     ADEEITY  L3 AYE           L3 AYE           0.0%       Early    -        -
+#note 3     MikeThelen     ADEEITY  L3 AYE           5C DEY           2.9%       Early    Small    -
 #note 4     MikeThelen     BDEEIMT  M5 BEDTIME       M5 BEDTIME       0.0%       Early    -        -
-#note 5     MikeThelen     EGLNORR  8M (T)OR         L9 LONGER        1.1%       Middle   Small    16:39
-#note 6     MikeThelen     EGLNRRS  4I GR(AY)        9L G(I)R(O)      0.1%       Middle   None     15:06
-#note 7     MikeThelen     EIKLNRS  13I SLINKER*     8A KNEL(T)       0.0%       Middle   -        14:00
-#note 8     MikeThelen     EOOPRWY  13B YOW          11G YEW          1.1%       Middle   Small    11:38
+#note 5     MikeThelen     EGLNORR  8M (T)OR         11J ORL(E)       1.9%       Middle   Small    16:39
+#note 6     MikeThelen     EGLNRRS  4I GR(AY)        4J R(AY)         0.2%       Middle   None     15:06
+#note 7     MikeThelen     EIKLNRS  13I SLINKER*     G8 KERN(E)       1.2%       Middle   Small    14:00
+#note 8     MikeThelen     EOOPRWY  13B YOW          13B YOW          0.0%       Middle   -        11:38
 #note 9     MikeThelen     DEFNOPR  14A ROPED        14A PERNOD       0.0%       Middle   -        5:49
 #note 10    MikeThelen     EFGNUUV  F9 EF            10E (O)VEN       0.0%       EarlyPE  -        4:03
-#note 11    MikeThelen     AGNTUUV  8A VAUN(T)       8A VAUN(T)       0.0%       PEG      -        -
-#note 12    MikeThelen     GITU     L11 TU(N)G       G8 GIT           0.0%       Endgame  -        0:48
+#note 11    MikeThelen     AGNTUUV  8A VAUN(T)       I9 UT            0.0%       PEG      -        -
+#note 12    MikeThelen     GITU     L11 TU(N)G       G8 GIT           +2 pts     Endgame  None     0:48
 #note
-#note Summary: MikeThelen lost to Josh Sokol 349-484 with an engine-estimated mistake index of 0.9 across 12 turns, featuring 2 small mistakes and 1 medium mistake. Play was largely sound in the middle and pre-endgame phases, but an early inaccurate rack-dump and severe clock depletion affected execution. Time trouble on the final turn compounded minor conversion losses.
+#note Summary: MikeThelen lost to Josh Sokol 484-349 with an average win probability loss of 0.82% per turn and a mistake index of 1.1 across 12 turns. The performance included three small mistakes and one medium mistake, alongside a costly unchallenged phony on turn 7. Clock management deteriorated late, leading to time trouble and endgame valuation inaccuracies.
 #note
-#note Takeaway 1: Avoid dumping tiles prematurely for low scores; turn 1's low-scoring play sacrificed crucial board tempo and equity compared to available development lines like WUD.
+#note Takeaway 1: Avoid running excessive time on routine middle-game candidate searches, which triggered severe time trouble and endgame miscounts by turn 12.
 #note
-#note Takeaway 2: Monitor clock allocation closely in the mid-game, as spending heavy time on routine tracking or complex candidate evaluation led to critical time pressure down the stretch.
+#note Takeaway 2: Eliminate speculative low-probability anagrams like SLINKER* on turn 7; playing high-risk words into tight boards without solid validation destroys equity.
 #note
-#note Takeaway 3: Pay strict attention to endgame leave retention, as failing to optimize the final turn's out-play cost valuable spread in a lost board state.
+#note Takeaway 3: Prioritize optimal leaves and board control over defensive scoring scraps, as seen on turn 1 where alternative leaves like DEOTU offered better win probabilities.
 #note
-#note Clock: Clock management deteriorated significantly in the second half of the game, culminating in entering time trouble by turn 12 with only 48 seconds remaining. Heavy time expenditures on turns 5 and 9 left insufficient reserves for the pre-endgame and endgame phases.
+#note Clock: Clock usage was inefficient through the middle phase, notably burning 393 seconds on turn 5 and 349 seconds on turn 9. This heavy time expenditure resulted in legitimate time trouble by turn 12 (48 seconds remaining), contributing to suboptimal tile sequencing in the final phase.

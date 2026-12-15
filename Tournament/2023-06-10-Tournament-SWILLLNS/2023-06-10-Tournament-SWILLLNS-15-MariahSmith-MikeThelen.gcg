@@ -14,10 +14,9 @@
 #note Playing UK for 20 points discarded the chance to play TURKOIS for 70, resulting in a large equity loss and a 19.16% drop in win probability.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-16.6% win%, -40.8 eq).
+#note Large mistake (-13.1% win%, -32.2 eq).
 #note Best: I2 TURKOIS (70).
-#note Alt: 8G K(O)I (7, lv ORSTU), 8H (O)IK (7, lv ORSTU).
-#note Played 10H (Y)UK for 20 points, missing the optimal I2 TURKOIS for 70 points and forfeiting major win equity.
+#note Playing 10H (Y)UK for 20 points misses the far superior I2 TURKOIS for 70 points, sacrificing massive early equity.
 >MariahSmith: GIILNO 7H .OILING +12 32
 >MikeThelen: AIIORST 8M AIR +14 34
 #note [Macondo + Gemini]
@@ -27,10 +26,10 @@
 #note The play AIR for 14 was a medium mistake, missing better board positioning with the available vowels.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.2% win%).
-#note Best: 9J OI (8, lv AIRST).
-#note Alt: 11J IOTA (14, lv IRS), 11J AI (10, lv IORST).
-#note Played 8M AIR for 14 points, failing to maximize rack balance and scoring efficiency compared to cleaner alternatives like 9J OI.
+#note Medium mistake (-3.1% win%).
+#note Best: 11J AI (10, lv IORST).
+#note Alt: 11J IOTA (14, lv IRS), K4 RIA(L)TOS (25, lv I).
+#note 8M AIR scores 14 and retains IORST, which is a subpar continuation compared to more flexible board developments.
 >MariahSmith: EUY K5 YU.E +14 46
 >MikeThelen: EILOSTU I10 .LU +3 37
 #note [Macondo + Gemini]
@@ -40,10 +39,10 @@
 #note Dumping ULU for 3 points missed the optimal line (Y)OU, dropping win probability by 7.84%.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-7.9% win%).
+#note Large mistake (-8.7% win%).
 #note Best: 5K (Y)OU (6, lv EILST).
-#note Alt: 9G I(D) (4, lv ELOSTU), K10 SOUL (19, lv EIT).
-#note Played I10 (U)LU for 3 points, severely underperforming the optimal 5K (Y)OU and damaging scoring potential.
+#note Alt: 9F OU(D) (5, lv EILST), 6J O(U)T (11, lv EILSU).
+#note I10 (U)LU scores just 3 points, severely lagging behind optimal development options like 5K (Y)OU.
 >MariahSmith: EINOP L1 OPINE +21 67
 >MikeThelen: EEIORST 13D EROTISE +64 101
 #note [Macondo + Gemini]
@@ -51,10 +50,10 @@
 #note EROTISE for 64 points correctly capitalized on the available rack to execute a clean bingo with no equity loss.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-23.4% win%).
+#note Large mistake (-19.2% win%).
 #note Best: 11I (L)IE (12, lv EORST).
-#note Alt: 9L OE (7, lv EIRST), 2L (P)OI (10, lv EERST).
-#note Played 13D EROTISE* for 0 points, committing a large unverified-phony error that heavily damaged win probability.
+#note Alt: M1 ROTE (20, lv EIS), M1 ROSET (28, lv EI).
+#note Playing EROTISE* results in a risky unchallenged phony that loses the turn entirely, costing 19.23% in win probability.
 >MariahSmith: DOQS 12H Q.ODS +73 140
 >MikeThelen: AAAEEOR 12A AREAE +18 119
 #note [Macondo + Gemini]
@@ -62,10 +61,8 @@
 #note AREAE for 18 points was an optimal dump of a cumbersome AAAEEOR rack given the restricted board state.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.1% win%).
-#note Best: 11K AERO (16, lv AAE).
-#note Alt: 2L (P)RAO (12, lv AAEE), (exch AAAOR) (0, lv EE).
-#note Played 12A AREAE for 18 points, retaining an awkward triple-A leave in a declining bag phase.
+#note Optimal. Played 12A AREAE (18, 0.0% win% loss).
+#note 12A AREAE is played accurately for 18 points, maintaining the best available line with an AO leave.
 >MariahSmith: GIJLN A8 JING.L +42 182
 >MikeThelen: AAEENOT B6 AEON +17 136
 #note [Macondo + Gemini]
@@ -75,22 +72,22 @@
 #note AEON for 17 points was a medium inaccuracy, missing EATEN for 28 which maintained a superior leave.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.7% win%).
-#note Best: B6 ATONE (24, lv AE).
-#note Alt: 2I TEO(P)AN (20, lv AE), J3 TAEN(I)A (20, lv EO).
-#note Played B6 AEON for 17 points, missing the higher-scoring and structurally superior ATONE.
+#note Medium mistake (-3.6% win%, -11.8 eq).
+#note Best: M1 EATEN (28, lv AO).
+#note Alt: J3 TAEN(I)A (20, lv EO), M2 ANOA (24, lv EET).
+#note B6 AEON scores 17 points, missing the stronger M1 EATEN for 28 points and better board positioning.
 >MariahSmith: AVV 3K V.VA +20 202
 >MikeThelen: AAEEIST 11K AE +12 148
 #note [Macondo + Gemini]
-#note Small mistake (-1.7% win%, --4.4 eq).
+#note Small mistake (-1.7% win%, +4.4 eq).
 #note Best: B11 I(R)ATE (15, lv AES).
 #note AE for 12 points was a minor sub-optimal placement compared to I(R)ATE.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.1% win%).
-#note Best: O1 AITS (26, lv AEE).
-#note Alt: O1 AIT (20, lv AEES), 1K I(O)TAS (15, lv AEE).
-#note Played 11K AE for 12 points, failing to find O1 AITS for 26 points and better board positioning.
+#note Small mistake (-0.7% win%, -4.3 eq).
+#note Best: O1 EAT (20, lv AEIS).
+#note Alt: 14E AE (11, lv AEIST), L12 (S)EAT (5, lv AEIS).
+#note 11K AE scores 12 points as a minor inaccuracy compared to O1 EAT.
 >MariahSmith: AZ 2N ZA +44 246
 >MikeThelen: AEISTTW 14E AW +29 177
 #note [Clock: 9:24]
@@ -102,10 +99,10 @@
 #note AW for 29 points closely mirrored the top engine candidates, incurring only a slight equity penalty.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-4.8% win%).
-#note Best: O1 W(A)TT (35, lv AEIS).
-#note Alt: C5 WATT (23, lv EIS), O1 W(A)TTS (38, lv AEI).
-#note Played 14E AW for 29 points, burning significant clock time before settling for a sub-optimal score over O1 W(A)TT.
+#note Small mistake (-2.6% win%, -4.7 eq).
+#note Best: O1 W(A)T (29, lv AEIST).
+#note Alt: O1 W(A)TT (35, lv AEIS), O1 W(A)TTS (38, lv AEI).
+#note 14E AW scores 29 points after heavy clock consumption, though O1 W(A)T was slightly preferred.
 >MariahSmith: ?DEORTU C2 OUTRiDE +84 330
 >MikeThelen: BEILSTT A8 ......LS +48 225
 #note [Clock: 8:09]
@@ -117,10 +114,10 @@
 #note (JINGAL)LS for 48 points scored well, though S(U)BTITLE was the cleaner engine preference.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.3% win%).
-#note Best: O1 B(A)T (26, lv EILST).
-#note Alt: 3B S(U)BTITLE (62), O1 B(A)TT (32, lv EILS).
-#note Played A8 (JINGAL)LS for 48 points, a functional placement that kept competitive footing despite missing deeper tactical lines.
+#note Small mistake (-2.4% win%).
+#note Best: 3B S(U)BTITLE (62).
+#note Alt: O1 B(A)TT (32, lv EILS), O1 B(A)TTLE (38, lv IS).
+#note A8 (JINGAL)LS scores 48 points, trailing the optimal 3B S(U)BTITLE for 62 points in a crucial middle-game scoring opportunity.
 >MariahSmith: DEFT O1 F.TED +41 371
 >MikeThelen: BEGIRTT - +0 225
 #note [Macondo + Gemini]
@@ -130,10 +127,10 @@
 #note Passing with BEGIRTT was a large error costing 57 equity points when A1 BITTER was available for 29.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.1% win%).
-#note Best: A1 BITTER (29, lv G).
-#note Alt: 2B G(O)B (12, lv EIRTT), 2B B(O)G (12, lv EIRTT).
-#note Passed on turn 10 to manage rack distribution, though immediate scoring via A1 BITTER was available.
+#note Small mistake (-2.2% win%).
+#note Best: L10 B(ES)TIR (9, lv EGT).
+#note Alt: 3A BR(U)T (6, lv EGIT), 1H BETT(O)R (24, lv GI).
+#note Passing on turn 10 surrenders the turn entirely when L10 B(ES)TIR was available to score 9 points.
 >MariahSmith: IMPR 1H PRIM. +27 398
 >MikeThelen: BEGIRTT A1 BITTER +29 254
 #note [Clock: 7:16]
@@ -146,7 +143,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played A1 BITTER (29, 0.0% win% loss).
-#note Played A1 BITTER for 29 points, securing an optimal and accurate conversion of the BEGIRTT rack.
+#note A1 BITTER is played accurately for 29 points, capturing the optimal line and leaving a single G tile.
 >MariahSmith: NOW 9L OWN +24 422
 >MikeThelen: CEGMNTX 6J X. +50 304
 #note [Clock: 5:34]
@@ -158,7 +155,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 6J X(U) (50, 0.0% win% loss).
-#note Executed the optimal pre-endgame 6J X(U) play for 50 points, correctly maximizing power-tile utility.
+#note 6J X(U) is played optimally for 50 points, utilizing the X effectively in the pre-endgame phase.
 >MariahSmith: ?AFHHIS 14J SHAFt +29 451
 >MikeThelen: CCEGMNT 2A .C.NE +14 318
 #note [Clock: 3:01]
@@ -169,8 +166,9 @@
 #note (I)C(O)NE for 14 points closed out the game sub-optimally compared to 15F TEC for 21.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 2A (I)C(O)NE* (0, 0.0% win% loss).
-#note Played 2A (I)C(O)NE* for 0 points in the endgame, throwing a zero-score phony while holding a losing spread.
+#note Suboptimal (-31 spread).
+#note Best: 15F TEC (21, lv CGMN).
+#note Playing the risky ICONE* phony in the endgame leaves it unchallenged on the board for zero points, finalizing the loss.
 >MariahSmith: HI 1E HI +10 461
 #note Over-the-board scoring error: recorded as 11 on the scoresheet, actual score is 10.
 >MariahSmith:  (challenge) +1 462
@@ -213,31 +211,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     3     5.6%        2/5/3    5.90     -       0
+#note MikeThelen       13     3     4.3%        4/2/3    4.80     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     IKORSTU  10H (Y)UK        I2 TURKOIS       16.6%      Early    Large    23:26
-#note 2     MikeThelen     AIIORST  8M AIR           9J OI            5.2%       Early    Medium   -
-#note 3     MikeThelen     EILOSTU  I10 (U)LU        5K (Y)OU         7.9%       Early    Large    -
-#note 4     MikeThelen     EEIORST  13D EROTISE*     11I (L)IE        23.4%      Early    Large    -
-#note 5     MikeThelen     AAAEEOR  12A AREAE        11K AERO         3.1%       Early    Medium   -
-#note 6     MikeThelen     AAEENOT  B6 AEON          B6 ATONE         4.7%       Middle   Medium   -
-#note 7     MikeThelen     AAEEIST  11K AE           O1 AITS          5.1%       Middle   Medium   -
-#note 8     MikeThelen     AEISTTW  14E AW           O1 W(A)TT        4.8%       Middle   Medium   9:24
-#note 9     MikeThelen     BEILSTT  A8 (JINGAL)LS    O1 B(A)T         1.3%       Middle   Small    8:09
-#note 10    MikeThelen     BEGIRTT  pass             A1 BITTER        1.1%       Middle   Small    -
-#note 11    MikeThelen     BEGIRTT  A1 BITTER        2B B(O)G         0.0%       Middle   -        7:16
+#note 1     MikeThelen     IKORSTU  10H (Y)UK        I2 TURKOIS       13.1%      Early    Large    23:26
+#note 2     MikeThelen     AIIORST  8M AIR           11J AI           3.1%       Early    Medium   -
+#note 3     MikeThelen     EILOSTU  I10 (U)LU        5K (Y)OU         8.7%       Early    Large    -
+#note 4     MikeThelen     EEIORST  13D EROTISE*     11I (L)IE        19.2%      Early    Large    -
+#note 5     MikeThelen     AAAEEOR  12A AREAE        12A AREAE        0.0%       Early    -        -
+#note 6     MikeThelen     AAEENOT  B6 AEON          M1 EATEN         3.6%       Middle   Medium   -
+#note 7     MikeThelen     AAEEIST  11K AE           O1 EAT           0.7%       Middle   Small    -
+#note 8     MikeThelen     AEISTTW  14E AW           O1 W(A)T         2.6%       Middle   Small    9:24
+#note 9     MikeThelen     BEILSTT  A8 (JINGAL)LS    3B S(U)BTITLE    2.4%       Middle   Small    8:09
+#note 10    MikeThelen     BEGIRTT  pass             L10 B(ES)TIR     2.2%       Middle   Small    -
+#note 11    MikeThelen     BEGIRTT  A1 BITTER        2B G(O)B         0.0%       Middle   -        7:16
 #note 12    MikeThelen     CEGMNTX  6J X(U)          6J X(U)          0.0%       PEG      -        5:34
-#note 13    MikeThelen     CCEGMNT  2A (I)C(O)NE*    15F TEC          0.0%       Endgame  -        3:01
+#note 13    MikeThelen     CCEGMNT  2A (I)C(O)NE*    15F TEC          +31 pts    Endgame  None     3:01
 #note
-#note Summary: MikeThelen lost to Mariah Smith 480-318 in a game characterized by severe technical inaccuracies. The engine notes a high mistake index of 5.9 with three large mistakes and five medium mistakes, indicating pervasive sub-optimal rack management and board vision. Costly early errors and a zero-scoring phony late in the game severely compromised win equity.
+#note Summary: MikeThelen lost to Mariah Smith with a final score of 318 to 480. The game featured multiple costly inaccuracies, including three large mistakes and a mistake index of 4.8. Key turning points included failing to capitalize on early bingo opportunities and playing an unchallenged phony EROTISE* on turn 4.
 #note
-#note Takeaway 1: Prioritize high-equity openings like TURKOIS on turn 1 rather than dumping power tiles for low scores.
+#note Takeaway 1: Prioritize high-scoring board openings like TURKOIS on turn 1 over defensive low-scoring plays to maintain win equity.
 #note
-#note Takeaway 2: Rigorously verify hook viability before playing high-risk words to avoid devastating zero-scoring phonies.
+#note Takeaway 2: Eliminate high-risk, unverified spelling attempts in the early and middle game, as playing EROTISE* resulted in a severe 19.23% win probability loss.
 #note
-#note Takeaway 3: Maintain strict control over vowel-consonant balance and duplicate management during the midgame phase.
+#note Takeaway 3: Manage pre-endgame tracking and tile retention carefully to avoid dead-end racks and forced passes.
 #note
-#note Clock: Clock management was generally steady, with ample time preserved throughout the middle and pre-endgame phases. No critical errors occurred inside explicit time trouble, though heavy clock investment preceded turn 8 without translating into optimal board finds.
+#note Clock: Clock times were recorded throughout the match, showing steady clock usage without falling into critical time trouble (under 3:00 remaining). The player spent a heavy 842 seconds on turn 8, but mistakes were driven by positional evaluation rather than time pressure.

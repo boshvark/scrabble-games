@@ -8,58 +8,58 @@
 
 | Player | Turns | Optimal | Avg Win% Loss | Mistakes (S/M/L) | Mistake Index | Est. ELO | Available Bingos |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| MikeThelen | 15 | 6 | 5.9% | 3/2/4 | 5.60 | - | 0 |
+| MikeThelen | 15 | 4 | 6.1% | 2/2/4 | 5.40 | - | - |
 
 ## Turn-by-Turn Engine Breakdown
 
 | Turn | Player | Phase (Bag) | Rack | Played | Optimal | Loss | Mistake | Clock |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
 | 1 | MikeThelen | Early (86) | `EINNNOU` | `8H UNION` (12, lv `EN`) | `8H UNION` (12, lv `EN`) | 0.0% | - | 24:30 |
-| 2 | MikeThelen | Early (76) | `AEEEENX` | `4J (D)EX` (22) | `L7 A(N)NEXE` (26, lv `EE`) | 3.7% | Medium | 21:56 |
-| 3 | MikeThelen | Early (72) | `AEEEEGN` | `7F GANE(V)` (25, lv `EEE`) | `7F GANE(V)` (25, lv `EEE`) | 0.0% | - | 21:21 |
-| 4 | MikeThelen | Early (65) | `AAEEEIL` | `(exch EEAAI)` (0) | `10E ALEE` (15, lv `AEI`) | 1.2% | Small | - |
-| 5 | MikeThelen | Early (63) | `AAEELRS` | `9J (R)EAL` (9, lv `AERS`) | `10F AE` (13, lv `AELRS`) | 3.1% | Medium | - |
+| 2 | MikeThelen | Early (76) | `AEEEENX` | `4J (D)EX` (22) | `L7 A(N)NEXE` (26, lv `EE`) | 4.1% | Medium | 21:56 |
+| 3 | MikeThelen | Early (72) | `AEEEEGN` | `7F GANE(V)` (25, lv `EEE`) | `10D AGEE` (15, lv `EEN`) | 0.2% | None | 21:21 |
+| 4 | MikeThelen | Early (65) | `AAEEEIL` | `(exch EEAAI)` (0) | `10E ALEE` (15, lv `AEI`) | 2.2% | Small | - |
+| 5 | MikeThelen | Early (63) | `AAEELRS` | `9J (R)EAL` (9, lv `AERS`) | `10F AE` (13, lv `AELRS`) | 2.1% | Small | - |
 | 6 | MikeThelen | Early (53) | `AEGHRST` | `10C GATHERS` (78) | `10C GATHERS` (78) | 0.0% | - | 14:48 |
-| 7 | MikeThelen | Middle (42) | `EMNOOSV` | `1L MO(P)E` (33, lv `NOSV`) | `12D V(R)OOM` (26, lv `ENS`) | 1.8% | Small | 12:19 |
-| 8 | MikeThelen | Middle (35) | `KLNOOSV` | `O5 NOOK` (30) | `H1 VOLKS` (58, lv `NO`) | 12.6% | Large | - |
-| 9 | MikeThelen | Middle (26) | `DLNOSUV` | `C12 (W)UD` (14) | `C3 VOD(O)UN` (22, lv `LS`) | 13.1% | Large | 7:48 |
-| 10 | MikeThelen | Middle (20) | `ELNOSTV` | `E4 V(ET)` (6) | `N9 SOLVENT` (79) | 39.6% | Large | - |
-| 11 | MikeThelen | Middle (14) | `AEILNOS` | `M9 (L)O(Y)AL` (16, lv `EINS`) | `L11 (T)AIL` (8, lv `ENOS`) | 1.1% | Small | - |
+| 7 | MikeThelen | Middle (42) | `EMNOOSV` | `1L MO(P)E` (33, lv `NOSV`) | `12D V(R)OOM` (26, lv `ENS`) | 0.1% | None | 12:19 |
+| 8 | MikeThelen | Middle (35) | `KLNOOSV` | `O5 NOOK` (30) | `H1 VOLKS` (58, lv `NO`) | 13.8% | Large | - |
+| 9 | MikeThelen | Middle (26) | `DLNOSUV` | `C12 (W)UD` (14) | `C3 VOD(O)UN` (22, lv `LS`) | 16.6% | Large | 7:48 |
+| 10 | MikeThelen | Middle (20) | `ELNOSTV` | `E4 V(ET)` (6) | `N9 SOLVENT` (79) | 33.6% | Large | - |
+| 11 | MikeThelen | Middle (14) | `AEILNOS` | `M9 (L)O(Y)AL` (16) | `M9 (L)A(Y)IN` (16, lv `ELOS`) | 5.9% | Medium | - |
 | 12 | MikeThelen | EarlyPE (7) | `AEEINPS` | `C1 NIP` (29, lv `AEES`) | `C1 NIP` (29, lv `AEES`) | 0.0% | - | 3:02 |
-| 13 | MikeThelen | PEG (1) | `ACEEIRS` | `15G CERISE*` (0, lv `ACEEIRS`) | `H1 CIRES` (31, lv `AE`) | 12.5% | Large | ⏱️ 1:03 |
+| 13 | MikeThelen | PEG (1) | `ACEEIRS` | `15G CERISE*` (0, lv `ACEEIRS`) | `7B SEE` (29, lv `ACIR`) | 12.5% | Large | ⏱️ 1:03 |
 | 13 | MikeThelen | Endgame (0) | `ACEEIRS` | `7B SEA` (29, lv `CEIR`) | `7B SEA` (29, lv `CEIR`) | 0.0% | - | - |
-| 14 | MikeThelen | Endgame (0) | `CEIR` | `14E (I)CIER` (13) | `N12 RICE` (16) | 0.0% | - | - |
+| 14 | MikeThelen | Endgame (0) | `CEIR` | `14E (I)CIER` (13) | `N12 RICE` (16) | +3 pts | None | - |
 
 ---
 
 ## High-Level Summary
 
-MikeThelen lost to Laraine Chapman 318-345 in NWL23 play over 15 turns. The engine evaluation reflects significant inaccuracy, marked by four large mistakes and a mistake index of 5.6. Costly positional errors in the middle and pre-endgame phases undermined win probability despite solid opening development.
+MikeThelen lost to Laraine Chapman 318-345 in a game marked by multiple medium and large tactical errors and a mistake index of 5.4. Accuracy suffered from severe unforced valuation lapses in the middle game and a risky unchallenged phony played under time pressure. The performance reflected several avoidable equity losses despite solid openings and standard endgame technique.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize mobility and board control over low-scoring defensive plays when holding power tiles and flexible leaves, as seen on turns 8 through 10.
-2. Avoid unverified or phonetically forced plays during the pre-endgame phase (turn 13) to protect equity and avoid catastrophic penalty losses.
-3. Manage clock usage more effectively to prevent critical blunders when entering time trouble in the late game.
+1. Avoid hoarding power tiles and low-scoring consonant clusters like KLOSV when high-equity alternatives such as VOLKS are available.
+2. Maintain strict board awareness in the pre-endgame to capitalize on scoring lanes instead of dropping low-value positional filler like V(ET).
+3. Eliminate speculative spelling under time trouble, as attempting risky unchallenged phonies results in immediate loss of turn and equity.
 
 ## Clock & Time-Trouble Review
 
-Clock management deteriorated severely in the late game, leading directly to a time-trouble blunder on turn 13 where 1:03 remained. Heavy time expenditure earlier in the game contributed to these late-stage inaccuracies.
+Clock management deteriorated significantly as the game progressed, culminating in time trouble on turn 13 with 1:03 remaining. The critical error on turn 13 directly coincided with this time pressure, showing that clock depletion induced a high-cost tactical miscalculation.
 
 ## Turn-by-Turn Coaching Notes
 
-- **Turn 1 (`EINNNOU` — Optimal | Clock: 24:30):** Played `8H UNION` (12) vs. Optimal `8H UNION` (12). Played 8H UNION for 12 points, establishing a standard opening leave of EN without penalty.
-- **Turn 2 (`AEEEENX` — Medium (3.7%) | Clock: 21:56):** Played `4J (D)EX` (22) vs. Optimal `L7 A(N)NEXE` (26). Played 4J DEX for 22 points, missing the optimal A(N)NEXE at L7 for 26 points which yielded a medium equity loss.
-- **Turn 3 (`AEEEEGN` — Optimal | Clock: 21:21):** Played `7F GANE(V)` (25) vs. Optimal `7F GANE(V)` (25). Played 7F GANE(V) for 25 points, retaining a heavy triple-E leave in accordance with the top engine line.
-- **Turn 4 (`AAEEEIL` — Small (1.2%)):** Played `(exch EEAAI)` (0) vs. Optimal `10E ALEE` (15). Exchanged EEAAI for 0 points, a small inaccuracy compared to playing 10E ALEE for 15 points.
-- **Turn 5 (`AAEELRS` — Medium (3.1%, -6.9 eq)):** Played `9J (R)EAL` (9) vs. Optimal `10F AE` (13). Played 9J REAL for 9 points, a medium mistake that failed to optimize board position compared to 10F AE.
-- **Turn 6 (`AEGHRST` — Optimal | Clock: 14:48):** Played `10C GATHERS` (78) vs. Optimal `10C GATHERS` (78). Played 10C GATHERS for 78 points, capturing the optimal top-scoring bingo cleanly.
-- **Turn 7 (`EMNOOSV` — Small (1.8%, -3.1 eq) | Clock: 12:19):** Played `1L MO(P)E` (33) vs. Optimal `12D V(R)OOM` (26). Played 1L MOPE for 33 points, a small inaccuracy compared to 12D VROOM which better balanced the rack.
-- **Turn 8 (`KLNOOSV` — Large (12.6%)):** Played `O5 NOOK` (30) vs. Optimal `H1 VOLKS` (58). Played O5 NOOK for 30 points, a large mistake missing H1 VOLKS for 58 points and major win percentage equity.
-- **Turn 9 (`DLNOSUV` — Large (13.1%) | Clock: 7:48):** Played `C12 (W)UD` (14) vs. Optimal `C3 VOD(O)UN` (22). Played C12 WUD for 14 points, a large error dropping win probability significantly compared to C3 VODOUN.
-- **Turn 10 (`ELNOSTV` — Large (39.6%)):** Played `E4 V(ET)` (6) vs. Optimal `N9 SOLVENT` (79). Played E4 VET for 6 points, a severe large mistake dropping win probability by 39.61% instead of playing N9 SOLVENT.
-- **Turn 11 (`AEILNOS` — Small (1.1%, --0.6 eq)):** Played `M9 (L)O(Y)AL` (16) vs. Optimal `L11 (T)AIL` (8). Played M9 LOYAL for 16 points, a minor deviation from the defensive L11 TAIL line.
-- **Turn 12 (`AEEINPS` — Optimal | Clock: 3:02):** Played `C1 NIP` (29) vs. Optimal `C1 NIP` (29). Played C1 NIP for 29 points, executing the optimal pre-endgame rack-management choice.
-- **Turn 13 (`ACEEIRS` — Large (12.5%, -0.0 eq) | Clock: 1:03 (Time Trouble)):** Played `15G CERISE*` (0) vs. Optimal `H1 CIRES` (31). Played 15G CERISE* for 0 points under time trouble, committing a large illegal play error that tanked win equity.
-- **Turn 13 (`ACEEIRS` — Optimal):** Played `7B SEA` (29) vs. Optimal `7B SEA` (29). Played 7B SEA for 29 points in the endgame correction, matching the optimal continuation.
-- **Turn 14 (`CEIR` — Optimal):** Played `14E (I)CIER` (13) vs. Optimal `N12 RICE` (16). Played 14E ICIER for 13 points, slightly trailing the optimal N12 RICE score in the closing moves.
+- **Turn 1 (`EINNNOU` — Optimal | Clock: 24:30):** Played `8H UNION` (12) vs. Optimal `8H UNION` (12). Played UNION for 12 points, establishing standard vowel-consonant balance with an EN leave.
+- **Turn 2 (`AEEEENX` — Medium (4.1%) | Clock: 21:56):** Played `4J (D)EX` (22) vs. Optimal `L7 A(N)NEXE` (26). Played (D)EX for 22 points, missing the cleaner ANNEXE setup which preserved better board control.
+- **Turn 3 (`AEEEEGN` — Suboptimal (0.2%, -0.7 eq) | Clock: 21:21):** Played `7F GANE(V)` (25) vs. Optimal `10D AGEE` (15). Played GANE(V) for 25 points, accepting an awkward EEE leave to capitalize on immediate scoring.
+- **Turn 4 (`AAEEEIL` — Small (2.2%)):** Played `(exch EEAAI)` (0) vs. Optimal `10E ALEE` (15). Exchanged EEAAI to shed excess vowels and correct an unbalanced rack.
+- **Turn 5 (`AAEELRS` — Small (2.1%, -3.5 eq)):** Played `9J (R)EAL` (9) vs. Optimal `10F AE` (13). Played (R)EAL for 9 points, slightly undervaluing board placement compared to optimal AE plays.
+- **Turn 6 (`AEGHRST` — Optimal | Clock: 14:48):** Played `10C GATHERS` (78) vs. Optimal `10C GATHERS` (78). Fired off GATHERS for 78 points, achieving optimal score and emptying the rack.
+- **Turn 7 (`EMNOOSV` — Suboptimal (0.1%, +0.7 eq) | Clock: 12:19):** Played `1L MO(P)E` (33) vs. Optimal `12D V(R)OOM` (26). Played MO(P)E for 33 points, matching the engine top candidate while keeping a flexible NOSV leave.
+- **Turn 8 (`KLNOOSV` — Large (13.8%)):** Played `O5 NOOK` (30) vs. Optimal `H1 VOLKS` (58). Played NOOK for 30 points, missing a large swing with VOLKS that yielded superior equity and score.
+- **Turn 9 (`DLNOSUV` — Large (16.6%) | Clock: 7:48):** Played `C12 (W)UD` (14) vs. Optimal `C3 VOD(O)UN` (22). Played (W)UD for 14 points, failing to leverage the board effectively compared to VOD(O)UN.
+- **Turn 10 (`ELNOSTV` — Large (33.6%)):** Played `E4 V(ET)` (6) vs. Optimal `N9 SOLVENT` (79). Played V(ET) for 6 points, missing a massive conversion with SOLVENT that cost substantial win probability.
+- **Turn 11 (`AEILNOS` — Medium (5.9%)):** Played `M9 (L)O(Y)AL` (16) vs. Optimal `M9 (L)A(Y)IN` (16). Played (L)O(Y)AL for 16 points, failing to secure the optimal (L)A(Y)IN line.
+- **Turn 12 (`AEEINPS` — Optimal | Clock: 3:02):** Played `C1 NIP` (29) vs. Optimal `C1 NIP` (29). Played NIP for 29 points in the early pre-endgame, holding a clean AEES leave.
+- **Turn 13 (`ACEEIRS` — Large (12.5%) | Clock: 1:03 (Time Trouble)):** Played `15G CERISE*` (0) vs. Optimal `7B SEE` (29). Played CERISE* for 0 points under time trouble, a risky unchallenged phony that stayed on the board and cost the entire turn equity.
+- **Turn 13 (`ACEEIRS` — Optimal):** Played `7B SEA` (29) vs. Optimal `7B SEA` (29). Played SEA for 29 points in the endgame correction, securing optimal board position.
+- **Turn 14 (`CEIR` — Suboptimal (+3 pts, -3.0 eq)):** Played `14E (I)CIER` (13) vs. Optimal `N12 RICE` (16). Played (I)CIER for 13 points in the final endgame sequence, narrowly trailing the optimal RICE conversion.

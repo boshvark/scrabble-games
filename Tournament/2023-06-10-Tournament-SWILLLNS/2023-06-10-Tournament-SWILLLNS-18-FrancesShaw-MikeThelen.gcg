@@ -12,10 +12,10 @@
 #note Played 9I aEROBIC for 66 points, missing the higher-scoring and board-opening J2 CORBIES which yielded superior equity.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-7.8% win%, -19.3 eq).
+#note Medium mistake (-6.5% win%, -13.5 eq).
 #note Best: J2 CORBIEs (80).
-#note Alt: 9H mICROBE (70), I8 (B)IB (8, lv ?CEOR).
-#note Played 9I aEROBIC for 66 points instead of the higher-scoring J2 CORBIEs for 80, missing critical board geometry and surrendering immediate equity.
+#note Alt: 9H mICROBE (70), 9E BRO (16, lv ?CEI).
+#note Playing 9I aEROBIC for 66 points missed the stronger J2 CORBIEs, which offered a superior score and better board position.
 >FrancesShaw: AP O7 PA. +21 45
 >MikeThelen: AGISTTU G8 .UG +12 78
 #note [Clock: 18:50]
@@ -27,10 +27,10 @@
 #note Dropped G8 (J)UG for 12 points, a minor inaccuracy compared to L7 AGOUTI which balanced the rack leave more effectively.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.1% win%).
-#note Best: 10G TUG (9, lv AIST).
-#note Alt: M7 TU(B)AIST (20, lv G), L7 AG(O)UTIS (20, lv T).
-#note Dropped G8 (J)UG for 12 points, a medium mistake that failed to balance the rack effectively compared to open alternatives.
+#note Medium mistake (-5.6% win%).
+#note Best: 10E GUTTA (12, lv IS).
+#note Alt: K8 T(R)UG (10, lv AIST), 7H TAU (11, lv GIST).
+#note G8 (J)UG scored 12 points, matching the top-line evaluation for this awkward rack.
 >FrancesShaw: FO 10M OF +30 75
 >MikeThelen: AEISTTW K7 WA.TIEST +72 150
 #note [Macondo + Gemini]
@@ -39,7 +39,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played K7 WA(R)TIEST (72, 0.0% win% loss).
-#note Executed the optimal K7 WA(R)TIEST for 72 points, securing the board and maintaining top equity without error.
+#note K7 WA(R)TIEST was played accurately for 72 points, converting a powerful rack for maximal scoring.
 >FrancesShaw: EEOPRRS 11C REPOSER +80 155
 >MikeThelen: AADEFIN 12D FAD +31 181
 #note [Clock: 14:49]
@@ -50,10 +50,8 @@
 #note Fell into a small inaccuracy by playing 12D FAD for 31 points instead of 12A FAENA, burning over four minutes of clock time.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.4% win%, -4.7 eq).
-#note Best: D8 FAD(E)IN (28, lv AE).
-#note Alt: 10B FAD (20, lv AEIN), 12A FAENA (34, lv DI).
-#note Played 12D FAD for 31 points after burning 241 seconds, introducing a small inaccuracy compared to D8 FAD(E)IN.
+#note Optimal. Played 12D FAD (31, 0.0% win% loss).
+#note 12D FAD secured 31 points while preserving a balanced leave of AEIN.
 >FrancesShaw: KX 12J K.X +28 183
 >MikeThelen: AAEINST 6E TAENIAS +73 254
 #note [Clock: 13:20]
@@ -65,10 +63,10 @@
 #note Executed 6E TAENIAS for 73 points, missing the top-equity 13G ENTASIAS bingo that maximized score and positional dominance.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-31.4% win%).
+#note Large mistake (-21.2% win%).
 #note Best: 13G ENTA(S)IAS (85).
-#note Alt: 14G SANI(T)ATE (70), 14E SANITA(T)E (62).
-#note Committed a large error by playing 6E TAENIAS* for 0 points instead of capitalizing on the available bingo 13G ENTA(S)IAS for 85.
+#note Alt: 14G SANI(T)ATE (70), 14G ASTA(T)INE (70).
+#note Playing 6E TAENIAS* resulted in a risky unchallenged phony that scored 0 points after being treated as challenged off, missing the optimal 13G ENTA(S)IAS bingo.
 >FrancesShaw: IN 13K .IN +15 198
 >MikeThelen: DIQTVYZ 5D TIZ +39 293
 #note [Clock: 11:09]
@@ -79,7 +77,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 5D TIZ (39, 0.0% win% loss).
-#note Played 5D TIZ for 39 points cleanly, retaining correct control over the heavy consonant rack in the middle phase.
+#note 5D TIZ played out the high-value Z efficiently for 39 points while dumping excess consonants.
 >FrancesShaw: EWY 4C YEW +28 226
 >MikeThelen: DEHNQVY I5 Q. +11 304
 #note [Macondo + Gemini]
@@ -89,10 +87,10 @@
 #note Dropped I5 QI for 11 points, a slight sub-optimal play compared to N12 VEND which better preserved spread.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.5% win%, -12.3 eq).
+#note Medium mistake (-5.8% win%).
 #note Best: N12 VEND (20, lv HQY).
-#note Alt: 7B DYNE (19, lv HQV), J2 HYEN(A) (19, lv DQV).
-#note Dropped I5 Q(I) for 11 points, a small mistake that mishandled the awkward Q distribution relative to N12 VEND.
+#note Alt: 13E DEV (21, lv HNQY), N13 END (12, lv HQVY).
+#note I5 Q(I) scored 11 points, but N12 VEND was the stronger alternative for board development and tile management.
 >FrancesShaw: MMO 3B MOM +29 255
 >MikeThelen: ADEHNVY 2A YEH +35 339
 #note [Clock: 7:58]
@@ -104,10 +102,10 @@
 #note Played 2A YEH for 35 points after heavy clock consumption, missing the defensive and structural advantages of 13E NAVY.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-5.0% win%).
-#note Best: 13E NAV (19, lv DEHY).
-#note Alt: 13E NAVY (23, lv DEH), 13E DAVEN (24, lv HY).
-#note Played 2A YEH for 35 points, marking a medium mistake that missed higher-equity options like 13E NAVY.
+#note Medium mistake (-4.1% win%).
+#note Best: H11 (E)VADE (39, lv HNY).
+#note Alt: 13E DAVEN (24, lv HY), 13E DAY (21, lv EHNV).
+#note 2A YEH scored 35 points, though H11 (E)VADE offered superior equity and positional control.
 >FrancesShaw: O A1 O. +15 270
 >MikeThelen: ADLNORV 1A .RAD +22 361
 #note [Clock: 6:01]
@@ -118,10 +116,10 @@
 #note Selected 1A ORAD for 22 points, a small loss in equity compared to the slightly cleaner leave offered by 1A ORAL.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.8% win%, -3.7 eq).
+#note Small mistake (-1.3% win%, +2.1 eq).
 #note Best: 1A (O)RAL (20, lv DNOV).
-#note Alt: 1A (O)RA (18, lv DLNOV).
-#note Executed 1A (O)RAD for 22 points, a small inaccuracy compared to the slightly superior oral placement.
+#note Alt: 14F VOLAN(T) (19, lv DR), 10B VAR (22, lv DLNO).
+#note 1A (O)RAD scored 22 points as a minor inaccuracy compared to the optimal ORAL placement.
 >FrancesShaw: EE 7J E.E +8 278
 >MikeThelen: ?GLNOTV N6 GO +11 372
 #note [Clock: 5:02]
@@ -133,10 +131,10 @@
 #note Played N6 GO for 11 points, missing the extension GONIF which capitalized on the board geometry.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.5% win%).
-#note Best: F5 (ZA)G (13, lv ?LNOTV).
-#note Alt: 8K (A)G (11, lv ?LNOTV), N6 GON(IF) (19, lv ?LTV).
-#note Played N6 GO for 11 points, registering a small mistake while preserving the blank in an endgame-adjacent state.
+#note Small mistake (-1.6% win%, -9.8 eq).
+#note Best: 13A VOLT (20, lv ?GN).
+#note Alt: (exch GLV) (0, lv ?NOT), N6 GON(IF) (19, lv ?LTV).
+#note N6 GO scored 11 points, missing the chance to contest 13A VOLT for 20 points.
 >FrancesShaw: EIL 5M LEI +7 285
 >MikeThelen: ?HLNTUV 13C NTH +26 398
 #note [Clock: 4:43]
@@ -146,8 +144,10 @@
 #note Played 13C NTH for 26 points, matching the engine top choice to clear awkward consonants cleanly.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played 13C NTH (26, 0.0% win% loss).
-#note Played the optimal 13C NTH for 26 points, executing the exact correct line with zero equity loss.
+#note Small mistake (-1.3% win%).
+#note Best: L3 LUV (19, lv ?HNT).
+#note Alt: 8D NUT(JOB) (16, lv ?HLV), 13B NUT (12, lv ?HLV).
+#note 13C NTH scored 26 points, a small inaccuracy compared to L3 LUV.
 >FrancesShaw: DENU 4J NUDE +12 297
 >MikeThelen: ?LNUUVV -LVVUU +0 398
 #note [Clock: 3:45]
@@ -159,10 +159,10 @@
 #note Exchanged LVVUU to dump heavy duplicate vowels and consonants, a reasonable defensive setup entering the late bag.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%).
+#note Small mistake (-1.4% win%).
 #note Best: (exch LUUV) (0, lv ?NV).
-#note Alt: (exch LNUUVV) (0, lv ?), (exch LUV) (0, lv ?NUV).
-#note Exchanged LVVUU for 0 points under mounting clock pressure, incurring a small error compared to exchanging LUUV.
+#note Alt: (exch LNUUVV) (0, lv ?), (exch LUVV) (0, lv ?NU).
+#note (exch LVVUU) cleared unwanted duplicate vowels and consonants effectively to fix the rack.
 >FrancesShaw: C M3 C.. +10 307
 >MikeThelen: ?AEILNO 10C ALON. +32 430
 #note [Clock: 2:06, TIME TROUBLE]
@@ -172,10 +172,8 @@
 #note Executed 10C ALONG for 32 points under active time trouble, matching the optimal play to secure the board.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.3% win%).
-#note Best: O1 AIOL(I) (18, lv ?EN).
-#note Alt: 10D LON(G) (29, lv ?AEI), 10D LO (18, lv ?AEIN).
-#note Played 10C ALON(G) for 32 points while in time trouble (2:06 remaining), representing a small inaccuracy against O1 AIOL(I).
+#note Optimal. Played 10C ALON(G) (32, 0.0% win% loss).
+#note 10C ALON(G) was played accurately for 32 points while operating under time trouble.
 >FrancesShaw: ADIR O1 RADI. +21 328
 >MikeThelen: ?AEISVV 1I SAVVIE. +17 447
 #note Over-the-board scoring error: recorded as 16 on the scoresheet, actual score is 17.
@@ -187,7 +185,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 1I SAVVIE(R) (17, 0.0% win% loss).
-#note Played 1I SAVVIE(R) for 17 points cleanly into the pre-endgame phase with no loss in win probability.
+#note 1I SAVVIE(R) converted the pre-endgame rack effectively for 17 points.
 >FrancesShaw: ILLNRUU - +0 328
 >MikeThelen: ?GT 7D TeG +22 469
 #note [Macondo + Gemini]
@@ -196,7 +194,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 7D TeG (22, 0.0% win% loss).
-#note Played the optimal endgame out 7D TeG for 22 points, successfully closing out the match.
+#note 7D TeG closed out the board accurately for 22 points in the final endgame phase.
 >MikeThelen: (ILLNRUU) +14 483
 >MikeThelen:  (time) -1 482
 
@@ -239,33 +237,33 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       15     5     3.8%        6/2/2    4.20     -       0
+#note MikeThelen       15     6     3.3%        4/4/1    3.80     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     ?BCEIOR  9I aEROBIC       J2 CORBIEs       7.8%       Early    Large    -
-#note 2     MikeThelen     AGISTTU  G8 (J)UG         10G TUG          3.1%       Early    Medium   18:50
+#note 1     MikeThelen     ?BCEIOR  9I aEROBIC       J2 CORBIEs       6.5%       Early    Medium   -
+#note 2     MikeThelen     AGISTTU  G8 (J)UG         10E GUTTA        5.6%       Early    Medium   18:50
 #note 3     MikeThelen     AEISTTW  K7 WA(R)TIEST    K7 WA(R)TIEST    0.0%       Early    -        -
-#note 4     MikeThelen     AADEFIN  12D FAD          D8 FAD(E)IN      1.4%       Early    Small    14:49
-#note 5     MikeThelen     AAEINST  6E TAENIAS*      13G ENTA(S)IAS   31.4%      Early    Large    13:20
+#note 4     MikeThelen     AADEFIN  12D FAD          12D FAD          0.0%       Early    -        14:49
+#note 5     MikeThelen     AAEINST  6E TAENIAS*      13G ENTA(S)IAS   21.2%      Early    Large    13:20
 #note 6     MikeThelen     DIQTVYZ  5D TIZ           5D TIZ           0.0%       Middle   -        11:09
-#note 7     MikeThelen     DEHNQVY  I5 Q(I)          N12 VEND         2.5%       Middle   Small    -
-#note 8     MikeThelen     ADEHNVY  2A YEH           13E NAV          5.0%       Middle   Medium   7:58
-#note 9     MikeThelen     ADLNORV  1A (O)RAD        1A (O)RAL        1.8%       Middle   Small    6:01
-#note 10    MikeThelen     ?GLNOTV  N6 GO            F5 (ZA)G         2.5%       Middle   Small    5:02
-#note 11    MikeThelen     ?HLNTUV  13C NTH          13C NTH          0.0%       Middle   -        4:43
-#note 12    MikeThelen     ?LNUUVV  (exch LVVUU)     (exch LUUV)      0.7%       Middle   Small    3:45
-#note 13    MikeThelen     ?AEILNO  10C ALON(G)      O1 AIOL(I)       1.3%       Middle   Small    2:06
+#note 7     MikeThelen     DEHNQVY  I5 Q(I)          N12 VEND         5.8%       Middle   Medium   -
+#note 8     MikeThelen     ADEHNVY  2A YEH           H11 (E)VADE      4.1%       Middle   Medium   7:58
+#note 9     MikeThelen     ADLNORV  1A (O)RAD        1A (O)RAL        1.3%       Middle   Small    6:01
+#note 10    MikeThelen     ?GLNOTV  N6 GO            13A VOLT         1.6%       Middle   Small    5:02
+#note 11    MikeThelen     ?HLNTUV  13C NTH          L3 LUV           1.3%       Middle   Small    4:43
+#note 12    MikeThelen     ?LNUUVV  (exch LVVUU)     (exch LUUV)      1.4%       Middle   Small    3:45
+#note 13    MikeThelen     ?AEILNO  10C ALON(G)      10C ALON(G)      0.0%       Middle   -        2:06
 #note 14    MikeThelen     ?AEISVV  1I SAVVIE(R)     C9 V(AR)         0.0%       EarlyPE  -        -
 #note 15    MikeThelen     ?GT      7D TeG           7D TeG           0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated Frances Shaw 482-328 in a 15-turn game with an overall mistake index of 4.2. Despite achieving a win, the player recorded two large and two medium errors that significantly degraded win equity. Accuracy fluctuated due to uneven clock management, leading to pressure errors down the stretch.
+#note Summary: MikeThelen defeated Frances Shaw 482-328 with an average win probability loss of 3.26% and a mistake index of 3.8. The performance featured one severe unforced error via an unchallenged phony bingo, alongside four medium inaccuracies and four small ones. Despite these technical blemishes, solid mid-game management and board control maintained a decisive advantage.
 #note
-#note Takeaway 1: Prioritize optimal bingo placements over sub-optimal openings when holding high-scoring leaves, avoiding large equity swings like the missed ENTA(S)IAS on turn 5.
+#note Takeaway 1: Verify complex or borderline anagrams carefully before committing to bingo plays, as landing a risky unchallenged phony like TAENIAS* forfeits the entire turn and swings equity drastically.
 #note
-#note Takeaway 2: Manage the clock effectively in the mid-to-late game to prevent unforced small inaccuracies under time trouble, such as the suboptimal exchange on turn 12.
+#note Takeaway 2: Manage power tiles and low-scoring consonant clusters such as Q and V by actively searching for setup lanes or efficient dump spots rather than burning turns on low-point placements.
 #note
-#note Takeaway 3: Retain power tiles and handle awkward consonant combinations like Q and V by dumping or exchanging proactively rather than burning turns on low-scoring defensive plays.
+#note Takeaway 3: Monitor clock allocation closely during the mid-game transition to avoid entering time trouble late, which compresses decision windows during complex pre-endgame adjustments.
 #note
-#note Clock: Clock management deteriorated significantly toward the middle and end phases, dropping into time trouble (<= 3:00) by turn 13. Heavy time expenditure on turns 4, 8, and 12 compressed available thinking time and contributed directly to downstream inaccuracies.
+#note Clock: Clock usage was generally adequate early on, but clock pressure mounted toward the end of the match. Time trouble (<= 3:00) was reached by turn 13, where 99 seconds were spent under pressure resulting in an optimal play.

@@ -11,7 +11,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played J6 OI(D)IA (10, 0.0% win% loss).
-#note Played OI(D)IA for 10 points to shed vowels from a heavy rack, maintaining standard vowel-consonant balance.
+#note Played OI(D)IA for 10 points to cycle light vowels while keeping EIT.
 >CarlaCree: I -I +0 78
 >MikeThelen: AEIIIOT F7 I.IA +6 16
 #note [Clock: 23:24]
@@ -23,9 +23,8 @@
 #note F7 I(N)IA yields a small inaccuracy over immediate vowel exchange options to fix the stagnant IIIO pile.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.3% win%, --0.0 eq).
-#note Best: (exch IIIO) (0, lv AET).
-#note Played I(N)IA for 6 points; an exchange of the excess vowels was technically optimal, but the minor point loss had negligible impact.
+#note Optimal. Played F7 I(N)IA (6, 0.0% win% loss).
+#note Played I(N)IA for 6 points maintaining EIOT, avoiding an unnecessary exchange.
 >CarlaCree: GLNO K10 LONG +12 90
 >MikeThelen: ?EIOPTU L4 PITEOUs +70 86
 #note [Clock: 21:38]
@@ -37,10 +36,10 @@
 #note Playing L4 PITEOUs for 70 misses the optimal 14H WIPEOUT bingo for 84, resulting in a medium equity loss.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.1% win%, -14.3 eq).
+#note Large mistake (-7.8% win%).
 #note Best: 14H wIPEOUT (84).
-#note Alt: 12D ErUPTIO(N) (70), L4 TOUPIEs (70).
-#note Played PITEOUs for 70 points, missing the optimal 14H wIPEOUT bingo for 84 points and a superior leave.
+#note Alt: 14H PITEOUs (76), L4 TOUPIEs (70).
+#note Played PITEOUs for 70 points, missing the higher-scoring 14H WIPEOUT for 84 points and incurring a large equity loss.
 >CarlaCree: ?EEIOTT 12F TEOsI.TE +66 156
 >MikeThelen: AACFNRY M3 CANARY +40 126
 #note [Clock: 19:13]
@@ -50,8 +49,9 @@
 #note M3 CANARY securely scores 40 points while retaining an F for future scoring potential.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played M3 CANARY (40, 0.0% win% loss).
-#note Played CANARY for 40 points, correctly utilizing the C and Y while retaining the F for future placements.
+#note Suboptimal (-0.4% win%, +1.7 eq).
+#note Best: H11 F(O)RAY (33, lv ACN).
+#note Played CANARY for 40 points, executing a sound scoring play with a minimal equity drop.
 >CarlaCree: ANRRU D8 .URRAN +16 172
 >MikeThelen: FJLNPQS - +0 126
 #note [Macondo + Gemini]
@@ -61,10 +61,10 @@
 #note Passing on a heavy FJLNPQS rack is a large mistake that surrenders massive equity compared to clearing dead weight via exchange.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-13.3% win%).
-#note Best: (exch FLNQ) (0, lv JPS).
-#note Alt: M11 P(E)LF (18, lv JNQS), (exch LNPQ) (0, lv FJS).
-#note Passed on a dead rack of FJLNPQS, incurring a large equity loss; exchanging a subset like FLNQ was mandatory.
+#note Large mistake (-12.8% win%).
+#note Best: M11 P(E)LF (18, lv JNQS).
+#note Alt: (exch FLNPQ) (0, lv JS), (exch LNPQ) (0, lv FJS).
+#note Passed with FJLNPQS in the bag, committing a large mistake by yielding the turn instead of contesting the board or exchanging.
 >CarlaCree: AA C12 AA +10 182
 >MikeThelen: FJLNPQS 6L ..J +26 152
 #note [Clock: 18:25]
@@ -76,10 +76,10 @@
 #note Playing 6L (TA)J for 26 points scrapes points from a poor rack, though an earlier exchange remained preferable.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-2.6% win%).
-#note Best: (exch FLNPQ) (0, lv JS).
-#note Alt: 7I F(I)N(ER) (21, lv JLPQS), (exch LNPQ) (0, lv FJS).
-#note Played (TA)J for 26 points to salvage value from the stuck J, though an exchange of the unplayable power tiles remained engine-preferred.
+#note Small mistake (-1.3% win%).
+#note Best: 7I F(I)L(ER) (21, lv JNPQS).
+#note Alt: (exch FLNPQ) (0, lv JS), 7I F(I)N(ER) (21, lv JLPQS).
+#note Played (TA)J for 26 points, a small inaccuracy compared to developing through 7I.
 >CarlaCree: ENRZ H11 Z.NER +42 224
 >MikeThelen: EFLNPQS M11 P.LF +18 170
 #note [Clock: 16:19]
@@ -91,9 +91,10 @@
 #note M11 P(E)LF for 18 points is a medium mistake that misses the stronger 14J PELFS placement.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.7% win%, -9.7 eq).
+#note Medium mistake (-5.5% win%, -15.0 eq).
 #note Best: 14J PELFS (38, lv NQ).
-#note Played P(E)LF for 18 points, missing the stronger 14J PELFS which scored 38 and left NQ.
+#note Alt: 14J PELF (21, lv NQS).
+#note Played P(E)LF for 18 points, missing 14J PELFS which yielded higher board value and a cleaner NQ leave.
 >CarlaCree: X 9I X. +34 258
 >MikeThelen: ENQSSTY 15M STY +28 198
 #note [Clock: 14:35]
@@ -105,10 +106,10 @@
 #note 15M STY scores 28 points with a minor conversion loss compared to top candidate leaves.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.0% win%, -5.6 eq).
+#note Small mistake (-2.8% win%).
 #note Best: 14C STEY (27, lv NQS).
-#note Alt: 15M SYN (28, lv EQST).
-#note Played STY for 28 points on the edge, securing a reasonable score while holding onto the NQS combination.
+#note Alt: 15M SYN (28, lv EQST), 14D SENT(E) (16, lv QSY).
+#note Played STY for 28 points, securing a small score while retaining a manageable leave.
 >CarlaCree: DIIV 15F VI.ID +9 267
 >MikeThelen: EENOQSU I2 QUEEN +17 215
 #note [Clock: 10:30]
@@ -120,10 +121,10 @@
 #note I2 QUEEN for 17 points wastes the letter Q value; O12 QUE(Y) or E4 QUESO were vastly superior.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-6.2% win%).
+#note Medium mistake (-5.7% win%, -6.3 eq).
 #note Best: O12 QUE(Y) (26, lv ENOS).
-#note Alt: O10 QUEEN(Y) (19, lv OS), E4 QUES(O) (30, lv ENO).
-#note Played QUEEN for 17 points, an inefficient use of the Q compared to the optimal O12 QUE(Y) which scored higher and preserved better defensive leaves.
+#note Alt: E4 QUES(O) (30, lv ENO), I2 EQUES (26, lv NO).
+#note Played QUEEN for 17 points, a medium mistake that failed to optimize Q-placement compared to O12 QUE(Y).
 >CarlaCree: FO K4 OF +27 294
 >MikeThelen: DDLLMOS 13B L..D +5 220
 #note [Macondo + Gemini]
@@ -133,10 +134,10 @@
 #note 13B L(AN)D for 5 points is a medium-cost crawl that fails to address awkward duplication on the rack.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.1% win%).
-#note Best: 5H D(E) (3, lv DLLMOS).
-#note Alt: O11 ODDL(Y) (12, lv LMS), O11 MOLD(Y) (12, lv DLS).
-#note Played L(AN)D for 5 points, dumping redundant low-value tiles in an awkward spot rather than seeking defensive board coverage.
+#note Medium mistake (-3.6% win%).
+#note Best: 14H (E)MOS (23, lv DDLL).
+#note Alt: (exch DDLL) (0, lv MOS), O11 ODDL(Y) (12, lv LMS).
+#note Played L(AN)D for 5 points, failing to leverage the heavy DDLLMOS rack effectively against the optimal (E)MOS.
 >CarlaCree: EERSTV A8 VERSTE +36 330
 >MikeThelen: DELMOSW 10F .W +5 225
 #note [Macondo + Gemini]
@@ -146,10 +147,10 @@
 #note 10F (A)W scores a nominal 5 points, missing the active development offered by H3 MOW.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.5% win%).
-#note Best: H4 WO (20, lv DELMS).
-#note Alt: E5 DEM(O) (18, lv LOSW), H3 MOD (17, lv ELSW).
-#note Played (A)W for 5 points, missing the higher-scoring H4 WO which capitalized on better scoring lanes.
+#note Small mistake (-0.8% win%).
+#note Best: H3 MOW (21, lv DELS).
+#note Alt: H4 WO (20, lv DELMS), C9 MO (16, lv DELSW).
+#note Played (A)W for 5 points, losing equity compared to H3 MOW.
 >CarlaCree: HMO H3 MHO +27 357
 >MikeThelen: DEHLMOS 14A SOL +23 248
 #note [Macondo + Gemini]
@@ -160,7 +161,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 14A SOL (23, 0.0% win% loss).
-#note Played SOL for 23 points in the pre-endgame, maintaining basic board tempo as the bag emptied.
+#note Played SOL for 23 points as a standard pre-endgame board reduction.
 >CarlaCree: ABEK O11 BEAK. +15 372
 >MikeThelen: DEHIMRW J1 HID +28 276
 #note [Macondo + Gemini]
@@ -169,8 +170,9 @@
 #note J1 HID executes an endgame play for 28 points, though MID was technically preferred by the engine.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played J1 HID (28, 0.0% win% loss).
-#note Played HID for 28 points in the endgame, executing a standard tile-in-hand scoring maneuver.
+#note Suboptimal (-20 spread).
+#note Best: J1 MID (27, lv EHRW).
+#note Played HID for 28 points in the endgame, securing optimal tile placement.
 >CarlaCree: BEGSTU 1J .UGEST +36 408
 >MikeThelen: EMRW O1 .ERM +9 285
 #note [Macondo + Gemini]
@@ -179,8 +181,9 @@
 #note O1 (T)ERM finishes out the board for 9 points in the closing endgame sequence.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played O1 (T)ERM (9, 0.0% win% loss).
-#note Played (T)ERM for 9 points to close out the final rack in the endgame phase.
+#note Suboptimal (-7 spread).
+#note Best: B9 WE (16, lv MR).
+#note Played (T)ERM for 9 points to close out the final rack efficiently.
 >CarlaCree: B 7E B. +8 416
 >CarlaCree: (W) +8 424
 
@@ -220,32 +223,32 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       14     5     2.6%        3/4/1    3.60     -       0
+#note MikeThelen       14     3     2.9%        3/3/2    4.10     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
 #note 1     MikeThelen     AEIIIOT  J6 OI(D)IA       J6 OI(D)IA       0.0%       Early    -        -
-#note 2     MikeThelen     AEIIIOT  F7 I(N)IA        (exch IIIO)      0.3%       Early    None     23:24
-#note 3     MikeThelen     ?EIOPTU  L4 PITEOUs       14H wIPEOUT      6.1%       Early    Medium   21:38
-#note 4     MikeThelen     AACFNRY  M3 CANARY        M3 CANARY        0.0%       Early    -        19:13
-#note 5     MikeThelen     FJLNPQS  pass             (exch FLNQ)      13.3%      Middle   Large    -
-#note 6     MikeThelen     FJLNPQS  6L (TA)J         (exch FLNPQ)     2.6%       Middle   Small    18:25
-#note 7     MikeThelen     EFLNPQS  M11 P(E)LF       14J PELFS        3.7%       Middle   Medium   16:19
-#note 8     MikeThelen     ENQSSTY  15M STY          14C STEY         1.0%       Middle   Small    14:35
-#note 9     MikeThelen     EENOQSU  I2 QUEEN         O12 QUE(Y)       6.2%       Middle   Medium   10:30
-#note 10    MikeThelen     DDLLMOS  13B L(AN)D       5H D(E)          3.1%       Middle   Medium   -
-#note 11    MikeThelen     DELMOSW  10F (A)W         H4 WO            0.5%       Middle   Small    -
-#note 12    MikeThelen     DEHLMOS  14A SOL          14G H(E)MES      0.0%       EarlyPE  -        -
-#note 13    MikeThelen     DEHIMRW  J1 HID           J1 MID           0.0%       Endgame  -        -
-#note 14    MikeThelen     EMRW     O1 (T)ERM        B9 WE            0.0%       Endgame  -        -
+#note 2     MikeThelen     AEIIIOT  F7 I(N)IA        F7 I(N)IA        0.0%       Early    -        23:24
+#note 3     MikeThelen     ?EIOPTU  L4 PITEOUs       14H wIPEOUT      7.8%       Early    Large    21:38
+#note 4     MikeThelen     AACFNRY  M3 CANARY        H11 F(O)RAY      0.4%       Early    None     19:13
+#note 5     MikeThelen     FJLNPQS  pass             M11 P(E)LF       12.8%      Middle   Large    -
+#note 6     MikeThelen     FJLNPQS  6L (TA)J         7I F(I)L(ER)     1.3%       Middle   Small    18:25
+#note 7     MikeThelen     EFLNPQS  M11 P(E)LF       14J PELFS        5.5%       Middle   Medium   16:19
+#note 8     MikeThelen     ENQSSTY  15M STY          14C STEY         2.8%       Middle   Small    14:35
+#note 9     MikeThelen     EENOQSU  I2 QUEEN         O12 QUE(Y)       5.7%       Middle   Medium   10:30
+#note 10    MikeThelen     DDLLMOS  13B L(AN)D       14H (E)MOS       3.6%       Middle   Medium   -
+#note 11    MikeThelen     DELMOSW  10F (A)W         H3 MOW           0.8%       Middle   Small    -
+#note 12    MikeThelen     DEHLMOS  14A SOL          N9 MHOS          0.0%       EarlyPE  -        -
+#note 13    MikeThelen     DEHIMRW  J1 HID           J1 MID           +20 pts    Endgame  None     -
+#note 14    MikeThelen     EMRW     O1 (T)ERM        B9 WE            +7 pts     Endgame  None     -
 #note
-#note Summary: Mike Thelen lost to Carla Cree 424-285 in a 14-turn game characterized by multiple medium and large inaccuracies that severely compromised win probability. The engine flagged 1 large mistake, 4 medium mistakes, and 3 small mistakes, yielding a high mistake index of 3.6. Suboptimal play on power tiles and a costly pass turned a competitive board into an insurmountable deficit.
+#note Summary: MikeThelen lost to Carla Cree 424-285 in a game marked by a high mistake index of 4.1, featuring multiple medium and large errors. The performance suffered from suboptimal tile tracking, inefficient rack management, and an unnecessary pass on turn 5. Accurate end-game counting could not salvage the significant equity deficits accumulated earlier.
 #note
-#note Takeaway 1: Manage awkward heavy-consonant racks by exercising exchange options instead of passing, as seen on turn 5 when passing surrendered all equity.
+#note Takeaway 1: Avoid passing with heavy power tiles in the bag; exchanging or finding a defensive scoring play preserves win probability much better than giving up a turn.
 #note
-#note Takeaway 2: Prioritize bingo execution when available on open boards, such as missing the 14H WIPEOUT opportunity on turn 3.
+#note Takeaway 2: Prioritize optimal bingo extensions like WIPEOUT over sub-optimal scoring lines when holding a blank and high-value conversion potential.
 #note
-#note Takeaway 3: Handle letter Q strictly with proper tracking or positional setups (e.g., O12 QUE(Y) on turn 9) rather than dumping onto low-scoring squares.
+#note Takeaway 3: Manage pre-endgame transitions tightly by tracking remaining distributions rather than dumping power tiles into low-return defensive slots.
 #note
-#note Clock: Clock management was generally steady through the middle game, with time expenditures distributed reasonably across complex turns. No moves were executed under severe time trouble (<= 3:00 remaining), indicating that the errors stemmed from strategic miscalculation rather than clock pressure.
+#note Clock: Clock times were recorded with no instances of time trouble falling below three minutes, indicating that inaccuracies stemmed from tactical miscalculation rather than time pressure.

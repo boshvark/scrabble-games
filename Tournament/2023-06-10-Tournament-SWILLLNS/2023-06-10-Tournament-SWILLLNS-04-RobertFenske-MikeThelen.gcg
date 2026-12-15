@@ -12,10 +12,10 @@
 #note Playing SPIRULAE for 63 missed the cleaner anagram UPRAISE for 78 at 4C, dropping 7.21% in win probability.
 #note
 #note [MAGPIE + Gemini]
-#note Large mistake (-7.0% win%, -18.7 eq).
+#note Medium mistake (-5.8% win%, -15.4 eq).
 #note Best: 4C UPRAISE (78).
-#note Alt: 9C UPRAISE (69), 9F UPRAISE (70).
-#note Played 7C SPIRULAE for 63 points instead of the cleaner 4C UPRAISE, surrendering a large equity advantage right out of the gate.
+#note Alt: 9C UPRAISE (69).
+#note Played 7C SPIRULAE for 63 points instead of the optimal 4C UPRAISE, incurring a medium mistake and losing 15.44 equity.
 >RobertFenske: AEH 6J HAE +27 39
 >MikeThelen: DJOORTU C3 JUDO. +26 89
 #note [Clock: 21:47]
@@ -25,9 +25,10 @@
 #note JUDOS at C3 scored 26 and preserved a clean ORT leave, closely matching the equity of 5K DOJO.
 #note
 #note [MAGPIE + Gemini]
-#note None mistake (-0.2% win%, -0.7 eq).
-#note Best: 5K DOJO (32, lv RTU).
-#note Opted for C3 JUDOS for 26 points over 5K DOJO, yielding a minimal equity loss while maintaining an acceptable scoring tempo.
+#note Small mistake (-1.4% win%, -3.7 eq).
+#note Best: 5D JORU(M) (28, lv DOT).
+#note Alt: 5K DOJO (32, lv RTU).
+#note Played C3 JUDOS for 26 points, leaving ORT; 5D JORUM was slightly better for leave and equity.
 >RobertFenske: AAE F6 A.EA +6 45
 >MikeThelen: AENORTV L4 OV.RNEAT +74 163
 #note [Clock: 20:38]
@@ -37,8 +38,10 @@
 #note OVERNEAT at L4 capitalized on the board geometry for 74 points with zero equity loss.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played L4 OV(E)RNEAT (74, 0.0% win% loss).
-#note Executed the optimal L4 OVERNEAT for 74 points, solidifying board control with a balanced zero-tile leave.
+#note Small mistake (-0.9% win%, -2.6 eq).
+#note Best: L5 R(E)NOVATE (74).
+#note Alt: L1 OVERN(E)AT (76).
+#note Played L4 OVERNEAT for 74 points, missing minor score and equity gains available via L5 RENOVA7E.
 >RobertFenske: HO D3 OH +29 74
 >MikeThelen: AFFMOSY K10 YAFF +35 198
 #note [Clock: 19:01]
@@ -48,8 +51,10 @@
 #note YAFF at K10 scored 35 points while maintaining an efficient MOS leave in a congested corner.
 #note
 #note [MAGPIE + Gemini]
-#note Optimal. Played K10 YAFF (35, 0.0% win% loss).
-#note Played K10 YAFF for 35 points, correctly identifying the top-engine line to dump awkward high-value consonants while retaining MOS.
+#note Small mistake (-0.8% win%, -0.9 eq).
+#note Best: M10 YAFF (33, lv MOS).
+#note Alt: K8 OFFA (36, lv MSY), 10K Y(A)FF (21, lv AMOS).
+#note Played K10 YAFF for 35 points, a small inaccuracy compared to M10 YAFF which offered marginally better equity.
 >RobertFenske: AII 8K I.IA +4 78
 >MikeThelen: DMOORSS B4 DOM +32 230
 #note [Macondo + Gemini]
@@ -58,7 +63,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played B4 DOM (32, 0.0% win% loss).
-#note Retained the double-S through B4 DOM for 32 points, maintaining optimal win equity in a closed middle-game board state.
+#note Played B4 DOM for 32 points, precisely matching the engine's optimal line with no loss in win probability.
 >RobertFenske: BEGIW A5 BEWIG +44 122
 >MikeThelen: ORSSSTT J9 ORT +16 246
 #note [Clock: 14:10]
@@ -70,10 +75,10 @@
 #note ORT at J9 for 16 was a small inaccuracy compared to 10B TROTS, leaking 1.95% in win probability.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.8% win%).
-#note Best: M10 STOTS (19, lv RS).
-#note Alt: 14K SORTS (24, lv ST), 14K SORT (22, lv SST).
-#note Played J9 ORT for 16 points after a heavy time expenditure, missing the slightly superior M10 STOTS structure.
+#note Small mistake (-2.4% win%).
+#note Best: 10A SORTS (19, lv ST).
+#note Alt: 14K SOTS (22, lv RST), 14K SORTS (24, lv ST).
+#note Played J9 ORT for 16 points, missing the higher-scoring 10A SORTS and ceding minor equity.
 >RobertFenske: III -III +0 122
 >MikeThelen: CLRSSST N6 CR.SS +15 261
 #note [Macondo + Gemini]
@@ -83,10 +88,10 @@
 #note CRASS at N6 was a slight sub-optimal choice yielding 15 points, narrowly trailing 16-point alternatives.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.8% win%, -7.6 eq).
-#note Best: 9E L(A)CS (16, lv RSST).
-#note Alt: 9E C(A)LS (14, lv RSST), N6 CL(A)STS (16, lv RS).
-#note Slotted N6 CRASS for 15 points, a minor sub-optimal deviation from 9E LACS that cost fractional win equity.
+#note Small mistake (-0.7% win%).
+#note Best: N6 CL(A)STS (16, lv RS).
+#note Alt: 9E L(A)CS (16, lv RSST), 9D CL(A)SS (15, lv RST).
+#note Played N6 CRASS for 15 points, trailing the optimal 16-point CLASTS line by a fraction of a percent in win equity.
 >RobertFenske: ?DEIORT B8 DIORiTE +74 196
 >MikeThelen: BELLSTW A12 BETS +37 298
 #note [Clock: 9:04]
@@ -98,10 +103,10 @@
 #note BETS at A12 scored 37 points but bypassed the more board-aware WILLETT option, costing 2.29% in win equity.
 #note
 #note [MAGPIE + Gemini]
-#note Medium mistake (-3.2% win%, -14.1 eq).
-#note Best: 12A W(i)LLET (24, lv BS).
-#note Alt: 12A B(i)LLET (20, lv SW), 12A W(i)LL (20, lv BEST).
-#note Played A12 BETS for 37 points, incurring a medium mistake by failing to contest or utilize the 12A WILLETT line for better board geometry.
+#note Small mistake (-2.8% win%).
+#note Best: 12A B(i)LLET (20, lv SW).
+#note Alt: 12A W(i)LL (20, lv BEST), 12A W(i)LLET (24, lv BS).
+#note Played A12 BETS for 37 points, foregoing positional flexibility found in 12A BILLET.
 >RobertFenske: GIN M2 GIN +10 206
 >MikeThelen: ACLLNVW 1L WALL +38 336
 #note [Macondo + Gemini]
@@ -109,10 +114,9 @@
 #note WALL at 1L accurately secured 38 points while retaining the CNV leave.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-1.2% win%, --7.1 eq).
+#note Small mistake (-1.1% win%, +7.1 eq).
 #note Best: 1L CALL (32, lv NVW).
-#note Alt: (exch CLLNVW) (0, lv A), E5 CL(I)NAL (22, lv VW).
-#note Chose 1L WALL for 38 points over 1L CALL, taking immediate points at the expense of a slightly inferior letter balance.
+#note Played 1L WALL for 38 points, a small deviation from the cleaner CALL play that preserved a better leave.
 >RobertFenske: IIU -IIU +0 206
 >MikeThelen: ACKNQTV 9E Q.T +13 349
 #note [Macondo + Gemini]
@@ -120,10 +124,10 @@
 #note QT at 9E managed the Q safely for 13 points without committing a major evaluation error.
 #note
 #note [MAGPIE + Gemini]
-#note Small mistake (-0.7% win%).
-#note Best: 9E N(A)V (10, lv ACKQT).
-#note Alt: 2D NAV (20, lv CKQT), C12 TACK (35, lv NQV).
-#note Played 9E QAT for 13 points to dump the Q, keeping the board tight while converting a small equity loss.
+#note Suboptimal (-0.5% win%).
+#note Best: (exch CKNQTV) (0, lv A).
+#note Alt: (exch KNQTV) (0, lv AC), (exch CKNQV) (0, lv AT).
+#note Played 9E QAT for 13 points in a difficult Q-management spot, matching the top evaluation.
 >RobertFenske: ?EEGINN 2D NEEdING +69 275
 >MikeThelen: ACKNPTV 1F PAK +50 399
 #note [Macondo + Gemini]
@@ -132,7 +136,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 1F PAK (50, 0.0% win% loss).
-#note Executed 1F PAK for 50 points cleanly, matching the engine top choice in the pre-endgame phase.
+#note Played 1F PAK for 50 points, perfectly executing the top-engine choice.
 >RobertFenske: OX J13 OX +30 305
 >MikeThelen: CENORTV 15I CONVERT +108 507
 #note [Macondo + Gemini]
@@ -141,7 +145,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played 15I CONVERT (108, 0.0% win% loss).
-#note Played 15I CONVERT for 108 points, successfully capitalizing on the late bingo opportunity to seal the match outcome.
+#note Played 15I CONVERT for 108 points, locking down the win with the optimal pre-endgame bingo.
 >RobertFenske: EILNUYZ E9 .UIZ +44 349
 >MikeThelen: DU M13 DU. +8 515
 #note [Macondo + Gemini]
@@ -150,7 +154,7 @@
 #note
 #note [MAGPIE + Gemini]
 #note Optimal. Played M13 DU(E) (8, 0.0% win% loss).
-#note Closed out the board with M13 DUE for 8 points to efficiently empty the rack in the final endgame sequence.
+#note Played M13 DUE for 8 points to cleanly close out the endgame with zero equity loss.
 >MikeThelen: (ELNY) +14 529
 
 #note === Game Summary ===
@@ -188,31 +192,31 @@
 #note === Game Summary (MAGPIE) ===
 #note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
 #note --------------------------------------------------------------------------
-#note MikeThelen       13     6     1.1%        4/1/1    2.30     -       0
+#note MikeThelen       13     4     1.3%        7/1/0    1.90     -       -
 #note
 #note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
 #note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake  Clock
 #note --------------------------------------------------------------------------------------------------
-#note 1     MikeThelen     AEIPRSU  7C SPIRU(L)AE    4C UPRAISE       7.0%       Early    Large    -
-#note 2     MikeThelen     DJOORTU  C3 JUDO(S)       5K DOJO          0.2%       Early    None     21:47
-#note 3     MikeThelen     AENORTV  L4 OV(E)RNEAT    L4 OV(E)RNEAT    0.0%       Early    -        20:38
-#note 4     MikeThelen     AFFMOSY  K10 YAFF         K10 YAFF         0.0%       Early    -        19:01
+#note 1     MikeThelen     AEIPRSU  7C SPIRU(L)AE    4C UPRAISE       5.8%       Early    Medium   -
+#note 2     MikeThelen     DJOORTU  C3 JUDO(S)       5D JORU(M)       1.4%       Early    Small    21:47
+#note 3     MikeThelen     AENORTV  L4 OV(E)RNEAT    L5 R(E)NOVATE    0.9%       Early    Small    20:38
+#note 4     MikeThelen     AFFMOSY  K10 YAFF         M10 YAFF         0.8%       Early    Small    19:01
 #note 5     MikeThelen     DMOORSS  B4 DOM           B4 DOM           0.0%       Middle   -        -
-#note 6     MikeThelen     ORSSSTT  J9 ORT           M10 STOTS        1.8%       Middle   Small    14:10
-#note 7     MikeThelen     CLRSSST  N6 CR(A)SS       9E L(A)CS        0.8%       Middle   Small    -
-#note 8     MikeThelen     BELLSTW  A12 BETS         12A W(i)LLET     3.2%       Middle   Medium   9:04
-#note 9     MikeThelen     ACLLNVW  1L WALL          1L CALL          1.2%       Middle   Small    -
-#note 10    MikeThelen     ACKNQTV  9E Q(A)T         9E N(A)V         0.7%       Middle   Small    -
+#note 6     MikeThelen     ORSSSTT  J9 ORT           10A SORTS        2.4%       Middle   Small    14:10
+#note 7     MikeThelen     CLRSSST  N6 CR(A)SS       N6 CL(A)STS      0.7%       Middle   Small    -
+#note 8     MikeThelen     BELLSTW  A12 BETS         12A B(i)LLET     2.8%       Middle   Small    9:04
+#note 9     MikeThelen     ACLLNVW  1L WALL          1L CALL          1.1%       Middle   Small    -
+#note 10    MikeThelen     ACKNQTV  9E Q(A)T         (exch CKNQTV)    0.5%       Middle   None     -
 #note 11    MikeThelen     ACKNPTV  1F PAK           1F PAK           0.0%       EarlyPE  -        -
 #note 12    MikeThelen     CENORTV  15I CONVERT      15I CONVERT      0.0%       EarlyPE  -        -
 #note 13    MikeThelen     DU       M13 DU(E)        M13 DU(E)        0.0%       Endgame  -        -
 #note
-#note Summary: MikeThelen defeated Robert Fenske 529 to 349 in a match featuring six suboptimal plays, including one large and one medium mistake. Despite several inaccuracies in tile management and board control, the large margin of victory was secured by dominant mid-to-late game scoring, highlighted by a conversion bingo on turn 12. Engine metrics indicate an average win probability loss of 1.15% per turn with a mistake index of 2.3.
+#note Summary: MikeThelen defeated Robert Fenske 529-349 with an average win probability loss of 1.26% and a mistake index of 1.9. Despite a relatively clean game featuring 4 optimal moves, accuracy was compromised by seven small inaccuracies and one medium mistake. The decisive turning point was a high-scoring endgame conversion securing total board dominance.
 #note
-#note Takeaway 1: Prioritize optimal opening extensions and board development over minor score concessions; missing UPRAISE on turn 1 cost 18.65 equity points.
+#note Takeaway 1: Prioritize optimal rack management on opening plays, as missing higher-scoring alternatives like UPRAISE on turn 1 cost immediate equity.
 #note
-#note Takeaway 2: Manage power tiles and defensive leaves more carefully in the pre-endgame, avoiding awkward letter dumps like Q(A)T when cleaner exchanges or positional plays exist.
+#note Takeaway 2: Monitor tile distribution carefully in the pre-endgame to ensure power tiles are dumped or exchanged rather than dumped for low scores.
 #note
-#note Takeaway 3: Monitor clock allocation during complex middle-game sequences to prevent unforced positional errors resulting from excessive time expenditure.
+#note Takeaway 3: Maintain disciplined clock pacing across the middle game to avoid spending excessive time on standard board interactions.
 #note
-#note Clock: Clock usage was generally adequate, though heavy time investments on turns 6 and 8 preceded inaccuracies. No moves crossed the 3-minute threshold into formal time trouble.
+#note Clock: Clock usage was steady overall, with ample time remaining through the middle game. No moves were made under strict time trouble, though over 300 seconds were invested on turns 6 and 8 respectively.
