@@ -6,76 +6,144 @@
 >JoeyMallick: AEUV 8E UVEA +14 14
 >MikeThelen: AEHIRSW 9G WEARISH +83 83
 #note Over-the-board scoring error: recorded as 82 on the scoresheet, actual score is 83.
-#note [Macondo + Gemini] Optimal. Played 9G WEARISH (83, 0.0% win% loss). [Clock: 23:45]
-#note [Macondo + Gemini] WEARISH played for 83 points sets a strong opening tone while maintaining a clean board state.
-#note [MAGPIE + Gemini] Optimal. Played 9G WEARISH (83, 0.0% win% loss). [Clock: 23:45]
-#note [MAGPIE + Gemini] Played 9G WEARISH for 83 points, matching the top engine candidate for immediate scoring and a balanced board state.
+#note [Clock: 23:45]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 9G WEARISH (83, 0.0% win% loss).
+#note WEARISH played for 83 points sets a strong opening tone while maintaining a clean board state.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 9G WEARISH (83, 0.0% win% loss).
+#note Played 9G WEARISH for 83 points, matching the top engine candidate for immediate scoring and a balanced board state.
 >JoeyMallick: AHIKM L4 HAKIM. +36 50
 >MikeThelen: ADEJLNR 5K J.R +20 103
-#note [Macondo + Gemini] Optimal. Played 5K J(A)R (20, 0.0% win% loss). [Clock: 21:09]
-#note [Macondo + Gemini] JAR played for 20 points correctly dumps awkward consonant-heavy letters while preserving flexibility.
-#note [MAGPIE + Gemini] Small mistake (-1.5% win%, -3.6 eq). Best: J6 JAR(R)ED (32, lv LN); Alt: 5K R(A)J (20, lv ADELN), K2 JEAN (31, lv DLR). [Clock: 21:09]
-#note [MAGPIE + Gemini] Played 5K J(A)R for 20 points, categorized as a small mistake; J6 JAR(R)ED was optimal for 32 points while retaining a cleaner LN leave.
+#note [Clock: 21:09]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 5K J(A)R (20, 0.0% win% loss).
+#note JAR played for 20 points correctly dumps awkward consonant-heavy letters while preserving flexibility.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.5% win%, -3.6 eq).
+#note Best: J6 JAR(R)ED (32, lv LN).
+#note Alt: 5K R(A)J (20, lv ADELN), K2 JEAN (31, lv DLR).
+#note Played 5K J(A)R for 20 points, categorized as a small mistake; J6 JAR(R)ED was optimal for 32 points while retaining a cleaner LN leave.
 >JoeyMallick: BEOX M1 BOXE. +33 83
 >MikeThelen: ?ADELNO 1H bONDA.LE +149 252
-#note [Macondo + Gemini] Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss). [Clock: 17:40]
-#note [Macondo + Gemini] BONDBALE played for 149 points capitalizes on the blank tile to secure a massive scoring bingo.
-#note [MAGPIE + Gemini] Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss). [Clock: 17:40]
-#note [MAGPIE + Gemini] Played 1H bONDA(B)LE for 149 points, capitalizing on the blank tile for a massive high-scoring placement.
+#note [Clock: 17:40]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss).
+#note BONDBALE played for 149 points capitalizes on the blank tile to secure a massive scoring bingo.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 1H bONDA(B)LE (149, 0.0% win% loss).
+#note Played 1H bONDA(B)LE for 149 points, capitalizing on the blank tile for a massive high-scoring placement.
 >JoeyMallick: EOU 8L .EOU +23 106
 >MikeThelen: AGIIORT 2G GIRO +14 266
-#note [Macondo + Gemini] Small mistake (-0.4% win%, -2.6 eq). Best: J3 TRAGI (21, lv IO); Alt: J4 GAIT (18, lv IOR), J4 RAGI (20, lv IOT). [Clock: 14:32]
-#note [Macondo + Gemini] GIRO played for 14 points is a minor inaccuracy; TRAGI was superior for board dynamics and scoring.
-#note [MAGPIE + Gemini] Optimal. Played 2G GIRO (14, 0.0% win% loss). [Clock: 14:32]
-#note [MAGPIE + Gemini] Played 2G GIRO for 14 points, securing the optimal low-commitment move to preserve high-value tile options.
+#note [Clock: 14:32]
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-0.4% win%, -2.6 eq).
+#note Best: J3 TRAGI (21, lv IO).
+#note Alt: J4 GAIT (18, lv IOR), J4 RAGI (20, lv IOT).
+#note GIRO played for 14 points is a minor inaccuracy; TRAGI was superior for board dynamics and scoring.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 2G GIRO (14, 0.0% win% loss).
+#note Played 2G GIRO for 14 points, securing the optimal low-commitment move to preserve high-value tile options.
 >JoeyMallick: FR 7K R.F +23 129
 >MikeThelen: AAEGIMT J5 AM +21 287
-#note [Macondo + Gemini] Small mistake (-0.4% win%, -3.8 eq). Best: J4 GAM (23, lv AEIT); Alt: 3E AGITA (18, lv EM), 3E TAIGA (19, lv EM). [Clock: 12:29]
-#note [Macondo + Gemini] AM played for 21 points is a slight slip compared to GAM, missing out on optimal rack-clearing synergy.
-#note [MAGPIE + Gemini] Small mistake (-0.8% win%). Best: J5 AG (18, lv AEIMT); Alt: 2L G(O)A (15, lv AEIMT), J4 EAT (16, lv AGIM). [Clock: 12:29]
-#note [MAGPIE + Gemini] Played J5 AM for 21 points, a small inaccuracy compared to playing J5 AG for 18 points with a slightly superior defensive leave.
+#note [Clock: 12:29]
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-0.4% win%, -3.8 eq).
+#note Best: J4 GAM (23, lv AEIT).
+#note Alt: 3E AGITA (18, lv EM), 3E TAIGA (19, lv EM).
+#note AM played for 21 points is a slight slip compared to GAM, missing out on optimal rack-clearing synergy.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-0.8% win%).
+#note Best: J5 AG (18, lv AEIMT).
+#note Alt: 2L G(O)A (15, lv AEIMT), J4 EAT (16, lv AGIM).
+#note Played J5 AM for 21 points, a small inaccuracy compared to playing J5 AG for 18 points with a slightly superior defensive leave.
 >JoeyMallick: CPU 9C CUP +14 143
 >MikeThelen: AEGISTY 4D GASEITY +82 369
-#note [Macondo + Gemini] Optimal. Played 4D GASEITY (82, 0.0% win% loss). [Clock: 12:03]
-#note [Macondo + Gemini] GASEITY played for 82 points is an engine-top play that maximizes scoring and leaves an empty rack.
-#note [MAGPIE + Gemini] Optimal. Played 4D GASEITY (82, 0.0% win% loss). [Clock: 12:03]
-#note [MAGPIE + Gemini] Played 4D GASEITY for 82 points, executing the top-engine bingo cleanly across the board.
+#note [Clock: 12:03]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 4D GASEITY (82, 0.0% win% loss).
+#note GASEITY played for 82 points is an engine-top play that maximizes scoring and leaves an empty rack.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 4D GASEITY (82, 0.0% win% loss).
+#note Played 4D GASEITY for 82 points, executing the top-engine bingo cleanly across the board.
 >JoeyMallick: EELSTV B9 SVELTE +42 185
 >MikeThelen: ?ACDEIU A12 AIDE +26 395
-#note [Macondo + Gemini] Small mistake (-0.0% win%, -10.6 eq, -11 spread). Best: 11A D(E)CIdUAE (70); Alt: 11A d(E)CIDUAE (70), 6C AECIDiU(M) (64). [Clock: 9:26]
-#note [Macondo + Gemini] AIDE played for 26 points misses the higher-scoring bingo DECIDUAE, losing significant equity.
-#note [MAGPIE + Gemini] Optimal. Played A12 AIDE (26, 0.0% win% loss). [Clock: 9:26]
-#note [MAGPIE + Gemini] Played A12 AIDE for 26 points, safely dumping minor valuation tiles without disrupting win equity.
+#note [Clock: 9:26]
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-0.0% win%, -10.6 eq, -11 spread).
+#note Best: 11A D(E)CIdUAE (70).
+#note Alt: 11A d(E)CIDUAE (70), 6C AECIDiU(M) (64).
+#note AIDE played for 26 points misses the higher-scoring bingo DECIDUAE, losing significant equity.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played A12 AIDE (26, 0.0% win% loss).
+#note Played A12 AIDE for 26 points, safely dumping minor valuation tiles without disrupting win equity.
 >JoeyMallick: AIINP 3B PIANI +21 206
 >MikeThelen: ?CEFIOU O6 FE. +6 401
-#note [Macondo + Gemini] Medium mistake (-0.0% win%, -18.8 eq, -19 spread). Best: B3 (P)OUF (17, lv ?CEI); Alt: 5C FOE (22, lv ?CIU), N1 (L)EU (19, lv ?CFIO). [Clock: 7:23]
-#note [Macondo + Gemini] FEU played for 6 points is a medium mistake; POUF offered much better board utility and tile retention.
-#note [MAGPIE + Gemini] Optimal. Played O6 FE(U) (6, 0.0% win% loss). [Clock: 7:23]
-#note [MAGPIE + Gemini] Played O6 FE(U) for 6 points, navigating a restrictive board geometry to set up subsequent scoring lanes.
+#note [Clock: 7:23]
+#note
+#note [Macondo + Gemini]
+#note Medium mistake (-0.0% win%, -18.8 eq, -19 spread).
+#note Best: B3 (P)OUF (17, lv ?CEI).
+#note Alt: 5C FOE (22, lv ?CIU), N1 (L)EU (19, lv ?CFIO).
+#note FEU played for 6 points is a medium mistake; POUF offered much better board utility and tile retention.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played O6 FE(U) (6, 0.0% win% loss).
+#note Played O6 FE(U) for 6 points, navigating a restrictive board geometry to set up subsequent scoring lanes.
 >JoeyMallick: BERW 5B BREW +34 240
 >MikeThelen: ?CIOOTU 2A COT +20 421
-#note [Macondo + Gemini] Optimal. Played 2A COT (20, 0.0% win% loss).
-#note [Macondo + Gemini] COT played for 20 points appropriately manages the tight board state with no loss in win probability.
-#note [MAGPIE + Gemini] Optimal. Played 2A COT (20, 0.0% win% loss).
-#note [MAGPIE + Gemini] Played 2A COT for 20 points, holding the blank tile alongside IOU for optimal endgame control.
+#note [Macondo + Gemini]
+#note Optimal. Played 2A COT (20, 0.0% win% loss).
+#note COT played for 20 points appropriately manages the tight board state with no loss in win probability.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 2A COT (20, 0.0% win% loss).
+#note Played 2A COT for 20 points, holding the blank tile alongside IOU for optimal endgame control.
 >JoeyMallick: ELY 6A LYE +31 271
 >MikeThelen: ?GIOTTU J8 T.OUTInG +60 481
-#note [Macondo + Gemini] Small mistake (--0.0% win%, -4.7 eq, -5 spread). Best: 2L T(O)OT (16, lv ?GIU).
-#note [Macondo + Gemini] TROUTING played for 60 points secures a late bingo, though minor equity was sacrificed relative to defensive alternatives.
-#note [MAGPIE + Gemini] Optimal. Played J8 T(R)OUTInG (60, 0.0% win% loss).
-#note [MAGPIE + Gemini] Played J8 T(R)OUTInG for 60 points, executing a high-impact placement as the tile bag emptied.
+#note [Macondo + Gemini]
+#note Small mistake (--0.0% win%, -4.7 eq, -5 spread).
+#note Best: 2L T(O)OT (16, lv ?GIU).
+#note TROUTING played for 60 points secures a late bingo, though minor equity was sacrificed relative to defensive alternatives.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played J8 T(R)OUTInG (60, 0.0% win% loss).
+#note Played J8 T(R)OUTInG for 60 points, executing a high-impact placement as the tile bag emptied.
 >JoeyMallick: ADNQR 13I Q.NDAR +52 323
 >MikeThelen: DINNOSZ 15G ZIN. +42 523
-#note [Macondo + Gemini] Small mistake (-1 spread). Best: 15E DOZIN(G) (51). [Clock: 1:10, TIME TROUBLE]
-#note [Macondo + Gemini] ZING played for 42 points under-scores DOZING by 9 points while operating under severe time trouble.
-#note [MAGPIE + Gemini] Optimal. Played 15G ZIN(G) (42, 0.0% win% loss). [Clock: 1:10, TIME TROUBLE]
-#note [MAGPIE + Gemini] Played 15G ZIN(G) for 42 points under time trouble (1:10 remaining); 15E DOZIN(G) was technically optimal for 51 points.
+#note [Clock: 1:10, TIME TROUBLE]
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-1 spread).
+#note Best: 15E DOZIN(G) (51).
+#note ZING played for 42 points under-scores DOZING by 9 points while operating under severe time trouble.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 15G ZIN(G) (42, 0.0% win% loss).
+#note Played 15G ZIN(G) for 42 points under time trouble (1:10 remaining); 15E DOZIN(G) was technically optimal for 51 points.
 >JoeyMallick: LNOT 2L L.OT +16 339
 >MikeThelen: DNOS O10 NODS +24 547
-#note [Macondo + Gemini] Optimal. Played O10 NODS (24, 0.0% win% loss).
-#note [Macondo + Gemini] NODS played for 24 points cleanly closes out the game in the final endgame sequence.
-#note [MAGPIE + Gemini] Optimal. Played O10 NODS (24, 0.0% win% loss).
-#note [MAGPIE + Gemini] Played O10 NODS for 24 points, cleanly closing out the final rack exchange of the game.
+#note [Macondo + Gemini]
+#note Optimal. Played O10 NODS (24, 0.0% win% loss).
+#note NODS played for 24 points cleanly closes out the game in the final endgame sequence.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played O10 NODS (24, 0.0% win% loss).
+#note Played O10 NODS for 24 points, cleanly closing out the final rack exchange of the game.
 >MikeThelen: (N) +2 549
 >MikeThelen:  (time) -1 548
 

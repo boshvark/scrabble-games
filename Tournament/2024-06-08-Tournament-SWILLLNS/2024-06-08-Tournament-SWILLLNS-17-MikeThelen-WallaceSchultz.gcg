@@ -4,82 +4,162 @@
 #player1 MikeThelen Mike Thelen
 #player2 WallaceSchultz Wallace Schultz
 >MikeThelen: AESSTUW -UW +0 0
-#note [Macondo + Gemini] Small mistake (-1.2% win%, -2.7 eq). Best: 8H AW (10, lv ESSTU); Alt: 8D WASTE (24, lv SU), 8G TAW (12, lv ESSU).
-#note [Macondo + Gemini] Exchanging UW off AESSTUW is a small inaccuracy compared to playing AW, retaining an ESSTU leave that slightly underperforms the top candidates.
-#note [MAGPIE + Gemini] Small mistake (-1.7% win%, -4.0 eq). Best: 8D WASTE (24, lv SU); Alt: 8H AW (10, lv ESSTU), 8G WAS (12, lv ESTU).
-#note [MAGPIE + Gemini] Exchanging UW improves the vowel-consonant balance on AESSTUW, though WASTE was a viable scoring alternative.
+#note [Macondo + Gemini]
+#note Small mistake (-1.2% win%, -2.7 eq).
+#note Best: 8H AW (10, lv ESSTU).
+#note Alt: 8D WASTE (24, lv SU), 8G TAW (12, lv ESSU).
+#note Exchanging UW off AESSTUW is a small inaccuracy compared to playing AW, retaining an ESSTU leave that slightly underperforms the top candidates.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.7% win%, -4.0 eq).
+#note Best: 8D WASTE (24, lv SU).
+#note Alt: 8H AW (10, lv ESSTU), 8G WAS (12, lv ESTU).
+#note Exchanging UW improves the vowel-consonant balance on AESSTUW, though WASTE was a viable scoring alternative.
 >WallaceSchultz: BGORU H4 BOURG +22 22
 >MikeThelen: AELSSTU 9B SALUTES +68 68
-#note [Macondo + Gemini] Small mistake (-2.9% win%, -6.5 eq). Best: 4F SU(B)LATES (70).
-#note [Macondo + Gemini] Playing SALUTES for 68 is a minor deviation from the optimal SUBRELATES line, missing two points of score while maintaining a completely cleared rack.
-#note [MAGPIE + Gemini] Medium mistake (-3.7% win%, -9.4 eq). Best: 4F SU(B)LATES (70); Alt: 9D TALUSES (68), 9B TALUSES (68).
-#note [MAGPIE + Gemini] SALUTES scores well but misses the optimal hook SUBLATES for a slightly better spread and leave profile.
+#note [Macondo + Gemini]
+#note Small mistake (-2.9% win%, -6.5 eq).
+#note Best: 4F SU(B)LATES (70).
+#note Playing SALUTES for 68 is a minor deviation from the optimal SUBRELATES line, missing two points of score while maintaining a completely cleared rack.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-3.7% win%, -9.4 eq).
+#note Best: 4F SU(B)LATES (70).
+#note Alt: 9D TALUSES (68), 9B TALUSES (68).
+#note SALUTES scores well but misses the optimal hook SUBLATES for a slightly better spread and leave profile.
 >WallaceSchultz: AACDNW 5E WAC.NDA +52 74
 >MikeThelen: BEEKLMU 8A LEK +29 97
-#note [Macondo + Gemini] Medium mistake (-4.8% win%, -9.9 eq). Best: 8A LEKE (38, lv BMU); Alt: 8A LUBE (30, lv EKM), 4A BLUME (29, lv EK).
-#note [Macondo + Gemini] Dropping LEK instead of LEKE costs 9 equity points by failing to maximize the hook and leaving an inferior vowel-consonant balance.
-#note [MAGPIE + Gemini] Medium mistake (-4.6% win%). Best: 8A LUBE (30, lv EKM); Alt: 8A LEKE (38, lv BMU), 8A MULE (28, lv BEK).
-#note [MAGPIE + Gemini] LEK keeps the scoring moving with BEEKLMU, though LUBE manages the remaining distribution more effectively.
+#note [Macondo + Gemini]
+#note Medium mistake (-4.8% win%, -9.9 eq).
+#note Best: 8A LEKE (38, lv BMU).
+#note Alt: 8A LUBE (30, lv EKM), 4A BLUME (29, lv EK).
+#note Dropping LEK instead of LEKE costs 9 equity points by failing to maximize the hook and leaving an inferior vowel-consonant balance.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-4.6% win%).
+#note Best: 8A LUBE (30, lv EKM).
+#note Alt: 8A LEKE (38, lv BMU), 8A MULE (28, lv BEK).
+#note LEK keeps the scoring moving with BEEKLMU, though LUBE manages the remaining distribution more effectively.
 >WallaceSchultz: JR F4 R.J +26 100
 >MikeThelen: ?BEFLMU K3 FL.MBEaU +64 161
-#note [Macondo + Gemini] Large mistake (-15.8% win%, -42.3 eq). Best: A1 BLaMEFU(L) (101); Alt: K3 Bl(A)MEFUL (64), K3 BL(A)MEFUl (64). [Clock: 17:58]
-#note [Macondo + Gemini] Missing the bingo BLaMEFUL for 101 is a large 42-equity error that severely damages win probability compared to the played FLAMBEAU.
-#note [MAGPIE + Gemini] Large mistake (-17.3% win%, -44.1 eq). Best: A1 BLaMEFU(L) (101); Alt: K3 BL(A)MEFUl (64), K3 Bl(A)MEFUL (64). [Clock: 17:58]
-#note [MAGPIE + Gemini] Playing FLAMBEAU for 64 points misses the optimal BLAREFUL bingo for 101, dropping equity significantly.
+#note [Clock: 17:58]
+#note
+#note [Macondo + Gemini]
+#note Large mistake (-15.8% win%, -42.3 eq).
+#note Best: A1 BLaMEFU(L) (101).
+#note Alt: K3 Bl(A)MEFUL (64), K3 BL(A)MEFUl (64).
+#note Missing the bingo BLaMEFUL for 101 is a large 42-equity error that severely damages win probability compared to the played FLAMBEAU.
+#note
+#note [MAGPIE + Gemini]
+#note Large mistake (-17.3% win%, -44.1 eq).
+#note Best: A1 BLaMEFU(L) (101).
+#note Alt: K3 BL(A)MEFUl (64), K3 Bl(A)MEFUL (64).
+#note Playing FLAMBEAU for 64 points misses the optimal BLAREFUL bingo for 101, dropping equity significantly.
 >WallaceSchultz: ?AGLNOR L8 LANGuOR +72 172
 >MikeThelen: AEOORTT 4D TO. +11 172
-#note [Macondo + Gemini] Medium mistake (-6.5% win%, -12.2 eq). Best: J5 (D)OAT (20, lv EORT); Alt: 7B TOO (15, lv AERT), 7C OOT (12, lv AERT).
-#note [Macondo + Gemini] Scoring 11 with TO(R) is a medium mistake that dumps high-equity letters poorly; DOAT offered better board position and scoring value.
-#note [MAGPIE + Gemini] Medium mistake (-5.3% win%). Best: J5 (D)OAT (20, lv EORT); Alt: 10A OTTO (20, lv AER), 3J A(F)OOT (16, lv ERT).
-#note [MAGPIE + Gemini] TO(R) is a defensive temporary drop, but DOAT yields a superior score and structure from AEOORTT.
+#note [Macondo + Gemini]
+#note Medium mistake (-6.5% win%, -12.2 eq).
+#note Best: J5 (D)OAT (20, lv EORT).
+#note Alt: 7B TOO (15, lv AERT), 7C OOT (12, lv AERT).
+#note Scoring 11 with TO(R) is a medium mistake that dumps high-equity letters poorly; DOAT offered better board position and scoring value.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-5.3% win%).
+#note Best: J5 (D)OAT (20, lv EORT).
+#note Alt: 10A OTTO (20, lv AER), 3J A(F)OOT (16, lv ERT).
+#note TO(R) is a defensive temporary drop, but DOAT yields a superior score and structure from AEOORTT.
 >WallaceSchultz: AQT 3C QAT +32 204
 >MikeThelen: AEHIORT 12H THIO.REA +62 234
-#note [Macondo + Gemini] Optimal. Played 12H THIO(u)REA (62, 0.0% win% loss). [Clock: 15:38]
-#note [Macondo + Gemini] Executing the optimal THIOUREA bingo for 62 points accurately capitalizes on the AEHIORT rack without losing equity.
-#note [MAGPIE + Gemini] Optimal. Played 12H THIO(u)REA (62, 0.0% win% loss). [Clock: 15:38]
-#note [MAGPIE + Gemini] THIOUREA executes the top-engine bingo cleanly with no equity loss.
+#note [Clock: 15:38]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 12H THIO(u)REA (62, 0.0% win% loss).
+#note Executing the optimal THIOUREA bingo for 62 points accurately capitalizes on the AEHIORT rack without losing equity.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 12H THIO(u)REA (62, 0.0% win% loss).
+#note THIOUREA executes the top-engine bingo cleanly with no equity loss.
 >WallaceSchultz: EFOX 14J FO.EX +46 250
 >MikeThelen: MNNORTV H12 .ORN +12 246
-#note [Macondo + Gemini] Large mistake (-8.3% win%, -12.3 eq). Best: 13G NOM (21, lv NRTV); Alt: 8J M(EL)TON (24, lv NRV), 7B MORN (20, lv NTV). [Clock: 9:45]
-#note [Macondo + Gemini] Playing TORN for 12 is a large error on a 33-bag board, yielding 12 equity points compared to better developmental alternatives like NOM.
-#note [MAGPIE + Gemini] Medium mistake (-6.6% win%). Best: 8J M(EL)TON (24, lv NRV); Alt: 13G NOM (21, lv NRTV), 7B MON (19, lv NRTV). [Clock: 9:45]
-#note [MAGPIE + Gemini] TORN dumps weight awkwardly from MNNORTV; MELTON captures better board position and scoring.
+#note [Clock: 9:45]
+#note
+#note [Macondo + Gemini]
+#note Large mistake (-8.3% win%, -12.3 eq).
+#note Best: 13G NOM (21, lv NRTV).
+#note Alt: 8J M(EL)TON (24, lv NRV), 7B MORN (20, lv NTV).
+#note Playing TORN for 12 is a large error on a 33-bag board, yielding 12 equity points compared to better developmental alternatives like NOM.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-6.6% win%).
+#note Best: 8J M(EL)TON (24, lv NRV).
+#note Alt: 13G NOM (21, lv NRTV), 7B MON (19, lv NRTV).
+#note TORN dumps weight awkwardly from MNNORTV; MELTON captures better board position and scoring.
 >WallaceSchultz: AEGNP O7 PANGE. +27 277
 >MikeThelen: ADMNTUV 15M MUD +31 277
-#note [Macondo + Gemini] Optimal. Played 15M MUD (31, 0.0% win% loss). [Clock: 8:16]
-#note [Macondo + Gemini] Playing MUD for 31 matches the engine top choice, correctly retaining ANTV for subsequent board development.
-#note [MAGPIE + Gemini] Small mistake (-1.7% win%, -2.0 eq). Best: N6 VUM (24, lv ADNT). [Clock: 8:16]
-#note [MAGPIE + Gemini] MUD scores 31 to clear traffic, though VUM preserves minor defensive options.
+#note [Clock: 8:16]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 15M MUD (31, 0.0% win% loss).
+#note Playing MUD for 31 matches the engine top choice, correctly retaining ANTV for subsequent board development.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.7% win%, -2.0 eq).
+#note Best: N6 VUM (24, lv ADNT).
+#note MUD scores 31 to clear traffic, though VUM preserves minor defensive options.
 >WallaceSchultz: Y C8 ..Y +10 287
 >MikeThelen: AEINSTV M2 NATIVES +75 352
-#note [Macondo + Gemini] Optimal. Played M2 NATIVES (75, 0.0% win% loss). [Clock: 7:27]
-#note [Macondo + Gemini] Placing NATIVES for 75 points is fully optimal, maximizing score and clearing the AEINSTV rack efficiently.
-#note [MAGPIE + Gemini] Optimal. Played M2 NATIVES (75, 0.0% win% loss). [Clock: 7:27]
-#note [MAGPIE + Gemini] NATIVES drops the optimal 75-point play cleanly to capitalize on AEINSTV.
+#note [Clock: 7:27]
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played M2 NATIVES (75, 0.0% win% loss).
+#note Placing NATIVES for 75 points is fully optimal, maximizing score and clearing the AEINSTV rack efficiently.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played M2 NATIVES (75, 0.0% win% loss).
+#note NATIVES drops the optimal 75-point play cleanly to capitalize on AEINSTV.
 >WallaceSchultz: E 6J E. +11 298
 >MikeThelen: DHIINYZ F9 .IYIN +10 362
-#note [Macondo + Gemini] Small mistake (-1.3% win%, -12.2 eq). Best: 10E HID (21, lv INYZ); Alt: F9 (T)YIN (15, lv DHIZ), 15E HIN(N)Y (11, lv DIZ).
-#note [Macondo + Gemini] Playing TIYIN for 10 is a small inaccuracy; HID offered superior board control and scoring output.
-#note [MAGPIE + Gemini] Medium mistake (-6.5% win%). Best: I3 ZI(N) (26, lv DHINY); Alt: N3 HID (17, lv INYZ), 10E HID (21, lv INYZ).
-#note [MAGPIE + Gemini] IYIN plays passively from DHIINYZ, missing the Z-placement optimal ZIN.
+#note [Macondo + Gemini]
+#note Small mistake (-1.3% win%, -12.2 eq).
+#note Best: 10E HID (21, lv INYZ).
+#note Alt: F9 (T)YIN (15, lv DHIZ), 15E HIN(N)Y (11, lv DIZ).
+#note Playing TIYIN for 10 is a small inaccuracy; HID offered superior board control and scoring output.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-6.5% win%).
+#note Best: I3 ZI(N) (26, lv DHINY).
+#note Alt: N3 HID (17, lv INYZ), 10E HID (21, lv INYZ).
+#note IYIN plays passively from DHIINYZ, missing the Z-placement optimal ZIN.
 >WallaceSchultz: ADEERST D6 RES.ATED +84 382
 >MikeThelen: CDHIIWZ I3 ZI. +26 388
-#note [Macondo + Gemini] Medium mistake (-6.2% win%, --0.8 eq). Best: 15F DI(N) (4, lv CHIWZ); Alt: C12 WIZ (41, lv CDHI), 3M (A)D (3, lv CHIIWZ).
-#note [Macondo + Gemini] Dropping ZIN for 26 is a medium error in the pre-endgame phase where defensive tile retention and accurate tracking outweigh immediate scoring.
-#note [MAGPIE + Gemini] Optimal. Played I3 ZI(N) (26, 0.0% win% loss).
-#note [MAGPIE + Gemini] ZI(N) is played here correctly to manage the CDHIIWZ rack as the bag empties.
+#note [Macondo + Gemini]
+#note Medium mistake (-6.2% win%, --0.8 eq).
+#note Best: 15F DI(N) (4, lv CHIWZ).
+#note Alt: C12 WIZ (41, lv CDHI), 3M (A)D (3, lv CHIIWZ).
+#note Dropping ZIN for 26 is a medium error in the pre-endgame phase where defensive tile retention and accurate tracking outweigh immediate scoring.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played I3 ZI(N) (26, 0.0% win% loss).
+#note ZI(N) is played here correctly to manage the CDHIIWZ rack as the bag empties.
 >WallaceSchultz: EEIIOPV B6 VI.. +15 397
 >MikeThelen: CDHIIOW C12 WICH +35 423
-#note [Macondo + Gemini] Optimal. Played C12 WICH (35, 0.0% win% loss).
-#note [Macondo + Gemini] Playing WICH for 35 matches the optimal endgame line and correctly transitions into the final two tiles.
-#note [MAGPIE + Gemini] Optimal. Played C12 WICH (35, 0.0% win% loss).
-#note [MAGPIE + Gemini] WICH executes the exact optimal endgame scoring line for 35 points.
+#note [Macondo + Gemini]
+#note Optimal. Played C12 WICH (35, 0.0% win% loss).
+#note Playing WICH for 35 matches the optimal endgame line and correctly transitions into the final two tiles.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played C12 WICH (35, 0.0% win% loss).
+#note WICH executes the exact optimal endgame scoring line for 35 points.
 >WallaceSchultz: EEIOP 15A PE. +24 421
 >MikeThelen: DIO 15F DI.O +5 428
-#note [Macondo + Gemini] Small mistake (-4 spread). Best: B12 OD (14).
-#note [Macondo + Gemini] Exiting with DINO for 5 is a small endgame inaccuracy that costs 4 spread points compared to the optimal OD placement.
-#note [MAGPIE + Gemini] Optimal. Played 15F DI(N)O (5, 0.0% win% loss).
-#note [MAGPIE + Gemini] DINO closes out the game cleanly as the final tile-dump maneuver.
+#note [Macondo + Gemini]
+#note Small mistake (-4 spread).
+#note Best: B12 OD (14).
+#note Exiting with DINO for 5 is a small endgame inaccuracy that costs 4 spread points compared to the optimal OD placement.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 15F DI(N)O (5, 0.0% win% loss).
+#note DINO closes out the game cleanly as the final tile-dump maneuver.
 >MikeThelen: (EIO) +6 434
 
 #note === Game Summary ===
