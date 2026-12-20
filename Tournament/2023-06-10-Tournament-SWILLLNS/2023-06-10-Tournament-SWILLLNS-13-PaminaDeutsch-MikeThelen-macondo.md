@@ -54,6 +54,6 @@ Clock management was generally stable early, but turn 11 required 432 seconds of
 - **Turn 7 (`GILRRUU` — Small (1.4%, -3.6 eq) | Clock: 11:04):** Played `K10 GURU` (13) vs. Optimal `H1 GUIL(E)` (21). Played K10 GURU for 13 points, a minor deviation from H1 GUILE that preserved duplicate R tiles.
 - **Turn 8 (`EFILORV` — Optimal | Clock: 10:50):** Played `12D FRIVOLE(R)` (80) vs. Optimal `12D FRIVOLE(R)` (80). Played 12D FRIVOLER for 80 points, capturing the optimal bingo and cleanly emptying the rack.
 - **Turn 9 (`EGMNNRT` — Optimal):** Played `H1 TENG(E)` (24) vs. Optimal `H1 TENG(E)` (24). Played H1 TENGE for 24 points, matching the engine top choice to maintain control.
-- **Turn 10 (`AEIMNNR` — Optimal):** Played `A8 (T)RAINMEN` (83) vs. Optimal `A8 (T)RAINMEN` (83). Played A8 RAINMEN for 83 points, executing the clear optimal bingo to seal a dominant win percentage.
+- **Turn 10 (`AEIMNNR` — Optimal):** Played `A8 (T)RAINMEN` (83) vs. Optimal `A8 (T)RAINMEN` (83). Played A8 (T)RAINMEN for 83 points, executing the clear optimal bingo to seal a dominant win percentage.
 - **Turn 11 (`DHOQSTZ` — Medium (+15 pts) | Clock: 3:38):** Played `10A (A)ZOTH` (37) vs. Optimal `10A (A)ZO` (32). Played 10A AZOTH for 37 points after using 432 seconds on the clock, yielding a minor spread loss in the endgame.
 - **Turn 12 (`DQS` — Optimal | Clock: 3:25):** Played `F1 Q(i)S` (11) vs. Optimal `F1 Q(i)S` (11). Played F1 QIS for 11 points, precisely executing the optimal endgame conclusion.
