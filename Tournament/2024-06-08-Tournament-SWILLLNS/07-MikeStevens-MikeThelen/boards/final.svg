@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 488" width="488" height="488">
-<rect x="0" y="0" width="488" height="488" fill="#FFFFFF" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 486" width="488" height="486">
+<rect x="0" y="0" width="488" height="486" fill="#FFFFFF" />
 <text x="41.0" y="17.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">A</text>
 <text x="71.0" y="17.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">B</text>
 <text x="101.0" y="17.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">C</text>
@@ -451,9 +451,9 @@
 <rect x="357.0" y="295.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="369.3" y="314.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
 <text x="381.6" y="319.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="417.0" y="295.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="429.3" y="314.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">E</text>
-<text x="441.6" y="319.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="417.0" y="295.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
+<text x="429.3" y="314.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="441.6" y="319.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="87.0" y="325.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="99.3" y="344.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
 <text x="111.6" y="349.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
@@ -463,9 +463,9 @@
 <rect x="177.0" y="325.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="189.3" y="344.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
 <text x="201.6" y="349.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="417.0" y="325.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="429.3" y="344.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">O</text>
-<text x="441.6" y="349.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="417.0" y="325.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
+<text x="429.3" y="344.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="441.6" y="349.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="87.0" y="355.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="99.3" y="374.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">V</text>
 <text x="111.6" y="379.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
@@ -487,9 +487,9 @@
 <rect x="387.0" y="355.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="399.3" y="374.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">K</text>
 <text x="411.6" y="379.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">5</text>
-<rect x="417.0" y="355.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="429.3" y="374.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">S</text>
-<text x="441.6" y="379.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="417.0" y="355.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
+<text x="429.3" y="374.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">S</text>
+<text x="441.6" y="379.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="57.0" y="385.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="69.3" y="404.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">F</text>
 <text x="81.6" y="409.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
@@ -505,9 +505,9 @@
 <rect x="297.0" y="385.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="309.3" y="404.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
 <text x="321.6" y="409.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="417.0" y="385.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="429.3" y="404.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">I</text>
-<text x="441.6" y="409.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="417.0" y="385.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
+<text x="429.3" y="404.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="441.6" y="409.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="57.0" y="415.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="69.3" y="434.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
 <text x="81.6" y="439.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
@@ -535,9 +535,9 @@
 <rect x="327.0" y="415.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="339.3" y="434.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">G</text>
 <text x="351.6" y="439.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
-<rect x="417.0" y="415.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="429.3" y="434.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">N</text>
-<text x="441.6" y="439.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="417.0" y="415.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
+<text x="429.3" y="434.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
+<text x="441.6" y="439.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="57.0" y="445.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="69.3" y="464.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">Z</text>
 <text x="81.6" y="469.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">10</text>
