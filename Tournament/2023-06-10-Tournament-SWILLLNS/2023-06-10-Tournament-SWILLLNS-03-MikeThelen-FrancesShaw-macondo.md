@@ -50,7 +50,7 @@ Clock management was generally adequate during the early and middle phases, thou
 - **Turn 1 (`AEIMOTW` — Medium (4.7%, -11.1 eq) | Clock: 23:53):** Played `8G MOW` (16) vs. Optimal `8H MIAOW` (28). Playing 8G MOW for 16 missed the stronger 8H MIAOW, leaving cleaner equity on the board.
 - **Turn 2 (`ABEEIIT` — Medium (3.3%, -7.9 eq) | Clock: 21:53):** Played `6I TIBIAE` (18) vs. Optimal `9G ABET` (29). 6I TIBIAE scored only 18 points and conceded board control compared to the optimal 9G ABET.
 - **Turn 3 (`AEEJNUU` — Medium (4.5%, -9.2 eq)):** Played `J8 EAU` (15) vs. Optimal `L1 JANE` (42). Dropping J8 EAU for 15 left significant point value on the table versus L1 JANE.
-- **Turn 4 (`EFGJNSU` — Medium (3.0%, -6.6 eq) | Clock: 18:05):** Played `L2 JUG` (28) vs. Optimal `13I JEF(E)S` (46). L2 JUG for 28 missed the higher-scoring 13I JEFS line which better preserved win equity.
+- **Turn 4 (`EFGJNSU` — Medium (3.0%, -6.6 eq) | Clock: 18:05):** Played `L2 JUG` (28) vs. Optimal `13I JEF(E)S` (46). L2 JUG for 28 missed the higher-scoring 13I JEF(E)S line which better preserved win equity.
 - **Turn 5 (`CEFGNNS` — Medium (3.1%) | Clock: 14:09):** Played `(exch FCNG)` (0) vs. Optimal `N2 FENC(E)` (20). Exchanging FCNG scored zero and discarded useful consonants when N2 FENC(E) was available.
 - **Turn 6 (`BEINRST` — Small (2.8%, -9.4 eq)):** Played `H7 (YO)B` (8) vs. Optimal `15H BRIN` (31). H7 YO(B) for 8 points was too defensive; 15H BRIN kept better leaves and scoring potential.
 - **Turn 7 (`DEINRST` — Optimal):** Played `5C TINDERS` (73) vs. Optimal `5C TINDERS` (73). 5C TINDERS was an optimal bingo play that maximized both score and leave utilization.

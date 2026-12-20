@@ -57,7 +57,7 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Turn 8 (`CIIOPRT` — Optimal):** Played `H10 TROPIC` (38) vs. Optimal `H10 TROPIC` (38). Played H10 TROPIC for 38 points, securing top equity with an efficient leave.
 - **Turn 9 (`AEFINOS` — Optimal):** Played `N8 OAF` (36) vs. Optimal `N8 OAF` (36). Played N8 OAF for 36 points, executing the optimal continuation to manage the vowel-heavy rack.
 - **Turn 10 (`?AEILNS` — Large (0.0%, -36.2 eq)):** Played `I6 (E)L(D)` (5) vs. Optimal `B10 S(C)I(O)N` (22). Played I6 ELD for 5 points, a large mistake resulting in a 36.21 equity loss by throwing away a blank and strong letters.
-- **Turn 11 (`?AEINSU` — Large (0.0%, -33.3 eq)):** Played `H5 U(R)` (2) vs. Optimal `15F pI(C)A(Y)UNES` (64). Played H5 UR for 2 points, another large mistake missing PIAYUNES and bleeding 33.3 equity.
-- **Turn 12 (`??AEINS` — Small (+2 pts, -2.2 eq)):** Played `3B rEgINAS` (66) vs. Optimal `3B jANnIES` (66). Played 3B REGINAS for 66 points, a small inaccuracy compared to the top anagram options like JANANIES.
+- **Turn 11 (`?AEINSU` — Large (0.0%, -33.3 eq)):** Played `H5 U(R)` (2) vs. Optimal `15F pI(C)A(Y)UNES` (64). Played H5 UR for 2 points, another large mistake missing pI(C)A(Y)UNES and bleeding 33.3 equity.
+- **Turn 12 (`??AEINS` — Small (+2 pts, -2.2 eq)):** Played `3B rEgINAS` (66) vs. Optimal `3B jANnIES` (66). Played 3B REGINAS for 66 points, a small inaccuracy compared to the top anagram options like jANnIES.
 - **Turn 13 (`EFHIKOR` — Optimal):** Played `B1 FO(r)KER` (28) vs. Optimal `B1 FO(r)KER` (28). Played B1 FORKER for 28 points in the endgame with zero tiles remaining in the bag.
 - **Turn 14 (`HI` — Optimal):** Played `M2 HI` (18) vs. Optimal `M2 HI` (18). Played M2 HI for 18 points to close out the game cleanly.
