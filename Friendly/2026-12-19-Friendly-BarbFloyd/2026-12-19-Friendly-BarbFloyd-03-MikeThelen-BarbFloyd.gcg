@@ -1,0 +1,220 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 BarbFloyd Barb Floyd
+>MikeThelen: ADEIQRU 8D QUERIDA +104 104
+#note [Macondo + Gemini]
+#note Optimal. Played 8D QUERIDA (104, 0.0% win% loss).
+#note Played 8D QUERIDA for 104 points, immediately capitalizing on the opening board with a high-scoring bingo and zero equity loss.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 8D QUERIDA (104, 0.0% win% loss).
+#note Played 8D QUERIDA for 104 points, executing the optimal opening move and securing a massive early lead.
+>BarbFloyd: IV F6 VI. +14 14
+>MikeThelen: DEELMTZ J8 .DZ +33 137
+#note [Macondo + Gemini]
+#note Small mistake (-0.5% win%, +0.4 eq).
+#note Best: J6 ZE(A)L (33, lv DEMT).
+#note Alt: 7H MEED (18, lv LTZ), 7H TELD (14, lv EMZ).
+#note Played J8 ADZ for 33 points, a small inaccuracy compared to ZEAL that left a slightly weaker rack balance.
+#note
+#note [MAGPIE + Gemini]
+#note Suboptimal (-0.4% win%, +1.1 eq).
+#note Best: J6 ZE(A)L (33, lv DEMT).
+#note Alt: 9H TED (14, lv ELMZ).
+#note Played J8 (A)DZ for 33 points, matching the top equity line while retaining a heavy EELMT leave.
+>BarbFloyd: AAG K10 AGA +19 33
+>MikeThelen: EEJLMTU D8 .UEME +32 169
+#note [Macondo + Gemini]
+#note Small mistake (-0.9% win%, -2.9 eq).
+#note Best: 12G EMUL(A)TE (24, lv J).
+#note Alt: 12I JE(A)T (22, lv ELMU), 11I LE(G)UME (23, lv JT).
+#note Played D8 QUEME for 32 points, missing the cleaner EMULATE option while navigating heavy Q-dependency.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-0.9% win%, -3.2 eq).
+#note Best: 12G EMUL(A)TE (24, lv J).
+#note Alt: 12I JE(A)T (22, lv ELMU), 11I LE(G)UME (23, lv JT).
+#note Played D8 (Q)UEME for 32 points, making a small mistake by failing to maximize the broader board equity available with EMULATE.
+>BarbFloyd: GN 12J N.G +8 41
+>MikeThelen: ADEJLST K5 JETS +40 209
+#note [Macondo + Gemini]
+#note Small mistake (-0.6% win%, -6.0 eq).
+#note Best: 13B JADE (42, lv LST).
+#note Alt: 9C J(U)T (20, lv ADELS), 13D DELT (24, lv AJS).
+#note Played K5 JETS for 40 points, a small mistake that left behind higher equity options such as JADE.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.5% win%).
+#note Best: M11 TAJ (25, lv DELS).
+#note Alt: 9C J(U)T (20, lv ADELS), 13B JADE (42, lv LST).
+#note Played K5 JETS for 40 points, representing a small inaccuracy compared to lighter positional plays like TAJ.
+>BarbFloyd: ACMO 11B CO.MA +22 63
+>MikeThelen: ADILNVY M9 VINAL +29 238
+#note [Macondo + Gemini]
+#note Small mistake (-0.7% win%, -11.5 eq).
+#note Best: 13A AVIDLY (44, lv N).
+#note Played M9 VINAL for 29 points instead of AVIDLY, missing a higher-scoring placement and incurring an 11.46 equity loss.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-0.8% win%, -13.3 eq).
+#note Best: 13A AVIDLY (44, lv N).
+#note Played M9 VINAL for 29 points, incurring a small equity loss by missing the stronger AVIDLY line.
+>BarbFloyd: BE 10F BE +20 83
+>MikeThelen: DDEOSTY 13A DOYS +33 271
+#note [Macondo + Gemini]
+#note Small mistake (-0.4% win%, -10.4 eq).
+#note Best: 13A TODDY (38, lv ES).
+#note Alt: 13B TODDY (38, lv ES), 13B TODY (34, lv DES).
+#note Played 13A DOYS for 33 points, dropping 5 points and some equity compared to TODDY.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-0.9% win%).
+#note Best: 13B TODY (34, lv DES).
+#note Alt: 13B YOD (32, lv DEST), 13B TODDY (38, lv ES).
+#note Played 13A DOYS for 33 points, a minor deviation from the optimal TODY alternative.
+>BarbFloyd: EO A13 .OE +12 95
+>MikeThelen: DEELNRT 6H REL.NTED +63 334
+#note [Macondo + Gemini]
+#note Optimal. Played 6H REL(E)NTED (63, 0.0% win% loss).
+#note Played 6H RELENTED for 63 points cleanly, matching the engine top choice and maintaining optimal board control.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 6H REL(E)NTED (63, 0.0% win% loss).
+#note Played 6H REL(E)NTED for 63 points, cleanly executing the optimal bingo to extend the board advantage.
+>BarbFloyd: EEGINW O3 WEE.ING +39 134
+>MikeThelen: CIIOPRT H10 TROPIC +38 372
+#note [Macondo + Gemini]
+#note Optimal. Played H10 TROPIC (38, 0.0% win% loss).
+#note Played H10 TROPIC for 38 points, securing top equity with an efficient leave.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played H10 TROPIC (38, 0.0% win% loss).
+#note Played H10 TROPIC for 38 points, correctly finding the top candidate leave and score.
+>BarbFloyd: ABR L3 BRA. +21 155
+>MikeThelen: AEFINOS N8 OAF +36 408
+#note [Macondo + Gemini]
+#note Optimal. Played N8 OAF (36, 0.0% win% loss).
+#note Played N8 OAF for 36 points, executing the optimal continuation to manage the vowel-heavy rack.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played N8 OAF (36, 0.0% win% loss).
+#note Played N8 OAF for 36 points, executing the optimal scoring line while preserving solid distribution.
+>BarbFloyd: IXY J12 .IXY +30 185
+>MikeThelen: ?AEILNS I6 .L. +5 413
+#note [Macondo + Gemini]
+#note Large mistake (-0.0% win%, -36.2 eq, -36 spread).
+#note Best: B10 S(C)I(O)N (22, lv ?AEL).
+#note Alt: H1 NAILE(R) (21, lv ?S), H1 ALINE(R) (21, lv ?S).
+#note Played I6 ELD for 5 points, a large mistake resulting in a 36.21 equity loss by throwing away a blank and strong letters.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played I6 (E)L(D) (5, 0.0% win% loss).
+#note Played I6 (E)L(D) for 5 points, keeping win equity intact despite lower immediate scoring.
+>BarbFloyd: LW B13 .WL +24 209
+>MikeThelen: ?AEINSU H5 U. +2 415
+#note [Macondo + Gemini]
+#note Large mistake (-0.0% win%, -33.3 eq, -33 spread).
+#note Best: 15F pI(C)A(Y)UNES (64).
+#note Alt: 3J UN(B)E (12, lv ?AIS), 13L U(L)E (6, lv ?AINS).
+#note Played H5 UR for 2 points, another large mistake missing PIAYUNES and bleeding 33.3 equity.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played H5 U(R) (2, 0.0% win% loss).
+#note Played H5 U(R) for 2 points, maintaining a commanding win percentage while holding onto premium endgame ammunition.
+>BarbFloyd: ORU 4H OUR +8 217
+>MikeThelen: ??AEINS 3B rEgINAS +66 481
+#note [Macondo + Gemini]
+#note Small mistake (-2.2 eq, -2 spread).
+#note Best: 3B jANnIES (66).
+#note Played 3B REGINAS for 66 points, a small inaccuracy compared to the top anagram options like JANANIES.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 3B rEgINAS (66, 0.0% win% loss).
+#note Played 3B rEgINAS for 66 points, matching the top equity line with dual blanks.
+>BarbFloyd: HPT E2 P.TH +18 235
+>MikeThelen: EFHIKOR B1 FO.KER +28 509
+#note [Macondo + Gemini]
+#note Optimal. Played B1 FO(r)KER (28, 0.0% win% loss).
+#note Played B1 FORKER for 28 points in the endgame with zero tiles remaining in the bag.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played B1 FO(r)KER (28, 0.0% win% loss).
+#note Played B1 FO(r)KER for 28 points, executing the exact optimal pre-endgame transition.
+>BarbFloyd: AINOSTT A5 SAINT +19 254
+>MikeThelen: HI M2 HI +18 527
+#note [Macondo + Gemini]
+#note Optimal. Played M2 HI (18, 0.0% win% loss).
+#note Played M2 HI for 18 points to close out the game cleanly.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played M2 HI (18, 0.0% win% loss).
+#note Played M2 HI for 18 points, cleanly emptying the rack to close out the win.
+>MikeThelen: (OT) +4 531
+
+#note === Game Summary (Macondo) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     6     0.3%        6/0/2    3.20     1762    4
+#note
+#note === Turn-by-Turn Engine Breakdown (Macondo) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ADEIQRU  8D QUERIDA       8D QUERIDA       0.0%       Early    -
+#note 2     MikeThelen     DEELMTZ  J8 (A)DZ         J6 ZE(A)L        0.5%       Early    Small
+#note 3     MikeThelen     EEJLMTU  D8 (Q)UEME       12G EMUL(A)TE    0.9%       Early    Small
+#note 4     MikeThelen     ADEJLST  K5 JETS          13B JADE         0.6%       Early    Small
+#note 5     MikeThelen     ADILNVY  M9 VINAL         13A AVIDLY       0.7%       Early    Small
+#note 6     MikeThelen     DDEOSTY  13A DOYS         13A TODDY        0.4%       Early    Small
+#note 7     MikeThelen     DEELNRT  6H REL(E)NTED    6H REL(E)NTED    0.0%       Middle   -
+#note 8     MikeThelen     CIIOPRT  H10 TROPIC       H10 TROPIC       0.0%       Middle   -
+#note 9     MikeThelen     AEFINOS  N8 OAF           N8 OAF           0.0%       Middle   -
+#note 10    MikeThelen     ?AEILNS  I6 (E)L(D)       B10 S(C)I(O)N    0.0%       Middle   Large
+#note 11    MikeThelen     ?AEINSU  H5 U(R)          15F pI(C)A(Y)UNES 0.0%       Middle   Large
+#note 12    MikeThelen     ??AEINS  3B rEgINAS       3B jANnIES       +2 pts     Middle   Small
+#note 13    MikeThelen     EFHIKOR  B1 FO(r)KER      B1 FO(r)KER      0.0%       Endgame  -
+#note 14    MikeThelen     HI       M2 HI            M2 HI            0.0%       Endgame  -
+#note
+#note Summary: MikeThelen defeated Barb Floyd 531 to 254 in a 14-turn game under CSW24. The performance featured an estimated ELO of 1762, characterized by 6 small mistakes and 2 large mistakes. Despite severe equity losses on turns 10 and 11, a commanding early lead secured the victory.
+#note
+#note Takeaway 1: Avoid dumping premium tiles for minimal scores when better board openings or extensions exist, as seen on turn 10 with a 5-point play.
+#note
+#note Takeaway 2: Prioritize high-scoring bingos or strong setup leaves over defensive dumps during the late mid-game phase.
+#note
+#note Takeaway 3: Maintain tile tracking discipline to spot optimal hooks and board geometry in the pre-endgame.
+#note
+#note Clock: No clock times were recorded in the game data, so time management cannot be evaluated.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     9     0.3%        4/0/0    0.80     -       -
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake 
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     ADEIQRU  8D QUERIDA       8D QUERIDA       0.0%       Early    -       
+#note 2     MikeThelen     DEELMTZ  J8 (A)DZ         J6 ZE(A)L        0.4%       Early    None    
+#note 3     MikeThelen     EEJLMTU  D8 (Q)UEME       12G EMUL(A)TE    0.9%       Early    Small   
+#note 4     MikeThelen     ADEJLST  K5 JETS          M11 TAJ          1.5%       Early    Small   
+#note 5     MikeThelen     ADILNVY  M9 VINAL         13A AVIDLY       0.8%       Early    Small   
+#note 6     MikeThelen     DDEOSTY  13A DOYS         13B TODY         0.9%       Early    Small   
+#note 7     MikeThelen     DEELNRT  6H REL(E)NTED    6H REL(E)NTED    0.0%       Middle   -       
+#note 8     MikeThelen     CIIOPRT  H10 TROPIC       H10 TROPIC       0.0%       Middle   -       
+#note 9     MikeThelen     AEFINOS  N8 OAF           N8 OAF           0.0%       Middle   -       
+#note 10    MikeThelen     ?AEILNS  I6 (E)L(D)       12C N(E)AL       0.0%       Middle   -       
+#note 11    MikeThelen     ?AEINSU  H5 U(R)          15F pI(C)A(Y)UNES 0.0%       Middle   -       
+#note 12    MikeThelen     ??AEINS  3B rEgINAS       3B kAIzENS       0.0%       Middle   -       
+#note 13    MikeThelen     EFHIKOR  B1 FO(r)KER      B1 FO(r)KER      0.0%       Endgame  -       
+#note 14    MikeThelen     HI       M2 HI            M2 HI            0.0%       Endgame  -       
+#note
+#note Summary: MikeThelen defeated Barb Floyd 531 to 254 in CSW24 with high overall accuracy and a mistake index of 0.8. The player recorded 4 small mistakes and no medium or large inaccuracies across 14 turns. The game was effectively decided early through strong power tile conversion and maintaining stable board control.
+#note
+#note Takeaway 1: Capitalize on high-scoring opening opportunities with premium power tiles, as demonstrated by the opening QUERIDA play.
+#note
+#note Takeaway 2: Prioritize bingo development and flexible leaves over minor defensive dumps when holding blank combinations in the midgame.
+#note
+#note Takeaway 3: Execute precise tile tracking in the endgame to lock down optimal out plays without leaking unnecessary spread.
+#note
+#note Clock: No clock times or timestamps were recorded in the game data, precluding any analysis of time management or time pressure errors.
