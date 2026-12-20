@@ -58,12 +58,36 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Optimal:** `J6 OI(D)IA` (10, lv `EIT`)
 - **Coaching:** Both engines agree that playing J6 OI(D)IA for 10 points with an EIT leave is optimal.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>J6 OI(D)IA</code> (10) | Rack: <code>AEIIIOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: J6 OI(D)IA](./boards/turn-01-J6-OIDIA.svg)
+
+</details>
+
 ### Turn 2 (`AEIIIOT` — Early, Bag: 75 | Clock: 23:24)
 
 - **Played:** `F7 I(N)IA` (6, lv `EIOT`) — Macondo: 🟡 Small (0.5%, -0.2 eq) | MAGPIE: ✅ Optimal
 - **Optimal (Macondo):** `(exch IIIO)` (0, lv `AET`)
 - **Optimal (MAGPIE):** `F7 I(N)IA` (6, lv `EIOT`)
 - **Coaching:** Macondo prefers exchanging IIIO to improve the AET leave, penalizing F7 I(N)IA as a small mistake, while MAGPIE ranks it as optimal.
+
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>(exch IIIO)</code> (0) | MAGPIE: <code>F7 I(N)IA</code> (6) | Rack: <code>AEIIIOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `(exch IIIO)` (0)
+
+![Turn 2 Board (Macondo): (exch IIIO)](./boards/turn-02-exch-IIIO.svg)
+
+**MAGPIE Optimal:** `F7 I(N)IA` (6)
+
+![Turn 2 Board (MAGPIE): F7 I(N)IA](./boards/turn-02-F7-INIA.svg)
+
+</details>
 
 ### Turn 3 (`?EIOPTU` — Early, Bag: 68 | Clock: 21:38)
 
@@ -73,6 +97,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>14H wIPEOUT</code> (84) | Rack: <code>?EIOPTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: 14H wIPEOUT](./boards/turn-03-14H-wIPEOUT.svg)
 
@@ -85,6 +111,21 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Optimal (MAGPIE):** `H11 F(O)RAY` (33, lv `ACN`)
 - **Coaching:** Macondo rates M3 CANARY as optimal, while MAGPIE prefers H11 F(O)RAY by a narrow margin.
 
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>M3 CANARY</code> (40) | MAGPIE: <code>H11 F(O)RAY</code> (33) | Rack: <code>AACFNRY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `M3 CANARY` (40)
+
+![Turn 4 Board (Macondo): M3 CANARY](./boards/turn-04-M3-CANARY.svg)
+
+**MAGPIE Optimal:** `H11 F(O)RAY` (33)
+
+![Turn 4 Board (MAGPIE): H11 F(O)RAY](./boards/turn-04-H11-FORAY.svg)
+
+</details>
+
 ### Turn 5 (`FJLNPQS` — Middle, Bag: 43)
 
 - **Played:** `(Pass)` (0, lv `FJLNPQS`) — Macondo: ❌ Large (12.8%, -41.1 eq) | MAGPIE: ❌ Large (12.8%)
@@ -94,6 +135,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Boards on Turn 5 — Macondo: <code>(exch FLNPQ)</code> (0) | MAGPIE: <code>M11 P(E)LF</code> (18) | Rack: <code>FJLNPQS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 **Macondo Optimal:** `(exch FLNPQ)` (0)
 
@@ -112,6 +155,21 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Optimal (MAGPIE):** `7I F(I)L(ER)` (21, lv `JNPQS`)
 - **Coaching:** Playing 6L (TA)J retains the heavy FLNPQS rack, which Macondo and MAGPIE both rate as suboptimal compared to an exchange.
 
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>(exch FLNPQ)</code> (0) | MAGPIE: <code>7I F(I)L(ER)</code> (21) | Rack: <code>FJLNPQS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `(exch FLNPQ)` (0)
+
+![Turn 6 Board (Macondo): (exch FLNPQ)](./boards/turn-06-exch-FLNPQ.svg)
+
+**MAGPIE Optimal:** `7I F(I)L(ER)` (21)
+
+![Turn 6 Board (MAGPIE): 7I F(I)L(ER)](./boards/turn-06-7I-FILER.svg)
+
+</details>
+
 ### Turn 7 (`EFLNPQS` — Middle, Bag: 36 | Clock: 16:19)
 
 - **Played:** `M11 P(E)LF` (18, lv `ENQS`) — Macondo: 🟠 Medium (3.5%, -9.7 eq) | MAGPIE: 🟠 Medium (5.5%, -15.0 eq)
@@ -120,6 +178,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>14J PELFS</code> (38) | Rack: <code>EFLNPQS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: 14J PELFS](./boards/turn-07-14J-PELFS.svg)
 
@@ -131,6 +191,15 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Optimal:** `14C STEY` (27, lv `NQS`)
 - **Coaching:** Both engines evaluate 15M STY as a small inaccuracy, preferring 14C STEY.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>14C STEY</code> (27) | Rack: <code>ENQSSTY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 14C STEY](./boards/turn-08-14C-STEY.svg)
+
+</details>
+
 ### Turn 9 (`EENOQSU` — Middle, Bag: 25 | Clock: 10:30)
 
 - **Played:** `I2 QUEEN` (17, lv `OS`) — Macondo: 🟠 Medium (5.5%, -9.3 eq) | MAGPIE: 🟠 Medium (5.7%, -6.3 eq)
@@ -139,6 +208,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>O12 QUE(Y)</code> (26) | Rack: <code>EENOQSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: O12 QUE(Y)](./boards/turn-09-O12-QUEY.svg)
 
@@ -153,6 +224,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>4H D(E)</code> (5) | MAGPIE: <code>14H (E)MOS</code> (23) | Rack: <code>DDLLMOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `4H D(E)` (5)
 
@@ -170,6 +243,15 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Optimal:** `H3 MOW` (21, lv `DELS`)
 - **Coaching:** Both engines agree that 10F (A)W is a small mistake, preferring H3 MOW for better scoring.
 
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>H3 MOW</code> (21) | Rack: <code>DELMOSW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: H3 MOW](./boards/turn-11-H3-MOW.svg)
+
+</details>
+
 ### Turn 12 (`DEHLMOS` — EarlyPE, Bag: 6)
 
 - **Played:** `14A SOL` (23, lv `DEHM`) — Macondo: 🟠 Medium (0.4%, -8.1 eq) | MAGPIE: ✅ Optimal
@@ -179,6 +261,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>14A SOH</code> (32) | MAGPIE: <code>N9 MHOS</code> (29) | Rack: <code>DEHLMOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `14A SOH` (32)
 
@@ -199,6 +283,8 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>J1 MID</code> (27) | Rack: <code>DEHIMRW</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 ![Turn 13 Board: J1 MID](./boards/turn-13-J1-MID.svg)
 
 </details>
@@ -208,3 +294,12 @@ Clock times were recorded down to 10:30 remaining before stopping for the final 
 - **Played:** `O1 (T)ERM` (9, lv `W`) — Macondo: 🟡 Small (+7 pts) | MAGPIE: 🟡 Suboptimal (+7 pts, -7.0 eq)
 - **Optimal:** `B9 WE` (16, lv `MR`)
 - **Coaching:** Both engines indicate that O1 (T)ERM misses the better endgame placement at B9 WE.
+
+<details>
+<summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>B9 WE</code> (16) | Rack: <code>EMRW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+![Turn 14 Board: B9 WE](./boards/turn-14-B9-WE.svg)
+
+</details>

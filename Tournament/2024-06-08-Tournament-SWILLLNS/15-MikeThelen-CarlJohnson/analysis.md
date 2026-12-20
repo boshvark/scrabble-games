@@ -56,6 +56,15 @@ Clock management was clean throughout, with the player maintaining over four min
 - **Optimal:** `8B OBVIATE` (82)
 - **Coaching:** 8B OBVIATE is an optimal opening play, establishing solid board control and burning the bulky opening rack cleanly.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8B OBVIATE</code> (82) | Rack: <code>ABEIOTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8B OBVIATE](./boards/turn-01-8B-OBVIATE.svg)
+
+</details>
+
 ### Turn 2 (`DEEJNNY` — Early, Bag: 72 | Clock: 23:43)
 
 - **Played:** `F6 JE(A)N` (27, lv `DENY`) — Macondo: ❌ Large (17.4%, -40.8 eq) | MAGPIE: ❌ Large (17.8%, -44.6 eq)
@@ -64,6 +73,8 @@ Clock management was clean throughout, with the player maintaining over four min
 
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>F7 J(A)NNEYED</code> (75) | Rack: <code>DEEJNNY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 ![Turn 2 Board: F7 J(A)NNEYED](./boards/turn-02-F7-JANNEYED.svg)
 
@@ -75,11 +86,29 @@ Clock management was clean throughout, with the player maintaining over four min
 - **Optimal:** `4A N(U)DZH` (38, lv `?EY`)
 - **Coaching:** 4A N(U)DZH plays out the awkward Z and H tiles optimally while retaining a flexible question-mark leave.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>4A N(U)DZH</code> (38) | Rack: <code>?DEHNYZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: 4A N(U)DZH](./boards/turn-03-4A-NUDZH.svg)
+
+</details>
+
 ### Turn 4 (`?BEGIYY` — Early, Bag: 52 | Clock: 18:54)
 
 - **Played:** `12F BEIGY` (19, lv `?Y`) — Macondo: 🟡 Small (1.2%, -1.9 eq) | MAGPIE: 🟡 Small (1.9%, -3.5 eq)
 - **Optimal:** `B12 Y(A)Y` (18, lv `?BEGI`)
 - **Coaching:** 12F BEIGY is a small accuracy loss; both engines slightly prefer the low-scoring B12 Y(A)Y setup to preserve better letters.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>B12 Y(A)Y</code> (18) | Rack: <code>?BEGIYY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: B12 Y(A)Y](./boards/turn-04-B12-YAY.svg)
+
+</details>
 
 ### Turn 5 (`?ALOOWY` — Middle, Bag: 44 | Clock: 18:29)
 
@@ -89,6 +118,8 @@ Clock management was clean throughout, with the player maintaining over four min
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>A12 A(V)OW</code> (33) | Rack: <code>?ALOOWY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: A12 A(V)OW](./boards/turn-05-A12-AVOW.svg)
 
@@ -100,11 +131,29 @@ Clock management was clean throughout, with the player maintaining over four min
 - **Optimal:** `H1 fLOORAg(E)` (71)
 - **Coaching:** H1 fLOORAg(E) is an optimal, highly rewarding bingo that fully utilizes both blanks to dominate the board.
 
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>H1 fLOORAg(E)</code> (71) | Rack: <code>??ALOOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: H1 fLOORAg(E)](./boards/turn-06-H1-fLOORAgE.svg)
+
+</details>
+
 ### Turn 7 (`CFGIIOT` — Middle, Bag: 28 | Clock: 13:28)
 
 - **Played:** `5G F(R)ICOT` (22, lv `GI`) — ✅ Optimal
 - **Optimal:** `5G F(R)ICOT` (22, lv `GI`)
 - **Coaching:** 5G F(R)ICOT is an optimal defensive placement that correctly conserves the G and I vowels.
+
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>5G F(R)ICOT</code> (22) | Rack: <code>CFGIIOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 5G F(R)ICOT](./boards/turn-07-5G-FRICOT.svg)
+
+</details>
 
 ### Turn 8 (`DEGIKRS` — Middle, Bag: 20 | Clock: 10:36)
 
@@ -115,6 +164,8 @@ Clock management was clean throughout, with the player maintaining over four min
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>B12 R(A)KE</code> (35) | MAGPIE: <code>I3 KE(I)R</code> (28) | Rack: <code>DEGIKRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 **Macondo Optimal:** `B12 R(A)KE` (35)
 
@@ -133,11 +184,35 @@ Clock management was clean throughout, with the player maintaining over four min
 - **Optimal (MAGPIE):** `N2 RESTING` (76)
 - **Coaching:** N2 RESTING scores heavily and executes the bingo cleanly, with engines split only minutely between N2 and N1 placements.
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>N1 RESTING</code> (76) | MAGPIE: <code>N2 RESTING</code> (76) | Rack: <code>EGINRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `N1 RESTING` (76)
+
+![Turn 9 Board (Macondo): N1 RESTING](./boards/turn-09-N1-RESTING.svg)
+
+**MAGPIE Optimal:** `N2 RESTING` (76)
+
+![Turn 9 Board (MAGPIE): N2 RESTING](./boards/turn-09-N2-RESTING.svg)
+
+</details>
+
 ### Turn 10 (`EEFNRRU` — EarlyPE, Bag: 5 | Clock: 7:16)
 
 - **Played:** `5A U(S)E` (8, lv `EFNRR`) — Macondo: 🟡 Small (0.4%, +0.4 eq) | MAGPIE: 🟡 Small (0.9%)
 - **Optimal:** `M12 ERNE` (13, lv `FRU`)
 - **Coaching:** 5A U(S)E is a minor positional play that keeps the endgame conversion moving forward under tight bag conditions.
+
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>M12 ERNE</code> (13) | Rack: <code>EEFNRRU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: M12 ERNE](./boards/turn-10-M12-ERNE.svg)
+
+</details>
 
 ### Turn 11 (`AEEFNRR` — Endgame, Bag: 0 | Clock: 4:53)
 
@@ -148,6 +223,8 @@ Clock management was clean throughout, with the player maintaining over four min
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>M12 ERNE</code> (13) | Rack: <code>AEEFNRR</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 ![Turn 11 Board: M12 ERNE](./boards/turn-11-M12-ERNE.svg)
 
 </details>
@@ -157,3 +234,12 @@ Clock management was clean throughout, with the player maintaining over four min
 - **Played:** `O1 FE` (17, lv `ANRR`) — Macondo: 🟡 Small (+2 pts) | MAGPIE: 🟡 Suboptimal (+2 pts, -2.0 eq)
 - **Optimal:** `M12 ARF` (17, lv `ENR`)
 - **Coaching:** O1 FE plays a standard endgame out-tile maneuver, matching the point value of M12 ARF but leaving a slightly inferior letter balance.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>M12 ARF</code> (17) | Rack: <code>AEFNRR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: M12 ARF](./boards/turn-12-M12-ARF.svg)
+
+</details>

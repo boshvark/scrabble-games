@@ -59,12 +59,42 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Optimal (MAGPIE):** `8G REZ` (24, lv `CDEV`)
 - **Coaching:** Macondo rates 8G ZED optimal, while MAGPIE slightly prefers 8G REZ for a marginally better leave, though both view the choice as negligible.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>8G ZED</code> (26) | MAGPIE: <code>8G REZ</code> (24) | Rack: <code>CDEERVZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `8G ZED` (26)
+
+![Turn 1 Board (Macondo): 8G ZED](./boards/turn-01-8G-ZED.svg)
+
+**MAGPIE Optimal:** `8G REZ` (24)
+
+![Turn 1 Board (MAGPIE): 8G REZ](./boards/turn-01-8G-REZ.svg)
+
+</details>
+
 ### Turn 2 (`ACEIRRV` — Early, Bag: 79 | Clock: 22:47)
 
 - **Played:** `9F VAR` (21, lv `CEIR`) — Macondo: 🟡 Small (0.6%, -1.2 eq) | MAGPIE: 🟡 Small (0.7%, -1.2 eq)
 - **Optimal (Macondo):** `9D VICAR` (25, lv `ER`)
 - **Optimal (MAGPIE):** `G7 C(Z)AR` (19, lv `EIRV`)
 - **Coaching:** Both engines flag 9F VAR as a small inaccuracy, preferring 9D VICAR or G7 C(Z)AR for better scoring and board posture.
+
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>9D VICAR</code> (25) | MAGPIE: <code>G7 C(Z)AR</code> (19) | Rack: <code>ACEIRRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `9D VICAR` (25)
+
+![Turn 2 Board (Macondo): 9D VICAR](./boards/turn-02-9D-VICAR.svg)
+
+**MAGPIE Optimal:** `G7 C(Z)AR` (19)
+
+![Turn 2 Board (MAGPIE): G7 C(Z)AR](./boards/turn-02-G7-CZAR.svg)
+
+</details>
 
 ### Turn 3 (`BCEIORX` — Early, Bag: 69)
 
@@ -74,6 +104,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>J4 BOX(HAUL)</code> (35) | Rack: <code>BCEIORX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: J4 BOX(HAUL)](./boards/turn-03-J4-BOXHAUL.svg)
 
@@ -85,6 +117,15 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Optimal:** `4L PROB` (32, lv `CEI`)
 - **Coaching:** Both engines score 4L PROB as an optimal play, securing solid points while retaining a clean CEI leave.
 
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>4L PROB</code> (32) | Rack: <code>BCEIOPR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 4L PROB](./boards/turn-04-4L-PROB.svg)
+
+</details>
+
 ### Turn 5 (`CEEIINR` — Early, Bag: 56 | Clock: 13:05)
 
 - **Played:** `F9 (V)EIN` (20, lv `CEIR`) — Macondo: 🟠 Medium (5.0%, -13.7 eq) | MAGPIE: 🟠 Medium (6.0%, -13.8 eq)
@@ -93,6 +134,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>5E REC(L)INE</code> (36) | Rack: <code>CEEIINR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: 5E REC(L)INE](./boards/turn-05-5E-RECLINE.svg)
 
@@ -104,6 +147,15 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Optimal:** `12B EIRE(N)ICS` (76)
 - **Coaching:** Both engines confirm 12B EIRE(N)ICS is the optimal bingo, clearing the rack entirely for 76 points.
 
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>12B EIRE(N)ICS</code> (76) | Rack: <code>CEEIIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: 12B EIRE(N)ICS](./boards/turn-06-12B-EIRENICS.svg)
+
+</details>
+
 ### Turn 7 (`BEEKRSS` — Middle, Bag: 37 | Clock: 10:25)
 
 - **Played:** `(Pass)` (0, lv `BEEKRSS`) — Macondo: ❌ Large (18.9%, -32.8 eq) | MAGPIE: ❌ Large (18.4%)
@@ -112,6 +164,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>E10 SK(E)E</code> (38) | Rack: <code>BEEKRSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: E10 SK(E)E](./boards/turn-07-E10-SKEE.svg)
 
@@ -123,11 +177,29 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Optimal:** `E10 SK(E)E` (38, lv `BERS`)
 - **Coaching:** Both engines validate the follow-up correction E10 SK(E)E as optimal to salvage score and mobility from the previous turn's error.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>E10 SK(E)E</code> (38) | Rack: <code>BEEKRSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: E10 SK(E)E](./boards/turn-08-E10-SKEE.svg)
+
+</details>
+
 ### Turn 9 (`BDEEORS` — Middle, Bag: 24 | Clock: 7:19)
 
 - **Played:** `L8 BORED` (37, lv `ES`) — ✅ Optimal
 - **Optimal:** `L8 BORED` (37, lv `ES`)
 - **Coaching:** Both engines rate L8 BORED as the optimal play, maintaining a clean ES leave.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>L8 BORED</code> (37) | Rack: <code>BDEEORS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: L8 BORED](./boards/turn-09-L8-BORED.svg)
+
+</details>
 
 ### Turn 10 (`DEFISUY` — Middle, Bag: 16)
 
@@ -137,9 +209,17 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Coaching:** Macondo views 15K (D)EIFY as optimal, whereas MAGPIE flags it as a large mistake, preferring 14J F(E)UED.
 
 <details>
-<summary>Board on Turn 10 — Optimal (MAGPIE): <code>14J F(E)UED</code> (34) | Rack: <code>DEFISUY</code></summary>
+<summary>Boards on Turn 10 — Macondo: <code>15K (D)EIFY</code> (39) | MAGPIE: <code>14J F(E)UED</code> (34) | Rack: <code>DEFISUY</code></summary>
 
-![Turn 10 Board: 14J F(E)UED](./boards/turn-10-14J-FEUED.svg)
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `15K (D)EIFY` (39)
+
+![Turn 10 Board (Macondo): 15K (D)EIFY](./boards/turn-10-15K-DEIFY.svg)
+
+**MAGPIE Optimal:** `14J F(E)UED` (34)
+
+![Turn 10 Board (MAGPIE): 14J F(E)UED](./boards/turn-10-14J-FEUED.svg)
 
 </details>
 
@@ -152,6 +232,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>14C SODA</code> (25) | MAGPIE: <code>14E SUA(V)E</code> (19) | Rack: <code>AADEOSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 **Macondo Optimal:** `14C SODA` (25)
 
@@ -170,6 +252,21 @@ The player managed clock time adequately through the early and middle phases, dr
 - **Optimal (MAGPIE):** `7H (F)O(H)` (14, lv `AEORSU`)
 - **Coaching:** Under time pressure (2:25 remaining), MAGPIE rates 7H (F)O(H) optimal, while Macondo assesses it as a small inaccuracy compared to 9B O(C)A.
 
+<details>
+<summary>Boards on Turn 12 — Macondo: <code>9B O(C)A</code> (5) | MAGPIE: <code>7H (F)O(H)</code> (14) | Rack: <code>AEOORSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+**Macondo Optimal:** `9B O(C)A` (5)
+
+![Turn 12 Board (Macondo): 9B O(C)A](./boards/turn-12-9B-OCA.svg)
+
+**MAGPIE Optimal:** `7H (F)O(H)` (14)
+
+![Turn 12 Board (MAGPIE): 7H (F)O(H)](./boards/turn-12-7H-FOH.svg)
+
+</details>
+
 ### Turn 13 (`AEIORSU` — PEG, Bag: 1 | Clock: ⏱️ 1:34)
 
 - **Played:** `1A ARIOSE` (26, lv `U`) — Macondo: ❌ Large (12.5%) | MAGPIE: ❌ Large (12.5%, +28.2 eq)
@@ -178,6 +275,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>9B O(C)A</code> (5) | Rack: <code>AEIORSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
 
 ![Turn 13 Board: 9B O(C)A](./boards/turn-13-9B-OCA.svg)
 
@@ -191,6 +290,8 @@ The player managed clock time adequately through the early and middle phases, dr
 
 <details>
 <summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>D12 (R)YU</code> (12) | Rack: <code>UY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
 
 ![Turn 14 Board: D12 (R)YU](./boards/turn-14-D12-RYU.svg)
 

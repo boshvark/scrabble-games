@@ -57,11 +57,29 @@ The player managed time adequately through the early and middle phases, maintain
 - **Optimal:** `8G DOXY` (30, lv `ARS`)
 - **Coaching:** Both engines agree that 8G DOXY is the optimal play, maintaining an efficient ARS leave.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8G DOXY</code> (30) | Rack: <code>ADORSXY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8G DOXY](./boards/turn-01-8G-DOXY.svg)
+
+</details>
+
 ### Turn 2 (`AALRSUV` — Early, Bag: 79 | Clock: 21:45)
 
 - **Played:** `6E VA(T)U` (9, lv `ALRS`) — Macondo: 🟡 Small (2.7%, -6.6 eq) | MAGPIE: 🟡 Small (1.1%, -3.5 eq)
 - **Optimal:** `I6 VA(X)` (14, lv `ALRSU`)
 - **Coaching:** Both engines identify 6E VA(T)U as a small error, preferring I6 VA(X) for better board position and leave equity.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>I6 VA(X)</code> (14) | Rack: <code>AALRSUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: I6 VA(X)](./boards/turn-02-I6-VAX.svg)
+
+</details>
 
 ### Turn 3 (`AJLLNRS` — Early, Bag: 74)
 
@@ -70,12 +88,42 @@ The player managed time adequately through the early and middle phases, maintain
 - **Optimal (MAGPIE):** `K9 LARN` (21, lv `JLS`)
 - **Coaching:** Macondo rates K9 RAJ as optimal, while MAGPIE slightly prefers K9 LARN by 0.5% due to the resulting tile distribution.
 
+<details>
+<summary>Boards on Turn 3 — Macondo: <code>K9 RAJ</code> (33) | MAGPIE: <code>K9 LARN</code> (21) | Rack: <code>AJLLNRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `K9 RAJ` (33)
+
+![Turn 3 Board (Macondo): K9 RAJ](./boards/turn-03-K9-RAJ.svg)
+
+**MAGPIE Optimal:** `K9 LARN` (21)
+
+![Turn 3 Board (MAGPIE): K9 LARN](./boards/turn-03-K9-LARN.svg)
+
+</details>
+
 ### Turn 4 (`ILLNORS` — Early, Bag: 71)
 
 - **Played:** `5H NILL` (10, lv `ORS`) — Macondo: 🟡 Small (0.3%, -1.0 eq) | MAGPIE: ✅ Optimal
 - **Optimal (Macondo):** `11K (J)ILL` (11, lv `NORS`)
 - **Optimal (MAGPIE):** `5H NILL` (10, lv `ORS`)
 - **Coaching:** Macondo flags 5H NILL as a small inaccuracy, preferring 11K (J)ILL, while MAGPIE rates the played move as optimal.
+
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>11K (J)ILL</code> (11) | MAGPIE: <code>5H NILL</code> (10) | Rack: <code>ILLNORS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `11K (J)ILL` (11)
+
+![Turn 4 Board (Macondo): 11K (J)ILL](./boards/turn-04-11K-JILL.svg)
+
+**MAGPIE Optimal:** `5H NILL` (10)
+
+![Turn 4 Board (MAGPIE): 5H NILL](./boards/turn-04-5H-NILL.svg)
+
+</details>
 
 ### Turn 5 (`DGORSST` — Early, Bag: 62 | Clock: 15:34)
 
@@ -85,6 +133,8 @@ The player managed time adequately through the early and middle phases, maintain
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>L10 GOD</code> (32) | Rack: <code>DGORSST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: L10 GOD](./boards/turn-05-L10-GOD.svg)
 
@@ -99,6 +149,8 @@ The player managed time adequately through the early and middle phases, maintain
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>O7 TEGS</code> (20) | Rack: <code>EGISSTT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
 ![Turn 6 Board: O7 TEGS](./boards/turn-06-O7-TEGS.svg)
 
 </details>
@@ -112,6 +164,8 @@ The player managed time adequately through the early and middle phases, maintain
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>O11 G(R)OUT</code> (18) | Rack: <code>GIOSTTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
 ![Turn 7 Board: O11 G(R)OUT](./boards/turn-07-O11-GROUT.svg)
 
 </details>
@@ -122,11 +176,29 @@ The player managed time adequately through the early and middle phases, maintain
 - **Optimal:** `O3 AHI` (26, lv `DGIS`)
 - **Coaching:** Both engines agree that O3 AHI is the optimal scoring and leave-management play.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>O3 AHI</code> (26) | Rack: <code>ADGHIIS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: O3 AHI](./boards/turn-08-O3-AHI.svg)
+
+</details>
+
 ### Turn 9 (`ADDGIRS` — Middle, Bag: 27 | Clock: 8:15)
 
 - **Played:** `E3 GRA(V)ID` (22, lv `DS`) — Macondo: 🟡 Small (1.1%, -3.3 eq) | MAGPIE: 🟡 Small (1.3%)
 - **Optimal:** `13M AD(O)` (19, lv `DGIRS`)
 - **Coaching:** Both engines evaluate E3 GRA(V)ID as a small mistake, preferring 13M AD(O) for better rack preservation.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>13M AD(O)</code> (19) | Rack: <code>ADDGIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: 13M AD(O)](./boards/turn-09-13M-ADO.svg)
+
+</details>
 
 ### Turn 10 (`ADILNOS` — Middle, Bag: 18 | Clock: 6:24)
 
@@ -134,11 +206,29 @@ The player managed time adequately through the early and middle phases, maintain
 - **Optimal:** `1H LOAN(WORD)` (36, lv `DIS`)
 - **Coaching:** Both engines mark 1H LOAN(WORD) as optimal, capitalizing on the available board geometry for 36 points.
 
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>1H LOAN(WORD)</code> (36) | Rack: <code>ADILNOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: 1H LOAN(WORD)](./boards/turn-10-1H-LOANWORD.svg)
+
+</details>
+
 ### Turn 11 (`CDEILNS` — Middle, Bag: 10 | Clock: 4:33)
 
 - **Played:** `C8 (U)NSLICED` (74) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (0.8%, -11.2 eq)
 - **Optimal:** `C7 N(U)CLIDES` (80)
 - **Coaching:** Macondo rates C8 (U)NSLICED as optimal, while MAGPIE records a minor 0.8% loss favoring C7 N(U)CLIDES for higher scoring.
+
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>C7 N(U)CLIDES</code> (80) | Rack: <code>CDEILNS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: C7 N(U)CLIDES](./boards/turn-11-C7-NUCLIDES.svg)
+
+</details>
 
 ### Turn 12 (`ACIOQRS` — PEG, Bag: 1)
 
@@ -146,8 +236,26 @@ The player managed time adequately through the early and middle phases, maintain
 - **Optimal:** `F2 QIS` (46, lv `ACOR`)
 - **Coaching:** Both engines agree that F2 QIS is the optimal pre-endgame play to dump the Q effectively.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>F2 QIS</code> (46) | Rack: <code>ACIOQRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: F2 QIS](./boards/turn-12-F2-QIS.svg)
+
+</details>
+
 ### Turn 13 (`ACNOR` — Endgame, Bag: 0)
 
 - **Played:** `F9 ACORN` (18) — ✅ Optimal
 - **Optimal:** `F9 ACORN` (18)
 - **Coaching:** Both engines confirm F9 ACORN is the optimal closure for the final turn.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>F9 ACORN</code> (18) | Rack: <code>ACNOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: F9 ACORN](./boards/turn-13-F9-ACORN.svg)
+
+</details>

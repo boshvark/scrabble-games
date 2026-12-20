@@ -58,6 +58,21 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 - **Optimal (MAGPIE):** `7F GONIA` (23, lv `EE`)
 - **Coaching:** Macondo and MAGPIE diverge on the optimal opening setup, with Macondo preferring 7F GONE for an AEI leave while MAGPIE favors 7F GONIA for an EE leave; 9G AGE is a small concession.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>7F GONE</code> (22) | MAGPIE: <code>7F GONIA</code> (23) | Rack: <code>AEEGINO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `7F GONE` (22)
+
+![Turn 1 Board (Macondo): 7F GONE](./boards/turn-01-7F-GONE.svg)
+
+**MAGPIE Optimal:** `7F GONIA` (23)
+
+![Turn 1 Board (MAGPIE): 7F GONIA](./boards/turn-01-7F-GONIA.svg)
+
+</details>
+
 ### Turn 2 (`EIINOOT` — Early, Bag: 73 | Clock: 21:50)
 
 - **Played:** `H8 (AG)IO` (5, lv `EINOT`) — Macondo: 🟡 Small (1.6%, -6.4 eq) | MAGPIE: 🟡 Small (2.2%)
@@ -65,11 +80,35 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 - **Optimal (MAGPIE):** `2J (P)OTION` (16, lv `EI`)
 - **Coaching:** H8 (AG)IO sacrifices scoring tempo for retention, with Macondo and MAGPIE both suggesting alternative placements like 2J (P)OTION to maximize early board equity.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>K2 OI</code> (8) | MAGPIE: <code>2J (P)OTION</code> (16) | Rack: <code>EIINOOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `K2 OI` (8)
+
+![Turn 2 Board (Macondo): K2 OI](./boards/turn-02-K2-OI.svg)
+
+**MAGPIE Optimal:** `2J (P)OTION` (16)
+
+![Turn 2 Board (MAGPIE): 2J (P)OTION](./boards/turn-02-2J-POTION.svg)
+
+</details>
+
 ### Turn 3 (`DEINOTU` — Early, Bag: 69)
 
 - **Played:** `6G OUT(L)INED` (63) — ✅ Optimal
 - **Optimal:** `6G OUT(L)INED` (63)
 - **Coaching:** Both engines agree that 6G OUT(L)INED is the optimal bingo, immediately clearing the rack for maximum score and zero equity loss.
+
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>6G OUT(L)INED</code> (63) | Rack: <code>DEINOTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: 6G OUT(L)INED](./boards/turn-03-6G-OUTLINED.svg)
+
+</details>
 
 ### Turn 4 (`DEEJMNU` — Early, Bag: 55)
 
@@ -79,6 +118,8 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>3J (A)DJU(R)E</code> (40) | Rack: <code>DEEJMNU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
 
 ![Turn 4 Board: 3J (A)DJU(R)E](./boards/turn-04-3J-ADJURE.svg)
 
@@ -90,6 +131,15 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 - **Optimal:** `H1 LI(N)E` (15, lv `DEER`)
 - **Coaching:** H1 RE(N)D is a small inaccuracy acknowledged by both engines, which preferred 1H LI(N)E to retain a superior DEER leave.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>H1 LI(N)E</code> (15) | Rack: <code>DEEEILR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: H1 LI(N)E](./boards/turn-05-H1-LINE.svg)
+
+</details>
+
 ### Turn 6 (`?EEILVY` — Middle, Bag: 39 | Clock: 14:33)
 
 - **Played:** `5A wEEVILY` (79) — Macondo: 🟠 Medium (4.9%, -13.1 eq) | MAGPIE: 🟡 Small (2.9%, -10.3 eq)
@@ -98,6 +148,8 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>C7 VEIlE(D)LY</code> (88) | Rack: <code>?EEILVY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 ![Turn 6 Board: C7 VEIlE(D)LY](./boards/turn-06-C7-VEIlEDLY.svg)
 
@@ -110,6 +162,21 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 - **Optimal (MAGPIE):** `1L HI(S)N` (33, lv `LPRV`)
 - **Coaching:** 1L PI(S)H is recognized as optimal by Macondo, while MAGPIE prefers 1L HI(S)N for a slightly different consonant-vowel balance.
 
+<details>
+<summary>Boards on Turn 7 — Macondo: <code>1L PI(S)H</code> (36) | MAGPIE: <code>1L HI(S)N</code> (33) | Rack: <code>HILNPRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `1L PI(S)H` (36)
+
+![Turn 7 Board (Macondo): 1L PI(S)H](./boards/turn-07-1L-PISH.svg)
+
+**MAGPIE Optimal:** `1L HI(S)N` (33)
+
+![Turn 7 Board (MAGPIE): 1L HI(S)N](./boards/turn-07-1L-HISN.svg)
+
+</details>
+
 ### Turn 8 (`ABELNRV` — Middle, Bag: 26 | Clock: 9:58)
 
 - **Played:** `L8 (Z)EBRA` (32, lv `LNV`) — Macondo: ❌ Large (8.0%, -13.0 eq) | MAGPIE: ❌ Large (12.4%)
@@ -118,6 +185,8 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>10G B(I)N</code> (20) | Rack: <code>ABELNRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 ![Turn 8 Board: 10G B(I)N](./boards/turn-08-10G-BIN.svg)
 
@@ -132,6 +201,8 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>O11 TRANQ</code> (51) | Rack: <code>ALNQRTV</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
 ![Turn 9 Board: O11 TRANQ](./boards/turn-09-O11-TRANQ.svg)
 
 </details>
@@ -145,6 +216,8 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>9K F(E)W</code> (22) | MAGPIE: <code>E3 FL(I)C</code> (9) | Rack: <code>CFLRTVW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `9K F(E)W` (22)
 
@@ -163,14 +236,47 @@ Thelen managed the clock adequately for the majority of the game, entering time 
 - **Optimal (MAGPIE):** `5L WH(I)N` (21, lv `ILTV`)
 - **Coaching:** E4 W(I)TH maintains an acceptable pre-endgame posture, though both engines marginal preference points toward cleaner parallel rack setups like 5L WH(I)T or 5L WH(I)N.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>5L WH(I)T</code> (21) | MAGPIE: <code>5L WH(I)N</code> (21) | Rack: <code>HILNTVW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `5L WH(I)T` (21)
+
+![Turn 11 Board (Macondo): 5L WH(I)T](./boards/turn-11-5L-WHIT.svg)
+
+**MAGPIE Optimal:** `5L WH(I)N` (21)
+
+![Turn 11 Board (MAGPIE): 5L WH(I)N](./boards/turn-11-5L-WHIN.svg)
+
+</details>
+
 ### Turn 12 (`ILLNNOV` — Endgame, Bag: 0 | Clock: ⏱️ 2:12)
 
 - **Played:** `14M NIL` (16, lv `LNOV`) — Macondo: 🟡 Small (+7 pts) | MAGPIE: 🟡 Suboptimal (+8 pts, -8.0 eq)
 - **Optimal:** `14M NO` (14, lv `ILLNV`)
 - **Coaching:** Entering the endgame under time pressure with 2:12 remaining, 14M NIL is flagged by both engines as slightly suboptimal compared to 14M NO.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>14M NO</code> (14) | Rack: <code>ILLNNOV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: 14M NO](./boards/turn-12-14M-NO.svg)
+
+</details>
+
 ### Turn 13 (`LNOV` — Endgame, Bag: 0)
 
 - **Played:** `C7 L(U)V` (11, lv `NO`) — Macondo: 🟡 Small (+3 pts) | MAGPIE: 🟡 Suboptimal (+3 pts, -3.0 eq)
 - **Optimal:** `C7 V(U)LN` (12, lv `O`)
 - **Coaching:** C7 L(U)V concludes the game, with both Macondo and MAGPIE identifying 12-point variations such as C7 V(U)LN as marginally better conversion paths.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>C7 V(U)LN</code> (12) | Rack: <code>LNOV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: C7 V(U)LN](./boards/turn-13-C7-VULN.svg)
+
+</details>

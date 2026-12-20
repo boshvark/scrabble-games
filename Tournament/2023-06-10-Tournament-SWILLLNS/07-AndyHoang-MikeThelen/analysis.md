@@ -58,11 +58,29 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 - **Optimal:** `9F PROD` (20, lv `ORV`)
 - **Coaching:** Both engines agree that 9F PROD is the optimal play, maintaining a clean ORV leave.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>9F PROD</code> (20) | Rack: <code>DOOPRRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 9F PROD](./boards/turn-01-9F-PROD.svg)
+
+</details>
+
 ### Turn 2 (`EHORSVV` — Early, Bag: 74 | Clock: 21:32)
 
 - **Played:** `11E HOVER` (31, lv `SV`) — ✅ Optimal
 - **Optimal:** `11E HOVER` (31, lv `SV`)
 - **Coaching:** 11E HOVER is unanimously approved by both engines, securing solid scoring while retaining an SV leave.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>11E HOVER</code> (31) | Rack: <code>EHORSVV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 11E HOVER](./boards/turn-02-11E-HOVER.svg)
+
+</details>
 
 ### Turn 3 (`AAESTVZ` — Early, Bag: 62 | Clock: 19:09)
 
@@ -70,11 +88,29 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 - **Optimal:** `O8 ZETAS` (55, lv `AV`)
 - **Coaching:** O8 ZETAS is the clear optimal choice for 55 points, leaving an AV balanced structure.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>O8 ZETAS</code> (55) | Rack: <code>AAESTVZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: O8 ZETAS](./boards/turn-03-O8-ZETAS.svg)
+
+</details>
+
 ### Turn 4 (`AGIIMVY` — Early, Bag: 54)
 
 - **Played:** `12C GAMY` (32, lv `IIV`) — Macondo: 🟡 Small (1.2%, -3.2 eq) | MAGPIE: 🟡 Small (1.0%, -3.9 eq)
 - **Optimal:** `12A VIGIA` (31, lv `MY`)
 - **Coaching:** 12C GAMY is a minor inaccuracy compared to 12A VIGIA, but both engines rate the loss as minimal.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>12A VIGIA</code> (31) | Rack: <code>AGIIMVY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 12A VIGIA](./boards/turn-04-12A-VIGIA.svg)
+
+</details>
 
 ### Turn 5 (`IIIIRTV` — Middle, Bag: 46)
 
@@ -83,6 +119,21 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 - **Optimal (MAGPIE):** `(exch IIIIV)` (0, lv `RT`)
 - **Coaching:** Macondo rates the four-tile exchange as optimal, while MAGPIE slightly prefers retaining RT over IT.
 
+<details>
+<summary>Boards on Turn 5 — Macondo: <code>(exch IIIV)</code> (0) | MAGPIE: <code>(exch IIIIV)</code> (0) | Rack: <code>IIIIRTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+**Macondo Optimal:** `(exch IIIV)` (0)
+
+![Turn 5 Board (Macondo): (exch IIIV)](./boards/turn-05-exch-IIIV.svg)
+
+**MAGPIE Optimal:** `(exch IIIIV)` (0)
+
+![Turn 5 Board (MAGPIE): (exch IIIIV)](./boards/turn-05-exch-IIIIV.svg)
+
+</details>
+
 ### Turn 6 (`ABEEQRW` — Middle, Bag: 44 | Clock: 14:07)
 
 - **Played:** `8K WARE(Z)` (18, lv `BEQ`) — Macondo: 🟡 Small (1.3%, -2.6 eq) | MAGPIE: 🟡 Suboptimal (0.4%, -2.5 eq)
@@ -90,17 +141,50 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 - **Optimal (MAGPIE):** `M6 WEBER` (15, lv `AQ`)
 - **Coaching:** 8K WARE(Z) is a slight divergence from Macondo's preferred M7 BREW and MAGPIE's M6 WEBER, resulting in a minor loss.
 
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>M7 BREW</code> (19) | MAGPIE: <code>M6 WEBER</code> (15) | Rack: <code>ABEEQRW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `M7 BREW` (19)
+
+![Turn 6 Board (Macondo): M7 BREW](./boards/turn-06-M7-BREW.svg)
+
+**MAGPIE Optimal:** `M6 WEBER` (15)
+
+![Turn 6 Board (MAGPIE): M6 WEBER](./boards/turn-06-M6-WEBER.svg)
+
+</details>
+
 ### Turn 7 (`BEKNQRW` — Middle, Bag: 37)
 
 - **Played:** `6L BREW` (16, lv `KNQ`) — Macondo: 🟡 Small (1.7%, -3.7 eq) | MAGPIE: 🟡 Small (1.7%, -4.0 eq)
 - **Optimal:** `K5 BR(OW)N` (20, lv `EKQW`)
 - **Coaching:** Both engines agree that 6L BREW is a small mistake, preferring K5 BR(OW)N for better board positioning.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>K5 BR(OW)N</code> (20) | Rack: <code>BEKNQRW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: K5 BR(OW)N](./boards/turn-07-K5-BROWN.svg)
+
+</details>
+
 ### Turn 8 (`AIKNQTU` — Middle, Bag: 31 | Clock: 9:39)
 
 - **Played:** `4J QUAINT` (42, lv `K`) — ✅ Optimal
 - **Optimal:** `4J QUAINT` (42, lv `K`)
 - **Coaching:** 4J QUAINT is the optimal use of the Q, scoring 42 points and leaving a single K.
+
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>4J QUAINT</code> (42) | Rack: <code>AIKNQTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 4J QUAINT](./boards/turn-08-4J-QUAINT.svg)
+
+</details>
 
 ### Turn 9 (`EFIKNTT` — Middle, Bag: 23 | Clock: 6:41)
 
@@ -110,6 +194,8 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>7C KIEF</code> (31) | Rack: <code>EFIKNTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: 7C KIEF](./boards/turn-09-7C-KIEF.svg)
 
@@ -122,6 +208,21 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 - **Optimal (MAGPIE):** `F3 KN(I)T` (10, lv `DENS`)
 - **Coaching:** 6F DENT is a small error; Macondo and MAGPIE disagree on optimal placement choices like F4 N(I)T or F3 KN(I)T.
 
+<details>
+<summary>Boards on Turn 10 — Macondo: <code>F4 N(I)T</code> (5) | MAGPIE: <code>F3 KN(I)T</code> (10) | Rack: <code>DEKNNST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `F4 N(I)T` (5)
+
+![Turn 10 Board (Macondo): F4 N(I)T](./boards/turn-10-F4-NIT.svg)
+
+**MAGPIE Optimal:** `F3 KN(I)T` (10)
+
+![Turn 10 Board (MAGPIE): F3 KN(I)T](./boards/turn-10-F3-KNIT.svg)
+
+</details>
+
 ### Turn 11 (`BKNNSTV` — Middle, Bag: 12)
 
 - **Played:** `(exch BKVN)` (0) — Macondo: 🟠 Medium (5.0%) | MAGPIE: ✅ Optimal
@@ -131,6 +232,8 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>(exch BNNTV)</code> (0) | MAGPIE: <code>(exch BKNV)</code> (0) | Rack: <code>BKNNSTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 **Macondo Optimal:** `(exch BNNTV)` (0)
 
@@ -152,6 +255,8 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>K3 T(UN)</code> (3) | MAGPIE: <code>H4 IN(N)</code> (4) | Rack: <code>EILNSTT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
 **Macondo Optimal:** `K3 T(UN)` (3)
 
 ![Turn 12 Board (Macondo): K3 T(UN)](./boards/turn-12-K3-TUN.svg)
@@ -172,6 +277,8 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 <details>
 <summary>Boards on Turn 13 — Macondo: <code>2E VIN(I)C</code> (14) | MAGPIE: <code>2G N(I)CK</code> (22) | Rack: <code>CIIKNTV</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 **Macondo Optimal:** `2E VIN(I)C` (14)
 
 ![Turn 13 Board (Macondo): 2E VIN(I)C](./boards/turn-13-2E-VINIC.svg)
@@ -190,6 +297,8 @@ The player entered serious time trouble below three minutes by turn 12 (3:29 rem
 
 <details>
 <summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>10M J(ET)</code> (10) | Rack: <code>BCEIIJV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
 
 ![Turn 14 Board: 10M J(ET)](./boards/turn-14-10M-JET.svg)
 

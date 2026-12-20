@@ -62,6 +62,8 @@ No clock times were recorded in the game data, so time management cannot be eval
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8H BLOOK</code> (32) | Rack: <code>ABKLOOQ</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: 8H BLOOK](./boards/turn-01-8H-BLOOK.svg)
 
 </details>
@@ -72,6 +74,15 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Optimal:** `7F LOGO(E)D` (25, lv `AQ`)
 - **Coaching:** Both engines agree that 7F LOGO(E)D is optimal, maintaining the necessary AQ leave.
 
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>7F LOGO(E)D</code> (25) | Rack: <code>ADGLOOQ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 7F LOGO(E)D](./boards/turn-02-7F-LOGOED.svg)
+
+</details>
+
 ### Turn 3 (`AINQTUZ` — Early, Bag: 71)
 
 - **Played:** `L1 QUINA` (52, lv `TZ`) — Macondo: 🟠 Medium (6.3%, -14.1 eq) | MAGPIE: ❌ Large (7.1%, -16.8 eq)
@@ -80,6 +91,8 @@ No clock times were recorded in the game data, so time management cannot be eval
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>4H QUAINT</code> (58) | Rack: <code>AINQTUZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: 4H QUAINT](./boards/turn-03-4H-QUAINT.svg)
 
@@ -91,6 +104,15 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Optimal:** `3K J(I)Z` (38, lv `DFIST`)
 - **Coaching:** Both engines validate 3K J(I)Z as an optimal use of the Z tile, retaining a workable DFIST leave.
 
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>3K J(I)Z</code> (38) | Rack: <code>DFIJSTZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 3K J(I)Z](./boards/turn-04-3K-JIZ.svg)
+
+</details>
+
 ### Turn 5 (`DFISTUV` — Early, Bag: 59)
 
 - **Played:** `N4 DIV` (25, lv `FSTU`) — Macondo: 🟠 Medium (4.7%, -10.9 eq) | MAGPIE: 🟡 Small (1.1%, -3.7 eq)
@@ -99,6 +121,8 @@ No clock times were recorded in the game data, so time management cannot be eval
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>9H VI(N)T</code> (29) | Rack: <code>DFISTUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: 9H VI(N)T](./boards/turn-05-9H-VINT.svg)
 
@@ -113,6 +137,8 @@ No clock times were recorded in the game data, so time management cannot be eval
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>10D FAPS</code> (36) | Rack: <code>AFPSSTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
 ![Turn 6 Board: 10D FAPS](./boards/turn-06-10D-FAPS.svg)
 
 </details>
@@ -123,17 +149,44 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Optimal:** `B2 REFRoN(T)S` (70)
 - **Coaching:** B2 REFRoN(T)S is an optimal bingo using the blank, emptying the rack cleanly.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>B2 REFRoN(T)S</code> (70) | Rack: <code>?EFNRRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: B2 REFRoN(T)S](./boards/turn-07-B2-REFRoNTS.svg)
+
+</details>
+
 ### Turn 8 (`EGILNRV` — Middle, Bag: 34)
 
 - **Played:** `E2 V(Y)ING` (24, lv `ELR`) — Macondo: 🟡 Small (0.3%, -5.5 eq) | MAGPIE: 🟡 Small (1.3%, -7.6 eq)
 - **Optimal:** `E1 VL(Y)` (9, lv `EGINR`)
 - **Coaching:** E2 V(Y)ING is a small inaccuracy compared to the defensive or developmental alternatives on the board.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>E1 VL(Y)</code> (9) | Rack: <code>EGILNRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: E1 VL(Y)](./boards/turn-08-E1-VLY.svg)
+
+</details>
+
 ### Turn 9 (`?AEELRR` — Middle, Bag: 28)
 
 - **Played:** `2N RE` (10, lv `?AELR`) — ✅ Optimal
 - **Optimal:** `2N RE` (10, lv `?AELR`)
 - **Coaching:** 2N RE is an optimal conservative play that preserves the blank and high-value letter combination.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>2N RE</code> (10) | Rack: <code>?AEELRR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: 2N RE](./boards/turn-09-2N-RE.svg)
+
+</details>
 
 ### Turn 10 (`?AEILRS` — Middle, Bag: 25)
 
@@ -142,17 +195,50 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Optimal (MAGPIE):** `A8 (S)ALlIERS` (80)
 - **Coaching:** 11A AIRLESs scores heavily, though A8 (S)ALlIERS/(S)ALtIERS is marginally preferred by engine evaluation.
 
+<details>
+<summary>Boards on Turn 10 — Macondo: <code>A8 (S)ALtIERS</code> (80) | MAGPIE: <code>A8 (S)ALlIERS</code> (80) | Rack: <code>?AEILRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `A8 (S)ALtIERS` (80)
+
+![Turn 10 Board (Macondo): A8 (S)ALtIERS](./boards/turn-10-A8-SALtIERS.svg)
+
+**MAGPIE Optimal:** `A8 (S)ALlIERS` (80)
+
+![Turn 10 Board (MAGPIE): A8 (S)ALlIERS](./boards/turn-10-A8-SALlIERS.svg)
+
+</details>
+
 ### Turn 11 (`EFIRTUX` — Middle, Bag: 14)
 
 - **Played:** `D11 (L)UREX` (40, lv `FIT`) — Macondo: 🟡 Small (-0.0%, -14.0 eq) | MAGPIE: ✅ Optimal
 - **Optimal:** `N4 (DIV)I` (8, lv `EFRTUX`)
 - **Coaching:** D11 (L)UREX is rated optimal by MAGPIE and a minimal deviation by Macondo, efficiently clearing heavy tiles.
 
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>N4 (DIV)I</code> (8) | Rack: <code>EFIRTUX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: N4 (DIV)I](./boards/turn-11-N4-DIVI.svg)
+
+</details>
+
 ### Turn 12 (`AFHIIIT` — Middle, Bag: 8)
 
 - **Played:** `B13 FA` (23, lv `HIIIT`) — Macondo: 🟡 Small (0.0%, -12.2 eq) | MAGPIE: ✅ Optimal
 - **Optimal:** `B13 HI` (23, lv `AFIIT`)
 - **Coaching:** B13 FA is considered identical or close to the optimal B13 HI line by both engines.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>B13 HI</code> (23) | Rack: <code>AFHIIIT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: B13 HI](./boards/turn-12-B13-HI.svg)
+
+</details>
 
 ### Turn 13 (`CEHIIIT` — Endgame, Bag: 0)
 
@@ -162,6 +248,8 @@ No clock times were recorded in the game data, so time management cannot be eval
 
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>15C (EX)CITE</code> (45) | Rack: <code>CEHIIIT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
 
 ![Turn 13 Board: 15C (EX)CITE](./boards/turn-13-15C-EXCITE.svg)
 
@@ -173,8 +261,26 @@ No clock times were recorded in the game data, so time management cannot be eval
 - **Optimal:** `13L HIC` (21, lv `EI`)
 - **Coaching:** 11I ICE plays out a safe score, though 13L HIC was slightly preferred for endgame structure.
 
+<details>
+<summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>13L HIC</code> (21) | Rack: <code>CEHII</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+![Turn 14 Board: 13L HIC](./boards/turn-14-13L-HIC.svg)
+
+</details>
+
 ### Turn 15 (`HI` — Endgame, Bag: 0)
 
 - **Played:** `14N HI` (20) — ✅ Optimal
 - **Optimal:** `14N HI` (20)
 - **Coaching:** 14N HI cleanly empties the remaining tiles to close out the game optimally.
+
+<details>
+<summary>Board on Turn 15 — Optimal (Macondo & MAGPIE): <code>14N HI</code> (20) | Rack: <code>HI</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-15-position.svg)
+
+![Turn 15 Board: 14N HI](./boards/turn-15-14N-HI.svg)
+
+</details>

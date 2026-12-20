@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 684" width="488" height="684">
+<style>.s{font-family:SF Pro Display,Segoe UI,Helvetica Neue,Arial,sans-serif}.m{font-family:SF Mono,Menlo,Consolas,monospace}</style>
 <rect x="0" y="0" width="488" height="684" fill="#FFFFFF" />
 <rect x="26" y="8" width="450" height="34" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
 <rect x="34" y="14" width="44" height="22" rx="5" fill="#5D2382" />
@@ -9,513 +10,378 @@
 <text x="416" y="29.5" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#444455">Matt Canik</text>
 <rect x="424" y="14" width="44" height="22" rx="5" fill="#5A5A6E" />
 <text x="446.0" y="29.5" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">317</text>
-<text x="41.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">A</text>
-<text x="71.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">B</text>
-<text x="101.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">C</text>
-<text x="131.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">D</text>
-<text x="161.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">E</text>
-<text x="191.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">F</text>
-<text x="221.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">G</text>
-<text x="251.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">H</text>
-<text x="281.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">I</text>
-<text x="311.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">J</text>
-<text x="341.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">K</text>
-<text x="371.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">L</text>
-<text x="401.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">M</text>
-<text x="431.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">N</text>
-<text x="461.0" y="63.0" text-anchor="middle" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">O</text>
-<text x="19.0" y="89.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">1</text>
-<text x="19.0" y="119.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">2</text>
-<text x="19.0" y="149.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">3</text>
-<text x="19.0" y="179.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">4</text>
-<text x="19.0" y="209.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">5</text>
-<text x="19.0" y="239.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">6</text>
-<text x="19.0" y="269.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">7</text>
-<text x="19.0" y="299.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">8</text>
-<text x="19.0" y="329.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">9</text>
-<text x="19.0" y="359.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">10</text>
-<text x="19.0" y="389.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">11</text>
-<text x="19.0" y="419.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">12</text>
-<text x="19.0" y="449.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">13</text>
-<text x="19.0" y="479.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">14</text>
-<text x="19.0" y="509.5" text-anchor="end" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.9" fill="#333333">15</text>
-<rect x="26" y="70" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="70" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="70" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="70" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="70" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="70" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="100" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="100" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="100" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="100" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="100" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="130" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="130" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="130" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="130" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="130" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="160" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="160" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="160" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="160" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="160" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="160" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="190" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="190" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="190" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="220" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="220" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="220" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="220" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="220" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="250" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="250" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="250" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="250" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="250" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="280" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="280" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="280" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="280" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="280" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="280" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="310" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="310" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="310" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="310" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="310" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="340" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="340" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="340" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="340" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="340" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="370" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="370" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="370" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="400" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="400" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="400" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="400" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="400" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="400" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="430" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="430" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="430" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="430" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="430" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="460" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="460" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="460" width="30" height="30" fill="#2E86C1" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="460" width="30" height="30" fill="#F4B8B8" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="460" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="26" y="490" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="56" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="86" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="116" y="490" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="146" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="176" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="206" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="236" y="490" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
-<rect x="266" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="296" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="326" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="356" y="490" width="30" height="30" fill="#B8E3EF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="386" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="416" y="490" width="30" height="30" fill="#FFFFFF" stroke="#BDBDBD" stroke-width="1" />
-<rect x="446" y="490" width="30" height="30" fill="#A62C2B" stroke="#BDBDBD" stroke-width="1" />
+<text x="41.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">A</text>
+<text x="71.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">B</text>
+<text x="101.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">C</text>
+<text x="131.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">D</text>
+<text x="161.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">E</text>
+<text x="191.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">F</text>
+<text x="221.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">G</text>
+<text x="251.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">H</text>
+<text x="281.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">I</text>
+<text x="311.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">J</text>
+<text x="341.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">K</text>
+<text x="371.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">L</text>
+<text x="401.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">M</text>
+<text x="431.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">N</text>
+<text x="461.0" y="63.0" text-anchor="middle" class="m" font-size="12.9" fill="#333333">O</text>
+<text x="19.0" y="89.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">1</text>
+<text x="19.0" y="119.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">2</text>
+<text x="19.0" y="149.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">3</text>
+<text x="19.0" y="179.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">4</text>
+<text x="19.0" y="209.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">5</text>
+<text x="19.0" y="239.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">6</text>
+<text x="19.0" y="269.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">7</text>
+<text x="19.0" y="299.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">8</text>
+<text x="19.0" y="329.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">9</text>
+<text x="19.0" y="359.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">10</text>
+<text x="19.0" y="389.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">11</text>
+<text x="19.0" y="419.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">12</text>
+<text x="19.0" y="449.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">13</text>
+<text x="19.0" y="479.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">14</text>
+<text x="19.0" y="509.5" text-anchor="end" class="m" font-size="12.9" fill="#333333">15</text>
+<rect x="26" y="70" width="450" height="450" fill="#FFFFFF" />
+<rect x="26" y="70" width="30" height="30" fill="#A62C2B" />
+<rect x="116" y="70" width="30" height="30" fill="#B8E3EF" />
+<rect x="236" y="70" width="30" height="30" fill="#A62C2B" />
+<rect x="356" y="70" width="30" height="30" fill="#B8E3EF" />
+<rect x="446" y="70" width="30" height="30" fill="#A62C2B" />
+<rect x="56" y="100" width="30" height="30" fill="#F4B8B8" />
+<rect x="176" y="100" width="30" height="30" fill="#2E86C1" />
+<rect x="296" y="100" width="30" height="30" fill="#2E86C1" />
+<rect x="416" y="100" width="30" height="30" fill="#F4B8B8" />
+<rect x="86" y="130" width="30" height="30" fill="#F4B8B8" />
+<rect x="206" y="130" width="30" height="30" fill="#B8E3EF" />
+<rect x="266" y="130" width="30" height="30" fill="#B8E3EF" />
+<rect x="386" y="130" width="30" height="30" fill="#F4B8B8" />
+<rect x="26" y="160" width="30" height="30" fill="#B8E3EF" />
+<rect x="116" y="160" width="30" height="30" fill="#F4B8B8" />
+<rect x="236" y="160" width="30" height="30" fill="#B8E3EF" />
+<rect x="356" y="160" width="30" height="30" fill="#F4B8B8" />
+<rect x="446" y="160" width="30" height="30" fill="#B8E3EF" />
+<rect x="146" y="190" width="30" height="30" fill="#F4B8B8" />
+<rect x="326" y="190" width="30" height="30" fill="#F4B8B8" />
+<rect x="56" y="220" width="30" height="30" fill="#2E86C1" />
+<rect x="176" y="220" width="30" height="30" fill="#2E86C1" />
+<rect x="296" y="220" width="30" height="30" fill="#2E86C1" />
+<rect x="416" y="220" width="30" height="30" fill="#2E86C1" />
+<rect x="86" y="250" width="30" height="30" fill="#B8E3EF" />
+<rect x="206" y="250" width="30" height="30" fill="#B8E3EF" />
+<rect x="266" y="250" width="30" height="30" fill="#B8E3EF" />
+<rect x="386" y="250" width="30" height="30" fill="#B8E3EF" />
+<rect x="26" y="280" width="30" height="30" fill="#A62C2B" />
+<rect x="116" y="280" width="30" height="30" fill="#B8E3EF" />
+<rect x="236" y="280" width="30" height="30" fill="#F4B8B8" />
+<rect x="356" y="280" width="30" height="30" fill="#B8E3EF" />
+<rect x="446" y="280" width="30" height="30" fill="#A62C2B" />
+<rect x="86" y="310" width="30" height="30" fill="#B8E3EF" />
+<rect x="206" y="310" width="30" height="30" fill="#B8E3EF" />
+<rect x="266" y="310" width="30" height="30" fill="#B8E3EF" />
+<rect x="386" y="310" width="30" height="30" fill="#B8E3EF" />
+<rect x="56" y="340" width="30" height="30" fill="#2E86C1" />
+<rect x="176" y="340" width="30" height="30" fill="#2E86C1" />
+<rect x="296" y="340" width="30" height="30" fill="#2E86C1" />
+<rect x="416" y="340" width="30" height="30" fill="#2E86C1" />
+<rect x="146" y="370" width="30" height="30" fill="#F4B8B8" />
+<rect x="326" y="370" width="30" height="30" fill="#F4B8B8" />
+<rect x="26" y="400" width="30" height="30" fill="#B8E3EF" />
+<rect x="116" y="400" width="30" height="30" fill="#F4B8B8" />
+<rect x="236" y="400" width="30" height="30" fill="#B8E3EF" />
+<rect x="356" y="400" width="30" height="30" fill="#F4B8B8" />
+<rect x="446" y="400" width="30" height="30" fill="#B8E3EF" />
+<rect x="86" y="430" width="30" height="30" fill="#F4B8B8" />
+<rect x="206" y="430" width="30" height="30" fill="#B8E3EF" />
+<rect x="266" y="430" width="30" height="30" fill="#B8E3EF" />
+<rect x="386" y="430" width="30" height="30" fill="#F4B8B8" />
+<rect x="56" y="460" width="30" height="30" fill="#F4B8B8" />
+<rect x="176" y="460" width="30" height="30" fill="#2E86C1" />
+<rect x="296" y="460" width="30" height="30" fill="#2E86C1" />
+<rect x="416" y="460" width="30" height="30" fill="#F4B8B8" />
+<rect x="26" y="490" width="30" height="30" fill="#A62C2B" />
+<rect x="116" y="490" width="30" height="30" fill="#B8E3EF" />
+<rect x="236" y="490" width="30" height="30" fill="#A62C2B" />
+<rect x="356" y="490" width="30" height="30" fill="#B8E3EF" />
+<rect x="446" y="490" width="30" height="30" fill="#A62C2B" />
+<line x1="56" y1="70" x2="56" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="100" x2="476" y2="100" stroke="#BDBDBD" stroke-width="1" />
+<line x1="86" y1="70" x2="86" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="130" x2="476" y2="130" stroke="#BDBDBD" stroke-width="1" />
+<line x1="116" y1="70" x2="116" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="160" x2="476" y2="160" stroke="#BDBDBD" stroke-width="1" />
+<line x1="146" y1="70" x2="146" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="190" x2="476" y2="190" stroke="#BDBDBD" stroke-width="1" />
+<line x1="176" y1="70" x2="176" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="220" x2="476" y2="220" stroke="#BDBDBD" stroke-width="1" />
+<line x1="206" y1="70" x2="206" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="250" x2="476" y2="250" stroke="#BDBDBD" stroke-width="1" />
+<line x1="236" y1="70" x2="236" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="280" x2="476" y2="280" stroke="#BDBDBD" stroke-width="1" />
+<line x1="266" y1="70" x2="266" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="310" x2="476" y2="310" stroke="#BDBDBD" stroke-width="1" />
+<line x1="296" y1="70" x2="296" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="340" x2="476" y2="340" stroke="#BDBDBD" stroke-width="1" />
+<line x1="326" y1="70" x2="326" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="370" x2="476" y2="370" stroke="#BDBDBD" stroke-width="1" />
+<line x1="356" y1="70" x2="356" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="400" x2="476" y2="400" stroke="#BDBDBD" stroke-width="1" />
+<line x1="386" y1="70" x2="386" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="430" x2="476" y2="430" stroke="#BDBDBD" stroke-width="1" />
+<line x1="416" y1="70" x2="416" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="460" x2="476" y2="460" stroke="#BDBDBD" stroke-width="1" />
+<line x1="446" y1="70" x2="446" y2="520" stroke="#BDBDBD" stroke-width="1" />
+<line x1="26" y1="490" x2="476" y2="490" stroke="#BDBDBD" stroke-width="1" />
 <rect x="26" y="70" width="450" height="450" fill="none" stroke="#9E9E9E" stroke-width="1.5" />
 <rect x="387.0" y="101.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="399.3" y="120.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
-<text x="411.6" y="125.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="399.3" y="120.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
+<text x="411.6" y="125.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="357.0" y="131.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="150.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">G</text>
-<text x="381.6" y="155.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
+<text x="369.3" y="150.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">G</text>
+<text x="381.6" y="155.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
 <rect x="387.0" y="131.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="399.3" y="150.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="411.6" y="155.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="399.3" y="150.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="411.6" y="155.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="237.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="180.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">B</text>
-<text x="261.6" y="185.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
+<text x="249.3" y="180.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">B</text>
+<text x="261.6" y="185.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="357.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="180.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="381.6" y="185.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="180.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="381.6" y="185.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="387.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="399.3" y="180.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">P</text>
-<text x="411.6" y="185.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
+<text x="399.3" y="180.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">P</text>
+<text x="411.6" y="185.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="417.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="180.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="441.6" y="185.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="180.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="441.6" y="185.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="180.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
-<text x="471.6" y="185.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="180.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
+<text x="471.6" y="185.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="237.0" y="191.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="210.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="261.6" y="215.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="210.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="261.6" y="215.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="191.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="210.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">F</text>
-<text x="291.6" y="215.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="279.3" y="210.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">F</text>
+<text x="291.6" y="215.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="357.0" y="191.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="210.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="381.6" y="215.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="210.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="381.6" y="215.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="417.0" y="191.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="210.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="441.6" y="215.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="210.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="441.6" y="215.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="191.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="210.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="471.6" y="215.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="210.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="471.6" y="215.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="237.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="240.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="261.6" y="245.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="261.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="240.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
-<text x="291.6" y="245.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="279.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
+<text x="291.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="357.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="240.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
-<text x="381.6" y="245.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
+<text x="381.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="417.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="240.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
-<text x="441.6" y="245.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
+<text x="441.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="240.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">S</text>
-<text x="471.6" y="245.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">S</text>
+<text x="471.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="237.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="270.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
-<text x="261.6" y="275.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="270.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
+<text x="261.6" y="275.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="270.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="291.6" y="275.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="279.3" y="270.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="291.6" y="275.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <circle cx="461.0" cy="265.0" r="10.4" fill="#D6C2E4" />
-<text x="461.0" y="270.5" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="15.7" fill="#3E1C59">I</text>
+<text x="461.0" y="270.5" text-anchor="middle" class="s" font-weight="700" font-size="15.7" fill="#3E1C59">I</text>
 <rect x="237.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
-<text x="261.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
+<text x="261.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="291.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="279.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="291.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="327.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="339.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">H</text>
-<text x="351.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="339.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">H</text>
+<text x="351.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="357.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
-<text x="381.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
+<text x="381.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="387.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="399.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">M</text>
-<text x="411.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
+<text x="399.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">M</text>
+<text x="411.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="417.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="441.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="441.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="300.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
-<text x="471.6" y="305.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
+<text x="459.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
+<text x="471.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
 <rect x="147.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="159.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">J</text>
-<text x="171.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">8</text>
+<text x="159.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">J</text>
+<text x="171.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">8</text>
 <rect x="177.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="189.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="201.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="189.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="201.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="207.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">W</text>
-<text x="231.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="219.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">W</text>
+<text x="231.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="267.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
-<text x="291.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="279.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
+<text x="291.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="321.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="321.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="330.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
-<text x="471.6" y="335.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">U</text>
+<text x="471.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="147.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="159.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="171.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="159.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="171.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="177.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="189.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">H</text>
-<text x="201.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="189.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">H</text>
+<text x="201.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="207.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="231.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="219.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="231.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">C</text>
-<text x="321.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
+<text x="309.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">C</text>
+<text x="321.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="417.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">B</text>
-<text x="441.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
+<text x="429.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">B</text>
+<text x="441.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="447.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="360.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="471.6" y="365.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="471.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="147.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <circle cx="161.0" cy="385.0" r="10.4" fill="#D6C2E4" />
-<text x="161.0" y="390.5" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="15.7" fill="#3E1C59">B</text>
+<text x="161.0" y="390.5" text-anchor="middle" class="s" font-weight="700" font-size="15.7" fill="#3E1C59">B</text>
 <rect x="177.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="189.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="201.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="189.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="201.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="207.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
-<text x="231.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="219.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
+<text x="231.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="237.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
-<text x="261.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
+<text x="261.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="291.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="279.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="291.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="321.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="321.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="327.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="339.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
-<text x="351.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="339.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
+<text x="351.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="357.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">S</text>
-<text x="381.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">S</text>
+<text x="381.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="417.0" y="371.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="390.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="441.6" y="395.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="390.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="441.6" y="395.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="401.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="420.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
-<text x="321.6" y="425.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="420.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
+<text x="321.6" y="425.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="357.0" y="401.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="369.3" y="420.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="381.6" y="425.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="369.3" y="420.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="381.6" y="425.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="387.0" y="401.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="399.3" y="420.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
-<text x="411.6" y="425.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
+<text x="399.3" y="420.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
+<text x="411.6" y="425.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
 <rect x="417.0" y="401.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="420.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="441.6" y="425.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="420.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="441.6" y="425.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="401.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="420.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
-<text x="471.6" y="425.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="420.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
+<text x="471.6" y="425.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="177.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="189.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="201.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="189.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="201.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="207.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
-<text x="231.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="219.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
+<text x="231.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="279.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">K</text>
-<text x="291.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">5</text>
+<text x="279.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#222222">K</text>
+<text x="291.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#222222">5</text>
 <rect x="297.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="321.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="321.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="417.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">G</text>
-<text x="441.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
+<text x="429.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">G</text>
+<text x="441.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
 <rect x="447.0" y="431.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="450.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
-<text x="471.6" y="455.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="450.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">I</text>
+<text x="471.6" y="455.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="177.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="189.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">Y</text>
-<text x="201.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="189.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">Y</text>
+<text x="201.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="207.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
-<text x="231.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="219.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="231.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="279.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#222222">E</text>
-<text x="291.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<text x="279.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#222222">E</text>
+<text x="291.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#222222">1</text>
 <rect x="297.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
-<text x="321.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
+<text x="321.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="417.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="441.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="429.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="441.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="447.0" y="461.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="480.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
-<text x="471.6" y="485.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="480.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
+<text x="471.6" y="485.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="207.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="219.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">W</text>
-<text x="231.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="219.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">W</text>
+<text x="231.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="237.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="249.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
-<text x="261.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="249.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">A</text>
+<text x="261.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="279.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">X</text>
-<text x="291.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">8</text>
+<text x="279.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">X</text>
+<text x="291.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">8</text>
 <rect x="297.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="309.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="321.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="309.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="321.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="327.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="339.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
-<text x="351.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
+<text x="339.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">D</text>
+<text x="351.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">2</text>
 <rect x="417.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="429.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">Y</text>
-<text x="441.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
+<text x="429.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">Y</text>
+<text x="441.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
 <rect x="447.0" y="491.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
-<text x="459.3" y="510.0" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
-<text x="471.6" y="515.6" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
+<text x="459.3" y="510.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
+<text x="471.6" y="515.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="207.0" y="131.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="none" stroke="#C0392B" stroke-width="1.7" stroke-dasharray="2.5,1.8" />
 <rect x="223.0" y="132.0" width="11.0" height="11.0" rx="2.2" fill="#C0392B" />
-<text x="228.5" y="140.4" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="8.2" fill="#FFFFFF">K</text>
+<text x="228.5" y="140.4" text-anchor="middle" class="s" font-weight="700" font-size="8.2" fill="#FFFFFF">K</text>
 <rect x="207.0" y="161.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="none" stroke="#C0392B" stroke-width="1.7" stroke-dasharray="2.5,1.8" />
 <rect x="223.0" y="162.0" width="11.0" height="11.0" rx="2.2" fill="#C0392B" />
-<text x="228.5" y="170.4" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="8.2" fill="#FFFFFF">A</text>
+<text x="228.5" y="170.4" text-anchor="middle" class="s" font-weight="700" font-size="8.2" fill="#FFFFFF">A</text>
 <rect x="34" y="532" width="11" height="11" rx="2" fill="#ECA800" />
 <text x="50" y="542" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#333333">Optimal: I13 KE(X) (32) [AERST]</text>
 <rect x="255.5" y="532" width="11" height="11" rx="2" fill="none" stroke="#C0392B" stroke-width="1.4" stroke-dasharray="2.2,1.3" />
 <rect x="261.0" y="532.5" width="5" height="5" rx="1" fill="#C0392B" />
 <text x="271.5" y="542" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#8B1A1A">Played: G3 KA (15) [EERST]</text>
 <rect x="100.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="116.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">A</text>
-<text x="133.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="116.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">A</text>
+<text x="133.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="144.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="160.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
-<text x="177.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="160.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
+<text x="177.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="188.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="204.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
-<text x="221.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="204.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
+<text x="221.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="232.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="248.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">K</text>
-<text x="265.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">5</text>
+<text x="248.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">K</text>
+<text x="265.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">5</text>
 <rect x="276.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="292.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">R</text>
-<text x="309.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="292.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">R</text>
+<text x="309.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="320.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="336.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">S</text>
-<text x="353.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="336.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">S</text>
+<text x="353.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="364.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="380.7" y="585.8" text-anchor="middle" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="22.0" fill="#FFFFFF">T</text>
-<text x="397.4" y="593.4" text-anchor="end" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<text x="380.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">T</text>
+<text x="397.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
 <rect x="26" y="614" width="450" height="54" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
 <text x="38" y="632" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#444455">Unseen (22: 15 in bag, 7 opp) — 6V / 16C</text>
 <text x="38" y="652" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#222233">C D E F G I I I L M N N O P Q R S T U V V Z</text>

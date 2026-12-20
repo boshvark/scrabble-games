@@ -59,6 +59,8 @@ The player maintained comfortable time margins through the early and middle game
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>7A CEMENTA</code> (77) | Rack: <code>ACEEMNT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: 7A CEMENTA](./boards/turn-01-7A-CEMENTA.svg)
 
 </details>
@@ -72,6 +74,8 @@ The player maintained comfortable time margins through the early and middle game
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>I7 JOE</code> (29) | Rack: <code>EIIJOPT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
 ![Turn 2 Board: I7 JOE](./boards/turn-02-I7-JOE.svg)
 
 </details>
@@ -82,11 +86,29 @@ The player maintained comfortable time margins through the early and middle game
 - **Optimal:** `I3 JIBS` (30, lv `NPT`)
 - **Coaching:** Both engines classify C10 BINT as a small error, noting that I3 JIBS was marginally superior for score and leave.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>I3 JIBS</code> (30) | Rack: <code>BIJNPST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: I3 JIBS](./boards/turn-03-I3-JIBS.svg)
+
+</details>
+
 ### Turn 4 (`AIJPRSV` — Early, Bag: 54 | Clock: 18:00)
 
 - **Played:** `1G JA(W)` (39, lv `IPRSV`) — ✅ Optimal
 - **Optimal:** `1G JA(W)` (39, lv `IPRSV`)
 - **Coaching:** Both engines confirm 1G JA(W) is fully optimal for this rack.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>1G JA(W)</code> (39) | Rack: <code>AIJPRSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 1G JA(W)](./boards/turn-04-1G-JAW.svg)
+
+</details>
 
 ### Turn 5 (`AIIPRSV` — Middle, Bag: 46 | Clock: 16:00)
 
@@ -94,6 +116,21 @@ The player maintained comfortable time margins through the early and middle game
 - **Optimal (Macondo):** `12A VI(N)A` (22, lv `IPRS`)
 - **Optimal (MAGPIE):** `3E VIA` (12, lv `IPRS`)
 - **Coaching:** Macondo rates 12A VI(N)A as optimal, while MAGPIE prefers 3E VIA as a small loss, though both lines retain acceptable leaves.
+
+<details>
+<summary>Boards on Turn 5 — Macondo: <code>12A VI(N)A</code> (22) | MAGPIE: <code>3E VIA</code> (12) | Rack: <code>AIIPRSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+**Macondo Optimal:** `12A VI(N)A` (22)
+
+![Turn 5 Board (Macondo): 12A VI(N)A](./boards/turn-05-12A-VINA.svg)
+
+**MAGPIE Optimal:** `3E VIA` (12)
+
+![Turn 5 Board (MAGPIE): 3E VIA](./boards/turn-05-3E-VIA.svg)
+
+</details>
 
 ### Turn 6 (`?GIPRRS` — Middle, Bag: 40 | Clock: 15:00)
 
@@ -103,9 +140,17 @@ The player maintained comfortable time margins through the early and middle game
 - **Coaching:** Macondo rates K1 PRI(G)GeRS as optimal for 72 points, whereas MAGPIE flags it with an asterisk indicating an unchallenged phony worth 0 points, which incurs a large engine penalty.
 
 <details>
-<summary>Board on Turn 6 — Optimal (MAGPIE): <code>7B PR(OM)</code> (9) | Rack: <code>?GIPRRS</code></summary>
+<summary>Boards on Turn 6 — Macondo: <code>K1 PRI(G)GeRS</code> (72) | MAGPIE: <code>7B PR(OM)</code> (9) | Rack: <code>?GIPRRS</code></summary>
 
-![Turn 6 Board: 7B PR(OM)](./boards/turn-06-7B-PROM.svg)
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `K1 PRI(G)GeRS` (72)
+
+![Turn 6 Board (Macondo): K1 PRI(G)GeRS](./boards/turn-06-K1-PRIGGeRS.svg)
+
+**MAGPIE Optimal:** `7B PR(OM)` (9)
+
+![Turn 6 Board (MAGPIE): 7B PR(OM)](./boards/turn-06-7B-PROM.svg)
 
 </details>
 
@@ -114,6 +159,15 @@ The player maintained comfortable time margins through the early and middle game
 - **Played:** `3D FEE` (12, lv `DEIQ`) — Macondo: 🟡 Small (0.4%, -0.4 eq) | MAGPIE: 🟡 Small (2.2%, -2.4 eq)
 - **Optimal:** `2K (R)EFED` (18, lv `EIQ`)
 - **Coaching:** Both engines agree that 3D FEE is a minor inaccuracy compared to 2K (R)EFED.
+
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>2K (R)EFED</code> (18) | Rack: <code>DEEEFIQ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 2K (R)EFED](./boards/turn-07-2K-REFED.svg)
+
+</details>
 
 ### Turn 8 (`ADEIOQX` — Middle, Bag: 23 | Clock: 11:00)
 
@@ -124,6 +178,8 @@ The player maintained comfortable time margins through the early and middle game
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>K10 AXED</code> (53) | MAGPIE: <code>1K (P)OXED</code> (48) | Rack: <code>ADEIOQX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 **Macondo Optimal:** `K10 AXED` (53)
 
@@ -142,6 +198,21 @@ The player maintained comfortable time margins through the early and middle game
 - **Optimal (MAGPIE):** `A1 TEM(P)O` (27, lv `DIQ`)
 - **Coaching:** Macondo evaluates A1 TEM(P)O as a small error versus A4 (P)ODITE, while MAGPIE rates it as optimal.
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>A4 (P)ODITE</code> (27) | MAGPIE: <code>A1 TEM(P)O</code> (27) | Rack: <code>DEIMOQT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `A4 (P)ODITE` (27)
+
+![Turn 9 Board (Macondo): A4 (P)ODITE](./boards/turn-09-A4-PODITE.svg)
+
+**MAGPIE Optimal:** `A1 TEM(P)O` (27)
+
+![Turn 9 Board (MAGPIE): A1 TEM(P)O](./boards/turn-09-A1-TEMPO.svg)
+
+</details>
+
 ### Turn 10 (`DINOOQU` — Middle, Bag: 9 | Clock: 6:00)
 
 - **Played:** `11B Q(I)` (22, lv `DINOOU`) — Macondo: ❌ Large (9.2%, -13.5 eq) | MAGPIE: ❌ Large (16.9%)
@@ -150,6 +221,8 @@ The player maintained comfortable time margins through the early and middle game
 
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>(exch OOQU)</code> (0) | Rack: <code>DINOOQU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 ![Turn 10 Board: (exch OOQU)](./boards/turn-10-exch-OOQU.svg)
 
@@ -164,6 +237,8 @@ The player maintained comfortable time margins through the early and middle game
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>N1 (V)ODOU</code> (18) | Rack: <code>DHINOOU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 ![Turn 11 Board: N1 (V)ODOU](./boards/turn-11-N1-VODOU.svg)
 
 </details>
@@ -173,3 +248,12 @@ The player maintained comfortable time margins through the early and middle game
 - **Played:** `O4 DONEES` (35, lv `U`) — ✅ Optimal
 - **Optimal:** `O4 DONEES` (35, lv `U`)
 - **Coaching:** Both engines agree that O4 DONEES is the optimal endgame play.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>O4 DONEES</code> (35) | Rack: <code>DEENOSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: O4 DONEES](./boards/turn-12-O4-DONEES.svg)
+
+</details>

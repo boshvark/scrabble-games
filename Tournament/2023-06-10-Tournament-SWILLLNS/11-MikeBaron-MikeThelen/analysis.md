@@ -60,6 +60,8 @@ Clock management was generally steady with ample time remaining through the midd
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>D4 COUT(H)IE</code> (24) | Rack: <code>CEIIOTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: D4 COUT(H)IE](./boards/turn-01-D4-COUTHIE.svg)
 
 </details>
@@ -73,6 +75,8 @@ Clock management was generally steady with ample time remaining through the midd
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>10A QUE(R)CINE</code> (73) | Rack: <code>CEEINQU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
 ![Turn 2 Board: 10A QUE(R)CINE](./boards/turn-02-10A-QUERCINE.svg)
 
 </details>
@@ -85,9 +89,17 @@ Clock management was generally steady with ample time remaining through the midd
 - **Coaching:** Macondo rates 2B UN(C)UED as optimal, whereas MAGPIE treats the move as an unchallenged phony yielding 0 points and flags a large loss compared to 2B DU(C)E.
 
 <details>
-<summary>Board on Turn 3 — Optimal (MAGPIE): <code>2B DU(C)E</code> (14) | Rack: <code>DDEENUU</code></summary>
+<summary>Boards on Turn 3 — Macondo: <code>2B UN(C)UED</code> (22) | MAGPIE: <code>2B DU(C)E</code> (14) | Rack: <code>DDEENUU</code></summary>
 
-![Turn 3 Board: 2B DU(C)E](./boards/turn-03-2B-DUCE.svg)
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `2B UN(C)UED` (22)
+
+![Turn 3 Board (Macondo): 2B UN(C)UED](./boards/turn-03-2B-UNCUED.svg)
+
+**MAGPIE Optimal:** `2B DU(C)E` (14)
+
+![Turn 3 Board (MAGPIE): 2B DU(C)E](./boards/turn-03-2B-DUCE.svg)
 
 </details>
 
@@ -99,9 +111,17 @@ Clock management was generally steady with ample time remaining through the midd
 - **Coaching:** Macondo marks K1 (A)REAWIDE as optimal for 74 points, while MAGPIE treats it as an unchallenged phony worth 0 points and prefers 11A WAI(T)ERED.
 
 <details>
-<summary>Board on Turn 4 — Optimal (MAGPIE): <code>11A WAI(T)ERED</code> (74) | Rack: <code>ADEEIRW</code></summary>
+<summary>Boards on Turn 4 — Macondo: <code>K1 (A)REAWIDE</code> (74) | MAGPIE: <code>11A WAI(T)ERED</code> (74) | Rack: <code>ADEEIRW</code></summary>
 
-![Turn 4 Board: 11A WAI(T)ERED](./boards/turn-04-11A-WAITERED.svg)
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `K1 (A)REAWIDE` (74)
+
+![Turn 4 Board (Macondo): K1 (A)REAWIDE](./boards/turn-04-K1-AREAWIDE.svg)
+
+**MAGPIE Optimal:** `11A WAI(T)ERED` (74)
+
+![Turn 4 Board (MAGPIE): 11A WAI(T)ERED](./boards/turn-04-11A-WAITERED.svg)
 
 </details>
 
@@ -111,6 +131,15 @@ Clock management was generally steady with ample time remaining through the midd
 - **Optimal:** `F6 FO(G)` (30, lv `ABINO`)
 - **Coaching:** Both engines agree that F6 FO(G) for 30 points is optimal, maintaining a balanced ABINO leave.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>F6 FO(G)</code> (30) | Rack: <code>ABFINOO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: F6 FO(G)](./boards/turn-05-F6-FOG.svg)
+
+</details>
+
 ### Turn 6 (`ABHINNO` — Middle, Bag: 38 | Clock: 14:19)
 
 - **Played:** `7K (D)AH` (29, lv `BINNO`) — Macondo: 🟠 Medium (5.6%, -10.3 eq) | MAGPIE: 🟠 Medium (6.7%)
@@ -119,6 +148,8 @@ Clock management was generally steady with ample time remaining through the midd
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>L4 HON</code> (29) | Rack: <code>ABHINNO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 ![Turn 6 Board: L4 HON](./boards/turn-06-L4-HON.svg)
 
@@ -133,6 +164,8 @@ Clock management was generally steady with ample time remaining through the midd
 
 <details>
 <summary>Boards on Turn 7 — Macondo: <code>L4 BO</code> (21) | MAGPIE: <code>10N BA</code> (21) | Rack: <code>ABINNOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 **Macondo Optimal:** `L4 BO` (21)
 
@@ -150,12 +183,36 @@ Clock management was generally steady with ample time remaining through the midd
 - **Optimal:** `10J VIS` (25, lv `AMNO`)
 - **Coaching:** Both engines evaluate H3 VIM for 13 points as a small inaccuracy, preferring 10J VIS for 25 points.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>10J VIS</code> (25) | Rack: <code>AIMNOSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 10J VIS](./boards/turn-08-10J-VIS.svg)
+
+</details>
+
 ### Turn 9 (`AALNOSV` — Middle, Bag: 19 | Clock: 6:44)
 
 - **Played:** `10B VA(R)` (14, lv `ALNOS`) — Macondo: 🟡 Small (2.0%, -11.1 eq) | MAGPIE: 🟡 Small (2.1%)
 - **Optimal (Macondo):** `14A OVALS` (23, lv `AN`)
 - **Optimal (MAGPIE):** `14B AVOS` (21, lv `ALN`)
 - **Coaching:** Both engines classify 10B VA(R) as a small mistake, with Macondo preferring 14A OVALS and MAGPIE favoring 14B AVOS.
+
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>14A OVALS</code> (23) | MAGPIE: <code>14B AVOS</code> (21) | Rack: <code>AALNOSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `14A OVALS` (23)
+
+![Turn 9 Board (Macondo): 14A OVALS](./boards/turn-09-14A-OVALS.svg)
+
+**MAGPIE Optimal:** `14B AVOS` (21)
+
+![Turn 9 Board (MAGPIE): 14B AVOS](./boards/turn-09-14B-AVOS.svg)
+
+</details>
 
 ### Turn 10 (`AGLNOSS` — Middle, Bag: 13 | Clock: 5:22)
 
@@ -165,6 +222,8 @@ Clock management was generally steady with ample time remaining through the midd
 
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>14E SLOGANS</code> (69) | Rack: <code>AGLNOSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 ![Turn 10 Board: 14E SLOGANS](./boards/turn-10-14E-SLOGANS.svg)
 
@@ -177,6 +236,21 @@ Clock management was generally steady with ample time remaining through the midd
 - **Optimal (MAGPIE):** `11H SALINAS` (69)
 - **Coaching:** Macondo rates 1A A(J)I as a small inaccuracy preferring F10 ANSA, while MAGPIE rates it as optimal compared to 11H SALINAS.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>F10 ANSA</code> (26) | MAGPIE: <code>11H SALINAS</code> (69) | Rack: <code>AAILNSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `F10 ANSA` (26)
+
+![Turn 11 Board (Macondo): F10 ANSA](./boards/turn-11-F10-ANSA.svg)
+
+**MAGPIE Optimal:** `11H SALINAS` (69)
+
+![Turn 11 Board (MAGPIE): 11H SALINAS](./boards/turn-11-11H-SALINAS.svg)
+
+</details>
+
 ### Turn 12 (`AILNRSS` — EarlyPE, Bag: 2 | Clock: 3:10)
 
 - **Played:** `11I SNAILS` (17, lv `R`) — Macondo: 🟠 Medium (+14 pts, -14.3 eq) | MAGPIE: ✅ Optimal
@@ -186,6 +260,8 @@ Clock management was generally steady with ample time remaining through the midd
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>10I SAIL</code> (31) | MAGPIE: <code>L6 S(AXE)S</code> (14) | Rack: <code>AILNRSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `10I SAIL` (31)
 
@@ -202,3 +278,12 @@ Clock management was generally steady with ample time remaining through the midd
 - **Played:** `F10 REP` (24) — ✅ Optimal
 - **Optimal:** `F10 REP` (24)
 - **Coaching:** Both engines confirm F10 REP for 24 points is the optimal closing play to empty the rack.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>F10 REP</code> (24) | Rack: <code>EPR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: F10 REP](./boards/turn-13-F10-REP.svg)
+
+</details>

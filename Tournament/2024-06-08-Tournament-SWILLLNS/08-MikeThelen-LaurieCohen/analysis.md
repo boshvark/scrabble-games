@@ -56,6 +56,21 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Optimal (MAGPIE):** `(exch F)` (0, lv `ADEILS`)
 - **Coaching:** Macondo prefers 8H IF leaving ADELS, while MAGPIE suggests exchanging F, but playing 8D FIELD is a small inaccuracy that retains a clean AS leave.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>8H IF</code> (10) | MAGPIE: <code>(exch F)</code> (0) | Rack: <code>ADEFILS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `8H IF` (10)
+
+![Turn 1 Board (Macondo): 8H IF](./boards/turn-01-8H-IF.svg)
+
+**MAGPIE Optimal:** `(exch F)` (0)
+
+![Turn 1 Board (MAGPIE): (exch F)](./boards/turn-01-exch-F.svg)
+
+</details>
+
 ### Turn 2 (`ABEHIRS` — Early, Bag: 78)
 
 - **Played:** `11E BEARISH` (104) — Macondo: ✅ Optimal | MAGPIE: ❌ Large (9.5%)
@@ -64,9 +79,17 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Coaching:** Macondo rates 11E BEARISH as optimal at face value, whereas MAGPIE flags it with an asterisk as an unchallenged phony worth 0, causing a large valuation divergence.
 
 <details>
-<summary>Board on Turn 2 — Optimal (MAGPIE): <code>C6 BEARISH</code> (74) | Rack: <code>ABEHIRS</code></summary>
+<summary>Boards on Turn 2 — Macondo: <code>11E BEARISH</code> (104) | MAGPIE: <code>C6 BEARISH</code> (74) | Rack: <code>ABEHIRS</code></summary>
 
-![Turn 2 Board: C6 BEARISH](./boards/turn-02-C6-BEARISH.svg)
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `11E BEARISH` (104)
+
+![Turn 2 Board (Macondo): 11E BEARISH](./boards/turn-02-11E-BEARISH.svg)
+
+**MAGPIE Optimal:** `C6 BEARISH` (74)
+
+![Turn 2 Board (MAGPIE): C6 BEARISH](./boards/turn-02-C6-BEARISH.svg)
 
 </details>
 
@@ -79,6 +102,8 @@ Time management remained stable throughout the match, with clock remaining comfo
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>H11 (R)HINO</code> (36) | Rack: <code>HINOOVV</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
 ![Turn 3 Board: H11 (R)HINO](./boards/turn-03-H11-RHINO.svg)
 
 </details>
@@ -90,6 +115,21 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Optimal (MAGPIE):** `C10 VO(D)UN` (18, lv `DEH`)
 - **Coaching:** Playing H11 (R)OVEN is a small inaccuracy according to both engines, though they disagree slightly on whether C9 HUN(D)O or C10 VO(D)UN is the exact optimal alternative.
 
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>C9 HUN(D)O</code> (26) | MAGPIE: <code>C10 VO(D)UN</code> (18) | Rack: <code>DEHNOUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `C9 HUN(D)O` (26)
+
+![Turn 4 Board (Macondo): C9 HUN(D)O](./boards/turn-04-C9-HUNDO.svg)
+
+**MAGPIE Optimal:** `C10 VO(D)UN` (18)
+
+![Turn 4 Board (MAGPIE): C10 VO(D)UN](./boards/turn-04-C10-VODUN.svg)
+
+</details>
+
 ### Turn 5 (`AAHOQUU` — Middle, Bag: 47 | Clock: 14:02)
 
 - **Played:** `10I QUA` (34, lv `AHOU`) — Macondo: ❌ Large (9.5%, -17.7 eq) | MAGPIE: ❌ Large (7.9%, -14.0 eq)
@@ -98,6 +138,8 @@ Time management remained stable throughout the match, with clock remaining comfo
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>2F QUAHAU(G)</code> (42) | Rack: <code>AAHOQUU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: 2F QUAHAU(G)](./boards/turn-05-2F-QUAHAUG.svg)
 
@@ -111,9 +153,17 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Coaching:** Macondo scores C9 HOU(D)IN as optimal, whereas MAGPIE treats it as an unchallenged phony with a zero score, penalizing the move heavily.
 
 <details>
-<summary>Board on Turn 6 — Optimal (MAGPIE): <code>C10 AU(D)IO</code> (12) | Rack: <code>AHIINOU</code></summary>
+<summary>Boards on Turn 6 — Macondo: <code>C9 HOU(D)IN</code> (28) | MAGPIE: <code>C10 AU(D)IO</code> (12) | Rack: <code>AHIINOU</code></summary>
 
-![Turn 6 Board: C10 AU(D)IO](./boards/turn-06-C10-AUDIO.svg)
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `C9 HOU(D)IN` (28)
+
+![Turn 6 Board (Macondo): C9 HOU(D)IN](./boards/turn-06-C9-HOUDIN.svg)
+
+**MAGPIE Optimal:** `C10 AU(D)IO` (12)
+
+![Turn 6 Board (MAGPIE): C10 AU(D)IO](./boards/turn-06-C10-AUDIO.svg)
 
 </details>
 
@@ -123,6 +173,15 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Optimal:** `B4 BAPTIST` (78)
 - **Coaching:** Both engines agree that playing B4 BAPTIST is optimal, securing a high-scoring bingo that empties the rack cleanly.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>B4 BAPTIST</code> (78) | Rack: <code>ABIPSTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: B4 BAPTIST](./boards/turn-07-B4-BAPTIST.svg)
+
+</details>
+
 ### Turn 8 (`ACEGUXY` — Middle, Bag: 20 | Clock: 9:06)
 
 - **Played:** `A7 AX` (56, lv `CEGUY`) — Macondo: 🟠 Medium (5.7%, -7.1 eq) | MAGPIE: ❌ Large (13.2%)
@@ -131,6 +190,8 @@ Time management remained stable throughout the match, with clock remaining comfo
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>A7 EX</code> (56) | Rack: <code>ACEGUXY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 ![Turn 8 Board: A7 EX](./boards/turn-08-A7-EX.svg)
 
@@ -143,6 +204,21 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Optimal (MAGPIE):** `A1 YUGA` (32, lv `CEE`)
 - **Coaching:** Macondo prefers A1 YUCA for slightly better equity, while MAGPIE rates the played A1 YUGA as optimal, making this a minor valuation difference.
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>A1 YUCA</code> (35) | MAGPIE: <code>A1 YUGA</code> (32) | Rack: <code>ACEEGUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `A1 YUCA` (35)
+
+![Turn 9 Board (Macondo): A1 YUCA](./boards/turn-09-A1-YUCA.svg)
+
+**MAGPIE Optimal:** `A1 YUGA` (32)
+
+![Turn 9 Board (MAGPIE): A1 YUGA](./boards/turn-09-A1-YUGA.svg)
+
+</details>
+
 ### Turn 10 (`CDEEJKP` — EarlyPE, Bag: 5 | Clock: 4:12)
 
 - **Played:** `2L (G)ECK` (22, lv `DEJP`) — Macondo: ❌ Large (22.4%, -23.2 eq) | MAGPIE: ❌ Large (31.2%)
@@ -151,6 +227,8 @@ Time management remained stable throughout the match, with clock remaining comfo
 
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>3C PECK</code> (30) | Rack: <code>CDEEJKP</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 ![Turn 10 Board: 3C PECK](./boards/turn-10-3C-PECK.svg)
 
@@ -161,3 +239,12 @@ Time management remained stable throughout the match, with clock remaining comfo
 - **Played:** `12L J(E)EZ` (60, lv `DEPU`) — ✅ Optimal
 - **Optimal:** `12L J(E)EZ` (60, lv `DEPU`)
 - **Coaching:** Both engines agree that 12L J(E)EZ is optimal, cleanly using the high-value Z tile into the pre-endgame phase.
+
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>12L J(E)EZ</code> (60) | Rack: <code>DEEJPUZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: 12L J(E)EZ](./boards/turn-11-12L-JEEZ.svg)
+
+</details>

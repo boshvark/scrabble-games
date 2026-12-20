@@ -56,6 +56,15 @@ The player maintained adequate time through most of the early and middle phases,
 - **Optimal:** `9B AEROBIA` (63)
 - **Coaching:** Both engines agree that 7B AEROBIA is a strong opening play with identical scoring, differing only slightly on equity preferences for 9B AEROBIA.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>9B AEROBIA</code> (63) | Rack: <code>AABEIOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 9B AEROBIA](./boards/turn-01-9B-AEROBIA.svg)
+
+</details>
+
 ### Turn 2 (`AEILOOS` — Early, Bag: 69 | Clock: 21:53)
 
 - **Played:** `L4 LOOI(E)` (10, lv `AES`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (1.2%, -3.8 eq)
@@ -63,12 +72,42 @@ The player maintained adequate time through most of the early and middle phases,
 - **Optimal (MAGPIE):** `M3 LOOIES` (21, lv `A`)
 - **Coaching:** Macondo rates L4 LOOI(E) as optimal, whereas MAGPIE prefers M3 LOOIES for higher scoring while leaving just an A.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>L4 LOOI(E)</code> (10) | MAGPIE: <code>M3 LOOIES</code> (21) | Rack: <code>AEILOOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `L4 LOOI(E)` (10)
+
+![Turn 2 Board (Macondo): L4 LOOI(E)](./boards/turn-02-L4-LOOIE.svg)
+
+**MAGPIE Optimal:** `M3 LOOIES` (21)
+
+![Turn 2 Board (MAGPIE): M3 LOOIES](./boards/turn-02-M3-LOOIES.svg)
+
+</details>
+
 ### Turn 3 (`AAEEOOS` — Early, Bag: 62 | Clock: 21:06)
 
 - **Played:** `J7 O(D)EA` (7, lv `AEOS`) — Macondo: 🟡 Small (0.3%, -0.0 eq) | MAGPIE: 🟡 Small (1.4%, -0.8 eq)
 - **Optimal (Macondo):** `(exch AEOO)` (0, lv `AES`)
 - **Optimal (MAGPIE):** `(exch AAEO)` (0, lv `EOS`)
 - **Coaching:** Both engines evaluate J7 O(D)EA as a small inaccuracy, with Macondo preferring an exchange of AEOO and MAGPIE favoring AAEO.
+
+<details>
+<summary>Boards on Turn 3 — Macondo: <code>(exch AEOO)</code> (0) | MAGPIE: <code>(exch AAEO)</code> (0) | Rack: <code>AAEEOOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `(exch AEOO)` (0)
+
+![Turn 3 Board (Macondo): (exch AEOO)](./boards/turn-03-exch-AEOO.svg)
+
+**MAGPIE Optimal:** `(exch AAEO)` (0)
+
+![Turn 3 Board (MAGPIE): (exch AAEO)](./boards/turn-03-exch-AAEO.svg)
+
+</details>
 
 ### Turn 4 (`ACEHORS` — Early, Bag: 56 | Clock: 20:28)
 
@@ -79,6 +118,8 @@ The player maintained adequate time through most of the early and middle phases,
 
 <details>
 <summary>Boards on Turn 4 — Macondo: <code>A8 (T)HORACES</code> (92) | MAGPIE: <code>N1 CHOREAS</code> (88) | Rack: <code>ACEHORS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
 
 **Macondo Optimal:** `A8 (T)HORACES` (92)
 
@@ -99,6 +140,8 @@ The player maintained adequate time through most of the early and middle phases,
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>H1 CURI(E)</code> (24) | Rack: <code>ACIRRUY</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
 ![Turn 5 Board: H1 CURI(E)](./boards/turn-05-H1-CURIE.svg)
 
 </details>
@@ -112,6 +155,8 @@ The player maintained adequate time through most of the early and middle phases,
 
 <details>
 <summary>Boards on Turn 6 — Macondo: <code>H1 GUIL(E)</code> (21) | MAGPIE: <code>M10 UGLY</code> (18) | Rack: <code>AGILRUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 **Macondo Optimal:** `H1 GUIL(E)` (21)
 
@@ -129,11 +174,29 @@ The player maintained adequate time through most of the early and middle phases,
 - **Optimal:** `H1 GUIL(E)` (21, lv `RRU`)
 - **Coaching:** Both engines agree on K10 GURU as a small mistake, noting that H1 GUIL(E) offered stronger board interaction.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>H1 GUIL(E)</code> (21) | Rack: <code>GILRRUU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: H1 GUIL(E)](./boards/turn-07-H1-GUILE.svg)
+
+</details>
+
 ### Turn 8 (`EFILORV` — Middle, Bag: 29 | Clock: 10:50)
 
 - **Played:** `12D FRIVOLE(R)` (80) — ✅ Optimal
 - **Optimal:** `12D FRIVOLE(R)` (80)
 - **Coaching:** Both engines rate 12D FRIVOLE(R) as optimal, capitalizing cleanly on the available rack for a high-scoring play.
+
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>12D FRIVOLE(R)</code> (80) | Rack: <code>EFILORV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 12D FRIVOLE(R)](./boards/turn-08-12D-FRIVOLER.svg)
+
+</details>
 
 ### Turn 9 (`EGMNNRT` — Middle, Bag: 18)
 
@@ -142,11 +205,35 @@ The player maintained adequate time through most of the early and middle phases,
 - **Optimal (MAGPIE):** `H1 MERG(E)` (30, lv `NNT`)
 - **Coaching:** H1 TENG(E) is evaluated as optimal by Macondo, while MAGPIE registers a small preference for H1 MERG(E).
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>H1 TENG(E)</code> (24) | MAGPIE: <code>H1 MERG(E)</code> (30) | Rack: <code>EGMNNRT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `H1 TENG(E)` (24)
+
+![Turn 9 Board (Macondo): H1 TENG(E)](./boards/turn-09-H1-TENGE.svg)
+
+**MAGPIE Optimal:** `H1 MERG(E)` (30)
+
+![Turn 9 Board (MAGPIE): H1 MERG(E)](./boards/turn-09-H1-MERGE.svg)
+
+</details>
+
 ### Turn 10 (`AEIMNNR` — Middle, Bag: 8)
 
 - **Played:** `A8 (T)RAINMEN` (83) — ✅ Optimal
 - **Optimal:** `A8 (T)RAINMEN` (83)
 - **Coaching:** Both engines agree that A8 (T)RAINMEN is the optimal play, utilizing the board efficiently for a high score.
+
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>A8 (T)RAINMEN</code> (83) | Rack: <code>AEIMNNR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: A8 (T)RAINMEN](./boards/turn-10-A8-TRAINMEN.svg)
+
+</details>
 
 ### Turn 11 (`DHOQSTZ` — Endgame, Bag: 0 | Clock: 3:38)
 
@@ -157,6 +244,8 @@ The player maintained adequate time through most of the early and middle phases,
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>10A (A)ZO</code> (32) | Rack: <code>DHOQSTZ</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 ![Turn 11 Board: 10A (A)ZO](./boards/turn-11-10A-AZO.svg)
 
 </details>
@@ -166,3 +255,12 @@ The player maintained adequate time through most of the early and middle phases,
 - **Played:** `F1 Q(i)S` (11, lv `D`) — ✅ Optimal
 - **Optimal:** `F1 Q(i)S` (11, lv `D`)
 - **Coaching:** Both engines agree that F1 Q(i)S is the optimal endgame closure for the remaining tiles.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>F1 Q(i)S</code> (11) | Rack: <code>DQS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: F1 Q(i)S](./boards/turn-12-F1-QiS.svg)
+
+</details>

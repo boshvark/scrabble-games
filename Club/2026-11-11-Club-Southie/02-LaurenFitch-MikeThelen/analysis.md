@@ -56,6 +56,15 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 - **Optimal:** `C7 C(A)NNABIS` (82)
 - **Coaching:** Played 7 C(A)NNABIS for 82 points, which both engines agree is optimal.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>C7 C(A)NNABIS</code> (82) | Rack: <code>ABCINNS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: C7 C(A)NNABIS](./boards/turn-01-C7-CANNABIS.svg)
+
+</details>
+
 ### Turn 2 (`BDIITUY` — Early, Bag: 66)
 
 - **Played:** `10F YID` (31, lv `BITU`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (2.4%, -5.9 eq)
@@ -63,17 +72,50 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 - **Optimal (MAGPIE):** `D11 (N)ITID` (28, lv `BUY`)
 - **Coaching:** Played 10F YID for 31 points; Macondo rates this optimal while MAGPIE prefers D11 (N)ITID as a small equity loss.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>10F YID</code> (31) | MAGPIE: <code>D11 (N)ITID</code> (28) | Rack: <code>BDIITUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `10F YID` (31)
+
+![Turn 2 Board (Macondo): 10F YID](./boards/turn-02-10F-YID.svg)
+
+**MAGPIE Optimal:** `D11 (N)ITID` (28)
+
+![Turn 2 Board (MAGPIE): D11 (N)ITID](./boards/turn-02-D11-NITID.svg)
+
+</details>
+
 ### Turn 3 (`ABEIOTU` — Early, Bag: 62 | Clock: 19:00)
 
 - **Played:** `A7 BOEU(F)` (30, lv `AIT`) — ✅ Optimal
 - **Optimal:** `A7 BOEU(F)` (30, lv `AIT`)
 - **Coaching:** Played A7 BOEU(F) for 30 points with 19:00 remaining, capturing optimal valuation from both engines.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>A7 BOEU(F)</code> (30) | Rack: <code>ABEIOTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: A7 BOEU(F)](./boards/turn-03-A7-BOEUF.svg)
+
+</details>
+
 ### Turn 4 (`AAEIRST` — Early, Bag: 53 | Clock: 18:00)
 
 - **Played:** `12F ASTERIA` (76) — ✅ Optimal
 - **Optimal:** `12F ASTERIA` (76)
 - **Coaching:** Played 12F ASTERIA for 76 points with 18:00 remaining, converting an optimal bingo.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>12F ASTERIA</code> (76) | Rack: <code>AAEIRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 12F ASTERIA](./boards/turn-04-12F-ASTERIA.svg)
+
+</details>
 
 ### Turn 5 (`EEILTUZ` — Middle, Bag: 43 | Clock: 16:00)
 
@@ -84,6 +126,8 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 
 <details>
 <summary>Boards on Turn 5 — Macondo: <code>14B I(S)TLE</code> (36) | MAGPIE: <code>14A LI(S)TEE</code> (38) | Rack: <code>EEILTUZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 **Macondo Optimal:** `14B I(S)TLE` (36)
 
@@ -101,12 +145,36 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 - **Optimal:** `K3 U(n)POLITE` (68)
 - **Coaching:** Played K3 U(n)POLITE for 68 points with 15:00 remaining, achieving an optimal bingo drop.
 
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>K3 U(n)POLITE</code> (68) | Rack: <code>EILOPTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: K3 U(n)POLITE](./boards/turn-06-K3-UnPOLITE.svg)
+
+</details>
+
 ### Turn 7 (`OORSTWW` — Middle, Bag: 24 | Clock: 12:00)
 
 - **Played:** `M9 WORST` (32, lv `OW`) — ✅ Optimal
 - **Optimal (Macondo):** `7E WOW` (39, lv `ORST`)
 - **Optimal (MAGPIE):** `M9 WORST` (32, lv `OW`)
 - **Coaching:** Played M9 WORST for 32 points with 12:00 remaining; Macondo preferred 7E WOW for higher scoring, while MAGPIE matched the played line.
+
+<details>
+<summary>Boards on Turn 7 — Macondo: <code>7E WOW</code> (39) | MAGPIE: <code>M9 WORST</code> (32) | Rack: <code>OORSTWW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `7E WOW` (39)
+
+![Turn 7 Board (Macondo): 7E WOW](./boards/turn-07-7E-WOW.svg)
+
+**MAGPIE Optimal:** `M9 WORST` (32)
+
+![Turn 7 Board (MAGPIE): M9 WORST](./boards/turn-07-M9-WORST.svg)
+
+</details>
 
 ### Turn 8 (`EGIOSWX` — Middle, Bag: 17)
 
@@ -116,6 +184,8 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>14A WI(S)</code> (34) | Rack: <code>EGIOSWX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 ![Turn 8 Board: 14A WI(S)](./boards/turn-08-14A-WIS.svg)
 
@@ -130,6 +200,8 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 
 <details>
 <summary>Boards on Turn 9 — Macondo: <code>14A AI(S)</code> (28) | MAGPIE: <code>14A WI(S)</code> (34) | Rack: <code>AAEEISW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 **Macondo Optimal:** `14A AI(S)` (28)
 
@@ -150,6 +222,8 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>O11 DASHI</code> (34) | Rack: <code>AADHIIS</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
 ![Turn 10 Board: O11 DASHI](./boards/turn-10-O11-DASHI.svg)
 
 </details>
@@ -160,8 +234,26 @@ Clock times were recorded down to 12:00 remaining, indicating that no moves were
 - **Optimal:** `N14 YA` (23, lv `AIMST`)
 - **Coaching:** Played N14 MA for 19 points in the endgame, which both engines evaluate as slightly suboptimal compared to N14 YA.
 
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>N14 YA</code> (23) | Rack: <code>AAIMSTY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: N14 YA](./boards/turn-11-N14-YA.svg)
+
+</details>
+
 ### Turn 12 (`AISTY` — Endgame, Bag: 0)
 
 - **Played:** `D10 A(N)Y` (28, lv `IST`) — ✅ Optimal
 - **Optimal:** `D10 A(N)Y` (28, lv `IST`)
 - **Coaching:** Played D10 A(N)Y for 28 points to close out the endgame optimally according to both engines.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>D10 A(N)Y</code> (28) | Rack: <code>AISTY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: D10 A(N)Y](./boards/turn-12-D10-ANY.svg)
+
+</details>

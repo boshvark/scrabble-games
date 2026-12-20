@@ -61,6 +61,21 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 - **Optimal (MAGPIE):** `8D YEANED` (28, lv `T`)
 - **Coaching:** Played 8D YENTA for 24 points leaving DE, which Macondo ranks as optimal while MAGPIE prefers 8D YEANED for 28 points.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>8D YENTA</code> (24) | MAGPIE: <code>8D YEANED</code> (28) | Rack: <code>ADEENTY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `8D YENTA` (24)
+
+![Turn 1 Board (Macondo): 8D YENTA](./boards/turn-01-8D-YENTA.svg)
+
+**MAGPIE Optimal:** `8D YEANED` (28)
+
+![Turn 1 Board (MAGPIE): 8D YEANED](./boards/turn-01-8D-YEANED.svg)
+
+</details>
+
 ### Turn 2 (`DDEEEOT` — Early, Bag: 77 | Clock: 23:12)
 
 - **Played:** `E3 DEED` (23, lv `EOT`) — Macondo: 🟡 Small (2.3%, -4.6 eq) | MAGPIE: ✅ Optimal
@@ -68,12 +83,42 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 - **Optimal (MAGPIE):** `E3 DEED` (23, lv `EOT`)
 - **Coaching:** Played E3 DEED for 23 points leaving EOT with 23:12 remaining; MAGPIE considers this optimal while Macondo flags it as a small mistake losing 2.3% win equity.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>E4 ODE</code> (20) | MAGPIE: <code>E3 DEED</code> (23) | Rack: <code>DDEEEOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `E4 ODE` (20)
+
+![Turn 2 Board (Macondo): E4 ODE](./boards/turn-02-E4-ODE.svg)
+
+**MAGPIE Optimal:** `E3 DEED` (23)
+
+![Turn 2 Board (MAGPIE): E3 DEED](./boards/turn-02-E3-DEED.svg)
+
+</details>
+
 ### Turn 3 (`EEOPRTV` — Early, Bag: 69 | Clock: 19:55)
 
 - **Played:** `10F VEE` (27, lv `OPRT`) — Macondo: 🟡 Small (1.0%, -1.7 eq) | MAGPIE: 🟡 Suboptimal (0.5%, -1.2 eq)
 - **Optimal (Macondo):** `F2 VOE` (22, lv `EPRT`)
 - **Optimal (MAGPIE):** `7H VOE` (20, lv `EPRT`)
 - **Coaching:** Played 10F VEE for 27 points leaving OPRT with 19:55 remaining, representing a minor sub-optimal deviation from VOE placements.
+
+<details>
+<summary>Boards on Turn 3 — Macondo: <code>F2 VOE</code> (22) | MAGPIE: <code>7H VOE</code> (20) | Rack: <code>EEOPRTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `F2 VOE` (22)
+
+![Turn 3 Board (Macondo): F2 VOE](./boards/turn-03-F2-VOE.svg)
+
+**MAGPIE Optimal:** `7H VOE` (20)
+
+![Turn 3 Board (MAGPIE): 7H VOE](./boards/turn-03-7H-VOE.svg)
+
+</details>
 
 ### Turn 4 (`CKOPRTW` — Early, Bag: 63)
 
@@ -84,6 +129,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 
 <details>
 <summary>Boards on Turn 4 — Macondo: <code>C2 PROW</code> (29) | MAGPIE: <code>C3 WORT</code> (26) | Rack: <code>CKOPRTW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
 
 **Macondo Optimal:** `C2 PROW` (29)
 
@@ -101,6 +148,15 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 - **Optimal:** `G1 ROM` (21, lv `CDKT`)
 - **Coaching:** Played H7 M(AXE)D for 15 points leaving CKORT with 17:12 remaining, agreeing with the engine preference for G1 ROM.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>G1 ROM</code> (21) | Rack: <code>CDKMORT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: G1 ROM](./boards/turn-05-G1-ROM.svg)
+
+</details>
+
 ### Turn 6 (`CKORSTW` — Early, Bag: 53 | Clock: 15:09)
 
 - **Played:** `G1 WOK` (32, lv `CRST`) — Macondo: 🟡 Small (2.7%, -5.2 eq) | MAGPIE: 🟠 Medium (3.6%, -7.3 eq)
@@ -109,6 +165,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>G1 TOWS</code> (33) | Rack: <code>CKORSTW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 ![Turn 6 Board: G1 TOWS](./boards/turn-06-G1-TOWS.svg)
 
@@ -123,6 +181,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>L2 STROBIC</code> (99) | Rack: <code>BCIORST</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
 ![Turn 7 Board: L2 STROBIC](./boards/turn-07-L2-STROBIC.svg)
 
 </details>
@@ -136,6 +196,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>K3 NAH</code> (26) | Rack: <code>AAHNSTT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
 ![Turn 8 Board: K3 NAH](./boards/turn-08-K3-NAH.svg)
 
 </details>
@@ -147,6 +209,21 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 - **Optimal (MAGPIE):** `K4 AH` (24, lv `ANSST`)
 - **Coaching:** Played E11 HA(T) for 24 points leaving ANSST with 8:36 remaining, representing a small loss compared to K3 NAH or K4 AH.
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>K3 NAH</code> (26) | MAGPIE: <code>K4 AH</code> (24) | Rack: <code>AAHNSST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `K3 NAH` (26)
+
+![Turn 9 Board (Macondo): K3 NAH](./boards/turn-09-K3-NAH.svg)
+
+**MAGPIE Optimal:** `K4 AH` (24)
+
+![Turn 9 Board (MAGPIE): K4 AH](./boards/turn-09-K4-AH.svg)
+
+</details>
+
 ### Turn 10 (`ANRSSTU` — Middle, Bag: 22)
 
 - **Played:** `(Pass)` (0, lv `ANRSSTU`) — Macondo: ❌ Large (21.7%, -29.3 eq) | MAGPIE: ❌ Large (14.6%)
@@ -156,6 +233,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>14F SANTURS</code> (71) | MAGPIE: <code>14I SU(N)TAN</code> (16) | Rack: <code>ANRSSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `14F SANTURS` (71)
 
@@ -177,6 +256,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>14I SU(N)TAN</code> (16) | MAGPIE: <code>N10 HAUSEN</code> (47) | Rack: <code>ANRSSTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 **Macondo Optimal:** `14I SU(N)TAN` (16)
 
 ![Turn 11 Board (Macondo): 14I SU(N)TAN](./boards/turn-11-14I-SUNTAN.svg)
@@ -196,6 +277,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>N10 HAUSEN</code> (47) | MAGPIE: <code>B7 USNEA</code> (9) | Rack: <code>AEEHNSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `N10 HAUSEN` (47)
 
@@ -217,6 +300,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 <details>
 <summary>Boards on Turn 13 — Macondo: <code>N10 NOUS</code> (19) | MAGPIE: <code>10L O(U)D</code> (8) | Rack: <code>AENNOSU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 **Macondo Optimal:** `N10 NOUS` (19)
 
 ![Turn 13 Board (Macondo): N10 NOUS](./boards/turn-13-N10-NOUS.svg)
@@ -236,6 +321,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 
 <details>
 <summary>Boards on Turn 14 — Macondo: <code>M2 DUO</code> (12) | MAGPIE: <code>M1 SINE</code> (23) | Rack: <code>ADENOSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
 
 **Macondo Optimal:** `M2 DUO` (12)
 
@@ -257,6 +344,8 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 <details>
 <summary>Boards on Turn 15 — Macondo: <code>M1 SINE</code> (23) | MAGPIE: <code>M1 SUE(R)</code> (19) | Rack: <code>AEINSUU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-15-position.svg)
+
 **Macondo Optimal:** `M1 SINE` (23)
 
 ![Turn 15 Board (Macondo): M1 SINE](./boards/turn-15-M1-SINE.svg)
@@ -272,3 +361,12 @@ Clock management deteriorated severely in the latter half of the game, dropping 
 - **Played:** `O1 SUE(T)` (12) — 🟡 Small (+7 pts)
 - **Optimal:** `M1 SUE(R)` (19)
 - **Coaching:** Played O1 SUE(T) for 12 points leaving empty rack as a small endgame adjustment.
+
+<details>
+<summary>Board on Turn 16 — Optimal (Macondo): <code>M1 SUE(R)</code> (19) | Rack: <code>ESU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-16-position.svg)
+
+![Turn 16 Board: M1 SUE(R)](./boards/turn-16-M1-SUER.svg)
+
+</details>

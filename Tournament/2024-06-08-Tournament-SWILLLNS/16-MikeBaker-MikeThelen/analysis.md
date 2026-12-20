@@ -58,11 +58,29 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal:** `8G DIB` (12, lv `ILST`)
 - **Coaching:** Both engines agree that 8G DIB is the optimal opening play, retaining a clean ILST leave.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8G DIB</code> (12) | Rack: <code>BDIILST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8G DIB](./boards/turn-01-8G-DIB.svg)
+
+</details>
+
 ### Turn 2 (`EEILNST` — Early, Bag: 79 | Clock: 23:09)
 
 - **Played:** `10D LENITES` (77) — Macondo: 🟡 Small (1.0%, -2.0 eq) | MAGPIE: 🟡 Suboptimal (0.2%, -0.5 eq)
 - **Optimal:** `10H LISENTE` (77)
 - **Coaching:** Both engines validate the score of 10D LENITES, with minor engine discrepancies regarding the exact preferred tracking leave.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>10H LISENTE</code> (77) | Rack: <code>EEILNST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 10H LISENTE](./boards/turn-02-10H-LISENTE.svg)
+
+</details>
 
 ### Turn 3 (`DEFILMO` — Early, Bag: 67 | Clock: 22:59)
 
@@ -72,6 +90,8 @@ Clock management was generally steady through the early and middle phases, with 
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>12H MELOID</code> (35) | Rack: <code>DEFILMO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: 12H MELOID](./boards/turn-03-12H-MELOID.svg)
 
@@ -84,6 +104,21 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal (MAGPIE):** `13K FIL` (19, lv `DEMO`)
 - **Coaching:** Macondo rates 12C LIFE as optimal, while MAGPIE prefers 13K FIL for a slightly better leave at a minor equity loss.
 
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>12C LIFE</code> (26) | MAGPIE: <code>13K FIL</code> (19) | Rack: <code>DEFILMO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `12C LIFE` (26)
+
+![Turn 4 Board (Macondo): 12C LIFE](./boards/turn-04-12C-LIFE.svg)
+
+**MAGPIE Optimal:** `13K FIL` (19)
+
+![Turn 4 Board (MAGPIE): 13K FIL](./boards/turn-04-13K-FIL.svg)
+
+</details>
+
 ### Turn 5 (`DEHMOOX` — Early, Bag: 54 | Clock: 20:28)
 
 - **Played:** `L4 OX` (33, lv `DEHMO`) — Macondo: 🟡 Small (2.5%, -4.4 eq) | MAGPIE: 🟠 Medium (4.7%)
@@ -93,6 +128,8 @@ Clock management was generally steady through the early and middle phases, with 
 
 <details>
 <summary>Boards on Turn 5 — Macondo: <code>L3 DOX</code> (37) | MAGPIE: <code>L3 DOH</code> (25) | Rack: <code>DEHMOOX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 **Macondo Optimal:** `L3 DOX` (37)
 
@@ -113,6 +150,8 @@ Clock management was generally steady through the early and middle phases, with 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>2L MHO</code> (48) | Rack: <code>DEHMOTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
 ![Turn 6 Board: 2L MHO](./boards/turn-06-2L-MHO.svg)
 
 </details>
@@ -123,11 +162,29 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal:** `C12 (L)UG` (8, lv `CEEHT`)
 - **Coaching:** Both engines classify 7C CHUTE as a small inaccuracy, preferring C12 (L)UG to preserve better defensive structure.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>C12 (L)UG</code> (8) | Rack: <code>CEEGHTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: C12 (L)UG](./boards/turn-07-C12-LUG.svg)
+
+</details>
+
 ### Turn 8 (`ACEGORU` — Middle, Bag: 31 | Clock: 14:30)
 
 - **Played:** `15H ARGUE(R)` (24, lv `CO`) — Macondo: 🟡 Small (2.6%, -9.3 eq) | MAGPIE: 🟡 Small (2.5%, -9.5 eq)
 - **Optimal:** `15H COUGA(R)` (30, lv `ER`)
 - **Coaching:** Both engines agree that 15H ARGUE(R) is a small inaccuracy compared to the slightly more efficient 15H COUGA(R).
+
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>15H COUGA(R)</code> (30) | Rack: <code>ACEGORU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 15H COUGA(R)](./boards/turn-08-15H-COUGAR.svg)
+
+</details>
 
 ### Turn 9 (`CEILOQW` — Middle, Bag: 19)
 
@@ -136,6 +193,21 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal (MAGPIE):** `15A LOWE` (37, lv `CIQ`)
 - **Coaching:** Macondo considers 15A QI optimal, while MAGPIE evaluates 15A LOWE as a slight fractional equity preference.
 
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>15A QI</code> (38) | MAGPIE: <code>15A LOWE</code> (37) | Rack: <code>CEILOQW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `15A QI` (38)
+
+![Turn 9 Board (Macondo): 15A QI](./boards/turn-09-15A-QI.svg)
+
+**MAGPIE Optimal:** `15A LOWE` (37)
+
+![Turn 9 Board (MAGPIE): 15A LOWE](./boards/turn-09-15A-LOWE.svg)
+
+</details>
+
 ### Turn 10 (`?CELOUW` — Middle, Bag: 17)
 
 - **Played:** `D3 WELC(H)` (26, lv `?OU`) — Macondo: 🟡 Small (0.9%, -7.8 eq) | MAGPIE: 🟡 Small (2.6%)
@@ -143,11 +215,35 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal (MAGPIE):** `D7 (H)UL(L)` (8, lv `?CEOW`)
 - **Coaching:** Macondo and MAGPIE split on minor preference between D3 WELC(H) and alternative defensive placements like M5 OWL or D7 (H)UL(L).
 
+<details>
+<summary>Boards on Turn 10 — Macondo: <code>M5 OWL</code> (17) | MAGPIE: <code>D7 (H)UL(L)</code> (8) | Rack: <code>?CELOUW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `M5 OWL` (17)
+
+![Turn 10 Board (Macondo): M5 OWL](./boards/turn-10-M5-OWL.svg)
+
+**MAGPIE Optimal:** `D7 (H)UL(L)` (8)
+
+![Turn 10 Board (MAGPIE): D7 (H)UL(L)](./boards/turn-10-D7-HULL.svg)
+
+</details>
+
 ### Turn 11 (`?IIORUV` — Middle, Bag: 10 | Clock: 7:22)
 
 - **Played:** `5B V(AL)OR` (16, lv `?IIU`) — Macondo: 🟡 Small (1.6%, -9.1 eq) | MAGPIE: 🟡 Small (1.6%)
 - **Optimal:** `M5 OUR` (14, lv `?IIV`)
 - **Coaching:** Both engines agree that 5B V(AL)OR is a small inaccuracy, with M5 OUR preferred for leave retention.
+
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>M5 OUR</code> (14) | Rack: <code>?IIORUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: M5 OUR](./boards/turn-11-M5-OUR.svg)
+
+</details>
 
 ### Turn 12 (`?IIIOTU` — EarlyPE, Bag: 4 | Clock: 4:48)
 
@@ -158,6 +254,8 @@ Clock management was generally steady through the early and middle phases, with 
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>M5 OI</code> (12) | MAGPIE: <code>M5 OUT</code> (14) | Rack: <code>?IIIOTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `M5 OI` (12)
 
@@ -177,9 +275,17 @@ Clock management was generally steady through the early and middle phases, with 
 - **Coaching:** Under time trouble with 2:44 left, 9M (M)I is played; Macondo highlights N5 qIVIUT as a missed conversion while MAGPIE rates the played move as optimal.
 
 <details>
-<summary>Board on Turn 13 — Optimal (Macondo): <code>N5 qIVIUT</code> (20) | Rack: <code>?IIOTUV</code></summary>
+<summary>Boards on Turn 13 — Macondo: <code>N5 qIVIUT</code> (20) | MAGPIE: <code>9M (M)I</code> (4) | Rack: <code>?IIOTUV</code></summary>
 
-![Turn 13 Board: N5 qIVIUT](./boards/turn-13-N5-qIVIUT.svg)
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+**Macondo Optimal:** `N5 qIVIUT` (20)
+
+![Turn 13 Board (Macondo): N5 qIVIUT](./boards/turn-13-N5-qIVIUT.svg)
+
+**MAGPIE Optimal:** `9M (M)I` (4)
+
+![Turn 13 Board (MAGPIE): 9M (M)I](./boards/turn-13-9M-MI.svg)
 
 </details>
 
@@ -189,3 +295,18 @@ Clock management was generally steady through the early and middle phases, with 
 - **Optimal (Macondo):** `B3 Va(V)` (22)
 - **Optimal (MAGPIE):** `B1 VIN` (18, lv `?OTU`)
 - **Coaching:** In the final endgame phase, B1 lUV is played; Macondo prefers B3 Va(V) while MAGPIE prefers B1 VIN.
+
+<details>
+<summary>Boards on Turn 14 — Macondo: <code>B3 Va(V)</code> (22) | MAGPIE: <code>B1 VIN</code> (18) | Rack: <code>?INOTUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+**Macondo Optimal:** `B3 Va(V)` (22)
+
+![Turn 14 Board (Macondo): B3 Va(V)](./boards/turn-14-B3-VaV.svg)
+
+**MAGPIE Optimal:** `B1 VIN` (18)
+
+![Turn 14 Board (MAGPIE): B1 VIN](./boards/turn-14-B1-VIN.svg)
+
+</details>

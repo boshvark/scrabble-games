@@ -57,11 +57,29 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Optimal:** `8E EYRY` (20, lv `IJT`)
 - **Coaching:** Both engines agree that exchanging JYY to keep EIRT is a small-loss alternative compared to playing EYRY for 20 points.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8E EYRY</code> (20) | Rack: <code>EIJRTYY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8E EYRY](./boards/turn-01-8E-EYRY.svg)
+
+</details>
+
 ### Turn 2 (`EGIIRST` — Early, Bag: 80 | Clock: 21:22)
 
 - **Played:** `6E GRI(M)IEST` (65) — ✅ Optimal
 - **Optimal:** `6E GRI(M)IEST` (65)
 - **Coaching:** Played 6E GRI(M)IEST for an optimal 65 points, fully utilizing the rack's blank and matching engine evaluations.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>6E GRI(M)IEST</code> (65) | Rack: <code>EGIIRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 6E GRI(M)IEST](./boards/turn-02-6E-GRIMIEST.svg)
+
+</details>
 
 ### Turn 3 (`?DKNOOO` — Early, Bag: 66 | Clock: 20:04)
 
@@ -72,6 +90,8 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 
 <details>
 <summary>Boards on Turn 3 — Macondo: <code>8H (L)OOKDOwN</code> (92) | MAGPIE: <code>1F bOONDO(C)K</code> (92) | Rack: <code>?DKNOOO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 **Macondo Optimal:** `8H (L)OOKDOwN` (92)
 
@@ -93,6 +113,8 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 <details>
 <summary>Boards on Turn 4 — Macondo: <code>1F bOONDO(C)K</code> (92) | MAGPIE: <code>2F DOwNTR(O)D</code> (68) | Rack: <code>?DKNOOO</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
 **Macondo Optimal:** `1F bOONDO(C)K` (92)
 
 ![Turn 4 Board (Macondo): 1F bOONDO(C)K](./boards/turn-04-1F-bOONDOCK.svg)
@@ -110,12 +132,42 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Optimal (MAGPIE):** `F9 AWA` (33, lv `AESS`)
 - **Coaching:** Played 2F DOwNTR(O)D for an optimal 68 points, agreeing with Macondo while MAGPIE evaluated alternative opening lines.
 
+<details>
+<summary>Boards on Turn 5 — Macondo: <code>2F DOwNTR(O)D</code> (68) | MAGPIE: <code>F9 AWA</code> (33) | Rack: <code>?DDNORT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+**Macondo Optimal:** `2F DOwNTR(O)D` (68)
+
+![Turn 5 Board (Macondo): 2F DOwNTR(O)D](./boards/turn-05-2F-DOwNTROD.svg)
+
+**MAGPIE Optimal:** `F9 AWA` (33)
+
+![Turn 5 Board (MAGPIE): F9 AWA](./boards/turn-05-F9-AWA.svg)
+
+</details>
+
 ### Turn 6 (`AAAESSW` — Middle, Bag: 40 | Clock: 13:59)
 
 - **Played:** `F9 AWA` (33, lv `AESS`) — ✅ Optimal
 - **Optimal (Macondo):** `F9 AWA` (33, lv `AESS`)
 - **Optimal (MAGPIE):** `1A ADIOSES` (82)
 - **Coaching:** Played F9 AWA for 33 points, matching Macondo's optimal line while MAGPIE preferred 1A ADIOSES.
+
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>F9 AWA</code> (33) | MAGPIE: <code>1A ADIOSES</code> (82) | Rack: <code>AAAESSW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `F9 AWA` (33)
+
+![Turn 6 Board (Macondo): F9 AWA](./boards/turn-06-F9-AWA.svg)
+
+**MAGPIE Optimal:** `1A ADIOSES` (82)
+
+![Turn 6 Board (MAGPIE): 1A ADIOSES](./boards/turn-06-1A-ADIOSES.svg)
+
+</details>
 
 ### Turn 7 (`ADEIOSS` — Middle, Bag: 35)
 
@@ -125,9 +177,17 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Coaching:** Played 1A ADIOSES for an optimal 82 points, which Macondo rated as best while MAGPIE preferred alternative scoring lines.
 
 <details>
-<summary>Board on Turn 7 — Optimal (MAGPIE): <code>B6 JE(H)U</code> (30) | Rack: <code>ADEIOSS</code></summary>
+<summary>Boards on Turn 7 — Macondo: <code>1A ADIOSES</code> (82) | MAGPIE: <code>B6 JE(H)U</code> (30) | Rack: <code>ADEIOSS</code></summary>
 
-![Turn 7 Board: B6 JE(H)U](./boards/turn-07-B6-JEHU.svg)
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `1A ADIOSES` (82)
+
+![Turn 7 Board (Macondo): 1A ADIOSES](./boards/turn-07-1A-ADIOSES.svg)
+
+**MAGPIE Optimal:** `B6 JE(H)U` (30)
+
+![Turn 7 Board (MAGPIE): B6 JE(H)U](./boards/turn-07-B6-JEHU.svg)
 
 </details>
 
@@ -140,6 +200,8 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>B6 JE(H)U</code> (30) | MAGPIE: <code>A8 (C)ANALISE</code> (83) | Rack: <code>AEEJNSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 **Macondo Optimal:** `B6 JE(H)U` (30)
 
@@ -159,9 +221,17 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Coaching:** Played A8 (C)ANALISE for an optimal 83 points, keeping AIIN on the rack and aligning with Macondo's evaluation.
 
 <details>
-<summary>Board on Turn 9 — Optimal (MAGPIE): <code>8J B(R)AIN</code> (8) | Rack: <code>AAEILNS</code></summary>
+<summary>Boards on Turn 9 — Macondo: <code>A8 (C)ANALISE</code> (83) | MAGPIE: <code>8J B(R)AIN</code> (8) | Rack: <code>AAEILNS</code></summary>
 
-![Turn 9 Board: 8J B(R)AIN](./boards/turn-09-8J-BRAIN.svg)
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `A8 (C)ANALISE` (83)
+
+![Turn 9 Board (Macondo): A8 (C)ANALISE](./boards/turn-09-A8-CANALISE.svg)
+
+**MAGPIE Optimal:** `8J B(R)AIN` (8)
+
+![Turn 9 Board (MAGPIE): 8J B(R)AIN](./boards/turn-09-8J-BRAIN.svg)
 
 </details>
 
@@ -174,6 +244,8 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>8J B(R)AINY</code> (36) | MAGPIE: <code>8J F(R)IG</code> (9) | Rack: <code>ABEIINY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `8J B(R)AINY` (36)
 
@@ -192,6 +264,21 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Optimal (MAGPIE):** `8K (R)IVEN` (27, lv `AGH`)
 - **Coaching:** Played I8 IF under time pressure (1:16 left), matching Macondo's optimal score while MAGPIE preferred 3A HAV(E)N or 8K (R)IVEN.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>13C FA(Y)</code> (18) | MAGPIE: <code>8K (R)IVEN</code> (27) | Rack: <code>AFGHIIN</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `13C FA(Y)` (18)
+
+![Turn 11 Board (Macondo): 13C FA(Y)](./boards/turn-11-13C-FAY.svg)
+
+**MAGPIE Optimal:** `8K (R)IVEN` (27)
+
+![Turn 11 Board (MAGPIE): 8K (R)IVEN](./boards/turn-11-8K-RIVEN.svg)
+
+</details>
+
 ### Turn 12 (`AEGHINV` — Endgame, Bag: 0 | Clock: ⏱️ 0:14)
 
 - **Played:** `3A HAV(E)N` (22) — Macondo: ❌ Large (+28 pts) | MAGPIE: ✅ Optimal
@@ -201,6 +288,8 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>8K (R)IVEN</code> (27) | MAGPIE: <code>N9 GIE</code> (10) | Rack: <code>AEGHINV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `8K (R)IVEN` (27)
 
@@ -217,3 +306,12 @@ The player ran into severe time trouble late in the game, dropping to 1:16 on tu
 - **Played:** `N9 GIE` (10) — ✅ Optimal
 - **Optimal:** `N9 GIE` (10)
 - **Coaching:** Played N9 GIE for 10 points to close out the game perfectly, matching the optimal endgame line.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo): <code>N9 GIE</code> (10) | Rack: <code>EGI</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: N9 GIE](./boards/turn-13-N9-GIE.svg)
+
+</details>

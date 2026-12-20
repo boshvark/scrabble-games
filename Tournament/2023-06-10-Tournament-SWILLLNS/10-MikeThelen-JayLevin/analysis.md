@@ -63,6 +63,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>(exch IOU)</code> (0) | Rack: <code>EIINOTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: (exch IOU)](./boards/turn-01-exch-IOU.svg)
 
 </details>
@@ -74,6 +76,21 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal (MAGPIE):** `H1 DYNAMO` (52, lv `I`)
 - **Coaching:** Macondo rates H1 MONY as optimal for 52 points, while MAGPIE prefers H1 DYNAMO for the same score with a marginally better leave.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>H1 MONY</code> (52) | MAGPIE: <code>H1 DYNAMO</code> (52) | Rack: <code>ADIMNOY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `H1 MONY` (52)
+
+![Turn 2 Board (Macondo): H1 MONY](./boards/turn-02-H1-MONY.svg)
+
+**MAGPIE Optimal:** `H1 DYNAMO` (52)
+
+![Turn 2 Board (MAGPIE): H1 DYNAMO](./boards/turn-02-H1-DYNAMO.svg)
+
+</details>
+
 ### Turn 3 (`ADIIKRV` — Early, Bag: 70)
 
 - **Played:** `7I KIR` (23, lv `ADIV`) — Macondo: 🟠 Medium (3.8%, -8.4 eq) | MAGPIE: 🟠 Medium (3.5%)
@@ -82,6 +99,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>7I KIVA</code> (27) | Rack: <code>ADIIKRV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: 7I KIVA](./boards/turn-03-7I-KIVA.svg)
 
@@ -94,11 +113,35 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal (MAGPIE):** `K2 VARI(ER)` (18, lv `ADV`)
 - **Coaching:** Macondo and MAGPIE prefer hooking through K2 with RAVI(ER) or VARI(ER) over playing 9I DIVA, though both rank it as a small inaccuracy.
 
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>K2 RAVI(ER)</code> (18) | MAGPIE: <code>K2 VARI(ER)</code> (18) | Rack: <code>AADIRVV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `K2 RAVI(ER)` (18)
+
+![Turn 4 Board (Macondo): K2 RAVI(ER)](./boards/turn-04-K2-RAVIER.svg)
+
+**MAGPIE Optimal:** `K2 VARI(ER)` (18)
+
+![Turn 4 Board (MAGPIE): K2 VARI(ER)](./boards/turn-04-K2-VARIER.svg)
+
+</details>
+
 ### Turn 5 (`AAIRRSV` — Early, Bag: 56 | Clock: 12:59)
 
 - **Played:** `K3 RAV(ER)` (16, lv `AIRS`) — Macondo: 🟡 Small (0.9%, -2.3 eq) | MAGPIE: 🟡 Small (1.4%, -3.2 eq)
 - **Optimal:** `10L VAR` (17, lv `AIRS`)
 - **Coaching:** Both engines favor 10L VAR over K3 RAV(ER) by a narrow equity margin.
+
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>10L VAR</code> (17) | Rack: <code>AAIRRSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: 10L VAR](./boards/turn-05-10L-VAR.svg)
+
+</details>
 
 ### Turn 6 (`AAFIRSW` — Early, Bag: 51 | Clock: 11:09)
 
@@ -106,6 +149,21 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal (Macondo):** `K9 (V)AW` (18, lv `AFIRS`)
 - **Optimal (MAGPIE):** `10C WAIFS` (29, lv `AR`)
 - **Coaching:** Macondo rates K9 (V)AW as optimal, whereas MAGPIE prefers 10C WAIFS for a higher score.
+
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>K9 (V)AW</code> (18) | MAGPIE: <code>10C WAIFS</code> (29) | Rack: <code>AAFIRSW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `K9 (V)AW` (18)
+
+![Turn 6 Board (Macondo): K9 (V)AW](./boards/turn-06-K9-VAW.svg)
+
+**MAGPIE Optimal:** `10C WAIFS` (29)
+
+![Turn 6 Board (MAGPIE): 10C WAIFS](./boards/turn-06-10C-WAIFS.svg)
+
+</details>
 
 ### Turn 7 (`AAEFIRS` — Middle, Bag: 46)
 
@@ -115,6 +173,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>4K (A)FAR</code> (26) | Rack: <code>AAEFIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: 4K (A)FAR](./boards/turn-07-4K-AFAR.svg)
 
@@ -126,6 +186,15 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal:** `H12 (H)AES` (21, lv `AIRS`)
 - **Coaching:** Both engines validate H12 (H)AES as an optimal placement maintaining a clean AIRS leave.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>H12 (H)AES</code> (21) | Rack: <code>AAEIRSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: H12 (H)AES](./boards/turn-08-H12-HAES.svg)
+
+</details>
+
 ### Turn 9 (`AINPRSZ` — Middle, Bag: 31 | Clock: 6:31)
 
 - **Played:** `N7 P(H)IZ` (38, lv `ANRS`) — Macondo: 🟠 Medium (4.7%, -8.9 eq) | MAGPIE: 🟠 Medium (5.8%, -10.1 eq)
@@ -134,6 +203,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>O12 SPAZ</code> (59) | Rack: <code>AINPRSZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: O12 SPAZ](./boards/turn-09-O12-SPAZ.svg)
 
@@ -145,6 +216,15 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal:** `15A ANURESI(S)` (77)
 - **Coaching:** Both engines mark the bingo 15A ANURESI(S) as optimal, emptying the rack cleanly for 77 points.
 
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>15A ANURESI(S)</code> (77) | Rack: <code>AEINRSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: 15A ANURESI(S)](./boards/turn-10-15A-ANURESIS.svg)
+
+</details>
+
 ### Turn 11 (`EEENPTU` — Middle, Bag: 15 | Clock: 4:48)
 
 - **Played:** `M11 T(E)PEE` (14, lv `ENU`) — Macondo: 🟠 Medium (4.3%, -6.2 eq) | MAGPIE: 🟡 Small (1.5%, -10.9 eq)
@@ -153,6 +233,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>L1 P(LI)E</code> (22) | Rack: <code>EEENPTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 ![Turn 11 Board: L1 P(LI)E](./boards/turn-11-L1-PLIE.svg)
 
@@ -167,6 +249,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>4K (A)N</code> (10) | MAGPIE: <code>4J N(A)E</code> (14) | Rack: <code>ENOOOQU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `4K (A)N` (10)
 
@@ -185,12 +269,42 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Optimal (MAGPIE):** `F10 OS` (20, lv `NOO`)
 - **Coaching:** Macondo ranks 4J L(A)T as optimal, while MAGPIE favors F10 OS in this endgame phase.
 
+<details>
+<summary>Boards on Turn 13 — Macondo: <code>4J L(A)T</code> (14) | MAGPIE: <code>F10 OS</code> (20) | Rack: <code>LNOOOST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+**Macondo Optimal:** `4J L(A)T` (14)
+
+![Turn 13 Board (Macondo): 4J L(A)T](./boards/turn-13-4J-LAT.svg)
+
+**MAGPIE Optimal:** `F10 OS` (20)
+
+![Turn 13 Board (MAGPIE): F10 OS](./boards/turn-13-F10-OS.svg)
+
+</details>
+
 ### Turn 14 (`NOOOS` — Endgame, Bag: 0)
 
 - **Played:** `O5 NOO(N)` (8, lv `S`) — Macondo: 🟡 Small (+7 pts) | MAGPIE: 🟡 Suboptimal (+12 pts, -12.0 eq)
 - **Optimal (Macondo):** `F10 OS` (20)
 - **Optimal (MAGPIE):** `O1 OS` (14)
 - **Coaching:** Macondo evaluates O5 NOO(N) as a small error compared to F10 OS, while MAGPIE prefers 1G O(MA).
+
+<details>
+<summary>Boards on Turn 14 — Macondo: <code>F10 OS</code> (20) | MAGPIE: <code>O1 OS</code> (14) | Rack: <code>NOOOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+**Macondo Optimal:** `F10 OS` (20)
+
+![Turn 14 Board (Macondo): F10 OS](./boards/turn-14-F10-OS.svg)
+
+**MAGPIE Optimal:** `O1 OS` (14)
+
+![Turn 14 Board (MAGPIE): O1 OS](./boards/turn-14-O1-OS.svg)
+
+</details>
 
 ### Turn 15 (`OS` — Endgame, Bag: 0 | Clock: ⏱️ 0:10)
 
@@ -201,6 +315,8 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 
 <details>
 <summary>Boards on Turn 15 — Macondo: <code>O1 OS</code> (14) | MAGPIE: <code>10J (FA)S</code> (12) | Rack: <code>OS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-15-position.svg)
 
 **Macondo Optimal:** `O1 OS` (14)
 
@@ -217,3 +333,12 @@ The player entered serious time trouble late in the game, dropping to 1:31 by tu
 - **Played:** `11D (Qi)S` (11) — 🟡 Small (+1 pts)
 - **Optimal:** `10J (FA)S` (12)
 - **Coaching:** Macondo lists 11D (Qi)S as slightly sub-optimal compared to 10J (FA)S in the closing seconds.
+
+<details>
+<summary>Board on Turn 16 — Optimal (Macondo): <code>10J (FA)S</code> (12) | Rack: <code>S</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-16-position.svg)
+
+![Turn 16 Board: 10J (FA)S](./boards/turn-16-10J-FAS.svg)
+
+</details>

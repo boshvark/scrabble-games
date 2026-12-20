@@ -57,6 +57,21 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 - **Optimal (MAGPIE):** `J6 VO(E)` (14, lv `EHLST`)
 - **Coaching:** Macondo prefers 7F VOLE for 19 points and a better leave, while MAGPIE rates J6 VO(E) as optimal; the small difference in equity reflects minor opening tempo choices.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>7F VOLE</code> (19) | MAGPIE: <code>J6 VO(E)</code> (14) | Rack: <code>EHLOSTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `7F VOLE` (19)
+
+![Turn 1 Board (Macondo): 7F VOLE](./boards/turn-01-7F-VOLE.svg)
+
+**MAGPIE Optimal:** `J6 VO(E)` (14)
+
+![Turn 1 Board (MAGPIE): J6 VO(E)](./boards/turn-01-J6-VOE.svg)
+
+</details>
+
 ### Turn 2 (`EHLOSTW` — Early, Bag: 75 | Clock: 21:59)
 
 - **Played:** `8A THOW` (56, lv `ELS`) — Macondo: ✅ Optimal | MAGPIE: ❌ Large (23.3%)
@@ -65,9 +80,17 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 - **Coaching:** MAGPIE flags 8A THOW as an unchallenged phony scoring 0 points, whereas Macondo scores it at face value; this discrepancy heavily penalizes the move as a large mistake due to the lost score.
 
 <details>
-<summary>Board on Turn 2 — Optimal (MAGPIE): <code>8A THEW</code> (56) | Rack: <code>EHLOSTW</code></summary>
+<summary>Boards on Turn 2 — Macondo: <code>8A THOW</code> (56) | MAGPIE: <code>8A THEW</code> (56) | Rack: <code>EHLOSTW</code></summary>
 
-![Turn 2 Board: 8A THEW](./boards/turn-02-8A-THEW.svg)
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `8A THOW` (56)
+
+![Turn 2 Board (Macondo): 8A THOW](./boards/turn-02-8A-THOW.svg)
+
+**MAGPIE Optimal:** `8A THEW` (56)
+
+![Turn 2 Board (MAGPIE): 8A THEW](./boards/turn-02-8A-THEW.svg)
 
 </details>
 
@@ -80,6 +103,8 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 
 <details>
 <summary>Boards on Turn 3 — Macondo: <code>D4 VI(D)</code> (14) | MAGPIE: <code>10G CLAVI</code> (25) | Rack: <code>ACEILSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 **Macondo Optimal:** `D4 VI(D)` (14)
 
@@ -97,17 +122,44 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 - **Optimal:** `1B EX(C)IDES` (51, lv `Y`)
 - **Coaching:** Both engines agree that 1B EX(C)ISED is virtually identical to the optimal 1B EX(C)IDES, successfully cashing in the X tile while keeping the Y.
 
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>1B EX(C)IDES</code> (51) | Rack: <code>DEEISXY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 1B EX(C)IDES](./boards/turn-04-1B-EXCIDES.svg)
+
+</details>
+
 ### Turn 5 (`ABEORSY` — Middle, Bag: 47)
 
 - **Played:** `10G ROSEBAY` (69) — ✅ Optimal
 - **Optimal:** `10G ROSEBAY` (69)
 - **Coaching:** 10G ROSEBAY is unanimously evaluated as optimal, efficiently dumping the entire rack for 69 points.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>10G ROSEBAY</code> (69) | Rack: <code>ABEORSY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: 10G ROSEBAY](./boards/turn-05-10G-ROSEBAY.svg)
+
+</details>
+
 ### Turn 6 (`AAJORTU` — Middle, Bag: 33 | Clock: 13:44)
 
 - **Played:** `B10 J(U)RAT` (56, lv `AOU`) — ✅ Optimal
 - **Optimal:** `B10 J(U)RAT` (56, lv `AOU`)
 - **Coaching:** B10 J(U)RAT is fully agreed upon by both engines as the optimal use of the J tile, retaining AOU.
+
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>B10 J(U)RAT</code> (56) | Rack: <code>AAJORTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: B10 J(U)RAT](./boards/turn-06-B10-JURAT.svg)
+
+</details>
 
 ### Turn 7 (`AEFIMOU` — Middle, Bag: 26)
 
@@ -117,6 +169,8 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>11J MIAOU</code> (33) | Rack: <code>AEFIMOU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: 11J MIAOU](./boards/turn-07-11J-MIAOU.svg)
 
@@ -131,6 +185,8 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>11J FILO</code> (34) | Rack: <code>FIILORU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
 ![Turn 8 Board: 11J FILO](./boards/turn-08-11J-FILO.svg)
 
 </details>
@@ -143,6 +199,8 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>11J RIGOR</code> (30) | Rack: <code>EGIORRU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: 11J RIGOR](./boards/turn-09-11J-RIGOR.svg)
 
@@ -157,6 +215,8 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>9M WI(N)</code> (23) | Rack: <code>?AIIQUW</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
 ![Turn 10 Board: 9M WI(N)](./boards/turn-10-9M-WIN.svg)
 
 </details>
@@ -167,8 +227,26 @@ Clock times were recorded down to 1:22 remaining, indicating comfortable time us
 - **Optimal:** `12H QUA(Y)s` (61, lv `IPW`)
 - **Coaching:** Both engines validate 12H QUA(Y)s as the optimal play for 61 points, efficiently utilizing the blank and power tiles under time pressure.
 
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>12H QUA(Y)s</code> (61) | Rack: <code>?AIPQUW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: 12H QUA(Y)s](./boards/turn-11-12H-QUAYs.svg)
+
+</details>
+
 ### Turn 12 (`IPRW` — Endgame, Bag: 0)
 
 - **Played:** `8L WIP(E)` (13, lv `R`) — Macondo: 🟡 Small (+7 pts) | MAGPIE: 🟡 Suboptimal (+7 pts, -7.0 eq)
 - **Optimal:** `9M PW(N)` (22, lv `IR`)
 - **Coaching:** Both engines note that 8L WIP(E) is suboptimal compared to 9M PW(N), leaking minor points and leaving suboptimal tiles in the final endgame transition.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>9M PW(N)</code> (22) | Rack: <code>IPRW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: 9M PW(N)](./boards/turn-12-9M-PWN.svg)
+
+</details>

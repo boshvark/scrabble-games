@@ -62,6 +62,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 <details>
 <summary>Boards on Turn 1 — Macondo: <code>8H MIAOW</code> (28) | MAGPIE: <code>8D MIAOW</code> (26) | Rack: <code>AEIMOTW</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 **Macondo Optimal:** `8H MIAOW` (28)
 
 ![Turn 1 Board (Macondo): 8H MIAOW](./boards/turn-01-8H-MIAOW.svg)
@@ -81,6 +83,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>9G ABET</code> (29) | Rack: <code>ABEEIIT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
 ![Turn 2 Board: 9G ABET](./boards/turn-02-9G-ABET.svg)
 
 </details>
@@ -93,6 +97,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>L1 JANE</code> (42) | Rack: <code>AEEJNUU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: L1 JANE](./boards/turn-03-L1-JANE.svg)
 
@@ -107,6 +113,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>13I JEF(E)S</code> (46) | Rack: <code>EFGJNSU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
 ![Turn 4 Board: 13I JEF(E)S](./boards/turn-04-13I-JEFES.svg)
 
 </details>
@@ -119,6 +127,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>N2 FENC(E)</code> (20) | Rack: <code>CEFGNNS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: N2 FENC(E)](./boards/turn-05-N2-FENCE.svg)
 
@@ -133,6 +143,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>15H BRIN</code> (31) | Rack: <code>BEINRST</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
 ![Turn 6 Board: 15H BRIN](./boards/turn-06-15H-BRIN.svg)
 
 </details>
@@ -143,17 +155,44 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 - **Optimal:** `5C TINDERS` (73)
 - **Coaching:** 5C TINDERS was played perfectly, matching the optimal engine line for 73 points and an empty leave.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>5C TINDERS</code> (73) | Rack: <code>DEINRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 5C TINDERS](./boards/turn-07-5C-TINDERS.svg)
+
+</details>
+
 ### Turn 8 (`AILNNOV` — Middle, Bag: 34 | Clock: 8:20)
 
 - **Played:** `8A VOL(T)` (21, lv `AINN`) — Macondo: 🟡 Small (0.8%, -11.1 eq) | MAGPIE: 🟡 Small (1.1%, -9.8 eq)
 - **Optimal:** `15H VAIN` (34, lv `LNO`)
 - **Coaching:** 8A VOL(T) secured 21 points, though both engines slightly preferred 15H VAIN for better balance.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>15H VAIN</code> (34) | Rack: <code>AILNNOV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 15H VAIN](./boards/turn-08-15H-VAIN.svg)
+
+</details>
+
 ### Turn 9 (`AEINNNZ` — Middle, Bag: 24)
 
 - **Played:** `15G NAZI` (50, lv `ENN`) — Macondo: 🟡 Small (0.7%, +28.1 eq) | MAGPIE: 🟡 Small (1.7%, +26.5 eq)
 - **Optimal:** `F1 INNE(D)` (8, lv `ANZ`)
 - **Coaching:** 15G NAZI scored 50 points effectively in the late-middle game, judged as a minor inaccuracy by both engines.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>F1 INNE(D)</code> (8) | Rack: <code>AEINNNZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: F1 INNE(D)](./boards/turn-09-F1-INNED.svg)
+
+</details>
 
 ### Turn 10 (`AEEGNNX` — Middle, Bag: 16 | Clock: 3:46)
 
@@ -164,6 +203,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>F10 GEAN</code> (28) | MAGPIE: <code>12L (V)ANE</code> (8) | Rack: <code>AEEGNNX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `F10 GEAN` (28)
 
@@ -182,12 +223,42 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 - **Optimal (MAGPIE):** `H1 NEWE(R)` (27, lv `AGN`)
 - **Coaching:** H1 WAGE(R) was played optimally for 30 points, matching Macondo's top choice.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>H1 WAGE(R)</code> (30) | MAGPIE: <code>H1 NEWE(R)</code> (27) | Rack: <code>AEEGNNW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `H1 WAGE(R)` (30)
+
+![Turn 11 Board (Macondo): H1 WAGE(R)](./boards/turn-11-H1-WAGER.svg)
+
+**MAGPIE Optimal:** `H1 NEWE(R)` (27)
+
+![Turn 11 Board (MAGPIE): H1 NEWE(R)](./boards/turn-11-H1-NEWER.svg)
+
+</details>
+
 ### Turn 12 (`?EEINNR` — EarlyPE, Bag: 5)
 
 - **Played:** `12H REIN(V)ENt` (61) — Macondo: 🟡 Small (1.4%, -14.3 eq) | MAGPIE: 🟡 Suboptimal (0.1%)
 - **Optimal (Macondo):** `12E (PE)IN` (7, lv `?EENR`)
 - **Optimal (MAGPIE):** `9L (T)INE` (5, lv `?ENR`)
 - **Coaching:** 12H REIN(V)ENt scored 61 points in the pre-endgame, diverging slightly from engine equity preferences but cashing in heavily.
+
+<details>
+<summary>Boards on Turn 12 — Macondo: <code>12E (PE)IN</code> (7) | MAGPIE: <code>9L (T)INE</code> (5) | Rack: <code>?EEINNR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+**Macondo Optimal:** `12E (PE)IN` (7)
+
+![Turn 12 Board (Macondo): 12E (PE)IN](./boards/turn-12-12E-PEIN.svg)
+
+**MAGPIE Optimal:** `9L (T)INE` (5)
+
+![Turn 12 Board (MAGPIE): 9L (T)INE](./boards/turn-12-9L-TINE.svg)
+
+</details>
 
 ### Turn 13 (`CIOTU` — Endgame, Bag: 0 | Clock: ⏱️ 1:45)
 
@@ -198,6 +269,8 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>N10 CU(N)IT</code> (26) | Rack: <code>CIOTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 ![Turn 13 Board: N10 CU(N)IT](./boards/turn-13-N10-CUNIT.svg)
 
 </details>
@@ -207,3 +280,12 @@ Clock management deteriorated as the game progressed, culminating in time troubl
 - **Played:** `J2 (H)IT` (10) — ✅ Optimal
 - **Optimal:** `J2 (H)IT` (10)
 - **Coaching:** J2 (H)IT closed out the game perfectly as the optimal and only sensible endgame play.
+
+<details>
+<summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>J2 (H)IT</code> (10) | Rack: <code>IT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+![Turn 14 Board: J2 (H)IT](./boards/turn-14-J2-HIT.svg)
+
+</details>

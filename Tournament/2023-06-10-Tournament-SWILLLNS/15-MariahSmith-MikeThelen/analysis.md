@@ -60,6 +60,8 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>I2 TURKOIS</code> (70) | Rack: <code>IKORSTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: I2 TURKOIS](./boards/turn-01-I2-TURKOIS.svg)
 
 </details>
@@ -73,6 +75,8 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 
 <details>
 <summary>Boards on Turn 2 — Macondo: <code>9J OI</code> (8) | MAGPIE: <code>11J AI</code> (10) | Rack: <code>AIIORST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 **Macondo Optimal:** `9J OI` (8)
 
@@ -93,6 +97,8 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>5K (Y)OU</code> (6) | Rack: <code>EILOSTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
 ![Turn 3 Board: 5K (Y)OU](./boards/turn-03-5K-YOU.svg)
 
 </details>
@@ -105,9 +111,17 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 - **Coaching:** Macondo evaluates 13D EROTISE as optimal for 64 points, but MAGPIE scores it as 0 with an asterisk, indicating an unchallenged phony that remained on the board.
 
 <details>
-<summary>Board on Turn 4 — Optimal (MAGPIE): <code>11I (L)IE</code> (12) | Rack: <code>EEIORST</code></summary>
+<summary>Boards on Turn 4 — Macondo: <code>13D EROTISE</code> (64) | MAGPIE: <code>11I (L)IE</code> (12) | Rack: <code>EEIORST</code></summary>
 
-![Turn 4 Board: 11I (L)IE](./boards/turn-04-11I-LIE.svg)
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `13D EROTISE` (64)
+
+![Turn 4 Board (Macondo): 13D EROTISE](./boards/turn-04-13D-EROTISE.svg)
+
+**MAGPIE Optimal:** `11I (L)IE` (12)
+
+![Turn 4 Board (MAGPIE): 11I (L)IE](./boards/turn-04-11I-LIE.svg)
 
 </details>
 
@@ -117,6 +131,15 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 - **Optimal:** `12A AREAE` (18, lv `AO`)
 - **Coaching:** Both engines agree on playing 12A AREAE for 18 points, recognizing it as the optimal move with the AO leave.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>12A AREAE</code> (18) | Rack: <code>AAAEEOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: 12A AREAE](./boards/turn-05-12A-AREAE.svg)
+
+</details>
+
 ### Turn 6 (`AAEENOT` — Middle, Bag: 40)
 
 - **Played:** `B6 AEON` (17, lv `AET`) — Macondo: 🟠 Medium (3.4%, -15.3 eq) | MAGPIE: 🟠 Medium (3.6%, -11.8 eq)
@@ -125,6 +148,8 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>M1 EATEN</code> (28) | Rack: <code>AAEENOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 ![Turn 6 Board: M1 EATEN](./boards/turn-06-M1-EATEN.svg)
 
@@ -137,17 +162,50 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 - **Optimal (MAGPIE):** `O1 EAT` (20, lv `AEIS`)
 - **Coaching:** Macondo slightly prefers B11 I(R)ATE while MAGPIE prefers O1 EAT, but both consider 11K AE for 12 a minor small-loss inaccuracy.
 
+<details>
+<summary>Boards on Turn 7 — Macondo: <code>B11 I(R)ATE</code> (15) | MAGPIE: <code>O1 EAT</code> (20) | Rack: <code>AAEEIST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `B11 I(R)ATE` (15)
+
+![Turn 7 Board (Macondo): B11 I(R)ATE](./boards/turn-07-B11-IRATE.svg)
+
+**MAGPIE Optimal:** `O1 EAT` (20)
+
+![Turn 7 Board (MAGPIE): O1 EAT](./boards/turn-07-O1-EAT.svg)
+
+</details>
+
 ### Turn 8 (`AEISTTW` — Middle, Bag: 29 | Clock: 9:24)
 
 - **Played:** `14E AW` (29, lv `EISTT`) — Macondo: 🟡 Small (2.8%, -7.0 eq) | MAGPIE: 🟡 Small (2.6%, -4.7 eq)
 - **Optimal:** `O1 W(A)T` (29, lv `AEIST`)
 - **Coaching:** Both engines agree that 14E AW for 29 is a small inaccuracy, with O1 W(A)T providing a marginally superior leave.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>O1 W(A)T</code> (29) | Rack: <code>AEISTTW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: O1 W(A)T](./boards/turn-08-O1-WAT.svg)
+
+</details>
+
 ### Turn 9 (`BEILSTT` — Middle, Bag: 20 | Clock: 8:09)
 
 - **Played:** `A8 (JINGAL)LS` (48, lv `BEITT`) — Macondo: 🟡 Small (1.0%, -30.9 eq) | MAGPIE: 🟡 Small (2.4%)
 - **Optimal:** `3B S(U)BTITLE` (62)
 - **Coaching:** Both engines agree that A8 (JINGAL)LS for 48 is a small mistake, missing the deeper 3B S(U)BTITLE bingo available in the position.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>3B S(U)BTITLE</code> (62) | Rack: <code>BEILSTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: 3B S(U)BTITLE](./boards/turn-09-3B-SUBTITLE.svg)
+
+</details>
 
 ### Turn 10 (`BEGIRTT` — Middle, Bag: 14)
 
@@ -158,6 +216,8 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>A1 BITTER</code> (29) | MAGPIE: <code>L10 B(ES)TIR</code> (9) | Rack: <code>BEGIRTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `A1 BITTER` (29)
 
@@ -176,6 +236,21 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 - **Optimal (MAGPIE):** `2B G(O)B` (12, lv `EIRTT`)
 - **Coaching:** Macondo and MAGPIE split slightly on the preferred scoring placement for the recovery tiles, but both register 0.0% loss for playing A1 BITTER for 29.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>2B B(O)G</code> (12) | MAGPIE: <code>2B G(O)B</code> (12) | Rack: <code>BEGIRTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `2B B(O)G` (12)
+
+![Turn 11 Board (Macondo): 2B B(O)G](./boards/turn-11-2B-BOG.svg)
+
+**MAGPIE Optimal:** `2B G(O)B` (12)
+
+![Turn 11 Board (MAGPIE): 2B G(O)B](./boards/turn-11-2B-GOB.svg)
+
+</details>
+
 ### Turn 12 (`CEGMNTX` — PEG, Bag: 1 | Clock: 5:34)
 
 - **Played:** `6J X(U)` (50, lv `CEGMNT`) — Macondo: 🟡 Small (0.0% (+1), -0.6 eq) | MAGPIE: ✅ Optimal
@@ -183,8 +258,32 @@ Clock times were recorded consistently throughout the match, starting with 23:26
 - **Optimal (MAGPIE):** `6J X(U)` (50, lv `CEGMNT`)
 - **Coaching:** MAGPIE rates 6J X(U) for 50 as optimal, while Macondo calculates a tiny loss compared to J5 EX(I)T.
 
+<details>
+<summary>Boards on Turn 12 — Macondo: <code>J5 EX(I)T</code> (60) | MAGPIE: <code>6J X(U)</code> (50) | Rack: <code>CEGMNTX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+**Macondo Optimal:** `J5 EX(I)T` (60)
+
+![Turn 12 Board (Macondo): J5 EX(I)T](./boards/turn-12-J5-EXIT.svg)
+
+**MAGPIE Optimal:** `6J X(U)` (50)
+
+![Turn 12 Board (MAGPIE): 6J X(U)](./boards/turn-12-6J-XU.svg)
+
+</details>
+
 ### Turn 13 (`CCEGMNT` — Endgame, Bag: 0 | Clock: 3:01)
 
 - **Played:** `2A (I)C(O)NE` (14, lv `CCEGMNT`) — Macondo: 🟡 Small (+3 pts) | MAGPIE: 🟡 Suboptimal (+31 pts, -31.0 eq)
 - **Optimal:** `15F TEC` (21, lv `CGMN`)
 - **Coaching:** Both engines evaluate 15F TEC as optimal for 21 points; MAGPIE penalizes the played 2A (I)C(O)NE* as an unchallenged phony worth 0 points.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>15F TEC</code> (21) | Rack: <code>CCEGMNT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: 15F TEC](./boards/turn-13-15F-TEC.svg)
+
+</details>

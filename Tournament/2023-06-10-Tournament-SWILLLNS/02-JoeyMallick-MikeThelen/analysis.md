@@ -57,11 +57,29 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Optimal:** `E8 (B)OUT` (12, lv `NOSU`)
 - **Coaching:** Both engines agree that playing E8 (B)OUT to retain NOSU is optimal for maintaining balanced vowel-consonant distribution.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>E8 (B)OUT</code> (12) | Rack: <code>NOOSTUU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: E8 (B)OUT](./boards/turn-01-E8-BOUT.svg)
+
+</details>
+
 ### Turn 2 (`?HNNOSU` — Early, Bag: 72 | Clock: 21:10)
 
 - **Played:** `H1 NOSH` (47, lv `?NU`) — Macondo: 🟡 Small (1.1%, -2.1 eq) | MAGPIE: 🟡 Small (1.9%, -3.8 eq)
 - **Optimal:** `12B NONSUcH` (83)
 - **Coaching:** Both engines flag H1 NOSH as a small mistake, preferring the higher-scoring 12B NONSUcH to clear the rack and secure the lead.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>12B NONSUcH</code> (83) | Rack: <code>?HNNOSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 12B NONSUcH](./boards/turn-02-12B-NONSUcH.svg)
+
+</details>
 
 ### Turn 3 (`?EFNQSU` — Early, Bag: 64 | Clock: 20:41)
 
@@ -71,6 +89,8 @@ Clock management was stable overall, with ample time remaining through the middl
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>J6 FE</code> (30) | Rack: <code>?EFNQSU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 ![Turn 3 Board: J6 FE](./boards/turn-03-J6-FE.svg)
 
@@ -84,9 +104,17 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Coaching:** Macondo rates N1 SuNSAFE as optimal, whereas MAGPIE treats the play with an asterisk as an unchallenged phony worth zero points and flags a large mistake.
 
 <details>
-<summary>Board on Turn 4 — Optimal (MAGPIE): <code>N2 FAStENS</code> (85) | Rack: <code>?AEFNSS</code></summary>
+<summary>Boards on Turn 4 — Macondo: <code>N1 SuNSAFE</code> (97) | MAGPIE: <code>N2 FAStENS</code> (85) | Rack: <code>?AEFNSS</code></summary>
 
-![Turn 4 Board: N2 FAStENS](./boards/turn-04-N2-FAStENS.svg)
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `N1 SuNSAFE` (97)
+
+![Turn 4 Board (Macondo): N1 SuNSAFE](./boards/turn-04-N1-SuNSAFE.svg)
+
+**MAGPIE Optimal:** `N2 FAStENS` (85)
+
+![Turn 4 Board (MAGPIE): N2 FAStENS](./boards/turn-04-N2-FAStENS.svg)
 
 </details>
 
@@ -98,6 +126,8 @@ Clock management was stable overall, with ample time remaining through the middl
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>O7 LOCIE</code> (23) | Rack: <code>CEIILOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: O7 LOCIE](./boards/turn-05-O7-LOCIE.svg)
 
@@ -112,6 +142,8 @@ Clock management was stable overall, with ample time remaining through the middl
 
 <details>
 <summary>Boards on Turn 6 — Macondo: <code>5I (TA)O</code> (12) | MAGPIE: <code>3M O(N)</code> (12) | Rack: <code>CDEIOOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 **Macondo Optimal:** `5I (TA)O` (12)
 
@@ -129,6 +161,15 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Optimal:** `15A CROFTS` (47, lv `R`)
 - **Coaching:** Both engines agree that I13 F(I)R is a small inaccuracy, missing the broader 15A CROFTS bingo opportunity.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>15A CROFTS</code> (47) | Rack: <code>CFORRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 15A CROFTS](./boards/turn-07-15A-CROFTS.svg)
+
+</details>
+
 ### Turn 8 (`CHJORST` — Middle, Bag: 26 | Clock: 8:45)
 
 - **Played:** `14B JOT` (27, lv `CHRS`) — Macondo: 🟡 Small (1.7%, -4.3 eq) | MAGPIE: ❌ Large (7.6%, -9.9 eq)
@@ -137,6 +178,8 @@ Clock management was stable overall, with ample time remaining through the middl
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>K8 JOTS</code> (42) | Rack: <code>CHJORST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 ![Turn 8 Board: K8 JOTS](./boards/turn-08-K8-JOTS.svg)
 
@@ -148,6 +191,15 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Optimal:** `K6 LICHTS` (48, lv `R`)
 - **Coaching:** Both engines evaluate K6 LICHTS as the optimal play, utilizing the rack efficiently for a strong scoring turn.
 
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>K6 LICHTS</code> (48) | Rack: <code>CHILRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: K6 LICHTS](./boards/turn-09-K6-LICHTS.svg)
+
+</details>
+
 ### Turn 10 (`AEEELRY` — Middle, Bag: 10 | Clock: 5:32)
 
 - **Played:** `7E AYE` (22, lv `EELR`) — Macondo: ✅ Optimal | MAGPIE: 🟠 Medium (5.2%)
@@ -156,9 +208,17 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Coaching:** Macondo considers 7E AYE optimal, while MAGPIE prefers 10I YE(T) and flags the played move as a medium mistake.
 
 <details>
-<summary>Board on Turn 10 — Optimal (MAGPIE): <code>10I YE(T)</code> (17) | Rack: <code>AEEELRY</code></summary>
+<summary>Boards on Turn 10 — Macondo: <code>7E AYE</code> (22) | MAGPIE: <code>10I YE(T)</code> (17) | Rack: <code>AEEELRY</code></summary>
 
-![Turn 10 Board: 10I YE(T)](./boards/turn-10-10I-YET.svg)
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `7E AYE` (22)
+
+![Turn 10 Board (Macondo): 7E AYE](./boards/turn-10-7E-AYE.svg)
+
+**MAGPIE Optimal:** `10I YE(T)` (17)
+
+![Turn 10 Board (MAGPIE): 10I YE(T)](./boards/turn-10-10I-YET.svg)
 
 </details>
 
@@ -171,6 +231,8 @@ Clock management was stable overall, with ample time remaining through the middl
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>G10 R(U)B</code> (9) | MAGPIE: <code>9C EB(O)N</code> (13) | Rack: <code>BEEGLNR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 **Macondo Optimal:** `G10 R(U)B` (9)
 
@@ -188,8 +250,26 @@ Clock management was stable overall, with ample time remaining through the middl
 - **Optimal:** `M11 CREE(D)` (16, lv `EEL`)
 - **Coaching:** Both engines validate M11 CREE(D) as the optimal endgame play to clear the remaining tiles.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>M11 CREE(D)</code> (16) | Rack: <code>CEEEELR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: M11 CREE(D)](./boards/turn-12-M11-CREED.svg)
+
+</details>
+
 ### Turn 13 (`EEL` — Endgame, Bag: 0)
 
 - **Played:** `10A EEL` (7) — ✅ Optimal
 - **Optimal:** `10A EEL` (7)
 - **Coaching:** Both engines confirm 10A EEL as the optimal final play to empty the rack and conclude the game.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>10A EEL</code> (7) | Rack: <code>EEL</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: 10A EEL](./boards/turn-13-10A-EEL.svg)
+
+</details>

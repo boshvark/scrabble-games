@@ -57,6 +57,15 @@ The player managed the clock reasonably well through the early and middle phases
 - **Optimal:** `(exch FLRW)` (0, lv `CRT`)
 - **Coaching:** Both engines agree that exchanging CFLRRTW to retain CRT is slightly better than the played exchange, balancing the rack more effectively.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>(exch FLRW)</code> (0) | Rack: <code>CFLRRTW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: (exch FLRW)](./boards/turn-01-exch-FLRW.svg)
+
+</details>
+
 ### Turn 2 (`AAEORRR` — Early, Bag: 79 | Clock: 22:36)
 
 - **Played:** `C7 R(O)AR` (6, lv `AEOR`) — Macondo: 🟠 Medium (3.6%, -12.7 eq) | MAGPIE: 🟠 Medium (5.2%)
@@ -65,6 +74,8 @@ The player managed the clock reasonably well through the early and middle phases
 
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>D8 (V)ARROA</code> (18) | Rack: <code>AAEORRR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 ![Turn 2 Board: D8 (V)ARROA](./boards/turn-02-D8-VARROA.svg)
 
@@ -79,6 +90,8 @@ The player managed the clock reasonably well through the early and middle phases
 
 <details>
 <summary>Boards on Turn 3 — Macondo: <code>D3 TOEA</code> (15) | MAGPIE: <code>B5 AEO(N)</code> (8) | Rack: <code>AAEEORT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 **Macondo Optimal:** `D3 TOEA` (15)
 
@@ -99,6 +112,8 @@ The player managed the clock reasonably well through the early and middle phases
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>O8 (R)ETACKED</code> (104) | Rack: <code>ACDEEKT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
 ![Turn 4 Board: O8 (R)ETACKED](./boards/turn-04-O8-RETACKED.svg)
 
 </details>
@@ -112,6 +127,8 @@ The player managed the clock reasonably well through the early and middle phases
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>N12 DUPE</code> (30) | Rack: <code>ADEEPSU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
 ![Turn 5 Board: N12 DUPE](./boards/turn-05-N12-DUPE.svg)
 
 </details>
@@ -123,6 +140,21 @@ The player managed the clock reasonably well through the early and middle phases
 - **Optimal (MAGPIE):** `4A DEGASEs` (80)
 - **Coaching:** Macondo considers 15H DEGASsE(D) fully optimal, whereas MAGPIE flags it as a tiny 1.3% loss compared to 4A DEGASEs.
 
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>15H DEGASsE(D)</code> (83) | MAGPIE: <code>4A DEGASEs</code> (80) | Rack: <code>?ADEEGS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `15H DEGASsE(D)` (83)
+
+![Turn 6 Board (Macondo): 15H DEGASsE(D)](./boards/turn-06-15H-DEGASsED.svg)
+
+**MAGPIE Optimal:** `4A DEGASEs` (80)
+
+![Turn 6 Board (MAGPIE): 4A DEGASEs](./boards/turn-06-4A-DEGASEs.svg)
+
+</details>
+
 ### Turn 7 (`DEENOTU` — Middle, Bag: 34 | Clock: 12:35)
 
 - **Played:** `11K D(U)E` (14, lv `ENOTU`) — Macondo: 🟠 Medium (4.1%, -13.9 eq) | MAGPIE: 🟠 Medium (3.5%)
@@ -131,6 +163,8 @@ The player managed the clock reasonably well through the early and middle phases
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>M3 DUE</code> (20) | Rack: <code>DEENOTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: M3 DUE](./boards/turn-07-M3-DUE.svg)
 
@@ -142,6 +176,15 @@ The player managed the clock reasonably well through the early and middle phases
 - **Optimal:** `D1 QUOTE` (53, lv `AN`)
 - **Coaching:** Both engines evaluate 10F QUA as a small mistake, noting D1 QUOTE yields higher score and superior equity.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>D1 QUOTE</code> (53) | Rack: <code>AENOQTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: D1 QUOTE](./boards/turn-08-D1-QUOTE.svg)
+
+</details>
+
 ### Turn 9 (`AENOOT` — Middle, Bag: 20 | Clock: 7:40)
 
 - **Played:** `10A AE(R)O` (6, lv `NOT`) — Macondo: 🟠 Medium (0.2%, -23.9 eq) | MAGPIE: 🟡 Small (1.4%)
@@ -151,6 +194,8 @@ The player managed the clock reasonably well through the early and middle phases
 
 <details>
 <summary>Boards on Turn 9 — Macondo: <code>E10 ATONE</code> (23) | MAGPIE: <code>6J ON</code> (12) | Rack: <code>AENOOT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 **Macondo Optimal:** `E10 ATONE` (23)
 
@@ -169,6 +214,21 @@ The player managed the clock reasonably well through the early and middle phases
 - **Optimal (MAGPIE):** `A10 (A)ZONIC` (54, lv `ET`)
 - **Coaching:** Macondo marks H1 ZINC(O) as fully optimal, whereas MAGPIE ranks it slightly suboptimal compared to A10 (A)ZONIC.
 
+<details>
+<summary>Boards on Turn 10 — Macondo: <code>H1 ZINC(O)</code> (57) | MAGPIE: <code>A10 (A)ZONIC</code> (54) | Rack: <code>CEINOTZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `H1 ZINC(O)` (57)
+
+![Turn 10 Board (Macondo): H1 ZINC(O)](./boards/turn-10-H1-ZINCO.svg)
+
+**MAGPIE Optimal:** `A10 (A)ZONIC` (54)
+
+![Turn 10 Board (MAGPIE): A10 (A)ZONIC](./boards/turn-10-A10-AZONIC.svg)
+
+</details>
+
 ### Turn 11 (`AEIOTUX` — Middle, Bag: 9)
 
 - **Played:** `11D XU` (27, lv `AEIOT`) — Macondo: ✅ Optimal | MAGPIE: 🟠 Medium (3.1%, -8.1 eq)
@@ -177,9 +237,17 @@ The player managed the clock reasonably well through the early and middle phases
 - **Coaching:** Macondo finds 11D XU optimal, while MAGPIE assesses it as a medium mistake, preferring 11D EXIT for more points.
 
 <details>
-<summary>Board on Turn 11 — Optimal (MAGPIE): <code>11D EXIT</code> (39) | Rack: <code>AEIOTUX</code></summary>
+<summary>Boards on Turn 11 — Macondo: <code>11D XU</code> (27) | MAGPIE: <code>11D EXIT</code> (39) | Rack: <code>AEIOTUX</code></summary>
 
-![Turn 11 Board: 11D EXIT](./boards/turn-11-11D-EXIT.svg)
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `11D XU` (27)
+
+![Turn 11 Board (Macondo): 11D XU](./boards/turn-11-11D-XU.svg)
+
+**MAGPIE Optimal:** `11D EXIT` (39)
+
+![Turn 11 Board (MAGPIE): 11D EXIT](./boards/turn-11-11D-EXIT.svg)
 
 </details>
 
@@ -192,6 +260,8 @@ The player managed the clock reasonably well through the early and middle phases
 <details>
 <summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>12A HELOT</code> (46) | Rack: <code>AEHILOT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
 ![Turn 12 Board: 12A HELOT](./boards/turn-12-12A-HELOT.svg)
 
 </details>
@@ -202,3 +272,18 @@ The player managed the clock reasonably well through the early and middle phases
 - **Optimal (Macondo):** `D3 HIE` (17)
 - **Optimal (MAGPIE):** `J1 HIE` (17)
 - **Coaching:** Both engines agree on playing J1 HIE to close out the game cleanly.
+
+<details>
+<summary>Boards on Turn 13 — Macondo: <code>D3 HIE</code> (17) | MAGPIE: <code>J1 HIE</code> (17) | Rack: <code>EHI</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+**Macondo Optimal:** `D3 HIE` (17)
+
+![Turn 13 Board (Macondo): D3 HIE](./boards/turn-13-D3-HIE.svg)
+
+**MAGPIE Optimal:** `J1 HIE` (17)
+
+![Turn 13 Board (MAGPIE): J1 HIE](./boards/turn-13-J1-HIE.svg)
+
+</details>

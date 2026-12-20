@@ -56,6 +56,15 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Optimal:** `H4 FAIT(O)URS` (65)
 - **Coaching:** Both engines agree that H4 FAIT(O)URS is the optimal opening play for 65 points.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>H4 FAIT(O)URS</code> (65) | Rack: <code>AFIRSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: H4 FAIT(O)URS](./boards/turn-01-H4-FAITOURS.svg)
+
+</details>
+
 ### Turn 2 (`AADFGRT` — Early, Bag: 73 | Clock: 22:59)
 
 - **Played:** `J6 FR(Y)` (17, lv `AADGT`) — Macondo: 🟠 Medium (6.6%, -14.3 eq) | MAGPIE: ❌ Large (7.3%)
@@ -64,6 +73,8 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>10G G(R)AFT</code> (17) | Rack: <code>AADFGRT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 ![Turn 2 Board: 10G G(R)AFT](./boards/turn-02-10G-GRAFT.svg)
 
@@ -75,11 +86,29 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Optimal:** `L3 AGAToID` (79)
 - **Coaching:** Both engines validate L3 AGAToID as the correct optimal play, using the blank efficiently for 79 points.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>L3 AGAToID</code> (79) | Rack: <code>?AADGIT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: L3 AGAToID](./boards/turn-03-L3-AGAToID.svg)
+
+</details>
+
 ### Turn 4 (`EEGNUVW` — Early, Bag: 58 | Clock: 20:32)
 
 - **Played:** `11H (S)WUNG` (18, lv `EEV`) — ✅ Optimal
 - **Optimal:** `11H (S)WUNG` (18, lv `EEV`)
 - **Coaching:** Both engines mark 11H (S)WUNG as optimal, correctly managing the EEV leave.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>11H (S)WUNG</code> (18) | Rack: <code>EEGNUVW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 11H (S)WUNG](./boards/turn-04-11H-SWUNG.svg)
+
+</details>
 
 ### Turn 5 (`DEEEIUV` — Early, Bag: 51 | Clock: 18:54)
 
@@ -88,11 +117,35 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Optimal (MAGPIE):** `2H VEE` (20, lv `DEIU`)
 - **Coaching:** Macondo prefers M6 EIDE while MAGPIE prefers 2H VEE, but both engines agree that the played 12J DUI is a minor inaccuracy.
 
+<details>
+<summary>Boards on Turn 5 — Macondo: <code>M6 EIDE</code> (23) | MAGPIE: <code>2H VEE</code> (20) | Rack: <code>DEEEIUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+**Macondo Optimal:** `M6 EIDE` (23)
+
+![Turn 5 Board (Macondo): M6 EIDE](./boards/turn-05-M6-EIDE.svg)
+
+**MAGPIE Optimal:** `2H VEE` (20)
+
+![Turn 5 Board (MAGPIE): 2H VEE](./boards/turn-05-2H-VEE.svg)
+
+</details>
+
 ### Turn 6 (`AEEEKOV` — Middle, Bag: 45)
 
 - **Played:** `N5 EVOKE` (31, lv `AE`) — ✅ Optimal
 - **Optimal:** `N5 EVOKE` (31, lv `AE`)
 - **Coaching:** Both engines agree on N5 EVOKE for 31 points as the exact optimal play.
+
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>N5 EVOKE</code> (31) | Rack: <code>AEEEKOV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: N5 EVOKE](./boards/turn-06-N5-EVOKE.svg)
+
+</details>
 
 ### Turn 7 (`AEEHIRS` — Middle, Bag: 38)
 
@@ -101,11 +154,35 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Optimal (MAGPIE):** `1J ASHIER` (45, lv `E`)
 - **Coaching:** Macondo views 1D HIREES as optimal, while MAGPIE prefers 1J ASHIER; the played 1H EH is a slight sub-optimal loss of equity.
 
+<details>
+<summary>Boards on Turn 7 — Macondo: <code>1D HIREES</code> (45) | MAGPIE: <code>1J ASHIER</code> (45) | Rack: <code>AEEHIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `1D HIREES` (45)
+
+![Turn 7 Board (Macondo): 1D HIREES](./boards/turn-07-1D-HIREES.svg)
+
+**MAGPIE Optimal:** `1J ASHIER` (45)
+
+![Turn 7 Board (MAGPIE): 1J ASHIER](./boards/turn-07-1J-ASHIER.svg)
+
+</details>
+
 ### Turn 8 (`AEEIORS` — Middle, Bag: 34)
 
 - **Played:** `O7 ES` (32, lv `AEIOR`) — Macondo: 🟡 Small (2.0%, -14.2 eq) | MAGPIE: 🟡 Small (2.3%, -12.9 eq)
 - **Optimal:** `7F OA(T)E(R)` (22, lv `EIRS`)
 - **Coaching:** Both engines flag O7 ES as a small inaccuracy, preferring 7F OA(T)E(R) for better board control.
+
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>7F OA(T)E(R)</code> (22) | Rack: <code>AEEIORS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 7F OA(T)E(R)](./boards/turn-08-7F-OATER.svg)
+
+</details>
 
 ### Turn 9 (`ABEINOR` — Middle, Bag: 25 | Clock: 9:20)
 
@@ -115,6 +192,8 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>O1 ROBIN</code> (26) | Rack: <code>ABEINOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: O1 ROBIN](./boards/turn-09-O1-ROBIN.svg)
 
@@ -126,6 +205,15 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Optimal:** `13G JOUSTER` (110)
 - **Coaching:** Both engines confirm 13G JOUSTER for 110 points is the undisputed optimal play.
 
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>13G JOUSTER</code> (110) | Rack: <code>EJORSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: 13G JOUSTER](./boards/turn-10-13G-JOUSTER.svg)
+
+</details>
+
 ### Turn 11 (`?CDEGLR` — EarlyPE, Bag: 7 | Clock: 4:59)
 
 - **Played:** `C2 GEL(I)D` (14, lv `?CR`) — Macondo: 🟠 Medium (+8 pts, -8.2 eq) | MAGPIE: ✅ Optimal
@@ -135,6 +223,8 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>C3 GL(I)DER</code> (18) | MAGPIE: <code>C2 REG(I)LD</code> (20) | Rack: <code>?CDEGLR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 **Macondo Optimal:** `C3 GL(I)DER` (18)
 
@@ -151,3 +241,12 @@ Clock usage remained steady throughout the match, with ample time preserved in t
 - **Played:** `B5 (V)ERTICaL` (75) — ✅ Optimal
 - **Optimal:** `B5 (V)ERTICaL` (75)
 - **Coaching:** Both engines agree that B5 (V)ERTICaL is the optimal endgame closure for 75 points.
+
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>B5 (V)ERTICaL</code> (75) | Rack: <code>?CEILRT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: B5 (V)ERTICaL](./boards/turn-12-B5-VERTICaL.svg)
+
+</details>

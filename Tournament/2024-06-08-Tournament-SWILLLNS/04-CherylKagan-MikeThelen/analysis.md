@@ -59,11 +59,35 @@ The player managed the clock reasonably well through most of the match, dropping
 - **Optimal (MAGPIE):** `I12 AX` (22, lv `?DORW`)
 - **Coaching:** Macondo and MAGPIE split on opening placement for ?ADORWX, preferring I12 over 10H (T)AX for minor equity and leave optimization.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>I12 OX</code> (22) | MAGPIE: <code>I12 AX</code> (22) | Rack: <code>?ADORWX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `I12 OX` (22)
+
+![Turn 1 Board (Macondo): I12 OX](./boards/turn-01-I12-OX.svg)
+
+**MAGPIE Optimal:** `I12 AX` (22)
+
+![Turn 1 Board (MAGPIE): I12 AX](./boards/turn-01-I12-AX.svg)
+
+</details>
+
 ### Turn 2 (`?DEHORW` — Early, Bag: 73 | Clock: 21:04)
 
 - **Played:** `K2 HEaDWOR(D)` (80) — ✅ Optimal
 - **Optimal:** `K2 HEaDWOR(D)` (80)
 - **Coaching:** Both engines agree that playing HEaDWOR(D) for 80 points is the absolute optimal use of ?DEHORW.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>K2 HEaDWOR(D)</code> (80) | Rack: <code>?DEHORW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: K2 HEaDWOR(D)](./boards/turn-02-K2-HEaDWORD.svg)
+
+</details>
 
 ### Turn 3 (`GINSSUV` — Early, Bag: 60 | Clock: 16:50)
 
@@ -74,6 +98,8 @@ The player managed the clock reasonably well through most of the match, dropping
 
 <details>
 <summary>Boards on Turn 3 — Macondo: <code>L1 VINS</code> (31) | MAGPIE: <code>4J V(a)U</code> (10) | Rack: <code>GINSSUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 **Macondo Optimal:** `L1 VINS` (31)
 
@@ -94,6 +120,8 @@ The player managed the clock reasonably well through most of the match, dropping
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>2J B(H)AJI</code> (46) | Rack: <code>ABIJSTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
 ![Turn 4 Board: 2J B(H)AJI](./boards/turn-04-2J-BHAJI.svg)
 
 </details>
@@ -104,12 +132,36 @@ The player managed the clock reasonably well through most of the match, dropping
 - **Optimal:** `5F BOUTA(D)ES` (61)
 - **Coaching:** Both engines validate 5F BOUTA(D)ES as the optimal bingo play.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>5F BOUTA(D)ES</code> (61) | Rack: <code>ABEOSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: 5F BOUTA(D)ES](./boards/turn-05-5F-BOUTADES.svg)
+
+</details>
+
 ### Turn 6 (`CEFLNOO` — Middle, Bag: 40 | Clock: 12:05)
 
 - **Played:** `4J F(a)NO` (23, lv `CELO`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (1.3%, -0.9 eq)
 - **Optimal (Macondo):** `4J F(a)NO` (23, lv `CELO`)
 - **Optimal (MAGPIE):** `B6 FO(O)` (21, lv `CELNO`)
 - **Coaching:** Macondo rates 4J F(a)NO as optimal, while MAGPIE slightly prefers B6 FO(O) for a marginally different leave structure.
+
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>4J F(a)NO</code> (23) | MAGPIE: <code>B6 FO(O)</code> (21) | Rack: <code>CEFLNOO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `4J F(a)NO` (23)
+
+![Turn 6 Board (Macondo): 4J F(a)NO](./boards/turn-06-4J-FaNO.svg)
+
+**MAGPIE Optimal:** `B6 FO(O)` (21)
+
+![Turn 6 Board (MAGPIE): B6 FO(O)](./boards/turn-06-B6-FOO.svg)
+
+</details>
 
 ### Turn 7 (`CEEILNO` — Middle, Bag: 33 | Clock: 10:15)
 
@@ -119,6 +171,8 @@ The player managed the clock reasonably well through most of the match, dropping
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>O1 CINEOLE(S)</code> (83) | Rack: <code>CEEILNO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 ![Turn 7 Board: O1 CINEOLE(S)](./boards/turn-07-O1-CINEOLES.svg)
 
@@ -133,6 +187,8 @@ The player managed the clock reasonably well through most of the match, dropping
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>4A ANNONA</code> (18) | MAGPIE: <code>13A EON(I)AN</code> (12) | Rack: <code>AAENNNO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 **Macondo Optimal:** `4A ANNONA` (18)
 
@@ -153,6 +209,8 @@ The player managed the clock reasonably well through most of the match, dropping
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>4C ANOA</code> (12) | Rack: <code>AAAEENO</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
 ![Turn 9 Board: 4C ANOA](./boards/turn-09-4C-ANOA.svg)
 
 </details>
@@ -166,6 +224,8 @@ The player managed the clock reasonably well through most of the match, dropping
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>12J (C)OULEE</code> (18) | Rack: <code>AEEELOU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
 ![Turn 10 Board: 12J (C)OULEE](./boards/turn-10-12J-COULEE.svg)
 
 </details>
@@ -177,6 +237,21 @@ The player managed the clock reasonably well through most of the match, dropping
 - **Optimal (MAGPIE):** `15J SURELY` (46, lv `E`)
 - **Coaching:** Macondo rates 6F YE as optimal, whereas MAGPIE views 15J SURELY as slightly superior for score and leave execution.
 
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>6F YE</code> (30) | MAGPIE: <code>15J SURELY</code> (46) | Rack: <code>EELRSUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `6F YE` (30)
+
+![Turn 11 Board (Macondo): 6F YE](./boards/turn-11-6F-YE.svg)
+
+**MAGPIE Optimal:** `15J SURELY` (46)
+
+![Turn 11 Board (MAGPIE): 15J SURELY](./boards/turn-11-15J-SURELY.svg)
+
+</details>
+
 ### Turn 12 (`ELLRSTU` — PEG, Bag: 1 | Clock: ⏱️ 2:19)
 
 - **Played:** `14B L(I)S` (25, lv `ELRTU`) — Macondo: ❌ Large (0.0% (+16), -15.9 eq) | MAGPIE: ✅ Optimal
@@ -185,6 +260,8 @@ The player managed the clock reasonably well through most of the match, dropping
 
 <details>
 <summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>15J SUTLER</code> (37) | Rack: <code>ELLRSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 ![Turn 12 Board: 15J SUTLER](./boards/turn-12-15J-SUTLER.svg)
 
@@ -199,6 +276,8 @@ The player managed the clock reasonably well through most of the match, dropping
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>3C TUTEL(A)R</code> (18) | Rack: <code>ELRTTU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 ![Turn 13 Board: 3C TUTEL(A)R](./boards/turn-13-3C-TUTELAR.svg)
 
 </details>
@@ -208,3 +287,12 @@ The player managed the clock reasonably well through most of the match, dropping
 - **Played:** `3F RE(A)L` (6) — Macondo: 🟡 Small (+3 pts) | MAGPIE: 🟡 Suboptimal (+3 pts, -3.0 eq)
 - **Optimal:** `A8 (HA)LER` (9)
 - **Coaching:** Both engines confirm that closing out with 3F RE(A)L leaves minor points behind compared to A8 (HA)LER.
+
+<details>
+<summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>A8 (HA)LER</code> (9) | Rack: <code>ELR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+![Turn 14 Board: A8 (HA)LER](./boards/turn-14-A8-HALER.svg)
+
+</details>

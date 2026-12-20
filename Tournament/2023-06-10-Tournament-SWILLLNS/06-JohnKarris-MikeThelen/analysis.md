@@ -58,6 +58,21 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal (MAGPIE):** `7E AX` (20, lv `?BDRR`)
 - **Coaching:** Played F6 DR(I)B for 11 points, leaving ?ARX. Macondo and MAGPIE prefer slightly different placements like F7 B(I)RD or 7E AX, but both engines agree this is a small opening equity divergence.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>F7 B(I)RD</code> (11) | MAGPIE: <code>7E AX</code> (20) | Rack: <code>?ABDRRX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `F7 B(I)RD` (11)
+
+![Turn 1 Board (Macondo): F7 B(I)RD](./boards/turn-01-F7-BIRD.svg)
+
+**MAGPIE Optimal:** `7E AX` (20)
+
+![Turn 1 Board (MAGPIE): 7E AX](./boards/turn-01-7E-AX.svg)
+
+</details>
+
 ### Turn 2 (`?AHIRSX` — Early, Bag: 72 | Clock: 20:32)
 
 - **Played:** `D4 HA` (24, lv `?IRSX`) — Macondo: 🟠 Medium (4.7%, -9.7 eq) | MAGPIE: 🟠 Medium (5.1%)
@@ -67,6 +82,8 @@ Clock usage remained mostly stable through the early and middle game, though tim
 
 <details>
 <summary>Boards on Turn 2 — Macondo: <code>4D H(O)AX</code> (28) | MAGPIE: <code>F3 XI</code> (20) | Rack: <code>?AHIRSX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 **Macondo Optimal:** `4D H(O)AX` (28)
 
@@ -84,11 +101,29 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal:** `G3 XI` (36, lv `?ARSY`)
 - **Coaching:** Played G3 XI for 36 points, leaving ?ARSY. Both engines validate this as the exact optimal move.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>G3 XI</code> (36) | Rack: <code>?AIRSXY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: G3 XI](./boards/turn-03-G3-XI.svg)
+
+</details>
+
 ### Turn 4 (`?AARSVY` — Early, Bag: 58)
 
 - **Played:** `A1 A(J)AR` (36, lv `?SVY`) — ✅ Optimal
 - **Optimal:** `A1 A(J)AR` (36, lv `?SVY`)
 - **Coaching:** Played A1 A(J)AR for 36 points, leaving ?SVY. Both engines confirm this optimal play preserves good leaves while scoring effectively.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>A1 A(J)AR</code> (36) | Rack: <code>?AARSVY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: A1 A(J)AR](./boards/turn-04-A1-AJAR.svg)
+
+</details>
 
 ### Turn 5 (`?GHRSVY` — Early, Bag: 52 | Clock: 14:31)
 
@@ -96,6 +131,21 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal (Macondo):** `1C SH` (28, lv `?GRVY`)
 - **Optimal (MAGPIE):** `B1 H(A)G` (16, lv `?RSVY`)
 - **Coaching:** Played 1C SH for 28 points, leaving ?GRVY. Macondo rates this optimal, while MAGPIE prefers B1 H(A)G as a minor equity variation.
+
+<details>
+<summary>Boards on Turn 5 — Macondo: <code>1C SH</code> (28) | MAGPIE: <code>B1 H(A)G</code> (16) | Rack: <code>?GHRSVY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+**Macondo Optimal:** `1C SH` (28)
+
+![Turn 5 Board (Macondo): 1C SH](./boards/turn-05-1C-SH.svg)
+
+**MAGPIE Optimal:** `B1 H(A)G` (16)
+
+![Turn 5 Board (MAGPIE): B1 H(A)G](./boards/turn-05-B1-HAG.svg)
+
+</details>
 
 ### Turn 6 (`?CGNRVY` — Middle, Bag: 46)
 
@@ -105,6 +155,8 @@ Clock usage remained mostly stable through the early and middle game, though tim
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>10C V(A)C</code> (8) | Rack: <code>?CGNRVY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 ![Turn 6 Board: 10C V(A)C](./boards/turn-06-10C-VAC.svg)
 
@@ -116,6 +168,15 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal:** `10B CZ(A)R` (21, lv `?CGO`)
 - **Coaching:** Played 10B CZ(A)R for 21 points, leaving ?CGO. Both engines agree this is the optimal use of the heavy consonant cluster.
 
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>10B CZ(A)R</code> (21) | Rack: <code>?CCGORZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 10B CZ(A)R](./boards/turn-07-10B-CZAR.svg)
+
+</details>
+
 ### Turn 8 (`?CGIMOQ` — Middle, Bag: 37 | Clock: 9:43)
 
 - **Played:** `B10 (C)OMIC` (22, lv `?GQ`) — Macondo: 🟠 Medium (5.7%, -10.0 eq) | MAGPIE: 🟠 Medium (6.2%, -10.7 eq)
@@ -125,6 +186,8 @@ Clock usage remained mostly stable through the early and middle game, though tim
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>4J MOG</code> (21) | MAGPIE: <code>4J MOC</code> (23) | Rack: <code>?CGIMOQ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 **Macondo Optimal:** `4J MOG` (21)
 
@@ -142,6 +205,15 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal:** `13A Q(I)S` (24, lv `?EGLO`)
 - **Coaching:** Played 13A Q(I) for 11 points, leaving ?EGLOS. Both engines agree this is a small inaccuracy compared to playing 13A Q(I)S for higher immediate return.
 
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>13A Q(I)S</code> (24) | Rack: <code>?EGLOQS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: 13A Q(I)S](./boards/turn-09-13A-QIS.svg)
+
+</details>
+
 ### Turn 10 (`?EGGLOS` — Middle, Bag: 24)
 
 - **Played:** `11G bOGGLES` (70) — Macondo: 🟡 Small (3.0%, -0.3 eq) | MAGPIE: ❌ Large (8.5%)
@@ -150,6 +222,8 @@ Clock usage remained mostly stable through the early and middle game, though tim
 
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>I8 SLOGGEd</code> (70) | Rack: <code>?EGGLOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 ![Turn 10 Board: I8 SLOGGEd](./boards/turn-10-I8-SLOGGEd.svg)
 
@@ -164,6 +238,8 @@ Clock usage remained mostly stable through the early and middle game, though tim
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>K8 POU(L)ARDE</code> (61) | Rack: <code>ADEOPRU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 ![Turn 11 Board: K8 POU(L)ARDE](./boards/turn-11-K8-POULARDE.svg)
 
 </details>
@@ -174,8 +250,26 @@ Clock usage remained mostly stable through the early and middle game, though tim
 - **Optimal:** `15M WAG` (29, lv `DISU`)
 - **Coaching:** Played N4 DAW for 33 points, leaving GISU in the endgame. Both engines suggest 15M WAG as a better finishing option.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>15M WAG</code> (29) | Rack: <code>ADGISUW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: 15M WAG](./boards/turn-12-15M-WAG.svg)
+
+</details>
+
 ### Turn 13 (`GISU` — Endgame, Bag: 0 | Clock: ⏱️ 1:56)
 
 - **Played:** `A13 (QI)S` (36, lv `GIU`) — ✅ Optimal
 - **Optimal:** `A13 (QI)S` (36, lv `GIU`)
 - **Coaching:** Played A13 (QI)S for 36 points, leaving GIU to close the game. Both engines confirm this is the optimal endgame play.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>A13 (QI)S</code> (36) | Rack: <code>GISU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: A13 (QI)S](./boards/turn-13-A13-QIS.svg)
+
+</details>

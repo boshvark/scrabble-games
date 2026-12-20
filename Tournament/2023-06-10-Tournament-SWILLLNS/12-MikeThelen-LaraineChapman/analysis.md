@@ -59,6 +59,15 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 - **Optimal:** `8H UNION` (12, lv `EN`)
 - **Coaching:** Played 8H UNION for 12 points, keeping EN. Both engines agree this is the optimal opening play.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8H UNION</code> (12) | Rack: <code>EINNNOU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8H UNION](./boards/turn-01-8H-UNION.svg)
+
+</details>
+
 ### Turn 2 (`AEEEENX` — Early, Bag: 76 | Clock: 21:56)
 
 - **Played:** `4J (D)EX` (22, lv `AEEEN`) — Macondo: 🟠 Medium (3.5%, -8.1 eq) | MAGPIE: 🟠 Medium (4.1%)
@@ -68,6 +77,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Boards on Turn 2 — Macondo: <code>9I E(R)NE</code> (12) | MAGPIE: <code>L7 A(N)NEXE</code> (26) | Rack: <code>AEEEENX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 **Macondo Optimal:** `9I E(R)NE` (12)
 
@@ -86,11 +97,35 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 - **Optimal (MAGPIE):** `10D AGEE` (15, lv `EEN`)
 - **Coaching:** Played 7F GANE(V) for 25 points, leaving EEE. Macondo rated it optimal, while MAGPIE flagged a minor suboptimal preference for 10D AGEE.
 
+<details>
+<summary>Boards on Turn 3 — Macondo: <code>7F GANE(V)</code> (25) | MAGPIE: <code>10D AGEE</code> (15) | Rack: <code>AEEEEGN</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `7F GANE(V)` (25)
+
+![Turn 3 Board (Macondo): 7F GANE(V)](./boards/turn-03-7F-GANEV.svg)
+
+**MAGPIE Optimal:** `10D AGEE` (15)
+
+![Turn 3 Board (MAGPIE): 10D AGEE](./boards/turn-03-10D-AGEE.svg)
+
+</details>
+
 ### Turn 4 (`AAEEEIL` — Early, Bag: 65)
 
 - **Played:** `(exch EEAAI)` (0) — Macondo: 🟡 Small (1.6%) | MAGPIE: 🟡 Small (2.2%)
 - **Optimal:** `10E ALEE` (15, lv `AEI`)
 - **Coaching:** (exch EEAAI) scored 0 points. Both engines agreed on this small-loss exchange to clear heavy vowel duplication.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>10E ALEE</code> (15) | Rack: <code>AAEEEIL</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 10E ALEE](./boards/turn-04-10E-ALEE.svg)
+
+</details>
 
 ### Turn 5 (`AAEELRS` — Early, Bag: 63)
 
@@ -100,6 +135,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>10F AE</code> (13) | Rack: <code>AAEELRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: 10F AE](./boards/turn-05-10F-AE.svg)
 
@@ -111,11 +148,29 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 - **Optimal:** `10C GATHERS` (78)
 - **Coaching:** Played 10C GATHERS for 78 points with an empty leave. Both engines agree this is the optimal scoring play.
 
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>10C GATHERS</code> (78) | Rack: <code>AEGHRST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: 10C GATHERS](./boards/turn-06-10C-GATHERS.svg)
+
+</details>
+
 ### Turn 7 (`EMNOOSV` — Middle, Bag: 42 | Clock: 12:19)
 
 - **Played:** `1L MO(P)E` (33, lv `NOSV`) — Macondo: 🟡 Small (2.0%, -2.6 eq) | MAGPIE: 🟡 Suboptimal (0.1%, +0.7 eq)
 - **Optimal:** `12D V(R)OOM` (26, lv `ENS`)
 - **Coaching:** Played 1L MO(P)E for 33 points, leaving NOSV. Both engines concurred on this turn, though MAGPIE gave a slight +0.7 equity edge to 12D V(R)OOM.
+
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>12D V(R)OOM</code> (26) | Rack: <code>EMNOOSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: 12D V(R)OOM](./boards/turn-07-12D-VROOM.svg)
+
+</details>
 
 ### Turn 8 (`KLNOOSV` — Middle, Bag: 35)
 
@@ -125,6 +180,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>H1 VOLKS</code> (58) | Rack: <code>KLNOOSV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
 ![Turn 8 Board: H1 VOLKS](./boards/turn-08-H1-VOLKS.svg)
 
@@ -139,6 +196,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Boards on Turn 9 — Macondo: <code>C2 VOUD(O)N</code> (22) | MAGPIE: <code>C3 VOD(O)UN</code> (22) | Rack: <code>DLNOSUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 **Macondo Optimal:** `C2 VOUD(O)N` (22)
 
@@ -159,6 +218,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>N9 SOLVENT</code> (79) | Rack: <code>ELNOSTV</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
 ![Turn 10 Board: N9 SOLVENT](./boards/turn-10-N9-SOLVENT.svg)
 
 </details>
@@ -172,6 +233,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>7A LION</code> (17) | MAGPIE: <code>M9 (L)A(Y)IN</code> (16) | Rack: <code>AEILNOS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 **Macondo Optimal:** `7A LION` (17)
 
@@ -189,6 +252,15 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 - **Optimal:** `C1 NIP` (29, lv `AEES`)
 - **Coaching:** Played C1 NIP for 29 points, leaving AEES. Both engines agreed this optimal move was correct.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>C1 NIP</code> (29) | Rack: <code>AEEINPS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: C1 NIP](./boards/turn-12-C1-NIP.svg)
+
+</details>
+
 ### Turn 13 (`ACEEIRS` — PEG, Bag: 1 | Clock: ⏱️ 1:03)
 
 - **Played:** `(Pass)` (0, lv `ACEEIRS`) — Macondo: ❌ Large (12.5%) | MAGPIE: ✅ Optimal
@@ -198,6 +270,8 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 
 <details>
 <summary>Boards on Turn 13 — Macondo: <code>H1 RICES</code> (31) | MAGPIE: <code>7B SEA</code> (29) | Rack: <code>ACEEIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
 
 **Macondo Optimal:** `H1 RICES` (31)
 
@@ -216,8 +290,32 @@ The player dropped into time trouble late in the game, falling to 1:03 remaining
 - **Optimal (MAGPIE):** `N12 RICE` (16)
 - **Coaching:** Played 7B SEA for 29 points with an empty leave. Macondo rated it optimal, whereas MAGPIE evaluated suboptimal alternative lines.
 
+<details>
+<summary>Boards on Turn 14 — Macondo: <code>7B SEA</code> (29) | MAGPIE: <code>N12 RICE</code> (16) | Rack: <code>ACEEIRS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+**Macondo Optimal:** `7B SEA` (29)
+
+![Turn 14 Board (Macondo): 7B SEA](./boards/turn-14-7B-SEA.svg)
+
+**MAGPIE Optimal:** `N12 RICE` (16)
+
+![Turn 14 Board (MAGPIE): N12 RICE](./boards/turn-14-N12-RICE.svg)
+
+</details>
+
 ### Turn 15 (`CEIR` — Endgame, Bag: 0)
 
 - **Played:** `14E (I)CIER` (13) — 🟡 Small (+3 pts)
 - **Optimal:** `N12 RICE` (16)
 - **Coaching:** Played 14E (I)CIER for 13 points. Macondo evaluated this endgame play as a small loss compared to N12 RICE.
+
+<details>
+<summary>Board on Turn 15 — Optimal (Macondo): <code>N12 RICE</code> (16) | Rack: <code>CEIR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-15-position.svg)
+
+![Turn 15 Board: N12 RICE](./boards/turn-15-N12-RICE.svg)
+
+</details>

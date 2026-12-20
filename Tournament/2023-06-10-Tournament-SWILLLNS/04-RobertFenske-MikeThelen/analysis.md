@@ -60,6 +60,8 @@ Clock usage was steady through the early and middle stages, with remaining time 
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>4C UPRAISE</code> (78) | Rack: <code>AEIPRSU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
 ![Turn 1 Board: 4C UPRAISE](./boards/turn-01-4C-UPRAISE.svg)
 
 </details>
@@ -71,12 +73,42 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal (MAGPIE):** `5D JORU(M)` (28, lv `DOT`)
 - **Coaching:** Macondo rates C3 JUDO(S) as optimal, whereas MAGPIE slightly prefers 5D JORU(M) for better leave flexibility.
 
+<details>
+<summary>Boards on Turn 2 — Macondo: <code>5K DOJO</code> (32) | MAGPIE: <code>5D JORU(M)</code> (28) | Rack: <code>DJOORTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `5K DOJO` (32)
+
+![Turn 2 Board (Macondo): 5K DOJO](./boards/turn-02-5K-DOJO.svg)
+
+**MAGPIE Optimal:** `5D JORU(M)` (28)
+
+![Turn 2 Board (MAGPIE): 5D JORU(M)](./boards/turn-02-5D-JORUM.svg)
+
+</details>
+
 ### Turn 3 (`AENORTV` — Early, Bag: 65 | Clock: 20:38)
 
 - **Played:** `L4 OV(E)RNEAT` (74) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (0.9%, -2.6 eq)
 - **Optimal (Macondo):** `L4 OV(E)RNEAT` (74)
 - **Optimal (MAGPIE):** `L5 R(E)NOVATE` (74)
 - **Coaching:** Macondo views L4 OV(E)RNEAT as optimal, while MAGPIE marginally prefers L5 R(E)NOVATE for a minor equity gain.
+
+<details>
+<summary>Boards on Turn 3 — Macondo: <code>L4 OV(E)RNEAT</code> (74) | MAGPIE: <code>L5 R(E)NOVATE</code> (74) | Rack: <code>AENORTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+**Macondo Optimal:** `L4 OV(E)RNEAT` (74)
+
+![Turn 3 Board (Macondo): L4 OV(E)RNEAT](./boards/turn-03-L4-OVERNEAT.svg)
+
+**MAGPIE Optimal:** `L5 R(E)NOVATE` (74)
+
+![Turn 3 Board (MAGPIE): L5 R(E)NOVATE](./boards/turn-03-L5-RENOVATE.svg)
+
+</details>
 
 ### Turn 4 (`AFFMOSY` — Early, Bag: 56 | Clock: 19:01)
 
@@ -85,11 +117,35 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal (MAGPIE):** `M10 YAFF` (33, lv `MOS`)
 - **Coaching:** Macondo marks K10 YAFF as optimal, while MAGPIE prefers M10 YAFF for a tiny fractional adjustment.
 
+<details>
+<summary>Boards on Turn 4 — Macondo: <code>K8 OFFA</code> (36) | MAGPIE: <code>M10 YAFF</code> (33) | Rack: <code>AFFMOSY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+**Macondo Optimal:** `K8 OFFA` (36)
+
+![Turn 4 Board (Macondo): K8 OFFA](./boards/turn-04-K8-OFFA.svg)
+
+**MAGPIE Optimal:** `M10 YAFF` (33)
+
+![Turn 4 Board (MAGPIE): M10 YAFF](./boards/turn-04-M10-YAFF.svg)
+
+</details>
+
 ### Turn 5 (`DMOORSS` — Middle, Bag: 49)
 
 - **Played:** `B4 DOM` (32, lv `ORSS`) — ✅ Optimal
 - **Optimal:** `B4 DOM` (32, lv `ORSS`)
 - **Coaching:** Both engines agree that B4 DOM is the optimal choice, retaining the ORSS leave.
+
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>B4 DOM</code> (32) | Rack: <code>DMOORSS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: B4 DOM](./boards/turn-05-B4-DOM.svg)
+
+</details>
 
 ### Turn 6 (`ORSSSTT` — Middle, Bag: 41 | Clock: 14:10)
 
@@ -98,11 +154,35 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal (MAGPIE):** `10A SORTS` (19, lv `ST`)
 - **Coaching:** Macondo prefers 10B TROTS and MAGPIE prefers 10A SORTS, both engines penalizing J9 ORT as a small error.
 
+<details>
+<summary>Boards on Turn 6 — Macondo: <code>10B TROTS</code> (16) | MAGPIE: <code>10A SORTS</code> (19) | Rack: <code>ORSSSTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+**Macondo Optimal:** `10B TROTS` (16)
+
+![Turn 6 Board (Macondo): 10B TROTS](./boards/turn-06-10B-TROTS.svg)
+
+**MAGPIE Optimal:** `10A SORTS` (19)
+
+![Turn 6 Board (MAGPIE): 10A SORTS](./boards/turn-06-10A-SORTS.svg)
+
+</details>
+
 ### Turn 7 (`CLRSSST` — Middle, Bag: 38)
 
 - **Played:** `N6 CR(A)SS` (15, lv `LST`) — Macondo: 🟡 Small (0.6%, -4.8 eq) | MAGPIE: 🟡 Small (0.7%)
 - **Optimal:** `N6 CL(A)STS` (16, lv `RS`)
 - **Coaching:** Both engines agree that N6 CR(A)SS is a small inaccuracy compared to the slight upgrade of N6 CL(A)STS.
+
+<details>
+<summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>N6 CL(A)STS</code> (16) | Rack: <code>CLRSSST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+![Turn 7 Board: N6 CL(A)STS](./boards/turn-07-N6-CLASTS.svg)
+
+</details>
 
 ### Turn 8 (`BELLSTW` — Middle, Bag: 27 | Clock: 9:04)
 
@@ -111,12 +191,42 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal (MAGPIE):** `12A B(i)LLET` (20, lv `SW`)
 - **Coaching:** Macondo leans toward 12A W(i)LLET and MAGPIE toward 12A B(i)LLET, marking A12 BETS as a small inaccuracy.
 
+<details>
+<summary>Boards on Turn 8 — Macondo: <code>12A W(i)LLET</code> (24) | MAGPIE: <code>12A B(i)LLET</code> (20) | Rack: <code>BELLSTW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+**Macondo Optimal:** `12A W(i)LLET` (24)
+
+![Turn 8 Board (Macondo): 12A W(i)LLET](./boards/turn-08-12A-WiLLET.svg)
+
+**MAGPIE Optimal:** `12A B(i)LLET` (20)
+
+![Turn 8 Board (MAGPIE): 12A B(i)LLET](./boards/turn-08-12A-BiLLET.svg)
+
+</details>
+
 ### Turn 9 (`ACLLNVW` — Middle, Bag: 20)
 
 - **Played:** `1L WALL` (38, lv `CNV`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (1.1%, +7.1 eq)
 - **Optimal (Macondo):** `1L WALL` (38, lv `CNV`)
 - **Optimal (MAGPIE):** `1L CALL` (32, lv `NVW`)
 - **Coaching:** Macondo rates 1L WALL as optimal, whereas MAGPIE prefers 1L CALL for a minor equity adjustment.
+
+<details>
+<summary>Boards on Turn 9 — Macondo: <code>1L WALL</code> (38) | MAGPIE: <code>1L CALL</code> (32) | Rack: <code>ACLLNVW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+**Macondo Optimal:** `1L WALL` (38)
+
+![Turn 9 Board (Macondo): 1L WALL](./boards/turn-09-1L-WALL.svg)
+
+**MAGPIE Optimal:** `1L CALL` (32)
+
+![Turn 9 Board (MAGPIE): 1L CALL](./boards/turn-09-1L-CALL.svg)
+
+</details>
 
 ### Turn 10 (`ACKNQTV` — Middle, Bag: 16)
 
@@ -125,11 +235,35 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal (MAGPIE):** `(exch CKNQTV)` (0, lv `A`)
 - **Coaching:** Macondo considers 9E Q(A)T optimal, while MAGPIE penalizes it as suboptimal and favors an exchange of CKNQTV.
 
+<details>
+<summary>Boards on Turn 10 — Macondo: <code>2D NAV</code> (20) | MAGPIE: <code>(exch CKNQTV)</code> (0) | Rack: <code>ACKNQTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+**Macondo Optimal:** `2D NAV` (20)
+
+![Turn 10 Board (Macondo): 2D NAV](./boards/turn-10-2D-NAV.svg)
+
+**MAGPIE Optimal:** `(exch CKNQTV)` (0)
+
+![Turn 10 Board (MAGPIE): (exch CKNQTV)](./boards/turn-10-exch-CKNQTV.svg)
+
+</details>
+
 ### Turn 11 (`ACKNPTV` — EarlyPE, Bag: 7)
 
 - **Played:** `1F PAK` (50, lv `CNTV`) — ✅ Optimal
 - **Optimal:** `1F PAK` (50, lv `CNTV`)
 - **Coaching:** Both engines agree that 1F PAK is the optimal play for 50 points.
+
+<details>
+<summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>1F PAK</code> (50) | Rack: <code>ACKNPTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+![Turn 11 Board: 1F PAK](./boards/turn-11-1F-PAK.svg)
+
+</details>
 
 ### Turn 12 (`CENORTV` — EarlyPE, Bag: 2)
 
@@ -137,8 +271,26 @@ Clock usage was steady through the early and middle stages, with remaining time 
 - **Optimal:** `15I CONVERT` (108)
 - **Coaching:** Both engines agree that 15I CONVERT is the optimal bingo for 108 points.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>15I CONVERT</code> (108) | Rack: <code>CENORTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: 15I CONVERT](./boards/turn-12-15I-CONVERT.svg)
+
+</details>
+
 ### Turn 13 (`DU` — Endgame, Bag: 0)
 
 - **Played:** `M13 DU(E)` (8) — ✅ Optimal
 - **Optimal:** `M13 DU(E)` (8)
 - **Coaching:** Both engines agree that M13 DU(E) is the optimal and forced endgame out play.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>M13 DU(E)</code> (8) | Rack: <code>DU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: M13 DU(E)](./boards/turn-13-M13-DUE.svg)
+
+</details>

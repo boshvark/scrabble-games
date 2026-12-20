@@ -60,9 +60,17 @@ Clock management remained stable through most of the match, with remaining time 
 - **Coaching:** Macondo rates 8G TI as optimal for retaining a strong AINRT leave, while MAGPIE prefers an exchange of IT.
 
 <details>
-<summary>Board on Turn 1 — Optimal (MAGPIE): <code>(exch IT)</code> (0) | Rack: <code>AIINRTT</code></summary>
+<summary>Boards on Turn 1 — Macondo: <code>8G TI</code> (4) | MAGPIE: <code>(exch IT)</code> (0) | Rack: <code>AIINRTT</code></summary>
 
-![Turn 1 Board: (exch IT)](./boards/turn-01-exch-IT.svg)
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `8G TI` (4)
+
+![Turn 1 Board (Macondo): 8G TI](./boards/turn-01-8G-TI.svg)
+
+**MAGPIE Optimal:** `(exch IT)` (0)
+
+![Turn 1 Board (MAGPIE): (exch IT)](./boards/turn-01-exch-IT.svg)
 
 </details>
 
@@ -71,6 +79,15 @@ Clock management remained stable through most of the match, with remaining time 
 - **Played:** `9E CRATING` (69) — ✅ Optimal
 - **Optimal:** `9E CRATING` (69)
 - **Coaching:** Both engines agree that 9E CRATING is the mandatory top-line play for maximum scoring and a clean rack.
+
+<details>
+<summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>9E CRATING</code> (69) | Rack: <code>ACGINRT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+![Turn 2 Board: 9E CRATING](./boards/turn-02-9E-CRATING.svg)
+
+</details>
 
 ### Turn 3 (`AAENORR` — Early, Bag: 67 | Clock: 22:06)
 
@@ -81,6 +98,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Boards on Turn 3 — Macondo: <code>D11 OAR</code> (17) | MAGPIE: <code>D12 OAR</code> (16) | Rack: <code>AAENORR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
 **Macondo Optimal:** `D11 OAR` (17)
 
@@ -101,6 +120,8 @@ Clock management remained stable through most of the match, with remaining time 
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>C12 DOLT</code> (28) | Rack: <code>DLNORTZ</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
 ![Turn 4 Board: C12 DOLT](./boards/turn-04-C12-DOLT.svg)
 
 </details>
@@ -113,6 +134,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>N4 EVZO(NE)</code> (38) | Rack: <code>DENORVZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
 ![Turn 5 Board: N4 EVZO(NE)](./boards/turn-05-N4-EVZONE.svg)
 
@@ -127,6 +150,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Boards on Turn 6 — Macondo: <code>K4 MART(AG)ON</code> (44) | MAGPIE: <code>12A VRO(OM)</code> (18) | Rack: <code>AMNORTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
 **Macondo Optimal:** `K4 MART(AG)ON` (44)
 
@@ -147,6 +172,8 @@ Clock management remained stable through most of the match, with remaining time 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>C8 (Z)OEA</code> (19) | Rack: <code>AEEIMOS</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
 ![Turn 7 Board: C8 (Z)OEA](./boards/turn-07-C8-ZOEA.svg)
 
 </details>
@@ -158,6 +185,21 @@ Clock management remained stable through most of the match, with remaining time 
 - **Optimal (MAGPIE):** `(exch AEEIIOU)` (0)
 - **Coaching:** Both engines agree on dumping the heavy vowel load via exchange, with minor differences in whether to swap five or all seven tiles.
 
+<details>
+<summary>Boards on Turn 8 — Macondo: <code>13I OU(T)IE</code> (12) | MAGPIE: <code>(exch AEEIIOU)</code> (0) | Rack: <code>AEEIIOU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+**Macondo Optimal:** `13I OU(T)IE` (12)
+
+![Turn 8 Board (Macondo): 13I OU(T)IE](./boards/turn-08-13I-OUTIE.svg)
+
+**MAGPIE Optimal:** `(exch AEEIIOU)` (0)
+
+![Turn 8 Board (MAGPIE): (exch AEEIIOU)](./boards/turn-08-exch-AEEIIOU.svg)
+
+</details>
+
 ### Turn 9 (`?AELOPY` — Middle, Bag: 26 | Clock: 11:33)
 
 - **Played:** `D4 PYA` (18, lv `?ELO`) — Macondo: ❌ Large (18.5%, -22.4 eq) | MAGPIE: ❌ Large (12.4%)
@@ -166,6 +208,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>12H OPE(N)LY</code> (39) | Rack: <code>?AELOPY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
 ![Turn 9 Board: 12H OPE(N)LY](./boards/turn-09-12H-OPENLY.svg)
 
@@ -177,6 +221,15 @@ Clock management remained stable through most of the match, with remaining time 
 - **Optimal:** `C2 JEU` (24, lv `?FLO`)
 - **Coaching:** Both engines agree that C2 JEU is the optimal placement for scoring while keeping the blank and flexible consonants.
 
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>C2 JEU</code> (24) | Rack: <code>?EFJLOU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: C2 JEU](./boards/turn-10-C2-JEU.svg)
+
+</details>
+
 ### Turn 11 (`?FLOORW` — Middle, Bag: 8)
 
 - **Played:** `1G OF` (32, lv `?LORW`) — Macondo: 🟠 Medium (6.6%, +5.1 eq) | MAGPIE: ❌ Large (18.6%, -12.6 eq)
@@ -185,6 +238,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Board on Turn 11 — Optimal (Macondo & MAGPIE): <code>J13 (N)OW</code> (8) | Rack: <code>?FLOORW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
 ![Turn 11 Board: J13 (N)OW](./boards/turn-11-J13-NOW.svg)
 
@@ -199,6 +254,8 @@ Clock management remained stable through most of the match, with remaining time 
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>L13 (A)WL</code> (7) | MAGPIE: <code>L11 WE(A)L</code> (23) | Rack: <code>?ELORUW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 **Macondo Optimal:** `L13 (A)WL` (7)
 
@@ -219,6 +276,8 @@ Clock management remained stable through most of the match, with remaining time 
 <details>
 <summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>14G EUROs</code> (25) | Rack: <code>?ELORUU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
 ![Turn 13 Board: 14G EUROs](./boards/turn-13-14G-EUROs.svg)
 
 </details>
@@ -229,3 +288,18 @@ Clock management remained stable through most of the match, with remaining time 
 - **Optimal (Macondo):** `5I LOU(V)eR` (16)
 - **Optimal (MAGPIE):** `5I LOU(V)Re` (16)
 - **Coaching:** Both engines evaluate the final endgame placement of 5I LOU(V)Re identically to clear the remaining tiles.
+
+<details>
+<summary>Boards on Turn 14 — Macondo: <code>5I LOU(V)eR</code> (16) | MAGPIE: <code>5I LOU(V)Re</code> (16) | Rack: <code>?LORU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+**Macondo Optimal:** `5I LOU(V)eR` (16)
+
+![Turn 14 Board (Macondo): 5I LOU(V)eR](./boards/turn-14-5I-LOUVeR.svg)
+
+**MAGPIE Optimal:** `5I LOU(V)Re` (16)
+
+![Turn 14 Board (MAGPIE): 5I LOU(V)Re](./boards/turn-14-5I-LOUVRe.svg)
+
+</details>

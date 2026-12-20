@@ -59,6 +59,15 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal:** `8D BOOTY` (26, lv `IR`)
 - **Coaching:** Both engines validate 8D BOOTY as the correct opening play, retaining an efficient IR leave.
 
+<details>
+<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8D BOOTY</code> (26) | Rack: <code>BIOORTY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+![Turn 1 Board: 8D BOOTY](./boards/turn-01-8D-BOOTY.svg)
+
+</details>
+
 ### Turn 2 (`EIPRRRS` — Early, Bag: 76)
 
 - **Played:** `11D R(E)SPIRER` (70) — Macondo: ✅ Optimal | MAGPIE: ❌ Large (16.1%)
@@ -67,9 +76,17 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Coaching:** Macondo rates 11D R(E)SPIRER as optimal at face value, while MAGPIE flags it as an unchallenged phony ending with an asterisk, scoring it 0 and assessing a large penalty.
 
 <details>
-<summary>Board on Turn 2 — Optimal (MAGPIE): <code>H8 (Y)IRR</code> (7) | Rack: <code>EIPRRRS</code></summary>
+<summary>Boards on Turn 2 — Macondo: <code>11D R(E)SPIRER</code> (70) | MAGPIE: <code>H8 (Y)IRR</code> (7) | Rack: <code>EIPRRRS</code></summary>
 
-![Turn 2 Board: H8 (Y)IRR](./boards/turn-02-H8-YIRR.svg)
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
+
+**Macondo Optimal:** `11D R(E)SPIRER` (70)
+
+![Turn 2 Board (Macondo): 11D R(E)SPIRER](./boards/turn-02-11D-RESPIRER.svg)
+
+**MAGPIE Optimal:** `H8 (Y)IRR` (7)
+
+![Turn 2 Board (MAGPIE): H8 (Y)IRR](./boards/turn-02-H8-YIRR.svg)
 
 </details>
 
@@ -79,11 +96,29 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal:** `10J WOE` (29, lv `IUVX`)
 - **Coaching:** Both engines agree that 10J WOVE is functionally correct, with MAGPIE registering a negligible small equity loss compared to WOE.
 
+<details>
+<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>10J WOE</code> (29) | Rack: <code>EIOUVWX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
+![Turn 3 Board: 10J WOE](./boards/turn-03-10J-WOE.svg)
+
+</details>
+
 ### Turn 4 (`EILORUX` — Early, Bag: 57)
 
 - **Played:** `14J XU` (54, lv `EILOR`) — ✅ Optimal
 - **Optimal:** `14J XU` (54, lv `EILOR`)
 - **Coaching:** Both engines agree on playing 14J XU to dump the X while preserving a strong EILOR leave.
+
+<details>
+<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>14J XU</code> (54) | Rack: <code>EILORUX</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
+
+![Turn 4 Board: 14J XU](./boards/turn-04-14J-XU.svg)
+
+</details>
 
 ### Turn 5 (`?EILMOR` — Early, Bag: 52 | Clock: 18:30)
 
@@ -91,11 +126,29 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal:** `15I gOMERIL` (94)
 - **Coaching:** Both engines agree that 15I gOMERIL is the optimal use of the blank for maximum scoring.
 
+<details>
+<summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>15I gOMERIL</code> (94) | Rack: <code>?EILMOR</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
+![Turn 5 Board: 15I gOMERIL](./boards/turn-05-15I-gOMERIL.svg)
+
+</details>
+
 ### Turn 6 (`AADDEST` — Middle, Bag: 41 | Clock: 15:34)
 
 - **Played:** `14M ETA` (27, lv `ADDS`) — ✅ Optimal
 - **Optimal:** `14M ETA` (27, lv `ADDS`)
 - **Coaching:** Both engines validate 14M ETA as an optimal safe scoring play, holding ADDS.
+
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>14M ETA</code> (27) | Rack: <code>AADDEST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: 14M ETA](./boards/turn-06-14M-ETA.svg)
+
+</details>
 
 ### Turn 7 (`AADDLST` — Middle, Bag: 35 | Clock: 13:44)
 
@@ -104,11 +157,35 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal (MAGPIE):** `7H ADD` (12, lv `ALST`)
 - **Coaching:** Macondo considers 9D A(D)D optimal, while MAGPIE slightly prefers 7H ADD for a minimal 0.2% difference.
 
+<details>
+<summary>Boards on Turn 7 — Macondo: <code>9D A(D)D</code> (12) | MAGPIE: <code>7H ADD</code> (12) | Rack: <code>AADDLST</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
+
+**Macondo Optimal:** `9D A(D)D` (12)
+
+![Turn 7 Board (Macondo): 9D A(D)D](./boards/turn-07-9D-ADD.svg)
+
+**MAGPIE Optimal:** `7H ADD` (12)
+
+![Turn 7 Board (MAGPIE): 7H ADD](./boards/turn-07-7H-ADD.svg)
+
+</details>
+
 ### Turn 8 (`ADGLSTT` — Middle, Bag: 31 | Clock: 13:01)
 
 - **Played:** `B12 (J)AG` (22, lv `DLSTT`) — ✅ Optimal
 - **Optimal:** `B12 (J)AG` (22, lv `DLSTT`)
 - **Coaching:** Both engines agree on playing B12 (J)AG to leverage the J tile.
+
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>B12 (J)AG</code> (22) | Rack: <code>ADGLSTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: B12 (J)AG](./boards/turn-08-B12-JAG.svg)
+
+</details>
 
 ### Turn 9 (`DILPSTT` — Middle, Bag: 26 | Clock: 12:40)
 
@@ -116,11 +193,29 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal:** `O8 SPIT(Z)` (48, lv `DLT`)
 - **Coaching:** Both engines agree that O8 SPIT(Z) is the optimal high-scoring Z play.
 
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>O8 SPIT(Z)</code> (48) | Rack: <code>DILPSTT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: O8 SPIT(Z)](./boards/turn-09-O8-SPITZ.svg)
+
+</details>
+
 ### Turn 10 (`AADFLNT` — Middle, Bag: 22 | Clock: 10:39)
 
 - **Played:** `C12 (E)TA` (16, lv `ADFLN`) — ✅ Optimal
 - **Optimal:** `C12 (E)TA` (16, lv `ADFLN`)
 - **Coaching:** Both engines agree on playing C12 (E)TA to maintain board connectivity with a manageable leave.
+
+<details>
+<summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>C12 (E)TA</code> (16) | Rack: <code>AADFLNT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
+
+![Turn 10 Board: C12 (E)TA](./boards/turn-10-C12-ETA.svg)
+
+</details>
 
 ### Turn 11 (`ADFFLNO` — Middle, Bag: 17 | Clock: 9:15)
 
@@ -128,6 +223,21 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal (Macondo):** `6B DO` (12, lv `AFFLN`)
 - **Optimal (MAGPIE):** `14F OD` (11, lv `AFFLN`)
 - **Coaching:** Macondo assesses a small equity loss for 7H OFF compared to 6B DO, while MAGPIE rates 7H OFF as optimal.
+
+<details>
+<summary>Boards on Turn 11 — Macondo: <code>6B DO</code> (12) | MAGPIE: <code>14F OD</code> (11) | Rack: <code>ADFFLNO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
+**Macondo Optimal:** `6B DO` (12)
+
+![Turn 11 Board (Macondo): 6B DO](./boards/turn-11-6B-DO.svg)
+
+**MAGPIE Optimal:** `14F OD` (11)
+
+![Turn 11 Board (MAGPIE): 14F OD](./boards/turn-11-14F-OD.svg)
+
+</details>
 
 ### Turn 12 (`ADILNNO` — Middle, Bag: 10 | Clock: 7:39)
 
@@ -137,6 +247,8 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 
 <details>
 <summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>L1 NONID(E)AL</code> (72) | Rack: <code>ADILNNO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
 ![Turn 12 Board: L1 NONID(E)AL](./boards/turn-12-L1-NONIDEAL.svg)
 
@@ -148,14 +260,41 @@ Clock times were recorded throughout the match, dropping from 18:30 down to 4:27
 - **Optimal:** `N3 OI` (8, lv `IOSUY`)
 - **Coaching:** Both engines agree that 14F OI is a minor sub-optimal endgame play yielding a 2-point loss against N3 OI.
 
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>N3 OI</code> (8) | Rack: <code>IIOOSUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: N3 OI](./boards/turn-13-N3-OI.svg)
+
+</details>
+
 ### Turn 14 (`IOSUY` — Endgame, Bag: 0 | Clock: 5:10)
 
 - **Played:** `3A YOU` (18, lv `IS`) — Macondo: 🟡 Small (+1 pts) | MAGPIE: 🟡 Suboptimal (+1 pts, -1.0 eq)
 - **Optimal:** `4M (B)I` (4, lv `OSUY`)
 - **Coaching:** Both engines agree that 3A YOU loses 1 point compared to the optimal 4M (B)I play.
 
+<details>
+<summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>4M (B)I</code> (4) | Rack: <code>IOSUY</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-14-position.svg)
+
+![Turn 14 Board: 4M (B)I](./boards/turn-14-4M-BI.svg)
+
+</details>
+
 ### Turn 15 (`IS` — Endgame, Bag: 0 | Clock: 4:27)
 
 - **Played:** `B7 SI` (10) — Macondo: 🟡 Small (+6 pts) | MAGPIE: 🟡 Suboptimal (+6 pts, -6.0 eq)
 - **Optimal:** `N6 SI` (16)
 - **Coaching:** Both engines agree that B7 SI loses 6 points compared to the optimal N6 SI placement in the endgame.
+
+<details>
+<summary>Board on Turn 15 — Optimal (Macondo & MAGPIE): <code>N6 SI</code> (16) | Rack: <code>IS</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-15-position.svg)
+
+![Turn 15 Board: N6 SI](./boards/turn-15-N6-SI.svg)
+
+</details>

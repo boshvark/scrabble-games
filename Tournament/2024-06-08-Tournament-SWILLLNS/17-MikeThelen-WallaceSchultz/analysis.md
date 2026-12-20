@@ -58,6 +58,21 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 - **Optimal (MAGPIE):** `8G WAT` (12, lv `ESSU`)
 - **Coaching:** Exchanging UW with (exch UW) sheds dead weight from AESSTUW, though Macondo and MAGPIE slightly favor alternative low-scoring placements like 8H AW or 8G WAT to retain board tempo.
 
+<details>
+<summary>Boards on Turn 1 — Macondo: <code>8H AW</code> (10) | MAGPIE: <code>8G WAT</code> (12) | Rack: <code>AESSTUW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-01-position.svg)
+
+**Macondo Optimal:** `8H AW` (10)
+
+![Turn 1 Board (Macondo): 8H AW](./boards/turn-01-8H-AW.svg)
+
+**MAGPIE Optimal:** `8G WAT` (12)
+
+![Turn 1 Board (MAGPIE): 8G WAT](./boards/turn-01-8G-WAT.svg)
+
+</details>
+
 ### Turn 2 (`AELSSTU` — Early, Bag: 81)
 
 - **Played:** `9B SALUTES` (68) — Macondo: 🟡 Small (2.9%, -6.5 eq) | MAGPIE: 🟠 Medium (3.0%, -8.2 eq)
@@ -66,6 +81,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>4F SU(B)LATES</code> (70) | Rack: <code>AELSSTU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
 ![Turn 2 Board: 4F SU(B)LATES](./boards/turn-02-4F-SUBLATES.svg)
 
@@ -80,6 +97,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>8A LEKE</code> (38) | Rack: <code>BEEKLMU</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-03-position.svg)
+
 ![Turn 3 Board: 8A LEKE](./boards/turn-03-8A-LEKE.svg)
 
 </details>
@@ -92,6 +111,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>A1 BLaMEFU(L)</code> (101) | Rack: <code>?BEFLMU</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-04-position.svg)
 
 ![Turn 4 Board: A1 BLaMEFU(L)](./boards/turn-04-A1-BLaMEFUL.svg)
 
@@ -106,6 +127,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>J5 (D)OAT</code> (20) | Rack: <code>AEOORTT</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-05-position.svg)
+
 ![Turn 5 Board: J5 (D)OAT](./boards/turn-05-J5-DOAT.svg)
 
 </details>
@@ -116,6 +139,15 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 - **Optimal:** `12H THIO(u)REA` (62)
 - **Coaching:** Executing 12H THIO(u)REA is fully optimal, cleanly cashing in the rack for maximum value.
 
+<details>
+<summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>12H THIO(u)REA</code> (62) | Rack: <code>AEHIORT</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-06-position.svg)
+
+![Turn 6 Board: 12H THIO(u)REA](./boards/turn-06-12H-THIOuREA.svg)
+
+</details>
+
 ### Turn 7 (`MNNORTV` — Middle, Bag: 33 | Clock: 9:45)
 
 - **Played:** `H12 (T)ORN` (12, lv `MNTV`) — Macondo: ❌ Large (8.3%, -12.3 eq) | MAGPIE: ❌ Large (12.2%)
@@ -125,6 +157,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 
 <details>
 <summary>Boards on Turn 7 — Macondo: <code>13G NOM</code> (21) | MAGPIE: <code>8J M(EL)TON</code> (24) | Rack: <code>MNNORTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
 **Macondo Optimal:** `13G NOM` (21)
 
@@ -142,11 +176,29 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 - **Optimal:** `15M MUD` (31, lv `ANTV`)
 - **Coaching:** Locking in 15M MUD is an optimal move that correctly manages the ANTV leave.
 
+<details>
+<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>15M MUD</code> (31) | Rack: <code>ADMNTUV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-08-position.svg)
+
+![Turn 8 Board: 15M MUD](./boards/turn-08-15M-MUD.svg)
+
+</details>
+
 ### Turn 9 (`AEINSTV` — Middle, Bag: 21 | Clock: 7:27)
 
 - **Played:** `M2 NATIVES` (75) — ✅ Optimal
 - **Optimal:** `M2 NATIVES` (75)
 - **Coaching:** Playing M2 NATIVES is a clean, undisputed optimal bingo that maintains full control of the board.
+
+<details>
+<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>M2 NATIVES</code> (75) | Rack: <code>AEINSTV</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-09-position.svg)
+
+![Turn 9 Board: M2 NATIVES](./boards/turn-09-M2-NATIVES.svg)
+
+</details>
 
 ### Turn 10 (`DHIINYZ` — Middle, Bag: 13)
 
@@ -157,6 +209,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>10E HID</code> (21) | MAGPIE: <code>N3 HID</code> (17) | Rack: <code>DHIINYZ</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
 **Macondo Optimal:** `10E HID` (21)
 
@@ -178,6 +232,8 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>15F DI(N)</code> (4) | MAGPIE: <code>13B HI(D)</code> (14) | Rack: <code>CDHIIWZ</code></summary>
 
+[Shareable position (no moves shown)](./boards/turn-11-position.svg)
+
 **Macondo Optimal:** `15F DI(N)` (4)
 
 ![Turn 11 Board (Macondo): 15F DI(N)](./boards/turn-11-15F-DIN.svg)
@@ -194,8 +250,26 @@ Clock remaining times were recorded during the middle and pre-endgame phases, sh
 - **Optimal:** `C12 WICH` (35, lv `DIO`)
 - **Coaching:** Executing C12 WICH is the undisputed optimal endgame play to clear tiles efficiently.
 
+<details>
+<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>C12 WICH</code> (35) | Rack: <code>CDHIIOW</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-12-position.svg)
+
+![Turn 12 Board: C12 WICH](./boards/turn-12-C12-WICH.svg)
+
+</details>
+
 ### Turn 13 (`DIO` — Endgame, Bag: 0)
 
 - **Played:** `15F DI(N)O` (5) — Macondo: 🟡 Small (+4 pts) | MAGPIE: 🟡 Suboptimal (+4 pts, -4.0 eq)
 - **Optimal:** `B12 OD` (14, lv `I`)
 - **Coaching:** Finishing with 15F DI(N)O is slightly suboptimal compared to B12 OD, leaving an unplayed tile and dropping minor points in the endgame.
+
+<details>
+<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>B12 OD</code> (14) | Rack: <code>DIO</code></summary>
+
+[Shareable position (no moves shown)](./boards/turn-13-position.svg)
+
+![Turn 13 Board: B12 OD](./boards/turn-13-B12-OD.svg)
+
+</details>
