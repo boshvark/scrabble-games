@@ -38,17 +38,17 @@
 
 ## High-Level Summary
 
-Mike Thelen narrowly defeated Barb Floyd 379-371 in a tightly contested game characterized by several severe execution errors on both sides. Both engines flagged multiple large and medium mistakes, resulting in a modest Macondo mistake index of 5.00 and an estimated ELO of 1550. The game's turning points centered on missed bingo opportunities and sub-optimal rack management during the early and middle phases.
+Mike Thelen won a close match 379–371 against Barb Floyd, but both engines flagged substantial tactical inaccuracies, resulting in a Macondo mistake index of 5.00 and a MAGPIE mistake index of 6.10. The primary errors stemmed from missing an available 8-letter bingo with a blank and making critical late-game leave and defensive miscalculations. The decisive strategic blunder occurred on Turn 14, where playing G3 WI(Z) exposed a fatal hook that gave the opponent a 100% bingo response rate.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize scoring bingo extensions over defensive or low-scoring letter dumps, as missing high-equity plays like BOSTRyX severely impacts win probability.
-2. Monitor vowel-heavy leaves and heavy letter duplication in the pre-endgame to avoid being caught with inflexibility in tight board geometries.
-3. Maintain strict tracking of power tiles and hooks in the endgame to prevent large equity losses on terminal plays.
+1. Prioritize playing natural bingos immediately over saving blanks for future turns when a high-scoring 8-letter play is available on the board.
+2. Evaluate defensive board geometry carefully in the late game, avoiding tile placements that create high-probability bingo hooks for the opponent.
+3. Balance short-term scoring with rack dynamics to prevent clunky, duplicate-vowel leaves that compromise future turn turnover.
 
 ## Clock & Time-Trouble Review
 
-No clock times were recorded for this match, so time trouble cannot be directly correlated with specific inaccuracies.
+No clock remaining data was provided for this match. Consequently, it cannot be evaluated whether late-game mistakes occurred under severe time pressure or were due to miscalculations.
 
 ## Turn-by-Turn Coaching Notes
 
@@ -56,7 +56,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `8G VIRL` (14, lv `GTV`) — Macondo: 🟡 Small (2.3%, -4.9 eq) | MAGPIE: 🟡 Small (2.3%)
 - **Optimal:** `(exch GLVV)` (0, lv `IRT`)
-- **Coaching:** Both engines agree that exchanging GLVV to retain IRT is superior to playing 8G VIRL, which leaves a clunky GTV.
+- **Coaching:** Playing 8G VIRL trades away strategic patience for a severely negative GTV leave that cripples early bingo potential. Exchanging via (exch GLVV) holds the clean IRT leave, yielding a far higher second-ply bingo rate and overall equity.
+
+| 2-Ply Sim Metric | Played: `8G VIRL` (`GTV`) | Optimal: `(exch GLVV)` (`IRT`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 14 | 0 | +14 |
+| **Static Leave Value** | -13.8 | +3.1 | -16.9 |
+| **Opp Next Turn (Bingo %)** | 32.6 (25.1%) | 32.2 (16.6%) | -0.4 pts (+8.5% bingo) |
+| **Your Next Turn (Bingo %)** | 27.0 (7.8%) | 45.0 (41.5%) | -18.0 pts (-33.7% bingo) |
+| **2-Ply Win % / Equity** | 43.1% / +3.8 | 46.8% / +11.1 | -3.7% / -7.3 |
 
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>(exch GLVV)</code> (0) | Rack: <code>GILRTVV</code></summary>
@@ -72,7 +80,7 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `K4 GLOB` (27, lv `OTV`) — ✅ Optimal
 - **Optimal (Macondo):** `K5 GOB` (25, lv `LOTV`)
 - **Optimal (MAGPIE):** `K4 GLOB` (27, lv `OTV`)
-- **Coaching:** Macondo prefers K5 GOB for a slightly better leave, while MAGPIE rates K4 GLOB equally optimal for immediate scoring.
+- **Coaching:** Played optimal move K4 GLOB to score well while retaining a workable vowel-consonant balance.
 
 <details>
 <summary>Boards on Turn 2 — Macondo: <code>K5 GOB</code> (25) | MAGPIE: <code>K4 GLOB</code> (27) | Rack: <code>BGLOOTV</code></summary>
@@ -93,7 +101,7 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `L3 VIOL` (32, lv `RTX`) — ✅ Optimal
 - **Optimal:** `L3 VIOL` (32, lv `RTX`)
-- **Coaching:** Both engines validate L3 VIOL as the optimal play, maintaining a workable RTX leave.
+- **Coaching:** Played optimal move L3 VIOL, effectively dumping excess vowels while retaining a strong RTX leave.
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>L3 VIOL</code> (32) | Rack: <code>ILORTVX</code></summary>
@@ -109,7 +117,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `H7 Q(I)` (11, lv `BORSTX`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Small (1.0%, -2.3 eq)
 - **Optimal (Macondo):** `H7 Q(I)` (11, lv `BORSTX`)
 - **Optimal (MAGPIE):** `H7 B(I)RO` (12, lv `QSTX`)
-- **Coaching:** Macondo views H7 Q(I) as optimal, whereas MAGPIE narrowly favors H7 B(I)RO for a marginally better score and leave.
+- **Coaching:** While MAGPIE slightly prefers H7 B(I)RO to shed tiles, Macondo endorses H7 Q(I) for preserving the flexible BORSTX leave, making H7 Q(I) a sound play.
+
+| 2-Ply Sim Metric | Played: `H7 Q(I)` (`BORSTX`) | MAGPIE Opt: `H7 B(I)RO` (`QSTX`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 11 | 12 | -1 |
+| **Static Leave Value** | +8.1 | -1.9 | +9.9 |
+| **Opp Next Turn (Bingo %)** | 34.1 (14.0%) | 31.3 (11.5%) | -2.8 pts (+2.5% bingo) |
+| **Your Next Turn (Bingo %)** | 41.0 (1.7%) | 40.3 (0.1%) | +0.6 pts (+1.5% bingo) |
+| **2-Ply Win % / Equity** | 43.6% / +23.1 | 41.0% / +18.1 | +2.5% / +5.0 |
 
 <details>
 <summary>Boards on Turn 4 — Macondo: <code>H7 Q(I)</code> (11) | MAGPIE: <code>H7 B(I)RO</code> (12) | Rack: <code>BOQRSTX</code></summary>
@@ -130,7 +146,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `M4 (PRE)X` (21, lv `?BORST`) — Macondo: ❌ Large (14.8%, -34.3 eq) | MAGPIE: ❌ Large (16.5%, -37.8 eq)
 - **Optimal:** `12D BOSTRyX` (87)
-- **Coaching:** Both engines flag M4 (PRE)X as a large mistake, missing the much stronger bingo 12D BOSTRyX for 87 points.
+- **Coaching:** Missing the natural blank bingo 12D BOSTRyX for 87 points is a major blunder that forfeits massive immediate score. Choosing M4 (PRE)X instead keeps the blank but sacrifices over 14% win probability by allowing the opponent easy board counterplay.
+
+| 2-Ply Sim Metric | Played: `M4 (PRE)X` (`?BORST`) | Optimal: `12D BOSTRyX` | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 21 | 87 | -66 |
+| **Static Leave Value** | +39.2 | +0.0 | +39.2 |
+| **Opp Next Turn (Bingo %)** | 41.7 (17.9%) | 35.3 (10.2%) | -6.4 pts (+7.6% bingo) |
+| **Your Next Turn (Bingo %)** | 77.4 (88.6%) | 39.3 (11.3%) | +38.1 pts (+77.3% bingo) |
+| **2-Ply Win % / Equity** | 61.7% / +57.4 | 76.4% / +90.3 | -14.7% / -32.9 |
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>12D BOSTRyX</code> (87) | Rack: <code>?BORSTX</code></summary>
@@ -145,7 +169,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `12F BORScHT` (80) — Macondo: 🟡 Small (2.7%, -6.7 eq) | MAGPIE: 🟠 Medium (5.2%)
 - **Optimal:** `12D BROTHaS` (85)
-- **Coaching:** Both engines evaluate 12F BORScHT as slightly inferior to 12D BROTHaS, with MAGPIE noting this as a medium severity loss.
+- **Coaching:** Playing 12F BORScHT scores a solid bingo, though 12D BROTHaS is marginally superior across both engines due to slightly higher immediate points and tighter board control.
+
+| 2-Ply Sim Metric | Played: `12F BORScHT` | Optimal: `12D BROTHaS` | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 80 | 85 | -5 |
+| **Static Leave Value** | +0.0 | +0.0 | +0.0 |
+| **Opp Next Turn (Bingo %)** | 39.0 (13.9%) | 38.5 (13.0%) | -0.5 pts (+0.8% bingo) |
+| **Your Next Turn (Bingo %)** | 42.9 (15.8%) | 41.2 (16.6%) | +1.7 pts (-0.9% bingo) |
+| **2-Ply Win % / Equity** | 76.0% / +83.2 | 77.4% / +87.0 | -1.4% / -3.8 |
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>12D BROTHaS</code> (85) | Rack: <code>?BHORST</code></summary>
@@ -160,7 +192,7 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `11K EUOI` (20, lv `AIR`) — ✅ Optimal
 - **Optimal:** `11K EUOI` (20, lv `AIR`)
-- **Coaching:** Both engines agree that 11K EUOI is the optimal way to cycle vowels and retain AIR.
+- **Coaching:** Played optimal move 11K EUOI to shed four surplus vowels while preserving the balanced AIR leave.
 
 <details>
 <summary>Board on Turn 7 — Optimal (Macondo & MAGPIE): <code>11K EUOI</code> (20) | Rack: <code>AEIIORU</code></summary>
@@ -175,7 +207,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `10N KA` (32, lv `AAEIR`) — Macondo: 🟡 Small (2.5%, -5.5 eq) | MAGPIE: 🟠 Medium (3.4%, -4.9 eq)
 - **Optimal:** `F9 AKE(B)IA` (24, lv `AR`)
-- **Coaching:** Both engines agree that 10N KA is slightly sub-optimal compared to F9 AKE(B)IA, resulting in a medium loss in equity.
+- **Coaching:** Playing 10N KA prioritizes immediate score but leaves an awkward, vowel-heavy AAEIR rack. The optimal play F9 AKE(B)IA consumes the duplicate vowels, generating higher second-ply scoring and bingo frequency.
+
+| 2-Ply Sim Metric | Played: `10N KA` (`AAEIR`) | Optimal: `F9 AKE(B)IA` (`AR`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 32 | 24 | +8 |
+| **Static Leave Value** | -3.2 | +3.4 | -6.5 |
+| **Opp Next Turn (Bingo %)** | 39.7 (15.3%) | 42.1 (16.4%) | +2.4 pts (-1.1% bingo) |
+| **Your Next Turn (Bingo %)** | 28.0 (17.4%) | 42.8 (23.7%) | -14.7 pts (-6.3% bingo) |
+| **2-Ply Win % / Equity** | 75.5% / +20.0 | 78.0% / +24.9 | -2.5% / -4.8 |
 
 <details>
 <summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>F9 AKE(B)IA</code> (24) | Rack: <code>AAAEIKR</code></summary>
@@ -191,7 +231,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `13B AERIE` (14, lv `AI`) — Macondo: 🟠 Medium (3.1%, -3.4 eq) | MAGPIE: 🟠 Medium (3.6%)
 - **Optimal (Macondo):** `I14 AI` (9, lv `AEEIR`)
 - **Optimal (MAGPIE):** `15H (T)AIRA` (6, lv `EEI`)
-- **Coaching:** Macondo prefers recycling the heavy vowel-heavy duplication via I14 AI, while MAGPIE suggests 15H (T)AIRA, both pointing to medium inaccuracies in the played AERIE.
+- **Coaching:** Playing 13B AERIE exposes an open vowel next to a double-word lane, boosting the opponent's bingo counterplay significantly. Defensive options like I14 AI or 15H (T)AIRA keep the board constrained while protecting the lead.
+
+| 2-Ply Sim Metric | Played: `13B AERIE` (`AI`) | Macondo Opt: `I14 AI` (`AEEIR`) | MAGPIE Opt: `15H (T)AIRA` (`EEI`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 14 | 9 | 6 |
+| **Static Leave Value** | -0.9 | -0.6 | -4.4 |
+| **Opp Next Turn (Bingo %)** | 44.0 (26.1%) | 29.6 (7.1%) | 28.9 (4.0%) |
+| **Your Next Turn (Bingo %)** | 36.3 (17.6%) | 24.9 (6.6%) | 24.1 (2.4%) |
+| **2-Ply Win % / Equity** | 72.4% / +6.0 | 71.6% / +4.0 | 68.7% / -2.0 |
 
 <details>
 <summary>Boards on Turn 9 — Macondo: <code>I14 AI</code> (9) | MAGPIE: <code>15H (T)AIRA</code> (6) | Rack: <code>AAEEIIR</code></summary>
@@ -212,7 +260,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 
 - **Played:** `A7 AEDINE` (28, lv `E`) — Macondo: ❌ Large (11.0%, -36.3 eq) | MAGPIE: ❌ Large (15.8%, -44.9 eq)
 - **Optimal:** `15F DE(T)AINEE` (60)
-- **Coaching:** Both engines classify A7 AEDINE as a large mistake, missing the chance to go out or score heavily with 15F DE(T)AINEE.
+- **Coaching:** Overlooking the 8-letter bingo 15F DE(T)AINEE for 60 points in favor of A7 AEDINE represents a costly oversight. Playing A7 AEDINE leaves an exposed triple-word lane and reduces win probability substantially.
+
+| 2-Ply Sim Metric | Played: `A7 AEDINE` (`E`) | Optimal: `15F DE(T)AINEE` | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 28 | 60 | -32 |
+| **Static Leave Value** | +1.8 | +0.0 | +1.8 |
+| **Opp Next Turn (Bingo %)** | 48.3 (26.8%) | 41.6 (15.1%) | -6.7 pts (+11.8% bingo) |
+| **Your Next Turn (Bingo %)** | 44.1 (25.8%) | 38.0 (13.7%) | +6.1 pts (+12.1% bingo) |
+| **2-Ply Win % / Equity** | 84.2% / +24.7 | 93.8% / +57.1 | -9.6% / -32.4 |
 
 <details>
 <summary>Board on Turn 10 — Optimal (Macondo & MAGPIE): <code>15F DE(T)AINEE</code> (60) | Rack: <code>ADEEEIN</code></summary>
@@ -228,7 +284,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `14D UTE` (18, lv `EORU`) — Macondo: 🟡 Small (1.6%, -0.7 eq) | MAGPIE: 🟠 Medium (6.3%)
 - **Optimal (Macondo):** `(exch EOUU)` (0, lv `ERT`)
 - **Optimal (MAGPIE):** `14H (F)EU` (8, lv `EORTU`)
-- **Coaching:** Macondo prefers an outright exchange of EOUU, while MAGPIE evaluates 14H (F)EU differently; both agree 14D UTE is sub-optimal.
+- **Coaching:** Playing 14D UTE leaves a sluggish EORU rack with low turnover. Macondo prefers (exch EOUU) to reset rack flexibility, while MAGPIE prefers 14H (F)EU to promote better tile draw potential.
+
+| 2-Ply Sim Metric | Played: `14D UTE` (`EORU`) | Macondo Opt: `(exch EOUU)` (`ERT`) | MAGPIE Opt: `14H (F)EU` (`EORTU`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 18 | 0 | 8 |
+| **Static Leave Value** | -1.6 | +8.1 | +6.2 |
+| **Opp Next Turn (Bingo %)** | 40.3 (23.2%) | 45.0 (25.0%) | 44.0 (23.5%) |
+| **Your Next Turn (Bingo %)** | 33.8 (18.2%) | 49.8 (42.4%) | 45.3 (40.2%) |
+| **2-Ply Win % / Equity** | 76.6% / +8.5 | 73.5% / +4.0 | 75.5% / +6.3 |
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>(exch EOUU)</code> (0) | MAGPIE: <code>14H (F)EU</code> (8) | Rack: <code>EEORTUU</code></summary>
@@ -250,7 +314,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `B6 CERO` (19, lv `AUY`) — Macondo: 🟠 Medium (3.8%, -13.2 eq) | MAGPIE: 🟠 Medium (5.0%, -5.9 eq)
 - **Optimal (Macondo):** `B4 COYER` (22, lv `AU`)
 - **Optimal (MAGPIE):** `B5 OCREA` (20, lv `UY`)
-- **Coaching:** Macondo favors B4 COYER while MAGPIE prefers B5 OCREA; both engines agree that playing B6 CERO incurs a medium loss.
+- **Coaching:** Playing B6 CERO leaves an uncomfortable AUY leave that restricts upcoming scoring. Choosing B4 COYER or B5 OCREA sheds tiles more efficiently while keeping opponent counterplay low.
+
+| 2-Ply Sim Metric | Played: `B6 CERO` (`AUY`) | Macondo Opt: `B4 COYER` (`AU`) | MAGPIE Opt: `B5 OCREA` (`UY`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 19 | 22 | 20 |
+| **Static Leave Value** | -4.9 | -4.6 | -4.5 |
+| **Opp Next Turn (Bingo %)** | 22.9 (0.0%) | 33.4 (20.9%) | 35.4 (13.5%) |
+| **Your Next Turn (Bingo %)** | 26.7 (2.5%) | 30.0 (12.0%) | 34.3 (3.2%) |
+| **2-Ply Win % / Equity** | 83.6% / +12.5 | 84.7% / +14.2 | 86.1% / +15.5 |
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>B4 COYER</code> (22) | MAGPIE: <code>B5 OCREA</code> (20) | Rack: <code>ACEORUY</code></summary>
@@ -272,7 +344,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `5E YUZU` (44, lv `AET`) — Macondo: 🟡 Small (1.6%, +18.7 eq) | MAGPIE: 🟡 Small (2.6%)
 - **Optimal (Macondo):** `5E ZETA` (50, lv `UUY`)
 - **Optimal (MAGPIE):** `14N YU` (20, lv `AETUZ`)
-- **Coaching:** Macondo prefers 5E ZETA for higher scoring and equity, whereas MAGPIE rates 14N YU as an alternative, but both engines agree 5E YUZU is a small inaccuracy.
+- **Coaching:** Playing 5E YUZU scores 44 points and leaves a playable AET, though Macondo slightly favors 5E ZETA for maximum point intake despite its clunky leave.
+
+| 2-Ply Sim Metric | Played: `5E YUZU` (`AET`) | Macondo Opt: `5E ZETA` (`UUY`) | MAGPIE Opt: `14N YU` (`AETUZ`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 44 | 50 | 20 |
+| **Static Leave Value** | +5.1 | -15.4 | +9.4 |
+| **Opp Next Turn (Bingo %)** | 22.5 (0.4%) | 24.2 (0.3%) | 51.0 (31.0%) |
+| **Your Next Turn (Bingo %)** | 27.7 (10.5%) | 26.8 (0.5%) | 55.0 (1.2%) |
+| **2-Ply Win % / Equity** | 98.0% / +39.8 | 96.8% / +28.3 | 92.4% / +17.4 |
 
 <details>
 <summary>Boards on Turn 13 — Macondo: <code>5E ZETA</code> (50) | MAGPIE: <code>14N YU</code> (20) | Rack: <code>AETUUYZ</code></summary>
@@ -294,7 +374,15 @@ No clock times were recorded for this match, so time trouble cannot be directly 
 - **Played:** `G3 WI(Z)` (19, lv `AEEIT`) — Macondo: ❌ Large (50.0%) | MAGPIE: ❌ Large (50.0%)
 - **Optimal (Macondo):** `G3 WA(Z)` (19, lv `EEIIT`)
 - **Optimal (MAGPIE):** `3F TWI(G)` (12, lv `AEEI`)
-- **Coaching:** Macondo and MAGPIE disagree on the exact letter choice for the terminal play G3 WI(Z) versus WA(Z) or TWI(G), resulting in a divergent large evaluation loss at game end.
+- **Coaching:** Playing G3 WI(Z) is a severe endgame error that leaves an 'A' hook at G2, granting the opponent a guaranteed 100% bingo response rate. Playing G3 WA(Z) or 3F TWI(G) avoids exposing the hook and guarantees the victory.
+
+| 2-Ply Sim Metric | Played: `G3 WI(Z)` (`AEEIT`) | Macondo Opt: `G3 WA(Z)` (`EEIIT`) | MAGPIE Opt: `3F TWI(G)` (`AEEI`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 19 | 19 | 12 |
+| **Static Leave Value** | -2.5 | -12.8 | -7.7 |
+| **Opp Next Turn (Bingo %)** | 93.1 (100.0%) | 35.2 (12.8%) | 36.1 (12.8%) |
+| **Your Next Turn (Bingo %)** | 0.0 (0.0%) | 19.8 (0.0%) | 19.0 (0.0%) |
+| **2-Ply Win % / Equity** | 49.7% / -86.9 | 100.0% / -6.0 | 99.8% / -17.1 |
 
 <details>
 <summary>Boards on Turn 14 — Macondo: <code>G3 WA(Z)</code> (19) | MAGPIE: <code>3F TWI(G)</code> (12) | Rack: <code>AEEIITW</code></summary>

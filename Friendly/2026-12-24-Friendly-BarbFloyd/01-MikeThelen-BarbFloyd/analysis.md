@@ -39,17 +39,17 @@
 
 ## High-Level Summary
 
-Mike Thelen defeated Barb Floyd 346 to 294 in a 15-turn game adjudicated under the CSW24 lexicon. Both engines highlight multiple costly inaccuracies, with Macondo recording a 5.20 mistake index and MAGPIE a 4.40 mistake index, reflecting several medium and large tactical errors. The game was largely shaped by missed scoring opportunities in the midgame and endgame transition, alongside imperfect rack management.
+Mike Thelen defeated Barb Floyd 346–294, but both engines flagged several costly inaccuracies across the middle and endgame phases. Macondo assessed a Mistake Index of 5.20 (1525 estimated ELO) with 6 small, 2 medium, and 3 large errors, while MAGPIE assessed a 4.40 Mistake Index with 2 small, 2 medium, and 3 large errors. Strategic breakdowns were driven by suboptimal tile turnover, sacrificing high-scoring mainlines to retain redundant consonants, and missing an endgame bingo with N2 SQuEg. Despite these mistakes, early board control and favorable bag draws allowed Thelen to maintain the lead throughout.
 
 ## Key Mistake Patterns & Top Takeaways
 
-1. Prioritize high-scoring developmental plays and board control over defensive stagnation; playing low-scoring dumps like 8D MAILL or B2 LUV unnecessarily surrenders substantial equity.
-2. Monitor tile distributions closely in the pre-endgame phase to avoid dumping power tiles like the Q incorrectly or failing to convert leaves into optimal endgames.
-3. Eliminate large tactical swings by thoroughly evaluating board openings, as seen in costly errors like playing 10C TOR(T)IERE instead of H8 (L)OITERER and H2 AEROGE(L) instead of 14L EGO.
+1. Prioritize tile turnover and raw scoring over keeping defensive leaves when high-scoring mainlines are available, as seen on Turn 6 where 13I VULNS outscored B2 LUV by 25 points.
+2. Avoid partial rack dumps that open dangerous triple-word lanes without compensation; Turn 9's H2 AEROGE(L) opened H1 to opponent bingos while skipping the 23-point 14L EGO.
+3. Maintain strict endgame tracking of heavy tiles and blanks to spot out-bingos or high-scoring plays like N2 SQuEg rather than leaving the Q stranded.
 
 ## Clock & Time-Trouble Review
 
-No clock times were recorded in the game data, preventing analysis of time management or time-trouble mistakes.
+No clock remaining times were recorded in the game data. Consequently, it is not possible to evaluate whether specific inaccuracies occurred under time pressure or during severe time trouble. Players should ensure time tracking is enabled in future logs for comprehensive clock management analysis.
 
 ## Turn-by-Turn Coaching Notes
 
@@ -57,7 +57,7 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `8D MAILL` (20, lv `IR`) — ✅ Optimal
 - **Optimal:** `8D MAILL` (20, lv `IR`)
-- **Coaching:** Both engines agree that 8D MAILL is optimal for 20 points, retaining an IR leave.
+- **Coaching:** 8D MAILL is the optimal opening play, balancing 20 immediate points with a clean IR leave.
 
 <details>
 <summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>8D MAILL</code> (20) | Rack: <code>AIILLMR</code></summary>
@@ -72,7 +72,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `10C TOR(T)IERE` (60) — Macondo: 🟠 Medium (5.6%, -15.6 eq) | MAGPIE: 🟠 Medium (5.1%, -14.1 eq)
 - **Optimal:** `H8 (L)OITERER` (77)
-- **Coaching:** Both engines penalize 10C TOR(T)IERE as a medium mistake, noting that H8 (L)OITERER yields 77 points and a better transition.
+- **Coaching:** Playing 10C TOR(T)IERE surrenders 17 immediate points compared to H8 (L)OITERER. Although H8 (L)OITERER claims the H15 triple-word score lane and slightly elevates opponent counterplay, the raw score gain far outweighs the minor defensive exposure.
+
+| 2-Ply Sim Metric | Played: `10C TOR(T)IERE` | Optimal: `H8 (L)OITERER` | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 60 | 77 | -17 |
+| **Static Leave Value** | +0.0 | +0.0 | +0.0 |
+| **Opp Next Turn (Bingo %)** | 34.6 (17.7%) | 37.3 (22.8%) | +2.7 pts (-5.1% bingo) |
+| **Your Next Turn (Bingo %)** | 41.0 (18.3%) | 40.6 (21.4%) | +0.4 pts (-3.1% bingo) |
+| **2-Ply Win % / Equity** | 71.2% / +65.7 | 76.3% / +79.9 | -5.1% / -14.2 |
 
 <details>
 <summary>Board on Turn 2 — Optimal (Macondo & MAGPIE): <code>H8 (L)OITERER</code> (77) | Rack: <code>EEIORRT</code></summary>
@@ -87,7 +95,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `11J FANK` (27, lv `OOS`) — Macondo: 🟡 Small (0.4%, -1.6 eq) | MAGPIE: 🟡 Small (1.2%, -4.0 eq)
 - **Optimal:** `C10 (T)OOK` (21, lv `AFNS`)
-- **Coaching:** Both engines categorize 11J FANK for 27 points as a small inaccuracy, preferring C10 (T)OOK for a safer leave.
+- **Coaching:** 11J FANK takes 6 additional points but leaves a clunky OOS rack, whereas C10 (T)OOK holds the superior AFNS leave. Retaining AFNS yields significantly higher leave value and improves ply-2 bingo production.
+
+| 2-Ply Sim Metric | Played: `11J FANK` (`OOS`) | Optimal: `C10 (T)OOK` (`AFNS`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 27 | 21 | +6 |
+| **Static Leave Value** | +1.9 | +8.1 | -6.2 |
+| **Opp Next Turn (Bingo %)** | 40.3 (18.9%) | 35.3 (18.3%) | -5.1 pts (+0.7% bingo) |
+| **Your Next Turn (Bingo %)** | 40.8 (19.2%) | 41.8 (20.4%) | -1.0 pts (-1.2% bingo) |
+| **2-Ply Win % / Equity** | 78.6% / +30.3 | 78.8% / +31.4 | -0.2% / -1.1 |
 
 <details>
 <summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>C10 (T)OOK</code> (21) | Rack: <code>AFKNOOS</code></summary>
@@ -102,7 +118,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `D4 SODO(M)` (16, lv `OOS`) — Macondo: 🟡 Small (2.6%, -6.3 eq) | MAGPIE: 🟡 Small (2.4%, -6.7 eq)
 - **Optimal:** `12D (D)OODOO` (9, lv `SS`)
-- **Coaching:** Both engines evaluate D4 SODO(M) for 16 points as a small mistake, with 12D (D)OODOO preferred to manage the double-S.
+- **Coaching:** D4 SODO(M) grabs 16 points but leaves OOS and exposes a vowel next to the E5 double-word square. In contrast, 12D (D)OODOO unloads four vowels to keep an SS leave (+9.98 leave value), elevating ply-2 bingo equity to 24.9% while suppressing opponent scoring.
+
+| 2-Ply Sim Metric | Played: `D4 SODO(M)` (`OOS`) | Optimal: `12D (D)OODOO` (`SS`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 16 | 9 | +7 |
+| **Static Leave Value** | +1.9 | +10.0 | -8.1 |
+| **Opp Next Turn (Bingo %)** | 46.7 (18.3%) | 42.8 (13.1%) | -3.8 pts (+5.2% bingo) |
+| **Your Next Turn (Bingo %)** | 41.1 (18.6%) | 47.4 (24.9%) | -6.3 pts (-6.3% bingo) |
+| **2-Ply Win % / Equity** | 73.8% / +14.6 | 75.3% / +18.1 | -1.5% / -3.5 |
 
 <details>
 <summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>12D (D)OODOO</code> (9) | Rack: <code>DOOOOSS</code></summary>
@@ -117,7 +141,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `E10 (R)HO` (25, lv `LNOSU`) — Macondo: 🟡 Small (0.9%, -3.7 eq) | MAGPIE: 🟡 Suboptimal (0.3%, -1.2 eq)
 - **Optimal:** `M11 (KI)LO` (16, lv `HNOSU`)
-- **Coaching:** Both engines validate E10 (R)HO for 25 points as an optimal or near-optimal move with minor leave divergence.
+- **Coaching:** E10 (R)HO takes 25 points but leaves LNOSU, whereas M11 (KI)LO holds HNOSU while exposing a vowel at N14. M11 (KI)LO provides higher ply-2 mean scoring and superior rack balance despite giving up 9 immediate points.
+
+| 2-Ply Sim Metric | Played: `E10 (R)HO` (`LNOSU`) | Optimal: `M11 (KI)LO` (`HNOSU`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 25 | 16 | +9 |
+| **Static Leave Value** | +7.6 | +9.1 | -1.5 |
+| **Opp Next Turn (Bingo %)** | 44.4 (15.3%) | 41.4 (17.7%) | -3.0 pts (-2.4% bingo) |
+| **Your Next Turn (Bingo %)** | 46.5 (35.3%) | 55.6 (32.5%) | -9.1 pts (+2.8% bingo) |
+| **2-Ply Win % / Equity** | 75.6% / +28.1 | 76.0% / +29.6 | -0.4% / -1.5 |
 
 <details>
 <summary>Board on Turn 5 — Optimal (Macondo & MAGPIE): <code>M11 (KI)LO</code> (16) | Rack: <code>HLNOOSU</code></summary>
@@ -132,7 +164,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `B2 LUV` (22, lv `NORS`) — Macondo: ❌ Large (8.4%, -22.1 eq) | MAGPIE: ❌ Large (10.5%, -30.6 eq)
 - **Optimal:** `13I VULNS` (47, lv `OR`)
-- **Coaching:** Both engines flag B2 LUV for 22 points as a large error, missing the much stronger 13I VULNS scoring 47 points.
+- **Coaching:** B2 LUV represents a major strategic error, sacrificing 25 immediate points to preserve NORS. The optimal 13I VULNS cashes 47 points while holding OR, limiting opponent counterplay (mean opponent score 36.7 vs 47.4) and generating far greater overall equity.
+
+| 2-Ply Sim Metric | Played: `B2 LUV` (`NORS`) | Optimal: `13I VULNS` (`OR`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 22 | 47 | -25 |
+| **Static Leave Value** | +12.9 | +0.9 | +12.0 |
+| **Opp Next Turn (Bingo %)** | 47.4 (17.0%) | 36.7 (15.5%) | -10.7 pts (+1.5% bingo) |
+| **Your Next Turn (Bingo %)** | 53.6 (41.1%) | 42.7 (18.9%) | +10.9 pts (+22.2% bingo) |
+| **2-Ply Win % / Equity** | 77.7% / +30.2 | 85.2% / +51.2 | -7.5% / -21.1 |
 
 <details>
 <summary>Board on Turn 6 — Optimal (Macondo & MAGPIE): <code>13I VULNS</code> (47) | Rack: <code>LNORSUV</code></summary>
@@ -148,7 +188,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `13J NEMN` (37, lv `ORS`) — Macondo: 🟡 Small (1.3%, -4.6 eq) | MAGPIE: ✅ Optimal
 - **Optimal (Macondo):** `13I MONER` (43, lv `NS`)
 - **Optimal (MAGPIE):** `13J NEMN` (37, lv `ORS`)
-- **Coaching:** Macondo rates 13J NEMN for 37 points as a small error compared to 13I MONER, while MAGPIE ranks it as optimal.
+- **Coaching:** Macondo prefers 13I MONER for 6 extra points and an NS leave, while MAGPIE rates the played 13J NEMN as optimal due to its strong ORS leave (+12.3 leave value) promoting 37.3% ply-2 bingo odds.
+
+| 2-Ply Sim Metric | Played: `13J NEMN` (`ORS`) | Macondo Opt: `13I MONER` (`NS`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 37 | 43 | -6 |
+| **Static Leave Value** | +12.3 | +9.7 | +2.6 |
+| **Opp Next Turn (Bingo %)** | 35.9 (16.5%) | 40.3 (17.4%) | +4.5 pts (-0.9% bingo) |
+| **Your Next Turn (Bingo %)** | 51.8 (37.3%) | 53.8 (32.3%) | -2.0 pts (+5.0% bingo) |
+| **2-Ply Win % / Equity** | 80.4% / +55.0 | 81.3% / +58.0 | -0.9% / -3.0 |
 
 <details>
 <summary>Boards on Turn 7 — Macondo: <code>13I MONER</code> (43) | MAGPIE: <code>13J NEMN</code> (37) | Rack: <code>EMNNORS</code></summary>
@@ -170,7 +218,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `G13 TAO` (11, lv `AORS`) — Macondo: 🟡 Small (0.5%, -1.7 eq) | MAGPIE: ✅ Optimal
 - **Optimal (Macondo):** `14H (R)OO` (9, lv `AARST`)
 - **Optimal (MAGPIE):** `G13 TAO` (11, lv `AORS`)
-- **Coaching:** Macondo views G13 TAO for 11 points as a small inaccuracy compared to 14H (R)OO, while MAGPIE considers it optimal.
+- **Coaching:** Macondo favors 14H (R)OO to dump double-O and keep AARST (+15.09 leave value) for a 51.8% ply-2 bingo rate, whereas MAGPIE agrees with G13 TAO for immediate score and balanced AORS equity.
+
+| 2-Ply Sim Metric | Played: `G13 TAO` (`AORS`) | Macondo Opt: `14H (R)OO` (`AARST`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 11 | 9 | +2 |
+| **Static Leave Value** | +13.2 | +15.1 | -1.9 |
+| **Opp Next Turn (Bingo %)** | 32.6 (10.9%) | 35.5 (14.6%) | +2.9 pts (-3.7% bingo) |
+| **Your Next Turn (Bingo %)** | 45.7 (33.9%) | 53.5 (51.8%) | -7.9 pts (-18.0% bingo) |
+| **2-Ply Win % / Equity** | 76.9% / +25.4 | 78.1% / +28.1 | -1.2% / -2.6 |
 
 <details>
 <summary>Boards on Turn 8 — Macondo: <code>14H (R)OO</code> (9) | MAGPIE: <code>G13 TAO</code> (11) | Rack: <code>AAOORST</code></summary>
@@ -191,7 +247,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `H2 AEROGE(L)` (9, lv `S`) — Macondo: ❌ Large (11.3%, -28.4 eq) | MAGPIE: ❌ Large (12.4%)
 - **Optimal:** `14L EGO` (23, lv `AERS`)
-- **Coaching:** Both engines agree that H2 AEROGE(L) for 9 points is a large mistake, missing 14L EGO which scores 23 points.
+- **Coaching:** H2 AEROGE(L) scores only 9 points while exposing the H1 triple-word lane, allowing opponent bingo rates to reach 22.0%. 14L EGO was vastly superior, scoring 23 points and holding AERS (+21.05 leave value) to boost future bingo equity to 46.1%.
+
+| 2-Ply Sim Metric | Played: `H2 AEROGE(L)` (`S`) | Optimal: `14L EGO` (`AERS`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 9 | 23 | -14 |
+| **Static Leave Value** | +9.2 | +21.1 | -11.9 |
+| **Opp Next Turn (Bingo %)** | 40.7 (22.0%) | 32.5 (11.7%) | -8.2 pts (+10.3% bingo) |
+| **Your Next Turn (Bingo %)** | 48.0 (28.6%) | 53.4 (46.1%) | -5.3 pts (-17.5% bingo) |
+| **2-Ply Win % / Equity** | 76.5% / +19.1 | 86.0% / +45.3 | -9.5% / -26.2 |
 
 <details>
 <summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>14L EGO</code> (23) | Rack: <code>AEEGORS</code></summary>
@@ -207,7 +271,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `F2 ORE` (18, lv `EHNS`) — Macondo: 🟠 Medium (5.8%, -14.7 eq) | MAGPIE: ❌ Large (8.2%)
 - **Optimal (Macondo):** `14M EH` (18, lv `ENORS`)
 - **Optimal (MAGPIE):** `I1 HONER` (24, lv `ES`)
-- **Coaching:** Macondo classifies F2 ORE for 18 points as a medium mistake, whereas MAGPIE rates it as a large mistake preferring I1 HONER for 24 points.
+- **Coaching:** F2 ORE leaves EHNS with limited bingo potential (23.5%), missing better strategic alternatives. Macondo prefers 14M EH for its ENORS leave (+21.97 leave value) yielding 55.1% bingo equity, while MAGPIE favors I1 HONER for 6 extra immediate points despite opening the H1 lane.
+
+| 2-Ply Sim Metric | Played: `F2 ORE` (`EHNS`) | Macondo Opt: `14M EH` (`ENORS`) | MAGPIE Opt: `I1 HONER` (`ES`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 18 | 18 | 24 |
+| **Static Leave Value** | +15.5 | +22.0 | +12.8 |
+| **Opp Next Turn (Bingo %)** | 32.2 (9.4%) | 36.1 (10.3%) | 31.3 (9.1%) |
+| **Your Next Turn (Bingo %)** | 45.9 (23.5%) | 59.2 (55.1%) | 46.1 (23.1%) |
+| **2-Ply Win % / Equity** | 80.3% / +30.9 | 83.4% / +39.1 | 84.1% / +37.7 |
 
 <details>
 <summary>Boards on Turn 10 — Macondo: <code>14M EH</code> (18) | MAGPIE: <code>I1 HONER</code> (24) | Rack: <code>EEHNORS</code></summary>
@@ -229,7 +301,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `9J DENCH` (21, lv `NS`) — Macondo: ✅ Optimal | MAGPIE: 🟡 Suboptimal (0.3%, -9.0 eq)
 - **Optimal (Macondo):** `9J DENCH` (21, lv `NS`)
 - **Optimal (MAGPIE):** `7H (E)ND` (5, lv `CEHNS`)
-- **Coaching:** Macondo considers 9J DENCH for 21 points optimal, while MAGPIE grades it suboptimally in favor of 7H (E)ND.
+- **Coaching:** Macondo considers 9J DENCH optimal for scoring 21 points while shedding heavy consonants, whereas MAGPIE slightly prefers 7H (E)ND for a 5-point score to preserve CEHNS (+22.0 leave value) and maximize next-turn bingo potential.
+
+| 2-Ply Sim Metric | Played: `9J DENCH` (`NS`) | MAGPIE Opt: `7H (E)ND` (`CEHNS`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 21 | 5 | +16 |
+| **Static Leave Value** | +9.7 | +22.0 | -12.3 |
+| **Opp Next Turn (Bingo %)** | 29.9 (9.5%) | 26.5 (6.6%) | -3.4 pts (+2.8% bingo) |
+| **Your Next Turn (Bingo %)** | 40.1 (16.6%) | 60.2 (43.7%) | -20.1 pts (-27.1% bingo) |
+| **2-Ply Win % / Equity** | 82.0% / +31.5 | 79.9% / +32.0 | +2.1% / -0.5 |
 
 <details>
 <summary>Boards on Turn 11 — Macondo: <code>9J DENCH</code> (21) | MAGPIE: <code>7H (E)ND</code> (5) | Rack: <code>CDEHNNS</code></summary>
@@ -251,7 +331,15 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `L6 JIN(N)` (12, lv `?DES`) — Macondo: 🟡 Small (0.5%, +5.1 eq) | MAGPIE: 🟠 Medium (3.8%)
 - **Optimal (Macondo):** `7L NID` (12, lv `?EJS`)
 - **Optimal (MAGPIE):** `7K JeED` (19, lv `INS`)
-- **Coaching:** Macondo evaluates L6 JIN(N) for 12 points as a small inaccuracy, while MAGPIE flags it as a medium mistake preferring 7K JeED.
+- **Coaching:** L6 JIN(N) holds a strong ?DES leave (+40.31 leave value), though engines diverge on the best line. Macondo prefers 7L NID to retain ?EJS for maximum win percentage, while MAGPIE advocates 7K JeED to cash the J for 19 points using a blank.
+
+| 2-Ply Sim Metric | Played: `L6 JIN(N)` (`?DES`) | Macondo Opt: `7L NID` (`?EJS`) | MAGPIE Opt: `7K JeED` (`INS`) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 12 | 12 | 19 |
+| **Static Leave Value** | +40.3 | +35.2 | +13.5 |
+| **Opp Next Turn (Bingo %)** | 25.0 (0.9%) | 22.0 (0.0%) | 23.0 (0.0%) |
+| **Your Next Turn (Bingo %)** | 46.6 (23.4%) | 39.5 (5.6%) | 30.1 (0.9%) |
+| **2-Ply Win % / Equity** | 97.7% / +27.3 | 97.3% / +28.6 | 97.4% / -1.5 |
 
 <details>
 <summary>Boards on Turn 12 — Macondo: <code>7L NID</code> (12) | MAGPIE: <code>7K JeED</code> (19) | Rack: <code>?DEIJNS</code></summary>
@@ -273,7 +361,7 @@ No clock times were recorded in the game data, preventing analysis of time manag
 - **Played:** `7C Y(O)` (9, lv `??DEOS`) — ✅ Optimal
 - **Optimal (Macondo):** `7C Y(O)` (9, lv `??DEOS`)
 - **Optimal (MAGPIE):** `I5 YO` (14, lv `??DES`)
-- **Coaching:** Macondo scores 7C Y(O) for 9 points as optimal, and MAGPIE matches the assessment while noting alternative placement options.
+- **Coaching:** 7C Y(O) is optimal under Macondo for preserving double blanks with ??DEOS to solidify win probability, while MAGPIE prefers I5 YO to gain 5 extra points while leaving ??DES.
 
 <details>
 <summary>Boards on Turn 13 — Macondo: <code>7C Y(O)</code> (9) | MAGPIE: <code>I5 YO</code> (14) | Rack: <code>??DEOSY</code></summary>
@@ -294,7 +382,7 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `I5 DOES` (24, lv `??Q`) — Macondo: ❌ Large (+20 pts) | MAGPIE: 🟡 Suboptimal (+20 pts, -20.0 eq)
 - **Optimal:** `N2 SQuEg` (38, lv `DO`)
-- **Coaching:** Both engines mark I5 DOES for 24 points as suboptimal, missing the superior N2 SQuEg conversion.
+- **Coaching:** I5 DOES is a costly endgame mistake that leaves the Q unplayed on a rack containing double blanks against an unseen rack of EIIRTW. Playing N2 SQuEg utilizes both blanks to score 38 points, disposes of the Q, and cleanly guarantees an out-bingo sequence.
 
 <details>
 <summary>Board on Turn 14 — Optimal (Macondo & MAGPIE): <code>N2 SQuEg</code> (38) | Rack: <code>??DEOQS</code></summary>
@@ -309,7 +397,7 @@ No clock times were recorded in the game data, preventing analysis of time manag
 
 - **Played:** `14M suQ` (27) — ✅ Optimal
 - **Optimal:** `14M suQ` (27)
-- **Coaching:** Both engines confirm 14M suQ for 27 points as the optimal endgame play to clear the rack.
+- **Coaching:** 14M suQ cleanly plays off the Q for 27 points to complete the game victory.
 
 <details>
 <summary>Board on Turn 15 — Optimal (Macondo & MAGPIE): <code>14M suQ</code> (27) | Rack: <code>??Q</code></summary>
