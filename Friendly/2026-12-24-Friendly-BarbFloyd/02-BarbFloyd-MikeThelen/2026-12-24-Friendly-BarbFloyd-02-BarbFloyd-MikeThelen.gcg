@@ -1,0 +1,208 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 BarbFloyd Barb Floyd
+#player2 MikeThelen Mike Thelen
+>BarbFloyd: COX 8G COX +24 24
+>MikeThelen: AABEEIO J5 OBIA +25 25
+#note [Macondo + Gemini]
+#note Optimal. Played J5 OBIA (25, 0.0% win% loss).
+#note Played J5 OBIA for 25 points, retaining AEE to maintain flexibility on a neutral opening board.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played J5 OBIA (25, 0.0% win% loss).
+#note Played J5 OBIA for 25 points, matching the optimal move and retaining an AEE leave to balance the early vowels.
+>BarbFloyd: FHIS 9H FISH +33 57
+>MikeThelen: ACEENRW K5 WEN +28 53
+#note [Macondo + Gemini]
+#note Optimal. Played K5 WEN (28, 0.0% win% loss).
+#note Played K5 WEN for 28 points, keeping ACER for a balanced mix of vowels and common consonants.
+#note
+#note [MAGPIE + Gemini]
+#note Suboptimal (-0.5% win%, -1.0 eq).
+#note Best: K3 REWAN (32, lv CE).
+#note Alt: K4 WEEN (24, lv ACR), K9 (H)EW (18, lv ACENR).
+#note Played K5 WEN for 28 points, slightly trailing the optimal K3 REWAN equity by retaining ACER instead of a tighter CE leave.
+>BarbFloyd: ELO L4 OLE +17 74
+>MikeThelen: ACEIRRV 3I CRAVE +33 86
+#note [Macondo + Gemini]
+#note Optimal. Played 3I CRAVE (33, 0.0% win% loss).
+#note Played 3I CRAVE for 33 points, dumping heavy surplus to leave IR.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 3I CRAVE (33, 0.0% win% loss).
+#note Played 3I CRAVE for 33 points, executing the top-engine line and keeping an IR leave.
+>BarbFloyd: EIL K9 .EIL +14 88
+>MikeThelen: IINORSU L10 NOIR +16 102
+#note [Macondo + Gemini]
+#note Small mistake (-1.7% win%, -3.4 eq).
+#note Best: N2 UNI (17, lv IORS).
+#note Alt: N3 NOIR (17, lv ISU), L11 OI (10, lv INRSU).
+#note Played L10 NOIR for 16 points, making a small mistake by missing N2 UNI for 17 points and a better leave.
+#note
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.6% win%, -2.6 eq).
+#note Best: N2 UNI (17, lv IORS).
+#note Alt: L11 OI (10, lv INRSU), N3 RUIN (17, lv IOS).
+#note Played L10 NOIR for 16 points, incurring a small mistake by missing the N2 UNI alternative that better managed the ISU leave.
+>BarbFloyd: AM G6 MA. +8 96
+#note Over-the-board scoring error: recorded as 7 on the scoresheet, actual score is 8.
+>MikeThelen: DEEIPSU F6 UP +16 118
+#note [Macondo + Gemini]
+#note Small mistake (-1.2% win%, -2.1 eq).
+#note Best: N2 PSEUD (35, lv EI).
+#note Alt: N1 UPSIDE (33, lv E), M6 PEDI (17, lv ESU).
+#note Played F6 UP for 16 points, committing a small mistake by failing to find N2 PSEUD for 35 points.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-3.0% win%, -6.2 eq).
+#note Best: N1 UPSIDE (33, lv E).
+#note Alt: N2 PSEUD (35, lv EI), N1 PEDI (26, lv ESU).
+#note Played F6 UP for 16 points, a medium mistake that missed the higher-scoring N1 UPSIDE line which offered superior board integration.
+>BarbFloyd: DHO 5D DOH +22 118
+>MikeThelen: ADEEIRS 14F DEARIES +69 187
+#note [Macondo + Gemini]
+#note Medium mistake (-5.5% win%, -12.2 eq).
+#note Best: N3 READIES (73).
+#note Alt: N3 DEARIES (72), 14F READIES (67).
+#note Played 14F DEARIES for 69 points, making a medium mistake by missing the top-scoring N3 READIES for 73 points and an empty leave.
+#note
+#note [MAGPIE + Gemini]
+#note Large mistake (-7.1% win%, -14.8 eq).
+#note Best: N3 DEARIES (72).
+#note Alt: N3 READIES (73), 14F READIES (67).
+#note Played 14F DEARIES for 69 points, registering a large mistake by failing to play N3 DEARIES for 72 points and a cleaner empty leave.
+>BarbFloyd: ELZ H12 ZE.L +69 187
+>MikeThelen: ?ENNNTT 10E TENT +12 199
+#note [Macondo + Gemini]
+#note Small mistake (-2.0% win%, -3.3 eq).
+#note Best: N3 NETT (17, lv ?NN).
+#note Alt: E4 N(O)T (8, lv ?ENNT).
+#note Played 10E TENT for 12 points, a small inaccuracy compared to N3 NETT which preserved superior equity with ?NN.
+#note
+#note [MAGPIE + Gemini]
+#note Medium mistake (-3.0% win%, -7.0 eq).
+#note Best: N1 TENT (19, lv ?NN).
+#note Alt: N3 NETT (17, lv ?NN), M9 TENT (14, lv ?NN).
+#note Played 10E TENT for 12 points, a medium mistake that missed the N1 TENT optimal placement for 19 points while preserving the ?NN leave.
+>BarbFloyd: AQU 6B QUA +35 222
+>MikeThelen: ?EMNNTU A2 UNMEaNT +95 294
+#note [Macondo + Gemini]
+#note Optimal. Played A2 UNMEaNT (95, 0.0% win% loss).
+#note Played A2 UNMEaNT for 95 points, executing the optimal bingo to empty the rack and dominate the score.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played A2 UNMEaNT (95, 0.0% win% loss).
+#note Played A2 UNMEaNT for 95 points, executing the optimal bingo cleanly and clearing the rack.
+>BarbFloyd: VY 10K ..VY +18 240
+>MikeThelen: EGRSTUY B2 GUY +29 323
+#note [Macondo + Gemini]
+#note Optimal. Played B2 GUY (29, 0.0% win% loss).
+#note Played B2 GUY for 29 points, keeping ERST to maintain strong scoring potential.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played B2 GUY (29, 0.0% win% loss).
+#note Played B2 GUY for 29 points, matching the optimal candidate and keeping ERST.
+>BarbFloyd: AEIPT 11C PIETA +22 262
+>MikeThelen: AENORST N2 TREASON +79 402
+#note [Macondo + Gemini]
+#note Optimal. Played N2 TREASON (79, 0.0% win% loss).
+#note Played N2 TREASON for 79 points, securing the optimal bingo and clearing the rack cleanly.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played N2 TREASON (79, 0.0% win% loss).
+#note Played N2 TREASON for 79 points, securing the board advantage with an optimal-tier play.
+>BarbFloyd: EKST O1 KEST +44 306
+>MikeThelen: DFJLORW 8L FO.D +36 438
+#note [Macondo + Gemini]
+#note Small mistake (-1.0 eq, -1 spread).
+#note Best: O7 WOF (38, lv DJLR).
+#note Played 8L FO(N)D for 36 points, a small inaccuracy where O7 WOF scored slightly higher at 38.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 8L FO(N)D (36, 0.0% win% loss).
+#note Played 8L FO(N)D for 36 points, navigating the early pre-endgame with a solid scoring play.
+>BarbFloyd: GI C11 .IG +12 318
+>MikeThelen: IJLORRW 7M J. +34 472
+#note [Macondo + Gemini]
+#note Optimal. Played 7M J(O) (34, 0.0% win% loss).
+#note Played 7M J(O) for 34 points, executing the precise endgame line to manage awkward high-value tiles.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 7M J(O) (34, 0.0% win% loss).
+#note Played 7M J(O) for 34 points in the endgame, matching the exact optimal continuation.
+>BarbFloyd: ?AABDGI B6 .AID +18 336
+>MikeThelen: ILORRW 13E LOW. +23 495
+#note [Macondo + Gemini]
+#note Optimal. Played 13E LOW(E) (23, 0.0% win% loss).
+#note Played 13E LOW(E) for 23 points, cleanly closing out the board in the final endgame phase.
+#note
+#note [MAGPIE + Gemini]
+#note Optimal. Played 13E LOW(E) (23, 0.0% win% loss).
+#note Played 13E LOW(E) for 23 points, correctly closing out the final moves of the endgame.
+>BarbFloyd: ?ABG B12 BAGs +19 355
+>BarbFloyd: (IRR) +6 361
+
+#note === Game Summary (Macondo) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     8     1.0%        4/1/0    1.30     2083    3
+#note
+#note === Turn-by-Turn Engine Breakdown (Macondo) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AABEEIO  J5 OBIA          J5 OBIA          0.0%       Early    -
+#note 2     MikeThelen     ACEENRW  K5 WEN           K5 WEN           0.0%       Early    -
+#note 3     MikeThelen     ACEIRRV  3I CRAVE         3I CRAVE         0.0%       Early    -
+#note 4     MikeThelen     IINORSU  L10 NOIR         N2 UNI           1.7%       Early    Small
+#note 5     MikeThelen     DEEIPSU  F6 UP            N2 PSEUD         1.2%       Early    Small
+#note 6     MikeThelen     ADEEIRS  14F DEARIES      N3 READIES       5.5%       Early    Medium
+#note 7     MikeThelen     ?ENNNTT  10E TENT         N3 NETT          2.0%       Middle   Small
+#note 8     MikeThelen     ?EMNNTU  A2 UNMEaNT       A2 UNMEaNT       0.0%       Middle   -
+#note 9     MikeThelen     EGRSTUY  B2 GUY           B2 GUY           0.0%       Middle   -
+#note 10    MikeThelen     AENORST  N2 TREASON       N2 TREASON       0.0%       Middle   -
+#note 11    MikeThelen     DFJLORW  8L FO(N)D        O7 WOF           +1 pts     EarlyPE  Small
+#note 12    MikeThelen     IJLORRW  7M J(O)          7M J(O)          0.0%       Endgame  -
+#note 13    MikeThelen     ILORRW   13E LOW(E)       13E LOW(E)       0.0%       Endgame  -
+#note
+#note Summary: MikeThelen defeated Barb Floyd 495 to 361 with an estimated ELO of 2083 and a mistake index of 1.3. The player maintained solid control throughout the game, registering four small mistakes and one medium mistake. The outcome was secured through effective bingo conversions and clean endgame technique.
+#note
+#note Takeaway 1: Prioritize top-equity bingo placements over partial containment when holding full anagrams, as seen on turn 6 where playing READIES over DEARIES was missed.
+#note
+#note Takeaway 2: Manage awkward consonant/vowel distributions by tracking bag density and avoiding low-scoring defensive drops that sacrifice board presence.
+#note
+#note Takeaway 3: Execute endgame tile-out sequences precisely by utilizing high-scoring terminal plays like J(O) and LOW(E) to clear heavy power tiles.
+#note
+#note Clock: No clock times or remaining time stamps were recorded in the match data, precluding any specific analysis of time management or time-pressure errors.
+#note
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       13     8     1.2%        1/2/1    2.20     -       -
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake 
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     AABEEIO  J5 OBIA          J5 OBIA          0.0%       Early    -       
+#note 2     MikeThelen     ACEENRW  K5 WEN           K3 REWAN         0.5%       Early    None    
+#note 3     MikeThelen     ACEIRRV  3I CRAVE         3I CRAVE         0.0%       Early    -       
+#note 4     MikeThelen     IINORSU  L10 NOIR         N2 UNI           1.6%       Early    Small   
+#note 5     MikeThelen     DEEIPSU  F6 UP            N1 UPSIDE        3.0%       Early    Medium  
+#note 6     MikeThelen     ADEEIRS  14F DEARIES      N3 DEARIES       7.1%       Early    Large   
+#note 7     MikeThelen     ?ENNNTT  10E TENT         N1 TENT          3.0%       Middle   Medium  
+#note 8     MikeThelen     ?EMNNTU  A2 UNMEaNT       A2 UNMEaNT       0.0%       Middle   -       
+#note 9     MikeThelen     EGRSTUY  B2 GUY           B2 GUY           0.0%       Middle   -       
+#note 10    MikeThelen     AENORST  N2 TREASON       D8 ROS(I)NATE    0.0%       Middle   -       
+#note 11    MikeThelen     DFJLORW  8L FO(N)D        C11 (P)ROW       0.0%       EarlyPE  -       
+#note 12    MikeThelen     IJLORRW  7M J(O)          7M J(O)          0.0%       Endgame  -       
+#note 13    MikeThelen     ILORRW   13E LOW(E)       13E LOW(E)       0.0%       Endgame  -       
+#note
+#note Summary: MikeThelen defeated Barb Floyd 495 to 361 in a CSW24 match with an overall mistake index of 2.2 across 13 turns. The player recorded one large mistake and two medium mistakes, offset by strong mid-game conversions and correct endgame tracking. Accuracy remained high outside of a few tactical positioning lapses in the early and middle phases.
+#note
+#note Takeaway 1: Prioritize optimal bingo placements on structural board squares over lower-scoring variations to maximize equity and maintain board control.
+#note
+#note Takeaway 2: Evaluate scoring versus rack leave dynamics accurately when balancing leaves with blank tiles in the pre-endgame.
+#note
+#note Takeaway 3: Maintain disciplined tempo management when navigating complex board geometries in the mid-game to avoid medium-to-large valuation swings.
+#note
+#note Clock: No clock times or timestamps were recorded in the dataset for this game, so time management efficiency cannot be directly evaluated.

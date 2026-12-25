@@ -1,0 +1,238 @@
+#character-encoding UTF-8
+#lexicon CSW24
+#game-type classic
+#player1 MikeThelen Mike Thelen
+#player2 BarbFloyd Barb Floyd
+>MikeThelen: GILRTVV 8G VIRL +14 14
+#note [MAGPIE + Gemini]
+#note Small mistake (-2.3% win%).
+#note Best: (exch GLVV) (0, lv IRT).
+#note Alt: (exch GVV) (0, lv ILRT), (exch GILVV) (0, lv RT).
+#note On turn 1, playing 8G VIRL for 14 points was a small mistake compared to exchanging (exch GLVV) to balance the heavy consonant-vowel distribution.
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-2.3% win%, -4.9 eq).
+#note Best: (exch GLVV) (0, lv IRT).
+#note Alt: (exch GILVV) (0, lv RT), (exch GVV) (0, lv ILRT).
+#note Playing 8G VIRL for 14 points retains a poor leave; exchanging (exch GLVV) was technically superior to purge duplicate vowels and consonants.
+>BarbFloyd: JOT J6 JO.T +27 27
+>MikeThelen: BGLOOTV K4 GLOB +27 41
+#note [MAGPIE + Gemini]
+#note Optimal. Played K4 GLOB (27, 0.0% win% loss).
+#note On turn 2, K4 GLOB for 27 points was an optimal continuation, maintaining a clean OTV leave while developing nicely.
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played K4 GLOB (27, 0.0% win% loss).
+#note K4 GLOB for 27 points is a sound development play, closely matching the equity of K5 GOB while improving the score.
+>BarbFloyd: NY 10I NY +36 63
+>MikeThelen: ILORTVX L3 VIOL +32 73
+#note [MAGPIE + Gemini]
+#note Optimal. Played L3 VIOL (32, 0.0% win% loss).
+#note On turn 3, L3 VIOL for 32 points correctly secured the optimal play, leaving a flexible RTX combination.
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played L3 VIOL (32, 0.0% win% loss).
+#note L3 VIOL perfectly ties the optimal move, balancing scoring with a reasonable RTX leave.
+>BarbFloyd: EPR M4 PRE +25 88
+>MikeThelen: BOQRSTX H7 Q. +11 84
+#note [MAGPIE + Gemini]
+#note Small mistake (-1.0% win%, -2.3 eq).
+#note Best: H7 B(I)RO (12, lv QSTX).
+#note Alt: H6 BR(I)OS (13, lv QTX), H5 ORB(I)TS (14, lv QX).
+#note On turn 4, playing H7 Q(I) for 11 points was a small inaccuracy, whereas H7 B(I)RO offered superior board connectivity and tile retention.
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played H7 Q(I) (11, 0.0% win% loss).
+#note Dropping H7 Q(I) correctly manages the awkward Q without access to a U, holding onto BORSTX.
+>BarbFloyd: AG I8 .A.G +9 97
+>MikeThelen: ?BORSTX M4 ...X +21 105
+#note [MAGPIE + Gemini]
+#note Large mistake (-16.5% win%, -37.8 eq).
+#note Best: 12D BOSTRyX (87).
+#note Alt: 12G BOSTRyX (88), 12I SORB (18, lv ?TX).
+#note On turn 5, M4 (PRE)X for 21 points was a large mistake, completely missing the available 12D BOSTRyX bingo worth 87 points.
+#note
+#note [Macondo + Gemini]
+#note Large mistake (-14.8% win%, -34.3 eq).
+#note Best: 12D BOSTRyX (87).
+#note Alt: 12G BOSTRyX (88), 12I SORB (18, lv ?TX).
+#note Missing 12D BOSTRyX for 87 points is a massive conversion error; playing M4 (PRE)X for 21 points leaves a massive amount of equity on the board.
+>BarbFloyd: N 9H N.. +15 112
+>MikeThelen: ?BHORST 12F BORScHT +80 185
+#note [MAGPIE + Gemini]
+#note Medium mistake (-5.2% win%).
+#note Best: 12D BROTHaS (85).
+#note Alt: 12C BROTHaS (78), 12D BOSHTeR (79).
+#note On turn 6, 12F BORScHT for 80 points represented a medium error by missing the cleaner 12D BROTHaS bingo for 85 points.
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-2.7% win%, -6.7 eq).
+#note Best: 12D BROTHaS (85).
+#note Alt: 12G BOSHTeR (80), 12C BOTHeRS (80).
+#note 12F BORScHT scores 80 points using the blank, closely trailing the optimal 12D BROTHaS while securing a strong board position.
+>BarbFloyd: AFT H12 .AFT +21 133
+>MikeThelen: AEIIORU 11K EUOI +20 205
+#note [MAGPIE + Gemini]
+#note Optimal. Played 11K EUOI (20, 0.0% win% loss).
+#note On turn 7, 11K EUOI for 20 points correctly executed the top-engine choice while holding a compact AIR leave.
+#note
+#note [Macondo + Gemini]
+#note Optimal. Played 11K EUOI (20, 0.0% win% loss).
+#note 11K EUOI matches the optimal line, dumping heavy vowels for 20 points while retaining an AIR leave.
+>BarbFloyd: ENSW 13K SEWN +23 156
+>MikeThelen: AAAEIKR 10N KA +32 237
+#note [MAGPIE + Gemini]
+#note Medium mistake (-3.4% win%, -4.9 eq).
+#note Best: F9 AKE(B)IA (24, lv AR).
+#note Alt: 15H (T)IARA (6, lv AEK).
+#note On turn 8, 10N KA for 32 points was a medium mistake, drifting away from the positional control offered by F9 AKE(B)IA.
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-2.5% win%, -5.5 eq).
+#note Best: F9 AKE(B)IA (24, lv AR).
+#note Alt: F12 (B)AA (7, lv AEIKR).
+#note 10N KA scores 32 points, slightly out-scoring F9 AKE(B)IA while maintaining a functional AAEIR leave.
+>BarbFloyd: HMO O7 HOM. +27 183
+#note Over-the-board scoring error: recorded as 24 on the scoresheet, actual score is 27.
+>MikeThelen: AAEEIIR 13B AERIE +14 251
+#note [MAGPIE + Gemini]
+#note Medium mistake (-3.6% win%).
+#note Best: 15H (T)AIRA (6, lv EEI).
+#note Alt: I14 AI (9, lv AEEIR), 15H (T)IARA (6, lv EEI).
+#note On turn 9, 13B AERIE for 14 points registered as a medium mistake when 15H (T)AIRA better preserved endgame flexibility.
+#note
+#note [Macondo + Gemini]
+#note Medium mistake (-3.1% win%, -3.4 eq).
+#note Best: I14 AI (9, lv AEEIR).
+#note Alt: (exch AAEII) (0, lv ER), M4 (PREX)IE (16, lv AAEIR).
+#note 13B AERIE scores 14 points, but I14 AI was preferred by the engine to preserve better rack synergy.
+>BarbFloyd: DD B12 D.D +10 193
+>MikeThelen: ADEEEIN A7 AEDINE +28 279
+#note [MAGPIE + Gemini]
+#note Large mistake (-15.8% win%, -44.9 eq).
+#note Best: 15F DE(T)AINEE (60).
+#note Alt: 14E DEA(F)EN (24, lv EI), 15A EANED (27, lv EI).
+#note On turn 10, A7 AEDINE for 28 points incurred a large error by failing to spot the board-clearing 15F DE(T)AINEE bingo for 60 points.
+#note
+#note [Macondo + Gemini]
+#note Large mistake (-11.0% win%, -36.3 eq).
+#note Best: 15F DE(T)AINEE (60).
+#note Alt: A8 AENEI (22, lv DE), 15A DAINE (27, lv EE).
+#note Playing A7 AEDINE for 28 points misses the game-shaping bingo 15F DE(T)AINEE for 60 points, squandering a major win-probability spike.
+>BarbFloyd: ADNP 15A PAND +33 226
+>MikeThelen: EEORTUU 14D UTE +18 297
+#note [MAGPIE + Gemini]
+#note Medium mistake (-6.3% win%).
+#note Best: 14H (F)EU (8, lv EORTU).
+#note Alt: (exch EOUU) (0, lv ERT), (exch EEUU) (0, lv ORT).
+#note On turn 11, 14D UTE for 18 points was a medium mistake, straying from the defensive 14H (F)EU line.
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-1.6% win%, -0.7 eq).
+#note Best: (exch EOUU) (0, lv ERT).
+#note 14D UTE scores 18 points, though exchanging (exch EOUU) was slightly preferred to clear stagnant vowel clutter.
+>BarbFloyd: FI 15F FI. +15 241
+>MikeThelen: ACEORUY B6 CERO +19 316
+#note [MAGPIE + Gemini]
+#note Medium mistake (-5.0% win%, -5.9 eq).
+#note Best: B5 OCREA (20, lv UY).
+#note Alt: B5 CURE (12, lv AOY), B5 CAY (15, lv EORU).
+#note On turn 12, B6 CERO for 19 points marked a medium error compared to playing B5 OCREA for 20 points and retaining a strong UY leave.
+#note
+#note [Macondo + Gemini]
+#note Medium mistake (-3.8% win%, -13.2 eq).
+#note Best: B4 COYER (22, lv AU).
+#note Alt: B5 UREA (10, lv COY), B4 COURE (13, lv AY).
+#note B6 CERO scores 19 points, but B4 COYER was more optimal by capturing superior board geometry and higher equity.
+>BarbFloyd: AELN 6B .LEAN +9 250
+>MikeThelen: AETUUYZ 5E YUZU +44 360
+#note [MAGPIE + Gemini]
+#note Small mistake (-2.6% win%).
+#note Best: 14N YU (20, lv AETUZ).
+#note Alt: 5E ZETA (50, lv UUY), 5E EAU (12, lv TUYZ).
+#note On turn 13, 5E YUZU for 44 points was a small inaccuracy relative to 14N YU which better protected winning chances in the tight spread.
+#note
+#note [Macondo + Gemini]
+#note Small mistake (-1.6% win%, +18.7 eq).
+#note Best: 5E ZETA (50, lv UUY).
+#note 5E YUZU scores 44 points and maintains a high win percentage, though 5E ZETA was slightly better on raw score and equity.
+>BarbFloyd: GIS I3 GIS +23 273
+>MikeThelen: AEEIITW G3 WI. +19 379
+#note [MAGPIE + Gemini]
+#note Large mistake (-50.0% win%).
+#note Best: 3F TWI(G) (12, lv AEEI).
+#note On turn 14, G3 WI(Z) for 19 points was a large blunder that halved the win probability, whereas 3F TWI(G) maintained a secure 100 percent win rate.
+#note
+#note [Macondo + Gemini]
+#note Large mistake (-50.0% win%).
+#note Best: G3 WA(Z) (19, lv EEIIT).
+#note Alt: C8 AWE (24, lv EIIT), C8 AWEE (25, lv IIT).
+#note G3 WI(Z) scores 19 points in the pre-endgame phase, but G3 WA(Z) was the correct lexical choice to secure a higher average spread.
+>BarbFloyd: ?AMORST 2A MORTArS +82 355
+>BarbFloyd: (ACEEIT) +16 371
+
+#note === Game Summary (MAGPIE) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     3     8.0%        3/5/3    6.10     -       -
+#note
+#note === Turn-by-Turn Engine Breakdown (MAGPIE) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     GILRTVV  8G VIRL          (exch GLVV)      2.3%       Early    Small
+#note 2     MikeThelen     BGLOOTV  K4 GLOB          K4 GLOB          0.0%       Early    -
+#note 3     MikeThelen     ILORTVX  L3 VIOL          L3 VIOL          0.0%       Early    -
+#note 4     MikeThelen     BOQRSTX  H7 Q(I)          H7 B(I)RO        1.0%       Early    Small
+#note 5     MikeThelen     ?BORSTX  M4 (PRE)X        12D BOSTRyX      16.5%      Early    Large
+#note 6     MikeThelen     ?BHORST  12F BORScHT      12D BROTHaS      5.2%       Early    Medium
+#note 7     MikeThelen     AEIIORU  11K EUOI         11K EUOI         0.0%       Early    -
+#note 8     MikeThelen     AAAEIKR  10N KA           F9 AKE(B)IA      3.4%       Middle   Medium
+#note 9     MikeThelen     AAEEIIR  13B AERIE        15H (T)AIRA      3.6%       Middle   Medium
+#note 10    MikeThelen     ADEEEIN  A7 AEDINE        15F DE(T)AINEE   15.8%      Middle   Large
+#note 11    MikeThelen     EEORTUU  14D UTE          14H (F)EU        6.3%       Middle   Medium
+#note 12    MikeThelen     ACEORUY  B6 CERO          B5 OCREA         5.0%       Middle   Medium
+#note 13    MikeThelen     AETUUYZ  5E YUZU          14N YU           2.6%       Middle   Small
+#note 14    MikeThelen     AEEIITW  G3 WI(Z)         3F TWI(G)        50.0%      PEG      Large
+#note
+#note Summary: MikeThelen secured a narrow 379-371 victory in CSW24 against Barb Floyd, but did so with significant structural inaccuracies. Engine metrics reflect a high mistake index of 6.1 with multiple medium and large errors, indicating sub-optimal board management and missed high-scoring opportunities. The game turned on several conversion failures where superior board finds and bingo opportunities were bypassed for lower-yielding plays.
+#note
+#note Takeaway 1: Prioritize clearing high-probability bingo racks; failing to capitalize on setups like BOSTRyX on turn 5 squandered massive equity.
+#note
+#note Takeaway 2: Maintain discipline with tracking power tiles and board access rather than dumping vital letters onto low-scoring defensive spots.
+#note
+#note Takeaway 3: Pay strict attention to endgame board geometry and defensive blockages to avoid catastrophic win-probability swings in the pre-endgame.
+#note
+#note Clock: No clock times were recorded in the game data, so time management efficiency cannot be explicitly evaluated against standard time trouble thresholds.
+#note
+#note === Game Summary (Macondo) ===
+#note Player           Turns  Opt   AvgWinLoss  S/M/L    MistIdx  EstELO  Bingos
+#note --------------------------------------------------------------------------
+#note MikeThelen       14     4     6.7%        5/2/3    5.00     1550    3
+#note
+#note === Turn-by-Turn Engine Breakdown (Macondo) ===
+#note Turn  Player         Rack     Played           Optimal          Diff       Phase    Mistake 
+#note --------------------------------------------------------------------------------------------
+#note 1     MikeThelen     GILRTVV  8G VIRL          (exch GLVV)      2.3%       Early    Small   
+#note 2     MikeThelen     BGLOOTV  K4 GLOB          K5 GOB           0.0%       Early    -       
+#note 3     MikeThelen     ILORTVX  L3 VIOL          L3 VIOL          0.0%       Early    -       
+#note 4     MikeThelen     BOQRSTX  H7 Q(I)          H7 Q(I)          0.0%       Early    -       
+#note 5     MikeThelen     ?BORSTX  M4 (PRE)X        12D BOSTRyX      14.8%      Early    Large   
+#note 6     MikeThelen     ?BHORST  12F BORScHT      12D BROTHaS      2.7%       Early    Small   
+#note 7     MikeThelen     AEIIORU  11K EUOI         11K EUOI         0.0%       Early    -       
+#note 8     MikeThelen     AAAEIKR  10N KA           F9 AKE(B)IA      2.5%       Middle   Small   
+#note 9     MikeThelen     AAEEIIR  13B AERIE        I14 AI           3.1%       Middle   Medium  
+#note 10    MikeThelen     ADEEEIN  A7 AEDINE        15F DE(T)AINEE   11.0%      Middle   Large   
+#note 11    MikeThelen     EEORTUU  14D UTE          (exch EOUU)      1.6%       Middle   Small   
+#note 12    MikeThelen     ACEORUY  B6 CERO          B4 COYER         3.8%       Middle   Medium  
+#note 13    MikeThelen     AETUUYZ  5E YUZU          5E ZETA          1.6%       Middle   Small   
+#note 14    MikeThelen     AEEIITW  G3 WI(Z)         G3 WA(Z)         50.0%      PEG      Large   
+#note
+#note Summary: MikeThelen narrowly defeated BarbFloyd 379-371 in a game marked by heavy inaccuracies, logging a mistake index of 5.0 across ten sub-optimal plays, including three large errors. Missed bingo opportunities on turns 5 and 10 severely depressed win equity and allowed the opponent to stay competitive. Despite these significant conversion errors, accurate tile management in the pre-endgame preserved a razor-thin winning margin.
+#note
+#note Takeaway 1: Prioritize finding available bingo extensions when holding a blank and high-probability letter combinations, such as missing the 87-point 12D BOSTRyX on turn 5.
+#note
+#note Takeaway 2: Calculate scoring potential alongside leave management in the midgame to avoid dumping heavy point plays like 15F DE(T)AINEE on turn 10.
+#note
+#note Takeaway 3: Monitor endgame letter tracking carefully to avoid costly tactical spelling slips, such as playing G3 WI(Z) instead of G3 WA(Z) on turn 14.
+#note
+#note Clock: No clock times were recorded for this match, so time-trouble correlation cannot be definitively assessed.
