@@ -131,6 +131,20 @@
 <line x1="446" y1="70" x2="446" y2="520" stroke="#BDBDBD" stroke-width="1" />
 <line x1="26" y1="490" x2="476" y2="490" stroke="#BDBDBD" stroke-width="1" />
 <rect x="26" y="70" width="450" height="450" fill="none" stroke="#9E9E9E" stroke-width="1.5" />
+<circle cx="431.0" cy="85.0" r="5.4" fill="#1E293B" fill-opacity="0.40" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="431.0" cy="115.0" r="6.0" fill="#1E293B" fill-opacity="0.46" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="431.0" cy="145.0" r="6.0" fill="#1E293B" fill-opacity="0.46" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="431.0" cy="175.0" r="6.0" fill="#1E293B" fill-opacity="0.46" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="461.0" cy="235.0" r="5.7" fill="#1E293B" fill-opacity="0.43" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="401.0" cy="265.0" r="6.6" fill="#1E293B" fill-opacity="0.51" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="431.0" cy="265.0" r="6.0" fill="#1E293B" fill-opacity="0.46" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="461.0" cy="265.0" r="7.2" fill="#1E293B" fill-opacity="0.56" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="371.0" cy="295.0" r="5.4" fill="#1E293B" fill-opacity="0.40" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="401.0" cy="295.0" r="6.3" fill="#1E293B" fill-opacity="0.48" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="431.0" cy="295.0" r="6.0" fill="#1E293B" fill-opacity="0.46" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="461.0" cy="295.0" r="11.0" fill="#1E293B" fill-opacity="0.90" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="461.0" cy="325.0" r="6.9" fill="#1E293B" fill-opacity="0.53" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
+<circle cx="461.0" cy="355.0" r="5.4" fill="#1E293B" fill-opacity="0.40" stroke="#FFFFFF" stroke-width="1.0" stroke-opacity="0.85" />
 <rect x="357.0" y="131.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="369.3" y="150.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">V</text>
 <text x="381.6" y="155.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
@@ -164,9 +178,9 @@
 <rect x="387.0" y="221.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="399.3" y="240.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">E</text>
 <text x="411.6" y="245.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="237.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="249.3" y="270.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#222222">B</text>
-<text x="261.6" y="275.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#222222">3</text>
+<rect x="237.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#1E8E3E" />
+<text x="249.3" y="270.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">B</text>
+<text x="261.6" y="275.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">3</text>
 <rect x="297.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="309.3" y="270.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
 <text x="321.6" y="275.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
@@ -185,29 +199,25 @@
 <rect x="297.0" y="281.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="309.3" y="300.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">L</text>
 <text x="321.6" y="305.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="237.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="249.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#222222">R</text>
-<text x="261.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="237.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#1E8E3E" />
+<text x="249.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">R</text>
+<text x="261.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="311.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="309.3" y="330.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
 <text x="321.6" y="335.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
-<rect x="237.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#ECA800" />
-<text x="249.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#222222">O</text>
-<text x="261.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#222222">1</text>
+<rect x="237.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#1E8E3E" />
+<text x="249.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">O</text>
+<text x="261.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="267.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="279.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">N</text>
 <text x="291.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="297.0" y="341.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="#5D2382" />
 <text x="309.3" y="360.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">Y</text>
 <text x="321.6" y="365.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">4</text>
-<rect x="237.0" y="251.0" width="28.0" height="28.0" rx="3.36" ry="3.36" fill="none" stroke="#C0392B" stroke-width="1.7" stroke-dasharray="2.5,1.8" />
-<rect x="253.0" y="252.0" width="11.0" height="11.0" rx="2.2" fill="#C0392B" />
-<text x="258.5" y="260.4" text-anchor="middle" class="s" font-weight="700" font-size="8.2" fill="#FFFFFF">Q</text>
-<rect x="34" y="532" width="11" height="11" rx="2" fill="#ECA800" />
-<text x="50" y="542" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#333333">Optimal: H7 B(I)RO (12) [QSTX]</text>
-<rect x="255.5" y="532" width="11" height="11" rx="2" fill="none" stroke="#C0392B" stroke-width="1.4" stroke-dasharray="2.2,1.3" />
-<rect x="261.0" y="532.5" width="5" height="5" rx="1" fill="#C0392B" />
-<text x="271.5" y="542" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#8B1A1A">Played: H7 Q(I) (11) [BORSTX]</text>
+<rect x="34" y="532" width="11" height="11" rx="2" fill="#1E8E3E" />
+<text x="50" y="542" class="s" font-size="11.5" font-weight="600" fill="#333333">Optimal: H7 B(I)RO (12) [QSTX]</text>
+<circle cx="372.0" cy="537.5" r="5" fill="#1E293B" fill-opacity="0.75" stroke="#FFFFFF" stroke-width="0.9" />
+<text x="381.0" y="542" class="s" font-size="11" font-weight="600" fill="#555566">Opp Ply-1 Heat</text>
 <rect x="100.0" y="560.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
 <text x="116.7" y="585.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">B</text>
 <text x="133.4" y="593.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">3</text>

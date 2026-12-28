@@ -58,7 +58,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** J5 OBIA is the optimal opening play, scoring immediate points while keeping a flexible AEE leave.
 
 <details>
-<summary>Board on Turn 1 — Optimal (Macondo & MAGPIE): <code>J5 OBIA</code> (25) | Rack: <code>AABEEIO</code></summary>
+<summary>Board on Turn 1 — Optimal (Played): <code>J5 OBIA</code> (25) | Rack: <code>AABEEIO</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-01-position.svg)
 
@@ -77,22 +77,22 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 28 | 32 | -4 |
 | **Static Leave Value** | +10.3 | +2.8 | +7.5 |
-| **Opp Next Turn (Bingo %)** | 33.3 (7.9%) | 36.9 (13.8%) | +3.6 pts (-5.9% bingo) |
-| **Your Next Turn (Bingo %)** | 43.6 (25.6%) | 38.1 (16.0%) | +5.5 pts (+9.6% bingo) |
-| **2-Ply Win % / Equity** | 42.7% / +37.5 | 40.7% / +33.4 | +2.0% / +4.1 |
+| **Opp Next Turn (Bingo %)** | 33.3 (7.9%) | 36.9 (13.9%) | +3.6 pts (-6.1% bingo) |
+| **Your Next Turn (Bingo %)** | 43.9 (26.1%) | 37.9 (15.8%) | +5.9 pts (+10.3% bingo) |
+| **2-Ply Win % / Equity** | 42.7% / +37.7 | 40.5% / +33.1 | +2.2% / +4.6 |
 
 <details>
-<summary>Boards on Turn 2 — Macondo: <code>K5 WEN</code> (28) | MAGPIE: <code>K3 REWAN</code> (32) | Rack: <code>ACEENRW</code></summary>
+<summary>Boards on Turn 2 — Played (Suboptimal): <code>K5 WEN</code> (28) | MAGPIE Optimal: <code>K3 REWAN</code> (32) | Rack: <code>ACEENRW</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-02-position.svg)
 
-**Macondo Optimal:** `K5 WEN` (28)
+**Played (Suboptimal):** `K5 WEN` (28)
 
-![Turn 2 Board (Macondo): K5 WEN](./boards/turn-02-K5-WEN.svg)
+![Turn 2 Board (Played (Suboptimal)): K5 WEN](./boards/turn-02-played-K5-WEN.svg)
 
 **MAGPIE Optimal:** `K3 REWAN` (32)
 
-![Turn 2 Board (MAGPIE): K3 REWAN](./boards/turn-02-K3-REWAN.svg)
+![Turn 2 Board (MAGPIE Optimal): K3 REWAN](./boards/turn-02-K3-REWAN.svg)
 
 </details>
 
@@ -103,7 +103,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** 3I CRAVE efficiently balances the rack by dumping tile clutter while securing solid early points.
 
 <details>
-<summary>Board on Turn 3 — Optimal (Macondo & MAGPIE): <code>3I CRAVE</code> (33) | Rack: <code>ACEIRRV</code></summary>
+<summary>Board on Turn 3 — Optimal (Played): <code>3I CRAVE</code> (33) | Rack: <code>ACEIRRV</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-03-position.svg)
 
@@ -121,16 +121,22 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 16 | 17 | -1 |
 | **Static Leave Value** | +3.7 | +12.5 | -8.7 |
-| **Opp Next Turn (Bingo %)** | 37.7 (15.9%) | 43.0 (21.0%) | +5.2 pts (-5.1% bingo) |
-| **Your Next Turn (Bingo %)** | 43.9 (21.5%) | 51.5 (41.3%) | -7.6 pts (-19.8% bingo) |
-| **2-Ply Win % / Equity** | 50.1% / +23.7 | 52.7% / +28.8 | -2.7% / -5.1 |
+| **Opp Next Turn (Bingo %)** | 38.1 (16.2%) | 43.3 (21.5%) | +5.3 pts (-5.3% bingo) |
+| **Your Next Turn (Bingo %)** | 43.8 (21.2%) | 51.6 (41.4%) | -7.7 pts (-20.2% bingo) |
+| **2-Ply Win % / Equity** | 49.8% / +23.3 | 52.6% / +28.5 | -2.8% / -5.2 |
 
 <details>
-<summary>Board on Turn 4 — Optimal (Macondo & MAGPIE): <code>N2 UNI</code> (17) | Rack: <code>IINORSU</code></summary>
+<summary>Boards on Turn 4 — Played (Small): <code>L10 NOIR</code> (16) | Optimal (Macondo & MAGPIE): <code>N2 UNI</code> (17) | Rack: <code>IINORSU</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-04-position.svg)
 
-![Turn 4 Board: N2 UNI](./boards/turn-04-N2-UNI.svg)
+**Played (Small):** `L10 NOIR` (16)
+
+![Turn 4 Board (Played (Small)): L10 NOIR](./boards/turn-04-played-L10-NOIR.svg)
+
+**Optimal (Macondo & MAGPIE):** `N2 UNI` (17)
+
+![Turn 4 Board (Optimal (Macondo & MAGPIE)): N2 UNI](./boards/turn-04-N2-UNI.svg)
 
 </details>
 
@@ -145,22 +151,26 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 16 | 35 | 33 |
 | **Static Leave Value** | +15.7 | +0.5 | +1.8 |
-| **Opp Next Turn (Bingo %)** | 40.0 (17.1%) | 40.7 (16.9%) | 45.4 (17.6%) |
-| **Your Next Turn (Bingo %)** | 53.7 (40.4%) | 37.4 (17.8%) | 43.2 (19.4%) |
-| **2-Ply Win % / Equity** | 58.8% / +32.3 | 58.9% / +32.4 | 58.4% / +31.3 |
+| **Opp Next Turn (Bingo %)** | 39.9 (17.0%) | 40.8 (17.0%) | 45.4 (17.5%) |
+| **Your Next Turn (Bingo %)** | 53.7 (40.6%) | 37.3 (17.5%) | 43.4 (19.6%) |
+| **2-Ply Win % / Equity** | 58.8% / +32.4 | 58.8% / +32.2 | 58.5% / +31.5 |
 
 <details>
-<summary>Boards on Turn 5 — Macondo: <code>N2 PSEUD</code> (35) | MAGPIE: <code>N1 UPSIDE</code> (33) | Rack: <code>DEEIPSU</code></summary>
+<summary>Boards on Turn 5 — Played (Medium): <code>F6 UP</code> (16) | Macondo Optimal: <code>N2 PSEUD</code> (35) | MAGPIE Optimal: <code>N1 UPSIDE</code> (33) | Rack: <code>DEEIPSU</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-05-position.svg)
 
+**Played (Medium):** `F6 UP` (16)
+
+![Turn 5 Board (Played (Medium)): F6 UP](./boards/turn-05-played-F6-UP.svg)
+
 **Macondo Optimal:** `N2 PSEUD` (35)
 
-![Turn 5 Board (Macondo): N2 PSEUD](./boards/turn-05-N2-PSEUD.svg)
+![Turn 5 Board (Macondo Optimal): N2 PSEUD](./boards/turn-05-N2-PSEUD.svg)
 
 **MAGPIE Optimal:** `N1 UPSIDE` (33)
 
-![Turn 5 Board (MAGPIE): N1 UPSIDE](./boards/turn-05-N1-UPSIDE.svg)
+![Turn 5 Board (MAGPIE Optimal): N1 UPSIDE](./boards/turn-05-N1-UPSIDE.svg)
 
 </details>
 
@@ -175,22 +185,26 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 69 | 73 | 72 |
 | **Static Leave Value** | +0.0 | +0.0 | +0.0 |
-| **Opp Next Turn (Bingo %)** | 55.1 (20.3%) | 49.3 (17.2%) | 47.7 (17.2%) |
-| **Your Next Turn (Bingo %)** | 46.0 (18.7%) | 42.5 (16.0%) | 41.7 (16.1%) |
-| **2-Ply Win % / Equity** | 70.8% / +61.0 | 73.9% / +67.2 | 73.7% / +66.9 |
+| **Opp Next Turn (Bingo %)** | 55.2 (20.5%) | 49.5 (17.6%) | 47.9 (17.5%) |
+| **Your Next Turn (Bingo %)** | 46.3 (19.2%) | 42.7 (16.3%) | 41.8 (16.3%) |
+| **2-Ply Win % / Equity** | 70.9% / +61.2 | 73.9% / +67.2 | 73.7% / +66.9 |
 
 <details>
-<summary>Boards on Turn 6 — Macondo: <code>N3 READIES</code> (73) | MAGPIE: <code>N3 DEARIES</code> (72) | Rack: <code>ADEEIRS</code></summary>
+<summary>Boards on Turn 6 — Played (Large): <code>14F DEARIES</code> (69) | Macondo Optimal: <code>N3 READIES</code> (73) | MAGPIE Optimal: <code>N3 DEARIES</code> (72) | Rack: <code>ADEEIRS</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-06-position.svg)
 
+**Played (Large):** `14F DEARIES` (69)
+
+![Turn 6 Board (Played (Large)): 14F DEARIES](./boards/turn-06-played-14F-DEARIES.svg)
+
 **Macondo Optimal:** `N3 READIES` (73)
 
-![Turn 6 Board (Macondo): N3 READIES](./boards/turn-06-N3-READIES.svg)
+![Turn 6 Board (Macondo Optimal): N3 READIES](./boards/turn-06-N3-READIES.svg)
 
 **MAGPIE Optimal:** `N3 DEARIES` (72)
 
-![Turn 6 Board (MAGPIE): N3 DEARIES](./boards/turn-06-N3-DEARIES.svg)
+![Turn 6 Board (MAGPIE Optimal): N3 DEARIES](./boards/turn-06-N3-DEARIES.svg)
 
 </details>
 
@@ -205,22 +219,26 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 12 | 17 | 19 |
 | **Static Leave Value** | +21.3 | +21.3 | +21.3 |
-| **Opp Next Turn (Bingo %)** | 39.0 (11.1%) | 39.2 (10.4%) | 43.0 (11.3%) |
-| **Your Next Turn (Bingo %)** | 56.7 (50.0%) | 48.6 (42.7%) | 52.2 (43.5%) |
-| **2-Ply Win % / Equity** | 61.2% / +38.9 | 61.0% / +38.7 | 61.3% / +39.6 |
+| **Opp Next Turn (Bingo %)** | 39.0 (11.2%) | 39.2 (10.4%) | 43.1 (11.3%) |
+| **Your Next Turn (Bingo %)** | 56.5 (50.0%) | 48.8 (42.9%) | 52.1 (43.6%) |
+| **2-Ply Win % / Equity** | 61.1% / +38.8 | 61.1% / +38.8 | 61.2% / +39.4 |
 
 <details>
-<summary>Boards on Turn 7 — Macondo: <code>N3 NETT</code> (17) | MAGPIE: <code>N1 TENT</code> (19) | Rack: <code>?ENNNTT</code></summary>
+<summary>Boards on Turn 7 — Played (Medium): <code>10E TENT</code> (12) | Macondo Optimal: <code>N3 NETT</code> (17) | MAGPIE Optimal: <code>N1 TENT</code> (19) | Rack: <code>?ENNNTT</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-07-position.svg)
 
+**Played (Medium):** `10E TENT` (12)
+
+![Turn 7 Board (Played (Medium)): 10E TENT](./boards/turn-07-played-10E-TENT.svg)
+
 **Macondo Optimal:** `N3 NETT` (17)
 
-![Turn 7 Board (Macondo): N3 NETT](./boards/turn-07-N3-NETT.svg)
+![Turn 7 Board (Macondo Optimal): N3 NETT](./boards/turn-07-N3-NETT.svg)
 
 **MAGPIE Optimal:** `N1 TENT` (19)
 
-![Turn 7 Board (MAGPIE): N1 TENT](./boards/turn-07-N1-TENT.svg)
+![Turn 7 Board (MAGPIE Optimal): N1 TENT](./boards/turn-07-N1-TENT.svg)
 
 </details>
 
@@ -231,7 +249,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** A2 UNMEaNT is the optimal blank bingo, taking full advantage of the open board.
 
 <details>
-<summary>Board on Turn 8 — Optimal (Macondo & MAGPIE): <code>A2 UNMEaNT</code> (95) | Rack: <code>?EMNNTU</code></summary>
+<summary>Board on Turn 8 — Optimal (Played): <code>A2 UNMEaNT</code> (95) | Rack: <code>?EMNNTU</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-08-position.svg)
 
@@ -246,7 +264,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** B2 GUY cleanly disposes of tile friction while retaining a strong ERST leave.
 
 <details>
-<summary>Board on Turn 9 — Optimal (Macondo & MAGPIE): <code>B2 GUY</code> (29) | Rack: <code>EGRSTUY</code></summary>
+<summary>Board on Turn 9 — Optimal (Played): <code>B2 GUY</code> (29) | Rack: <code>EGRSTUY</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-09-position.svg)
 
@@ -262,17 +280,17 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** N2 TREASON is an optimal bingo that pushes the advantage past 60 points.
 
 <details>
-<summary>Boards on Turn 10 — Macondo: <code>N2 TREASON</code> (79) | MAGPIE: <code>D8 ROS(I)NATE</code> (75) | Rack: <code>AENORST</code></summary>
+<summary>Boards on Turn 10 — Played (Optimal): <code>N2 TREASON</code> (79) | MAGPIE Optimal: <code>D8 ROS(I)NATE</code> (75) | Rack: <code>AENORST</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-10-position.svg)
 
-**Macondo Optimal:** `N2 TREASON` (79)
+**Played (Optimal):** `N2 TREASON` (79)
 
-![Turn 10 Board (Macondo): N2 TREASON](./boards/turn-10-N2-TREASON.svg)
+![Turn 10 Board (Played (Optimal)): N2 TREASON](./boards/turn-10-played-N2-TREASON.svg)
 
 **MAGPIE Optimal:** `D8 ROS(I)NATE` (75)
 
-![Turn 10 Board (MAGPIE): D8 ROS(I)NATE](./boards/turn-10-D8-ROSINATE.svg)
+![Turn 10 Board (MAGPIE Optimal): D8 ROS(I)NATE](./boards/turn-10-D8-ROSINATE.svg)
 
 </details>
 
@@ -287,22 +305,26 @@ No clock remaining data was recorded for this match. Strategic errors across all
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 36 | 38 | -2 |
 | **Static Leave Value** | -9.4 | -8.7 | -0.8 |
-| **Opp Next Turn (Bingo %)** | 31.6 (12.3%) | 31.6 (12.3%) | +0.0 pts (+0.0% bingo) |
-| **Your Next Turn (Bingo %)** | 37.5 (0.0%) | 35.1 (0.1%) | +2.3 pts (-0.1% bingo) |
-| **2-Ply Win % / Equity** | 99.7% / +19.3 | 99.6% / +20.9 | +0.1% / -1.6 |
+| **Opp Next Turn (Bingo %)** | 31.4 (12.0%) | 31.5 (12.0%) | +0.0 pts (+0.0% bingo) |
+| **Your Next Turn (Bingo %)** | 37.5 (0.0%) | 35.2 (0.2%) | +2.3 pts (-0.2% bingo) |
+| **2-Ply Win % / Equity** | 99.7% / +19.4 | 99.6% / +21.0 | +0.0% / -1.6 |
 
 <details>
-<summary>Boards on Turn 11 — Macondo: <code>O7 WOF</code> (38) | MAGPIE: <code>C11 (P)ROW</code> (18) | Rack: <code>DFJLORW</code></summary>
+<summary>Boards on Turn 11 — Played (Small): <code>8L FO(N)D</code> (36) | Macondo Optimal: <code>O7 WOF</code> (38) | MAGPIE Optimal: <code>C11 (P)ROW</code> (18) | Rack: <code>DFJLORW</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-11-position.svg)
 
+**Played (Small):** `8L FO(N)D` (36)
+
+![Turn 11 Board (Played (Small)): 8L FO(N)D](./boards/turn-11-played-8L-FOND.svg)
+
 **Macondo Optimal:** `O7 WOF` (38)
 
-![Turn 11 Board (Macondo): O7 WOF](./boards/turn-11-O7-WOF.svg)
+![Turn 11 Board (Macondo Optimal): O7 WOF](./boards/turn-11-O7-WOF.svg)
 
 **MAGPIE Optimal:** `C11 (P)ROW` (18)
 
-![Turn 11 Board (MAGPIE): C11 (P)ROW](./boards/turn-11-C11-PROW.svg)
+![Turn 11 Board (MAGPIE Optimal): C11 (P)ROW](./boards/turn-11-C11-PROW.svg)
 
 </details>
 
@@ -313,7 +335,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** 7M J(O) efficiently unloads the heavy J tile in the endgame transition.
 
 <details>
-<summary>Board on Turn 12 — Optimal (Macondo & MAGPIE): <code>7M J(O)</code> (34) | Rack: <code>IJLORRW</code></summary>
+<summary>Board on Turn 12 — Optimal (Played): <code>7M J(O)</code> (34) | Rack: <code>IJLORRW</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-12-position.svg)
 
@@ -328,7 +350,7 @@ No clock remaining data was recorded for this match. Strategic errors across all
 - **Coaching:** 13E LOW(E) cleanly closes out the board to wrap up the victory.
 
 <details>
-<summary>Board on Turn 13 — Optimal (Macondo & MAGPIE): <code>13E LOW(E)</code> (23) | Rack: <code>ILORRW</code></summary>
+<summary>Board on Turn 13 — Optimal (Played): <code>13E LOW(E)</code> (23) | Rack: <code>ILORRW</code></summary>
 
 [Shareable position (no moves shown)](./boards/turn-13-position.svg)
 
