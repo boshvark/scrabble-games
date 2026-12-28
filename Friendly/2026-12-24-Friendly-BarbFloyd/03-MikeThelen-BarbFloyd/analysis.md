@@ -62,9 +62,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 14 | 0 | +14 |
 | **Static Leave Value** | -13.8 | +3.1 | -16.9 |
-| **Opp Next Turn (Bingo %)** | 32.3 (24.6%) | 32.0 (16.2%) | -0.3 pts (+8.4% bingo) |
-| **Your Next Turn (Bingo %)** | 42.1 (26.4%) | 44.8 (29.6%) | -2.7 pts (-3.3% bingo) |
-| **2-Ply Win % / Equity** | 42.9% / -37.5 | 45.2% / -32.7 | -2.3% / -4.9 |
+| **Opp Next Turn (Bingo %)** | 32.4 (24.6%) | 32.0 (16.3%) | -0.4 pts (+8.3% bingo) |
+| **Your Next Turn (Bingo %)** | 42.3 (26.6%) | 44.9 (29.9%) | -2.5 pts (-3.3% bingo) |
+| **2-Ply Win % / Equity** | 42.8% / -37.8 | 45.2% / -32.8 | -2.4% / -5.1 |
 
 <details>
 <summary>Boards on Turn 1 — Played (Small): <code>8G VIRL</code> (14) | Optimal (Macondo & MAGPIE): <code>(exch GLVV)</code> (0) | Rack: <code>GILRTVV</code></summary>
@@ -87,6 +87,14 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 - **Optimal (Macondo):** `K5 GOB` (25, lv `LOTV`)
 - **Optimal (MAGPIE):** `K4 GLOB` (27, lv `OTV`)
 - **Coaching:** Played optimal move K4 GLOB to score well while retaining a workable vowel-consonant balance.
+
+| 2-Ply Sim Metric | Played: `K4 GLOB` (`OTV`) | Macondo Opt: `K5 GOB` (`LOTV`) | Diff (Played vs. Opt) |
+| :--- | :---: | :---: | :---: |
+| **Immediate Score** | 27 | 25 | +2 |
+| **Static Leave Value** | -7.2 | -7.8 | +0.6 |
+| **Opp Next Turn (Bingo %)** | 42.5 (23.3%) | 42.8 (21.7%) | +0.3 pts (+1.6% bingo) |
+| **Your Next Turn (Bingo %)** | 46.1 (26.4%) | 43.3 (24.1%) | +2.8 pts (+2.4% bingo) |
+| **2-Ply Win % / Equity** | 41.3% / -28.1 | 41.5% / -27.9 | -0.1% / -0.2 |
 
 <details>
 <summary>Boards on Turn 2 — Played (Optimal): <code>K4 GLOB</code> (27) | Macondo Optimal: <code>K5 GOB</code> (25) | Rack: <code>BGLOOTV</code></summary>
@@ -129,9 +137,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 11 | 12 | -1 |
 | **Static Leave Value** | +8.1 | -1.9 | +9.9 |
-| **Opp Next Turn (Bingo %)** | 34.1 (14.1%) | 31.3 (11.6%) | -2.7 pts (+2.5% bingo) |
-| **Your Next Turn (Bingo %)** | 40.4 (21.0%) | 39.2 (19.9%) | +1.2 pts (+1.1% bingo) |
-| **2-Ply Win % / Equity** | 44.7% / -17.5 | 43.0% / -21.0 | +1.7% / +3.4 |
+| **Opp Next Turn (Bingo %)** | 34.2 (14.2%) | 31.3 (11.6%) | -2.8 pts (+2.6% bingo) |
+| **Your Next Turn (Bingo %)** | 40.4 (20.9%) | 39.2 (19.7%) | +1.2 pts (+1.2% bingo) |
+| **2-Ply Win % / Equity** | 44.7% / -17.6 | 43.1% / -21.0 | +1.6% / +3.4 |
 
 <details>
 <summary>Boards on Turn 4 — Played (Small): <code>H7 Q(I)</code> (11) | MAGPIE Optimal: <code>H7 B(I)RO</code> (12) | Rack: <code>BOQRSTX</code></summary>
@@ -158,9 +166,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 21 | 87 | -66 |
 | **Static Leave Value** | +39.2 | +0.0 | +39.2 |
-| **Opp Next Turn (Bingo %)** | 41.6 (17.7%) | 35.4 (10.4%) | -6.2 pts (+7.3% bingo) |
-| **Your Next Turn (Bingo %)** | 43.2 (19.3%) | 40.9 (17.8%) | +2.3 pts (+1.5% bingo) |
-| **2-Ply Win % / Equity** | 61.0% / +13.2 | 76.8% / +49.1 | -15.8% / -36.0 |
+| **Opp Next Turn (Bingo %)** | 41.6 (17.7%) | 35.4 (10.3%) | -6.2 pts (+7.5% bingo) |
+| **Your Next Turn (Bingo %)** | 43.1 (19.3%) | 41.0 (17.8%) | +2.2 pts (+1.5% bingo) |
+| **2-Ply Win % / Equity** | 61.0% / +13.3 | 76.8% / +49.2 | -15.8% / -35.9 |
 
 <details>
 <summary>Boards on Turn 5 — Played (Large): <code>M4 (PRE)X</code> (21) | Optimal (Macondo & MAGPIE): <code>12D BOSTRyX</code> (87) | Rack: <code>?BORSTX</code></summary>
@@ -187,9 +195,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 80 | 85 | -5 |
 | **Static Leave Value** | +0.0 | +0.0 | +0.0 |
-| **Opp Next Turn (Bingo %)** | 39.0 (14.1%) | 38.5 (13.1%) | -0.5 pts (+0.9% bingo) |
-| **Your Next Turn (Bingo %)** | 44.5 (20.4%) | 43.0 (21.3%) | +1.4 pts (-0.9% bingo) |
-| **2-Ply Win % / Equity** | 75.1% / +38.7 | 77.1% / +44.0 | -2.0% / -5.3 |
+| **Opp Next Turn (Bingo %)** | 39.0 (14.0%) | 38.5 (13.2%) | -0.5 pts (+0.8% bingo) |
+| **Your Next Turn (Bingo %)** | 44.5 (20.4%) | 43.0 (21.3%) | +1.5 pts (-0.9% bingo) |
+| **2-Ply Win % / Equity** | 75.0% / +38.6 | 77.0% / +43.9 | -2.0% / -5.3 |
 
 <details>
 <summary>Boards on Turn 6 — Played (Medium): <code>12F BORScHT</code> (80) | Optimal (Macondo & MAGPIE): <code>12D BROTHaS</code> (85) | Rack: <code>?BHORST</code></summary>
@@ -231,9 +239,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 32 | 24 | +8 |
 | **Static Leave Value** | -3.2 | +3.4 | -6.5 |
-| **Opp Next Turn (Bingo %)** | 39.7 (15.3%) | 42.0 (16.2%) | +2.3 pts (-0.9% bingo) |
-| **Your Next Turn (Bingo %)** | 40.3 (18.6%) | 43.3 (21.2%) | -3.0 pts (-2.6% bingo) |
-| **2-Ply Win % / Equity** | 75.7% / -20.9 | 77.0% / -18.3 | -1.3% / -2.6 |
+| **Opp Next Turn (Bingo %)** | 39.7 (15.2%) | 41.9 (16.1%) | +2.2 pts (-0.9% bingo) |
+| **Your Next Turn (Bingo %)** | 40.2 (18.6%) | 42.9 (20.7%) | -2.7 pts (-2.1% bingo) |
+| **2-Ply Win % / Equity** | 75.8% / -20.8 | 77.2% / -18.0 | -1.4% / -2.8 |
 
 <details>
 <summary>Boards on Turn 8 — Played (Medium): <code>10N KA</code> (32) | Optimal (Macondo & MAGPIE): <code>F9 AKE(B)IA</code> (24) | Rack: <code>AAAEIKR</code></summary>
@@ -261,9 +269,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 14 | 9 | 6 |
 | **Static Leave Value** | -0.9 | -0.6 | -4.4 |
-| **Opp Next Turn (Bingo %)** | 44.0 (26.2%) | 29.5 (7.0%) | 28.7 (4.0%) |
-| **Your Next Turn (Bingo %)** | 40.7 (21.1%) | 34.6 (13.3%) | 32.6 (11.8%) |
-| **2-Ply Win % / Equity** | 71.4% / -36.4 | 74.9% / -31.0 | 72.8% / -35.8 |
+| **Opp Next Turn (Bingo %)** | 44.0 (26.4%) | 29.5 (7.2%) | 28.7 (4.0%) |
+| **Your Next Turn (Bingo %)** | 40.6 (20.8%) | 34.7 (13.4%) | 32.9 (12.1%) |
+| **2-Ply Win % / Equity** | 71.5% / -36.3 | 74.9% / -31.1 | 72.7% / -35.9 |
 
 <details>
 <summary>Boards on Turn 9 — Played (Medium): <code>13B AERIE</code> (14) | Macondo Optimal: <code>I14 AI</code> (9) | MAGPIE Optimal: <code>15H (T)AIRA</code> (6) | Rack: <code>AAEEIIR</code></summary>
@@ -294,9 +302,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 28 | 60 | -32 |
 | **Static Leave Value** | +1.8 | +0.0 | +1.8 |
-| **Opp Next Turn (Bingo %)** | 48.2 (26.7%) | 41.4 (14.7%) | -6.8 pts (+12.0% bingo) |
-| **Your Next Turn (Bingo %)** | 43.3 (25.5%) | 36.8 (18.5%) | +6.5 pts (+7.0% bingo) |
-| **2-Ply Win % / Equity** | 81.5% / -20.4 | 93.9% / +18.0 | -12.4% / -38.4 |
+| **Opp Next Turn (Bingo %)** | 48.3 (26.8%) | 41.5 (14.6%) | -6.8 pts (+12.1% bingo) |
+| **Your Next Turn (Bingo %)** | 43.2 (25.4%) | 36.9 (18.6%) | +6.3 pts (+6.8% bingo) |
+| **2-Ply Win % / Equity** | 81.6% / -20.2 | 93.9% / +18.0 | -12.4% / -38.2 |
 
 <details>
 <summary>Boards on Turn 10 — Played (Large): <code>A7 AEDINE</code> (28) | Optimal (Macondo & MAGPIE): <code>15F DE(T)AINEE</code> (60) | Rack: <code>ADEEEIN</code></summary>
@@ -324,9 +332,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 18 | 0 | 8 |
 | **Static Leave Value** | -1.6 | +8.1 | +6.2 |
-| **Opp Next Turn (Bingo %)** | 40.3 (23.2%) | 44.9 (24.8%) | 43.9 (23.4%) |
-| **Your Next Turn (Bingo %)** | 42.9 (23.1%) | 40.1 (22.0%) | 44.2 (23.6%) |
-| **2-Ply Win % / Equity** | 73.4% / -35.1 | 72.9% / -35.9 | 71.3% / -39.0 |
+| **Opp Next Turn (Bingo %)** | 40.2 (23.0%) | 44.8 (24.7%) | 43.8 (23.1%) |
+| **Your Next Turn (Bingo %)** | 43.1 (23.4%) | 40.3 (22.5%) | 44.3 (23.7%) |
+| **2-Ply Win % / Equity** | 73.3% / -35.3 | 72.9% / -35.9 | 71.3% / -39.0 |
 
 <details>
 <summary>Boards on Turn 11 — Played (Medium): <code>14D UTE</code> (18) | Macondo Optimal: <code>(exch EOUU)</code> (0) | MAGPIE Optimal: <code>14H (F)EU</code> (8) | Rack: <code>EEORTUU</code></summary>
@@ -358,9 +366,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 19 | 22 | 20 |
 | **Static Leave Value** | -4.9 | -4.6 | -4.5 |
-| **Opp Next Turn (Bingo %)** | 22.9 (0.0%) | 33.5 (21.1%) | 35.5 (13.6%) |
-| **Your Next Turn (Bingo %)** | 46.3 (36.5%) | 43.2 (28.8%) | 46.0 (31.6%) |
-| **2-Ply Win % / Equity** | 84.3% / -26.3 | 82.2% / -27.5 | 81.7% / -29.4 |
+| **Opp Next Turn (Bingo %)** | 22.9 (0.0%) | 33.5 (21.0%) | 35.5 (13.6%) |
+| **Your Next Turn (Bingo %)** | 46.3 (36.4%) | 43.3 (28.9%) | 46.0 (31.7%) |
+| **2-Ply Win % / Equity** | 84.4% / -26.0 | 82.2% / -27.4 | 81.6% / -29.4 |
 
 <details>
 <summary>Boards on Turn 12 — Played (Medium): <code>B6 CERO</code> (19) | Macondo Optimal: <code>B4 COYER</code> (22) | MAGPIE Optimal: <code>B5 OCREA</code> (20) | Rack: <code>ACEORUY</code></summary>
@@ -392,9 +400,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 44 | 50 | 20 |
 | **Static Leave Value** | +5.1 | -15.4 | +9.4 |
-| **Opp Next Turn (Bingo %)** | 22.6 (0.4%) | 24.2 (0.3%) | 50.9 (30.5%) |
-| **Your Next Turn (Bingo %)** | 44.0 (23.0%) | 49.9 (34.2%) | 37.6 (6.8%) |
-| **2-Ply Win % / Equity** | 98.3% / +15.9 | 99.6% / -4.4 | 94.0% / -14.2 |
+| **Opp Next Turn (Bingo %)** | 22.7 (0.5%) | 24.3 (0.3%) | 51.1 (30.8%) |
+| **Your Next Turn (Bingo %)** | 44.0 (23.0%) | 49.8 (33.9%) | 37.6 (6.8%) |
+| **2-Ply Win % / Equity** | 98.1% / +15.7 | 99.6% / -4.3 | 93.9% / -14.2 |
 
 <details>
 <summary>Boards on Turn 13 — Played (Small): <code>5E YUZU</code> (44) | Macondo Optimal: <code>5E ZETA</code> (50) | MAGPIE Optimal: <code>14N YU</code> (20) | Rack: <code>AETUUYZ</code></summary>
@@ -426,9 +434,9 @@ No clock remaining data was provided for this match. Consequently, it cannot be 
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 19 | 19 | 12 |
 | **Static Leave Value** | -2.5 | -12.8 | -7.7 |
-| **Opp Next Turn (Bingo %)** | 93.1 (100.0%) | 35.1 (12.6%) | 35.9 (12.6%) |
+| **Opp Next Turn (Bingo %)** | 93.1 (100.0%) | 35.1 (12.7%) | 36.0 (12.7%) |
 | **Your Next Turn (Bingo %)** | 0.0 (0.0%) | 12.2 (0.0%) | 12.0 (0.0%) |
-| **2-Ply Win % / Equity** | 49.9% / -86.9 | 100.0% / -13.6 | 100.0% / -21.6 |
+| **2-Ply Win % / Equity** | 49.9% / -86.9 | 100.0% / -13.6 | 100.0% / -21.7 |
 
 <details>
 <summary>Boards on Turn 14 — Played (Large): <code>G3 WI(Z)</code> (19) | Macondo Optimal: <code>G3 WA(Z)</code> (19) | MAGPIE Optimal: <code>3F TWI(G)</code> (12) | Rack: <code>AEEIITW</code></summary>
