@@ -78,8 +78,8 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 60 | 77 | -17 |
 | **Static Leave Value** | +0.0 | +0.0 | +0.0 |
-| **Opp Next Turn (Bingo %)** | 34.5 (17.6%) | 37.3 (22.9%) | +2.8 pts (-5.3% bingo) |
-| **Your Next Turn (Bingo %)** | 44.5 (22.8%) | 44.2 (25.2%) | +0.3 pts (-2.4% bingo) |
+| **Opp Next Turn (Bingo %)** | 34.5 (17.6%) | 37.3 (23.0%) | +2.8 pts (-5.4% bingo) |
+| **Your Next Turn (Bingo %)** | 44.6 (23.0%) | 44.2 (25.4%) | +0.4 pts (-2.4% bingo) |
 | **2-Ply Win % / Equity** | 70.8% / +21.3 | 76.0% / +35.6 | -5.2% / -14.3 |
 
 <details>
@@ -107,9 +107,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 27 | 21 | +6 |
 | **Static Leave Value** | +1.9 | +8.1 | -6.2 |
-| **Opp Next Turn (Bingo %)** | 40.6 (19.4%) | 35.4 (18.6%) | -5.1 pts (+0.8% bingo) |
-| **Your Next Turn (Bingo %)** | 46.1 (20.3%) | 44.0 (22.5%) | +2.1 pts (-2.2% bingo) |
-| **2-Ply Win % / Equity** | 77.2% / -16.3 | 78.3% / -12.6 | -1.2% / -3.7 |
+| **Opp Next Turn (Bingo %)** | 40.5 (19.4%) | 35.3 (18.5%) | -5.1 pts (+1.0% bingo) |
+| **Your Next Turn (Bingo %)** | 46.0 (20.3%) | 44.0 (22.7%) | +2.0 pts (-2.4% bingo) |
+| **2-Ply Win % / Equity** | 77.1% / -16.5 | 78.4% / -12.5 | -1.3% / -4.0 |
 
 <details>
 <summary>Boards on Turn 3 — Played (Small): <code>11J FANK</code> (27) | Optimal (Macondo & MAGPIE): <code>C10 (T)OOK</code> (21) | Rack: <code>AFKNOOS</code></summary>
@@ -136,9 +136,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 16 | 9 | +7 |
 | **Static Leave Value** | +1.9 | +10.0 | -8.1 |
-| **Opp Next Turn (Bingo %)** | 46.9 (18.8%) | 43.0 (13.4%) | -3.9 pts (+5.4% bingo) |
-| **Your Next Turn (Bingo %)** | 46.3 (19.2%) | 44.0 (17.1%) | +2.3 pts (+2.2% bingo) |
-| **2-Ply Win % / Equity** | 71.8% / -32.8 | 74.3% / -26.6 | -2.5% / -6.1 |
+| **Opp Next Turn (Bingo %)** | 46.8 (18.5%) | 43.0 (13.4%) | -3.8 pts (+5.2% bingo) |
+| **Your Next Turn (Bingo %)** | 46.3 (19.1%) | 44.0 (17.0%) | +2.4 pts (+2.2% bingo) |
+| **2-Ply Win % / Equity** | 71.8% / -32.9 | 74.3% / -26.8 | -2.5% / -6.1 |
 
 <details>
 <summary>Boards on Turn 4 — Played (Small): <code>D4 SODO(M)</code> (16) | Optimal (Macondo & MAGPIE): <code>12D (D)OODOO</code> (9) | Rack: <code>DOOOOSS</code></summary>
@@ -165,9 +165,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 25 | 16 | +9 |
 | **Static Leave Value** | +7.6 | +9.1 | -1.5 |
-| **Opp Next Turn (Bingo %)** | 44.2 (15.0%) | 41.1 (17.4%) | -3.1 pts (-2.4% bingo) |
-| **Your Next Turn (Bingo %)** | 44.9 (17.4%) | 43.4 (19.7%) | +1.6 pts (-2.3% bingo) |
-| **2-Ply Win % / Equity** | 74.3% / -17.7 | 75.5% / -13.9 | -1.2% / -3.8 |
+| **Opp Next Turn (Bingo %)** | 44.3 (15.1%) | 41.2 (17.5%) | -3.1 pts (-2.4% bingo) |
+| **Your Next Turn (Bingo %)** | 44.8 (17.2%) | 43.4 (19.6%) | +1.4 pts (-2.5% bingo) |
+| **2-Ply Win % / Equity** | 74.3% / -17.7 | 75.5% / -14.1 | -1.1% / -3.6 |
 
 <details>
 <summary>Boards on Turn 5 — Played (Small): <code>E10 (R)HO</code> (25) | Optimal (Macondo & MAGPIE): <code>M11 (KI)LO</code> (16) | Rack: <code>HLNOOSU</code></summary>
@@ -194,9 +194,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 22 | 47 | -25 |
 | **Static Leave Value** | +12.9 | +0.9 | +12.0 |
-| **Opp Next Turn (Bingo %)** | 47.3 (16.9%) | 36.7 (15.5%) | -10.6 pts (+1.4% bingo) |
-| **Your Next Turn (Bingo %)** | 47.7 (18.7%) | 43.6 (21.8%) | +4.1 pts (-3.1% bingo) |
-| **2-Ply Win % / Equity** | 75.0% / -18.2 | 84.3% / +7.7 | -9.3% / -25.8 |
+| **Opp Next Turn (Bingo %)** | 47.4 (17.0%) | 36.8 (15.7%) | -10.6 pts (+1.4% bingo) |
+| **Your Next Turn (Bingo %)** | 47.5 (18.4%) | 43.5 (21.9%) | +4.0 pts (-3.5% bingo) |
+| **2-Ply Win % / Equity** | 75.1% / -18.0 | 84.3% / +7.7 | -9.2% / -25.7 |
 
 <details>
 <summary>Boards on Turn 6 — Played (Large): <code>B2 LUV</code> (22) | Optimal (Macondo & MAGPIE): <code>13I VULNS</code> (47) | Rack: <code>LNORSUV</code></summary>
@@ -224,9 +224,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 37 | 43 | -6 |
 | **Static Leave Value** | +12.3 | +9.7 | +2.6 |
-| **Opp Next Turn (Bingo %)** | 36.0 (16.7%) | 40.4 (17.6%) | +4.4 pts (-0.9% bingo) |
-| **Your Next Turn (Bingo %)** | 41.7 (20.0%) | 40.7 (19.3%) | +1.0 pts (+0.7% bingo) |
-| **2-Ply Win % / Equity** | 79.9% / +13.1 | 80.9% / +16.9 | -1.0% / -3.9 |
+| **Opp Next Turn (Bingo %)** | 35.9 (16.4%) | 40.3 (17.3%) | +4.4 pts (-0.9% bingo) |
+| **Your Next Turn (Bingo %)** | 41.5 (19.6%) | 40.4 (19.0%) | +1.1 pts (+0.7% bingo) |
+| **2-Ply Win % / Equity** | 79.9% / +13.1 | 81.0% / +17.2 | -1.1% / -4.1 |
 
 <details>
 <summary>Boards on Turn 7 — Played (Small): <code>13J NEMN</code> (37) | Macondo Optimal: <code>13I MONER</code> (43) | Rack: <code>EMNNORS</code></summary>
@@ -254,9 +254,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 11 | 9 | +2 |
 | **Static Leave Value** | +13.2 | +15.1 | -1.9 |
-| **Opp Next Turn (Bingo %)** | 32.7 (11.2%) | 35.5 (14.6%) | +2.8 pts (-3.4% bingo) |
-| **Your Next Turn (Bingo %)** | 42.1 (17.7%) | 44.4 (20.4%) | -2.3 pts (-2.7% bingo) |
-| **2-Ply Win % / Equity** | 76.5% / -16.3 | 76.5% / -16.3 | +0.0% / +0.0 |
+| **Opp Next Turn (Bingo %)** | 32.6 (10.9%) | 35.5 (14.6%) | +2.9 pts (-3.6% bingo) |
+| **Your Next Turn (Bingo %)** | 42.1 (17.6%) | 44.4 (20.4%) | -2.3 pts (-2.7% bingo) |
+| **2-Ply Win % / Equity** | 76.4% / -16.4 | 76.5% / -16.3 | -0.0% / -0.2 |
 
 <details>
 <summary>Boards on Turn 8 — Played (Small): <code>G13 TAO</code> (11) | Macondo Optimal: <code>14H (R)OO</code> (9) | Rack: <code>AAOORST</code></summary>
@@ -283,9 +283,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 9 | 23 | -14 |
 | **Static Leave Value** | +9.2 | +21.1 | -11.9 |
-| **Opp Next Turn (Bingo %)** | 40.4 (21.4%) | 32.6 (11.7%) | -7.8 pts (+9.7% bingo) |
-| **Your Next Turn (Bingo %)** | 43.8 (19.1%) | 41.1 (19.6%) | +2.7 pts (-0.5% bingo) |
-| **2-Ply Win % / Equity** | 73.8% / -25.6 | 85.8% / +4.6 | -12.0% / -30.2 |
+| **Opp Next Turn (Bingo %)** | 40.5 (21.5%) | 32.7 (11.8%) | -7.8 pts (+9.7% bingo) |
+| **Your Next Turn (Bingo %)** | 43.8 (19.3%) | 41.3 (20.0%) | +2.6 pts (-0.7% bingo) |
+| **2-Ply Win % / Equity** | 73.7% / -25.9 | 85.6% / +4.0 | -11.9% / -30.0 |
 
 <details>
 <summary>Boards on Turn 9 — Played (Large): <code>H2 AEROGE(L)</code> (9) | Optimal (Macondo & MAGPIE): <code>14L EGO</code> (23) | Rack: <code>AEEGORS</code></summary>
@@ -313,9 +313,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 18 | 18 | 24 |
 | **Static Leave Value** | +15.5 | +22.0 | +12.8 |
-| **Opp Next Turn (Bingo %)** | 32.3 (9.9%) | 36.3 (10.7%) | 31.3 (9.4%) |
-| **Your Next Turn (Bingo %)** | 41.4 (12.9%) | 38.3 (13.5%) | 41.6 (12.5%) |
-| **2-Ply Win % / Equity** | 78.6% / -11.5 | 82.8% / -1.5 | 82.3% / -4.5 |
+| **Opp Next Turn (Bingo %)** | 32.1 (9.6%) | 36.0 (10.5%) | 31.1 (9.1%) |
+| **Your Next Turn (Bingo %)** | 41.1 (13.1%) | 38.4 (13.7%) | 41.5 (12.2%) |
+| **2-Ply Win % / Equity** | 79.0% / -10.7 | 82.8% / -1.3 | 82.5% / -3.9 |
 
 <details>
 <summary>Boards on Turn 10 — Played (Large): <code>F2 ORE</code> (18) | Macondo Optimal: <code>14M EH</code> (18) | MAGPIE Optimal: <code>I1 HONER</code> (24) | Rack: <code>EEHNORS</code></summary>
@@ -347,9 +347,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 21 | 5 | +16 |
 | **Static Leave Value** | +9.7 | +22.0 | -12.3 |
-| **Opp Next Turn (Bingo %)** | 29.9 (9.5%) | 26.3 (6.3%) | -3.6 pts (+3.1% bingo) |
-| **Your Next Turn (Bingo %)** | 39.7 (11.2%) | 39.7 (10.9%) | +0.0 pts (+0.3% bingo) |
-| **2-Ply Win % / Equity** | 80.3% / -8.3 | 79.1% / -8.5 | +1.2% / +0.2 |
+| **Opp Next Turn (Bingo %)** | 29.9 (9.6%) | 26.5 (6.7%) | -3.5 pts (+2.9% bingo) |
+| **Your Next Turn (Bingo %)** | 40.0 (11.1%) | 39.6 (10.9%) | +0.4 pts (+0.2% bingo) |
+| **2-Ply Win % / Equity** | 80.5% / -8.2 | 79.1% / -8.3 | +1.5% / +0.1 |
 
 <details>
 <summary>Boards on Turn 11 — Played (Suboptimal): <code>9J DENCH</code> (21) | MAGPIE Optimal: <code>7H (E)ND</code> (5) | Rack: <code>CDEHNNS</code></summary>
@@ -377,9 +377,9 @@ No clock remaining times were recorded in the game data. Consequently, it is not
 | :--- | :---: | :---: | :---: |
 | **Immediate Score** | 12 | 12 | 19 |
 | **Static Leave Value** | +40.3 | +35.2 | +13.5 |
-| **Opp Next Turn (Bingo %)** | 25.9 (2.6%) | 22.0 (0.0%) | 22.7 (0.0%) |
-| **Your Next Turn (Bingo %)** | 37.9 (1.6%) | 32.9 (1.0%) | 33.8 (0.0%) |
-| **2-Ply Win % / Equity** | 97.4% / +12.4 | 99.4% / +6.6 | 100.0% / +0.4 |
+| **Opp Next Turn (Bingo %)** | 24.1 (0.0%) | 21.4 (0.0%) | 22.7 (0.4%) |
+| **Your Next Turn (Bingo %)** | 38.7 (1.8%) | 34.0 (2.6%) | 33.6 (0.0%) |
+| **2-Ply Win % / Equity** | 97.8% / +16.6 | 97.4% / +7.9 | 99.9% / -1.7 |
 
 <details>
 <summary>Boards on Turn 12 — Played (Medium): <code>L6 JIN(N)</code> (12) | Macondo Optimal: <code>7L NID</code> (12) | MAGPIE Optimal: <code>7K JeED</code> (19) | Rack: <code>?DEIJNS</code></summary>

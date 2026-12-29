@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 744" width="488" height="744">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 488 756" width="488" height="756">
 <style>.s{font-family:SF Pro Display,Segoe UI,Helvetica Neue,Arial,sans-serif}.m{font-family:SF Mono,Menlo,Consolas,monospace}</style>
-<rect x="0" y="0" width="488" height="744" fill="#FFFFFF" />
+<rect x="0" y="0" width="488" height="756" fill="#FFFFFF" />
 <rect x="26" y="8" width="450" height="44" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
 <rect x="34" y="14" width="64" height="32" rx="6" fill="#5D2382" />
 <text x="66.0" y="38.0" text-anchor="middle" class="s" font-size="22" font-weight="700" fill="#FFFFFF">316</text>
@@ -146,13 +146,13 @@
 <circle cx="341.0" cy="95.0" r="8.1" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="371.0" cy="95.0" r="8.1" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="401.0" cy="95.0" r="8.1" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
-<circle cx="431.0" cy="95.0" r="10.4" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
+<circle cx="431.0" cy="95.0" r="10.7" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="431.0" cy="95.0" r="5.5" fill="#7E22CE" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="0.7" stroke-opacity="0.80" />
 <circle cx="461.0" cy="95.0" r="7.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="71.0" cy="125.0" r="6.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
-<circle cx="101.0" cy="125.0" r="6.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
+<circle cx="101.0" cy="125.0" r="7.1" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="131.0" cy="125.0" r="7.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
-<circle cx="161.0" cy="125.0" r="7.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
+<circle cx="161.0" cy="125.0" r="7.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="191.0" cy="125.0" r="7.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="221.0" cy="125.0" r="7.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="251.0" cy="125.0" r="10.7" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
@@ -209,11 +209,11 @@
 <circle cx="161.0" cy="335.0" r="6.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="71.0" cy="365.0" r="6.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="71.0" cy="365.0" r="5.0" fill="#7E22CE" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="0.7" stroke-opacity="0.80" />
-<circle cx="101.0" cy="365.0" r="12.3" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
-<circle cx="101.0" cy="365.0" r="9.5" fill="#7E22CE" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="0.7" stroke-opacity="0.80" />
-<circle cx="101.0" cy="365.0" r="6.6" fill="#0F172A" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.85" />
+<circle cx="101.0" cy="365.0" r="12.0" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
+<circle cx="101.0" cy="365.0" r="9.2" fill="#7E22CE" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="0.7" stroke-opacity="0.80" />
+<circle cx="101.0" cy="365.0" r="6.5" fill="#0F172A" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.85" />
 <circle cx="131.0" cy="365.0" r="6.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
-<circle cx="161.0" cy="365.0" r="7.8" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
+<circle cx="161.0" cy="365.0" r="7.5" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="101.0" cy="395.0" r="10.4" fill="#475569" fill-opacity="0.26" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.75" />
 <circle cx="101.0" cy="395.0" r="8.0" fill="#7E22CE" fill-opacity="0.52" stroke="#FFFFFF" stroke-width="0.7" stroke-opacity="0.80" />
 <circle cx="101.0" cy="395.0" r="5.5" fill="#0F172A" fill-opacity="0.92" stroke="#FFFFFF" stroke-width="0.8" stroke-opacity="0.85" />
@@ -475,50 +475,55 @@
 <text x="249.3" y="520.0" text-anchor="middle" class="s" font-weight="700" font-size="16.2" fill="#FFFFFF">T</text>
 <text x="261.6" y="525.6" text-anchor="end" class="s" font-weight="600" font-size="6.7" fill="#FFFFFF">1</text>
 <rect x="34" y="542" width="11" height="11" rx="2" fill="#1E8E3E" />
-<text x="50" y="552" class="s" font-size="11.5" font-weight="600" fill="#333333">Macondo Optimal: 5E ZETA</text>
+<text x="50" y="552" class="s" font-size="11.5" font-weight="600" fill="#333333">Macondo Optimal: 5E ZETA (50) [UUY]</text>
 <circle cx="321" cy="547.5" r="4.2" fill="#0F172A" fill-opacity="0.92" />
 <text x="328" y="552" class="s" font-size="10.5" font-weight="600" fill="#444455">Opp1</text>
 <circle cx="369" cy="547.5" r="5.0" fill="#7E22CE" fill-opacity="0.52" />
 <text x="377" y="552" class="s" font-size="10.5" font-weight="600" fill="#444455">You2</text>
 <circle cx="421" cy="547.5" r="5.8" fill="#475569" fill-opacity="0.26" />
 <text x="430" y="552" class="s" font-size="10.5" font-weight="600" fill="#444455">Opp3</text>
-<rect x="26" y="566" width="450" height="42" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
-<text x="51.0" y="581" text-anchor="middle" class="s" font-size="8.3" font-weight="700" fill="#666677">SCORE</text>
-<text x="51.0" y="598" text-anchor="middle" class="s" font-size="10.8" font-weight="700" fill="#222233"><tspan fill="#1E8E3E">50</tspan></text>
-<line x1="76.0" y1="573" x2="76.0" y2="601" stroke="#DDDDE6" stroke-width="1" />
-<text x="126.0" y="581" text-anchor="middle" class="s" font-size="8.3" font-weight="700" fill="#666677">LEAVE</text>
-<text x="126.0" y="598" text-anchor="middle" class="s" font-size="10.8" font-weight="700" fill="#222233"><tspan class="m" fill="#222233">UUY</tspan> <tspan fill="#B91C1C">(-15.4)</tspan></text>
-<line x1="176.0" y1="573" x2="176.0" y2="601" stroke="#DDDDE6" stroke-width="1" />
-<text x="227.0" y="581" text-anchor="middle" class="s" font-size="8.3" font-weight="700" fill="#666677">OPP NEXT (BINGO)</text>
-<text x="227.0" y="598" text-anchor="middle" class="s" font-size="10.8" font-weight="700" fill="#222233"><tspan fill="#B91C1C">24.3</tspan> <tspan fill="#1E8E3E">(0.3%)</tspan></text>
-<line x1="278.0" y1="573" x2="278.0" y2="601" stroke="#DDDDE6" stroke-width="1" />
-<text x="329.0" y="581" text-anchor="middle" class="s" font-size="8.3" font-weight="700" fill="#666677">YOUR NEXT (BINGO)</text>
-<text x="329.0" y="598" text-anchor="middle" class="s" font-size="10.8" font-weight="700" fill="#222233"><tspan fill="#1E8E3E">49.8</tspan> <tspan fill="#1E8E3E">(33.9%)</tspan></text>
-<line x1="380.0" y1="573" x2="380.0" y2="601" stroke="#DDDDE6" stroke-width="1" />
-<text x="428.0" y="581" text-anchor="middle" class="s" font-size="8.3" font-weight="700" fill="#666677">WIN% / EQUITY</text>
-<text x="428.0" y="598" text-anchor="middle" class="s" font-size="10.8" font-weight="700" fill="#222233"><tspan fill="#1E8E3E">99.6%</tspan><tspan fill="#888899"> / </tspan><tspan fill="#B91C1C">-4.3</tspan></text>
-<rect x="100.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="116.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">A</text>
-<text x="133.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
-<rect x="144.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="160.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
-<text x="177.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
-<rect x="188.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="204.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">T</text>
-<text x="221.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
-<rect x="232.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="248.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">U</text>
-<text x="265.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
-<rect x="276.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="292.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">U</text>
-<text x="309.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
-<rect x="320.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="336.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">Y</text>
-<text x="353.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">4</text>
-<rect x="364.0" y="620.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
-<text x="380.7" y="645.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">Z</text>
-<text x="397.4" y="653.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">10</text>
-<rect x="26" y="674" width="450" height="54" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
-<text x="38" y="692" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#444455">Unseen (15: 8 in bag, 7 opp) — 6V / 8C / 1?</text>
-<text x="38" y="712" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#222233">? A C E G I I I M O R S S T W</text>
+<rect x="26" y="566" width="450" height="56" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
+<text x="54.0" y="580" text-anchor="middle" class="s" font-size="8.0" font-weight="700" fill="#666677">SCORE</text>
+<text x="54.0" y="597" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">50</text>
+<text x="54.0" y="613" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233"><tspan fill="#777788">(</tspan><tspan fill="#1E8E3E">+6</tspan><tspan fill="#777788">)</tspan></text>
+<line x1="82.0" y1="573" x2="82.0" y2="615" stroke="#DDDDE6" stroke-width="1" />
+<text x="123.0" y="580" text-anchor="middle" class="s" font-size="8.0" font-weight="700" fill="#666677">LEAVE</text>
+<text x="123.0" y="597" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233"><tspan class="m">UUY</tspan> -15.4</text>
+<text x="123.0" y="613" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233"><tspan fill="#777788">(</tspan><tspan fill="#B91C1C">-20.5</tspan><tspan fill="#777788">)</tspan></text>
+<line x1="164.0" y1="573" x2="164.0" y2="615" stroke="#DDDDE6" stroke-width="1" />
+<text x="218.0" y="580" text-anchor="middle" class="s" font-size="8.0" font-weight="700" fill="#666677">OPP NEXT / BINGO</text>
+<text x="218.0" y="597" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">24.2 <tspan fill="#777788">(</tspan><tspan fill="#B91C1C">+1.6</tspan><tspan fill="#777788">)</tspan></text>
+<text x="218.0" y="613" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">0.3% <tspan fill="#777788">(</tspan><tspan fill="#1E8E3E">-0.2%</tspan><tspan fill="#777788">)</tspan></text>
+<line x1="272.0" y1="573" x2="272.0" y2="615" stroke="#DDDDE6" stroke-width="1" />
+<text x="326.0" y="580" text-anchor="middle" class="s" font-size="8.0" font-weight="700" fill="#666677">YOUR NEXT / BINGO</text>
+<text x="326.0" y="597" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">49.9 <tspan fill="#777788">(</tspan><tspan fill="#1E8E3E">+6.0</tspan><tspan fill="#777788">)</tspan></text>
+<text x="326.0" y="613" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">34.1% <tspan fill="#777788">(</tspan><tspan fill="#1E8E3E">+11.4%</tspan><tspan fill="#777788">)</tspan></text>
+<line x1="380.0" y1="573" x2="380.0" y2="615" stroke="#DDDDE6" stroke-width="1" />
+<text x="428.0" y="580" text-anchor="middle" class="s" font-size="8.0" font-weight="700" fill="#666677">WIN% / EQUITY</text>
+<text x="428.0" y="597" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">99.6% <tspan fill="#777788">(</tspan><tspan fill="#1E8E3E">+1.5%</tspan><tspan fill="#777788">)</tspan></text>
+<text x="428.0" y="613" text-anchor="middle" class="s" font-size="10.4" font-weight="700" fill="#222233">-4.3 <tspan fill="#777788">(</tspan><tspan fill="#B91C1C">-20.3</tspan><tspan fill="#777788">)</tspan></text>
+<rect x="100.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="116.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">A</text>
+<text x="133.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<rect x="144.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="160.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">E</text>
+<text x="177.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<rect x="188.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="204.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">T</text>
+<text x="221.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<rect x="232.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="248.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">U</text>
+<text x="265.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<rect x="276.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="292.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">U</text>
+<text x="309.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">1</text>
+<rect x="320.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="336.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">Y</text>
+<text x="353.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">4</text>
+<rect x="364.0" y="632.0" width="38.0" height="38.0" rx="4.56" ry="4.56" fill="#5D2382" />
+<text x="380.7" y="657.8" text-anchor="middle" class="s" font-weight="700" font-size="22.0" fill="#FFFFFF">Z</text>
+<text x="397.4" y="665.4" text-anchor="end" class="s" font-weight="600" font-size="9.1" fill="#FFFFFF">10</text>
+<rect x="26" y="686" width="450" height="54" rx="6" fill="#F7F7FA" stroke="#E0E0E8" stroke-width="1" />
+<text x="38" y="704" font-family="SF Pro Display, Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#444455">Unseen (15: 8 in bag, 7 opp) — 6V / 8C / 1?</text>
+<text x="38" y="724" font-family="SF Mono, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#222233">? A C E G I I I M O R S S T W</text>
 </svg>
